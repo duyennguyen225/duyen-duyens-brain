@@ -1,0 +1,11 @@
+# Mục lục Wiki (gốc)
+
+- [Khái niệm](khai-niem/index.md) — định nghĩa, ý tưởng, nguyên lý, mô hình tư duy.
+- [Quy trình](quy-trinh/index.md) — các bước, SOP, cách làm lặp lại được.
+- [Công việc](cong-viec/index.md) — dự án, task, tiến độ, quyết định đang chạy.
+- [Sản phẩm](san-pham/index.md) — thông tin sản phẩm/dịch vụ, tính năng, so sánh.
+
+Hub theo chủ đề (cắt ngang 4 danh mục trên, dùng khi một chủ đề cần gom lại dễ thao tác mà chưa đến mức thành sub-brain riêng):
+- [Bit](bit.md) — con trai lớn của Duyên, kế hoạch học tập & thi lớp 6 CLC.
+
+Nhật ký hoạt động: [log.md](log.md)
