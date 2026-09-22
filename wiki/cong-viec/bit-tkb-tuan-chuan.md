@@ -26,19 +26,25 @@ sheet "Master Kì Thi" cùng lần cập nhật. Xem mục 3 cho các điểm c�
 
 | Thứ | Hoạt động cố định |
 |---|---|
-| T2 | 18h-19h: Speaking - Ôn DGS |
+| T2 | 18h-19h: **Present — ôn viết luận DGS** (cô Cathy) |
 | T3 | 17h30-19h: Bóng rổ · 20h-21h: Toán Bà Giáo 1 (ôn Toán thi CLC) |
 | T4 | 17h15-19h15: Võ (Karate) |
 | T5 | ~17h30-20h45: MathSpace (block dài, tự học Toán thi CLC) |
-| T6 | 18h-19h: Speaking - Ôn DGS · 20h-21h30: Toán Bà Giáo 2 (ôn Toán thi CLC) |
+| T6 | 18h-19h: **Present — ôn viết luận DGS** (cô Cathy) · 20h-21h30: Toán Bà Giáo 2 (ôn Toán thi CLC) |
 | T7 | 7h-10h: UP-ENG (lớp) · 15h45-17h: Piano · 17h-18h30: Võ (Karate) |
 | CN | 10h-11h30: GMA/Luyện Não (lớp) · 16h45-19h15: Văn (Next Nobel) |
 
 Ghi chú quan trọng: Toán Bà Giáo + MathSpace là ôn luyện **Toán thi Chất lượng cao** (không phải
 nền tảng chung chung) — Duyên xác nhận 2026-09-14. Toán trong ĐGNL DGS chỉ ở "mức cơ bản như trên
 lớp" (xem [[bit-master-info-truong-clc]] mục 1) nên 2 buổi này phục vụ chủ yếu nhánh CLC, không
-cần đẩy sâu thêm chỉ vì DGS. Speaking T2+T6 đã được trung tâm đặt tên "Speaking - Ôn DGS" — đây là
-slot có sẵn trong chương trình, không phải hoạt động luyện phỏng vấn tự thêm.
+cần đẩy sâu thêm chỉ vì DGS.
+
+**Đính chính 2026-09-22**: slot T2+T6 18h-19h trước đây ghi "Speaking - Ôn DGS" (theo tên trên
+sheet COMMON TGB_Bit) — Duyên xác nhận tên lớp thật là **"Present"**, nội dung chính là **ôn viết
+luận DGS cùng cô Cathy**, không phải luyện nói/phỏng vấn chung chung. Cô Cathy đã soạn sẵn 1 giáo
+trình "12-Day Game Plan" cho 6 câu luận — xem chi tiết đầy đủ + lộ trình theo tuần ở
+[[bit-roadmap-on-luyen]] mục "Lộ trình chi tiết DGS". Slot này **không phải chỗ luyện phỏng vấn** —
+vẫn giữ đúng khuyến cáo của trường (không luyện phỏng vấn trước).
 
 ## 2. Lịch mốc thi tổng hợp (đã gộp trường + kỳ thi ngoài, xếp theo thời gian)
 

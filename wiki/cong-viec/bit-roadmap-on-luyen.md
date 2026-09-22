@@ -214,23 +214,42 @@ GD&ĐT Hà Nội quy định hàng năm cho khối trường CLC (Công văn hư
 3. Môn thi cụ thể + đề mẫu của Giảng Võ 2 hệ CLC — vẫn chưa công khai (xem mục 3 trong
    [[bit-master-info-truong-clc]]).
 
-## Lộ trình chi tiết DGS (nay → hết T12/2026)
+## Lộ trình chi tiết DGS (nay → hết T12/2026) — theo giáo trình thật "12-Day Game Plan" của cô Cathy
 
-Bám sát đúng các mốc chặng 2 + chặng 4, dựa trên cấu trúc đề + triết lý đánh giá thật của DGS (xem
-[[bit-master-info-truong-clc]] mục 1). Không thêm hoạt động mới — chỉ sắp xếp lại trọng tâm của
-các khung giờ đã có sẵn (Speaking-Ôn DGS T2/T6, Văn CN, slot Chia sẻ 22h-23h hàng ngày).
+**Cập nhật 2026-09-22 — DGS là mục tiêu tối thượng của giai đoạn này, dồn mũi nhọn năng lượng tối
+đa** (Duyên xác nhận). Đã đọc toàn bộ giáo trình viết luận thật của cô Cathy (lớp "Present" T2+T6,
+xem [[bit-tkb-tuan-chuan]] mục 1) — bảng dưới thay thế hoàn toàn bảng 9 bước chung chung trước đây,
+tính **ngược từ hạn nộp** thay vì chỉ liệt kê việc chung chung. Chi tiết đầy đủ giáo trình + 6 câu
+luận thật (đã đối chiếu form PDF chính thức, khác thứ tự bản tóm tắt cũ) — xem
+[raw snapshot](../../raw/bit/2026-09-22-dgs-luan-12-day-game-plan-drive-snapshot.md) và
+[[bit-master-info-truong-clc]] mục 1.
 
-| Thời điểm | Bước | Nội dung |
+⚠️ **Cần Duyên xác nhận trước khi coi lịch dưới là chuẩn**: chỉ tìm thấy chất liệu Bit đã viết cho
+câu 3 "vì sao chọn DGS" (draft + video, làm ngày 3/9) — chưa rõ đã làm tới đâu ở 5 câu còn lại. Nếu
+đã làm thêm, lịch dưới cần rút ngắn tương ứng.
+
+Nguyên tắc mỗi câu trả lời (giáo trình cô Cathy): **Brainstorm → Speak Out → Draft → Polish**, cấu
+trúc 3 phần — Intro (hook) → Thesis (1 câu chủ đề rõ) → Conclusion (chốt, để lại ấn tượng).
+
+| Tuần | Nội dung (map theo Day 1-12 của cô Cathy) | Kênh thực hiện |
 |---|---|---|
-| Nay – 04/10 (Chặng 1) | 1. Thu thập chất liệu | Ghi lại 2-3 câu chuyện thật từ Robotics/Tin học/Karate qua slot Chia sẻ (xem mục cộng hưởng ở trên). Phác thảo ý trả lời (chưa chốt câu chữ) cho 6 câu luận, đặc biệt câu 2 và câu 6. |
-| Nay – 04/10 | 2. Làm quen format thi | Qua Speaking-Ôn DGS (T2/T6) tập nói tự nhiên bằng tiếng Anh về bản thân/gia đình — không phải kịch bản phỏng vấn, mà là phản xạ chung. Văn Chủ nhật tiếp tục như bình thường (không cần đổi gì vì Văn TV ĐGNL "mức cơ bản như trên lớp"). |
-| Cuối 9 – đầu 10 | 3. Viết nháp luận | Cùng Bit viết nháp 6 câu trả lời — Duyên hỗ trợ gợi mở, **không viết hộ, không kịch bản hoá** (đúng khuyến cáo trường). Đọc lại cùng nhau xem có "giống Bit" không. |
-| 05-12/10 (Chặng 2) | 4. Nộp luận chính thức | Viết tay bản chính, nộp trong khung 8h-12h/13h-17h, tránh T7-CN (trường không nhận). |
-| 12-18/10 | 5. Ôn tập format ĐGNL | Mô phỏng đúng 3 phần thi: Toán TV 40', Văn TV 30', Anh 90' — quen nhịp thời gian, không cần luyện đề khó (Toán/Văn "mức cơ bản như trên lớp"). |
-| 18/10 | 6. Thi ĐGNL | 8h-11h30. |
-| 19/10 – T11 (Chặng 3) | 7. Chờ kết quả | Giữ nhịp bình thường, không cần dồn thêm — theo dõi sát thông báo kết quả + thư mời phỏng vấn (dự kiến trong T11). |
-| T12 (Chặng 4) | 8. Chuẩn bị phỏng vấn — **không luyện kịch bản** | Ôn lại chính nội dung đã viết trong luận (để Bit nhớ & tự tin nói lại bằng lời của mình, không học thuộc). Tiếp tục Speaking tự nhiên. Trò chuyện mở tại nhà theo đúng tinh thần "tự nhận thức bản thân + đóng góp cộng đồng" mà DGS đề cao — không mô phỏng câu hỏi phỏng vấn cụ thể. |
-| T12 (Chặng 4) | 9. Phỏng vấn | Ngày cụ thể sẽ có khi trường thông báo cùng thư mời — verify ngay, có thể đổi lịch mọi thứ khác để tránh trùng (xem chặng 4). |
+| 21-27/9 (tuần này) | Rà lại + hoàn thiện câu 3 "Why DGS" (Day 2, đã có draft) → bắt đầu Day 3-4: brainstorm + viết câu 2 "3 điều về con" (kể dưới dạng 1 câu chuyện, không liệt kê) | Present T6 (25/9) + viết mỗi tối qua slot Chia sẻ 22h-23h |
+| 28/9-4/10 | Dồn 4 câu còn lại: Day 5-6 (câu 4 - gia đình), Day 7-8 (câu 5 - khó khăn), Day 9-10 (câu 1 - hành trình tiếng Anh, cần số liệu cụ thể: học bao lâu/mấy giờ mỗi tuần/% học ở trường bằng tiếng Anh), Day 11-12 (câu 6 - điều khác) | **Tuần tải nặng nhất** — chỉ còn 2 buổi Present (T2 28/9 + T6 2/10) cho 4 câu, cần viết đều mỗi tối qua Chia sẻ 22h-23h đúng như Duyên đề xuất |
+| 5-11/10 | Hoàn thiện + đọc lại cả 6 câu cùng nhau (Duyên gợi mở, **không viết hộ**) → chốt bản đánh máy → viết tay bản chính → nộp (tránh T7-CN, trường không nhận bài) | Cuối tuần trước chốt bản đánh máy; đầu tuần viết tay + nộp |
+| 12-18/10 | Ôn format ĐGNL: Toán TV 40' + Văn TV 30' + Anh 90', mức cơ bản như trên lớp — quen nhịp thời gian, không cần luyện đề khó | Khung cố định sẵn có |
+| 18/10 | Thi ĐGNL 8h-11h30 | — |
+| 19/10 – T11 | Chờ kết quả + thư mời phỏng vấn (dự kiến T11) — giữ nhịp bình thường | — |
+| T12 | Chuẩn bị phỏng vấn — **không luyện kịch bản**: ôn lại chính nội dung đã viết trong luận để nhớ & tự tin nói lại bằng lời riêng (không học thuộc), tiếp tục Speaking tự nhiên qua Present | Present T2+T6 |
+| T12 | Phỏng vấn — verify ngày cụ thể ngay khi có thư mời, có thể đổi lịch mọi thứ khác để tránh trùng (xem chặng 4) | — |
+
+### PET & Tin học Quốc tế (Scratch) — mốc 09-14/11, chạy song song với đuôi luận DGS
+
+Chưa có giáo trình chi tiết như luận DGS — backward chain tạm thời:
+- **PET** (thi 14/11): đã đánh giá là hoạt động chính khoá bắt buộc, không phải mốc cần ôn riêng
+  (xem mục "Đánh giá PET" ở trên) — không thêm buổi ôn, chỉ ưu tiên DGS trước nếu bài tập PET trùng
+  giờ với luận trong tuần tải nặng (28/9-4/10).
+- **Tin học Quốc tế (Scratch)** (thi cấp trường 09-14/11): **cần Duyên xác nhận** hình thức ôn luyện
+  — có lớp riêng hay tự học ở trường — hiện chưa đủ dữ liệu để chia target theo tuần.
 
 ## Cách dùng
 

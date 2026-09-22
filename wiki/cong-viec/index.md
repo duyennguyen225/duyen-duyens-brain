@@ -9,3 +9,4 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-up-english-tien-do.md](bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh Up (11 buổi đã học), nếp học/kỷ luật lớp. Có bộ ôn tập 12 đề (game + Blooket) cho Kiểm Tra Tiến Độ Số 1, chưa biết kết quả. Xem thêm: [hub Bit](../bit.md).
 - [bit-ket-qua-kiem-tra.md](bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bit (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bit](../bit.md).
 - [bool-on-thi-progress-check-unit2-tieng-anh.md](bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English của Bool (thi 22/9/2026), trọng tâm lỗi hay mắc. Có game ôn tập "Nữ Hoàng Unit 2" (5 cổng, chị đại hồng-tím). Xem thêm: [hub Bool](../bool.md).
+- [bool-ket-qua-kiem-tra.md](bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bool (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bool](../bool.md).

@@ -1,0 +1,44 @@
+# Kết quả kiểm tra của Bool
+
+Nhật ký điểm số + điểm mạnh/điểm yếu qua từng lần kiểm tra/thi của Bool (mọi môn, không riêng Tiếng
+Anh). Mỗi lần kiểm tra là 1 dòng mới, không xoá dòng cũ. Dùng để đánh giá cách ôn có hiệu quả
+không, và mảng kiến thức nào còn yếu cần ưu tiên ôn lại. Xem thêm [hub Bool](../bool.md).
+
+Cùng mô hình đang dùng cho Bit — xem
+[bit-ket-qua-kiem-tra.md](bit-ket-qua-kiem-tra.md) để đối chiếu format. Link game **đồng bộ vào
+đây** (không chỉ trên Drive) để xem link + đánh giá kết quả cùng một chỗ, không phải nhảy qua lại
+giữa Drive và vault.
+
+## Danh sách game hiện có
+
+| Môn / Chủ đề | Game | Link |
+|---|---|---|
+| Tiếng Anh — Unit 2 (Jobs, Prepositions, Possessives, Present Simple) | Nữ Hoàng Unit 2 | [Bấm vào đây để chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) |
+
+Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bool" (folder gốc "Bool", id
+`1_GKcPKEaRi-qAu9P24PcGPoqZeKl57rh`) — để Bool tự mở mà không cần vào vault. Cập nhật cả 2 nơi mỗi
+khi có game mới. Đây là **ngoại lệ duy nhất** AI được phép ghi trực tiếp lên Drive của Bool (mọi
+thứ khác trên Drive là nguồn thô chỉ đọc, không sửa/xoá) — theo đúng quy ước ở
+[hub Bool](../bool.md).
+
+## Lịch sử kết quả
+
+| Ngày | Môn / Chủ đề | Bài kiểm tra | Game | Điểm số | Ghi chú - phần hay nhầm/sai |
+|---|---|---|---|---|---|
+| 22/09/2026 | Tiếng Anh — Unit 2 | Progress Check Unit 2 (Nguyễn Siêu) | [Nữ Hoàng Unit 2](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) | *(chưa có — hỏi Duyên)* | Dự đoán trước thi (chưa phải lỗi thực tế, xem [[bool-tu-vung-ngu-phap-unit2-tieng-anh]]): (1) đổi nhầm chủ ngữ He/She khi chuyển câu tả nghề nghiệp — lỗi mới nhất, rõ nhất trong worksheet 20/9; (2) chia động từ -s/-es thì hiện tại đơn với chủ ngữ số ít; (3) dùng "There is" thay vì "There are" khi liệt kê nhiều đồ vật khác loại. |
+
+## Cách Bool tự xem điểm — dùng chung cơ chế với Bit (đã có sẵn trong game)
+
+Game "Nữ Hoàng Unit 2" đã tích hợp sẵn 2 cơ chế (không cần tài khoản, không cần `db`):
+- Mỗi cổng tự lưu **lịch sử mọi lần chơi** trên máy đang chơi (localStorage) — hiện "Lần 1: 6/8,
+  Lần 2: 8/8..." ngay trên thẻ cổng và màn kết quả, không bị mất khi bấm "Làm lại cổng này". Ai
+  chơi máy nào thấy lịch sử máy đó.
+- Nút **"📋 Sao chép kết quả"** (từng cổng) và **"📋 Sao chép toàn bộ đánh giá"** (màn vương miện
+  cuối) — Bool/Duyên bấm 1 cái là copy toàn bộ điểm + lịch sử + câu sai kèm giải thích thành văn
+  bản thuần, dán thẳng vào chat làm đầu vào để phân tích/dựng thêm cổng mới sau này.
+
+## Liên kết
+
+- [[bool-on-thi-progress-check-unit2-tieng-anh]] — bối cảnh ôn thi, phạm vi, trọng tâm ôn.
+- [[bool-tu-vung-ngu-phap-unit2-tieng-anh]] — từ vựng/ngữ pháp Unit 2 + các lỗi hay mắc dùng làm
+  dự đoán ở bảng trên.

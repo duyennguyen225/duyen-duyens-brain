@@ -63,10 +63,15 @@ sách điểm ưu tiên/khuyến khích của Giảng Võ 2 + DGS.
   năm trước công khai, nhưng đã thu thập được khá đầy đủ qua cộng đồng phụ huynh — xem
   [raw/bit/2026-09-14-tkb-bit-2026-common-va-dgs-timeline-drive-snapshot.md](../../raw/bit/2026-09-14-tkb-bit-2026-common-va-dgs-timeline-drive-snapshot.md)
   mục "2.1 DGS Timeline":
-  - **6 câu hỏi luận chính thức** (không giới hạn độ dài, dùng nhiều năm gần đây): 3 lý do muốn
-    học DGS; 1 câu chuyện đời bạn; 1 câu chuyện về gia đình; gia đình có khó khăn gì không; đã học
-    tiếng Anh bao lâu/bao nhiêu giờ/tuần/bao nhiêu % ngày học ở trường bằng tiếng Anh; điều gì khác
-    muốn trường biết.
+  - **6 câu hỏi luận chính thức** — **đã đối chiếu lại 2026-09-22 với form PDF thật mùa 2027-2028**
+    ("DGS_ĐỀ THI_Bài luận dự thi 27-28...Final.pdf", xem
+    [raw snapshot](../../raw/bit/2026-09-22-dgs-luan-12-day-game-plan-drive-snapshot.md)) — thứ tự
+    và nội dung câu 1-2 khác bản tóm tắt cũ (bản cũ suy từ chia sẻ không chính thức của phụ huynh
+    khoá trước, không phải form gốc): (1) hành trình học tiếng Anh — bao lâu/bao nhiêu giờ mỗi
+    tuần/bao nhiêu % ngày học ở trường bằng tiếng Anh; (2) 3 điều về bản thân giúp trường hiểu con
+    hơn; (3) 1-2 lý do phù hợp với DGS; (4) giới thiệu về gia đình; (5) gia đình có khó khăn gì
+    không; (6) điều gì khác muốn trường biết. Mỗi câu trả lời tối đa 1-2 đoạn văn, viết tay, kèm 3
+    ảnh 4x6.
   - **Cấu trúc Vòng 2 (ĐGNL)**: Toán TV 40' (~10 trắc nghiệm + 3 tự luận, **mức cơ bản như trên
     lớp**) + Văn TV 30' (trắc nghiệm + đọc hiểu + viết đoạn 7-10 câu, **mức cơ bản như trên lớp**)
     + Tiếng Anh 90' (đọc hiểu viết câu trả lời + 2 câu tự luận mở dạng sáng tạo/liên hệ bản thân) —

@@ -14,9 +14,32 @@ số tài liệu dùng chung với anh trai Bit (vd kho sách giáo trình Cambr
 (id `1zI5XReqg56u4Z1Gvtw2JApHAFPPha8BN`) → "Cambridge" → theo từng Level. Khi ingest, snapshot nội
 dung Drive vào `raw/bool/` (đặt tên theo ngày), không sửa file gốc trên Drive.
 
+**Ngoại lệ duy nhất** được phép ghi trực tiếp lên Drive của Bool: Sheet "Game Ôn Tập - Bool"
+(id `1WiKgDTesiHvKQTnw-VilszMe4Q2sgAPCWFIYx6ExUPE`, cùng folder gốc "Bool") — chỉ chứa danh sách
+link game ôn tập để Bool tự mở, không chứa dữ liệu điểm số/đánh giá (phần đó nằm trong vault, xem
+[[bool-ket-qua-kiem-tra]]). Xem chi tiết cơ chế ở skill `.claude/skills/game-hoa-bai-hoc/SKILL.md`.
+
+## Hồ sơ cá nhân hoá (dùng cho game ôn tập — bền vững, không đổi theo môn học)
+
+Thu thập theo skill `game-hoa-bai-hoc`, tái dùng cho mọi game ôn tập sau này của Bool, không riêng
+Tiếng Anh:
+
+- **Đối tượng**: Bool (Nhật Linh), 7 tuổi, lớp 2CI3 — chưa rõ đã quen "chơi để học" kiểu Blooket/
+  Kahoot ở trường chưa (chưa hỏi).
+- **Cá tính & động lực học**: cá tính, lạnh lùng kiểu "chị đại" nhưng vẫn mộng mơ — pha trộn ngầu +
+  dịu dàng, không thuần một kiểu. Mức độ phản ứng với áp lực/cạnh tranh: chưa rõ (chưa hỏi).
+- **Sở thích & thế giới yêu thích**: chưa hỏi hobby/nhân vật cụ thể — hiện dùng mô-típ chung
+  "chinh phục/đá quý/vương miện" (không gắn nhân vật có sẵn nào).
+- **Màu sắc & gu thẩm mỹ**: rất thích **màu hồng** và **màu tím** (mộng mơ), hợp phong cách sáng/
+  rực rỡ pha tối (nền tím than sâu + hồng neon + tím lilac phát sáng kiểu đá quý) — đã dùng cho
+  game "Nữ Hoàng Unit 2", Bool phản hồi thích ("màu sắc rất bắt mắt").
+- **Bối cảnh chơi**: chưa hỏi (chơi một mình hay chia sẻ bạn bè) — hiện chưa gắn thông tin định
+  danh nhạy cảm nào vào game ngoài tên hiển thị.
+
 ## Công việc
 
 - [bool-on-thi-progress-check-unit2-tieng-anh.md](cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English (thi 22/9/2026), format đề dự đoán từ bài Unit 1 thật (24/25đ), trọng tâm lỗi hay mắc. Có game ôn tập ["Nữ Hoàng Unit 2"](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) (5 cổng, phong cách chị đại hồng-tím).
+- [bool-ket-qua-kiem-tra.md](cong-viec/bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), đồng bộ danh sách link game với Sheet trên Drive.
 
 ## Khái niệm
 

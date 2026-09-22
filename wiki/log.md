@@ -228,6 +228,33 @@ tiêu), `wiki/cong-viec/bit-roadmap-on-luyen.md` (bảng đánh giá cộng hư�
 Đang chờ: Duyên cung cấp tài nguyên/giá trị từ 2 buổi offline DGS để dựng mục tiêu ôn luyện chi
 tiết riêng cho DGS (chưa dựng — chỉ mới đổi ưu tiên khung hiện có).
 
+## [2026-09-22] ingest | Giáo trình viết luận thật của cô Cathy — dựng lại lộ trình DGS theo tuần
+
+Duyên yêu cầu tham khảo folder Drive "2.Tuyển Sinh CLC lớp 6/1.DGS" để có định hướng rõ, xác nhận
+DGS là "mục tiêu tối thượng, dồn mũi nhọn năng lượng vô hạn" giai đoạn này. Đọc toàn bộ: form PDF
+luận chính thức mùa 27-28 (phát hiện 6 câu hỏi thật khác thứ tự/nội dung bản tóm tắt cũ trong
+`bit-master-info-truong-clc.md` — đã sửa lại), giáo trình "12-Day Game Plan" của cô Cathy (file
+.pptx 22MB, trích toàn văn — 4 giai đoạn Brainstorm→Speak Out→Draft→Polish, chia theo Day 2 đến
+Day 12 ứng với 6 câu luận), 2 bài luận mẫu cô Cathy viết sẵn, và ghi chép buổi offline chia sẻ kinh
+nghiệm K6/K8 (3 giá trị cốt lõi DGS, tinh thần phỏng vấn không luyện trước). Phát hiện quan trọng:
+Bit đã có draft thật (docx + video, 3/9) cho câu "Why DGS" — nhưng chưa rõ tiến độ 5 câu còn lại,
+cần Duyên xác nhận. Snapshot toàn bộ vào
+`raw/bit/2026-09-22-dgs-luan-12-day-game-plan-drive-snapshot.md`.
+
+Cũng xác nhận: slot "Speaking - Ôn DGS" T2+T6 trong khung cố định thực ra tên là **"Present"**,
+nội dung là ôn viết luận cùng cô Cathy (không phải luyện nói chung chung) — sửa lại
+`bit-tkb-tuan-chuan.md` mục 1.
+
+Dựng lại hoàn toàn mục "Lộ trình chi tiết DGS" trong `bit-roadmap-on-luyen.md` — từ bảng 9 bước
+chung chung sang **lịch theo tuần tính ngược từ hạn nộp (12/10)**, map đúng Day 2-12 của giáo trình
+cô Cathy vào 2 tuần thực tế (21-27/9 và 28/9-4/10, tuần sau là tuần tải nặng nhất vì phải dồn 4/6
+câu). Thêm mục PET/Scratch backward chain (còn thiếu dữ liệu Scratch, cần Duyên xác nhận hình thức
+ôn). Đã dọn 2 file Google Sheet dư (bản Gantt 4-tab và 5-tab) trên Drive theo quyết định của Duyên
+bỏ hướng Sheet lớn, chuyển sang wiki + thẻ mục tiêu tuần cho Bit (đang chờ dựng, xem hội thoại).
+
+Việc còn treo quan trọng nhất: xác nhận tiến độ luận thật của Bit (đã viết tới câu nào), xác nhận
+hình thức ôn Tin học Quốc tế/Scratch.
+
 ## [2026-09-14] ingest | Sheet COMMON TGB_Bit + Master Kì Thi mới — sửa khung cố định, làm rõ 3 câu hỏi của Duyên
 
 Duyên vừa cập nhật lại sheet "TKB BIT_2026" trên Drive (dựng mới 2 sheet "COMMON TGB_Bit" và
@@ -815,3 +842,82 @@ lại chỗ trỏ tên/đường dẫn skill trong `wiki/bit.md` và `wiki/cong-
 Không sửa các mục log lịch sử nhắc tên cũ `on-thi-truoc-kiem-tra` — giữ nguyên vì đúng với thời
 điểm ghi; skill lịch sử ("mục [2026-09-21] production | Tạo skill dùng chung...") vẫn dùng được để
 tra cứu bối cảnh ra đời, chỉ tên gọi hiện tại đổi thôi.
+
+## [2026-09-22] lint | Rà soát tham chiếu skill game-hoa-bai-hoc, phát hiện + vá lỗ hổng ở game Day 10-11
+
+Duyên yêu cầu rà soát lại việc tham chiếu skill `game-hoa-bai-hoc` cho đầy đủ. Kiểm tra lại thấy
+`wiki/bit.md` và `wiki/cong-viec/bit-ket-qua-kiem-tra.md` đã trỏ đúng tên mới (đổi ở mục log
+[2026-09-22] lint phía trên), nhưng `wiki/cong-viec/bit-up-english-tien-do.md` — trang thực hành
+chính của skill này (được chính skill trỏ tới làm ví dụ) — lại **chưa hề trỏ ngược lại skill**. Đã bổ
+sung link skill ở đầu trang đó.
+
+Trong lúc rà soát, phát hiện lỗ hổng thực chất: skill bước 6 nói rõ 2 tính năng "lưu lịch sử mọi lần
+chơi" + nút "📋 Sao chép kết quả" **áp dụng cho MỌI game dựng qua skill này**, và đã được thêm vào
+"Trạm Kiểm Soát Anh Ngữ" hôm nay — nhưng "Trạm Chinh Phục Day 10-11" (dựng hôm 21/9, TRƯỚC khi 2
+tính năng này tồn tại) lại **không có**. Đây là hệ quả của việc tách khung engine ra file skeleton
+rồi dùng lại — skeleton lúc đó chưa có 2 tính năng, nên game sinh từ nó cũng thiếu theo.
+
+**Đã vá**: đọc lại đúng phần engine hiện tại của "Trạm Kiểm Soát Anh Ngữ" (Artifact `read`, cần thiết
+vì đây là nơi duy nhất giữ bản engine đã cập nhật), trích các hàm/markup liên quan (`fmtHist`,
+`collectMissed`, `copyText`/`fallbackCopy`, `buildFinalReportText`/`buildUnitReportText`, các id
+`unitHistList`/`copyUnitBtn`/`copyFinalBtn`), ghép thủ công vào file local của "Trạm Chinh Phục Day
+10-11" (giữ nguyên toàn bộ SUBJECTS/câu hỏi, không đổi nội dung), rồi publish lại **đúng URL cũ**
+(https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw, lên Version 2) — Bit không cần đổi link đã lưu.
+
+**Cập nhật engine skeleton**: bản `raw/bit/2026-09-21-tram-vu-tru-engine-skeleton.html` (v1) dùng để
+dựng game mới từ giờ **đã lạc hậu** vì thiếu 2 tính năng trên. Theo đúng luật `raw/` bất biến (không
+sửa file cũ), tạo bản mới
+[raw/bit/2026-09-22-tram-vu-tru-engine-skeleton-v2.html](../raw/bit/2026-09-22-tram-vu-tru-engine-skeleton-v2.html)
+đã tích hợp sẵn 2 tính năng, kèm ghi chú đầu file giải thích lý do có v2 và bài học rút ra. File v1
+giữ nguyên làm lịch sử, không dùng để dựng game mới nữa.
+
+**Bài học cho lần sau**: mỗi khi một tính năng engine mới được xác định là "áp dụng cho MỌI game"
+(sau khi thêm cho 1 game cụ thể), phải rà soát ngay các game khác đã dựng từ CÙNG bản skeleton cũ
+xem có bị thiếu theo không, và cập nhật luôn bản skeleton mới nhất — nếu không, skeleton sẽ liên tục
+lạc hậu so với chính các game nó sinh ra, và các game dựng sau sẽ tiếp tục thiếu tính năng mới.
+
+Đã cập nhật `wiki/cong-viec/bit-up-english-tien-do.md` (mục "Game riêng cho Day 10-11") và
+`wiki/cong-viec/bit-ket-qua-kiem-tra.md` (mục "Cách Bit tự xem điểm") để phản ánh đúng: cả 2 game
+hiện đã có tính năng lưu lịch sử + sao chép kết quả.
+
+## [2026-09-22] production | Áp skill game-hoa-bai-hoc đầy đủ cho Bool: lịch sử/copy trong game, Sheet Drive, trang kết quả
+
+Duyên khen màu sắc game "Nữ Hoàng Unit 2" (Bool rất thích), và yêu cầu tham khảo skill
+`game-hoa-bai-hoc` (bản đổi tên + mở rộng từ `on-thi-truoc-kiem-tra`, xem 2 mục lint cùng ngày ở
+trên) — skill này đã được nâng cấp đáng kể sau lần dùng cho Bit (thêm bước hồ sơ cá nhân hoá, yêu
+cầu lịch sử chơi + nút sao chép trong mọi game, tách 2 nơi Sheet Drive/trang vault cho kết quả).
+Game của Bool dựng trước khi có các yêu cầu mới này nên còn thiếu, đã bổ sung đủ:
+
+1. **Lịch sử mọi lần chơi mỗi cổng** — thêm mảng `history` vào state (không ghi đè khi "Làm lại"),
+   hiện "L1: 6/8 · L2: 8/8" trên thẻ cổng ở bản đồ và danh sách đầy đủ kèm giờ chơi ở màn kết quả.
+2. **Nút "📋 Sao chép kết quả"** (từng cổng, màn `levelResult`) và **"📋 Sao chép toàn bộ đánh giá"**
+   (màn vương miện cuối) — dùng `navigator.clipboard.writeText` kèm fallback
+   `document.execCommand("copy")`, xuất điểm + lịch sử + câu sai kèm giải thích thành văn bản thuần
+   để dán vào chat.
+3. Sửa 2 chỗ nhắc "ngày mai" đã lỗi thời (hôm nay đã là 22/9, đúng ngày thi) thành trung tính,
+   không gắn ngày cụ thể.
+
+Republish cùng URL (version 6, https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd).
+
+**Lưu bền theo bước 8**: snapshot mảng `LEVELS` (ngân hàng 40 câu) vào
+`raw/bool/2026-09-22-unit2-english-ngan-hang-cau-hoi-nu-hoang.js`, kèm hướng dẫn tái sử dụng ở đầu
+file (đúng mẫu file khôi phục của Bit).
+
+**Dựng 2 nơi cho 2 nhu cầu khác nhau (bước 9)**: (1) Sheet "Game Ôn Tập - Bool" trên Drive (folder
+gốc "Bool", id `1WiKgDTesiHvKQTnw-VilszMe4Q2sgAPCWFIYx6ExUPE`) — tạo qua `textContent` +
+`contentMimeType: text/csv` với công thức `=HYPERLINK(...)` dùng dấu phẩy ngăn cách tham số; **đã
+xác minh hoạt động đúng** bằng cách export lại `text/csv` và thấy ô ra giá trị đã tính ("Bấm vào
+đây để chơi"), không phải công thức thô — theo đúng cảnh báo của skill. (2) Trang vault mới
+`wiki/cong-viec/bool-ket-qua-kiem-tra.md` (danh sách link game đồng bộ + bảng lịch sử kết quả, dòng
+đầu tiên cho Progress Check Unit 2 hôm nay 22/9 — điểm số để trống, kèm 3 lỗi dự đoán trước thi lấy
+từ [[bool-tu-vung-ngu-phap-unit2-tieng-anh]]).
+
+**Hồ sơ cá nhân hoá (bước 2, bền vững)**: lưu vào hub `wiki/bool.md` (mục mới) — cá tính "chị đại
+lạnh lùng nhưng mộng mơ", màu hồng-tím, cùng các mục còn chưa hỏi (sở thích/nhân vật, mức phản ứng
+áp lực, bối cảnh chơi một mình hay chia sẻ bạn bè) để tái dùng cho game sau mà không hỏi lại phần
+đã biết. Cũng ghi rõ trong hub: Sheet Drive là **ngoại lệ duy nhất** AI được ghi trực tiếp lên Drive
+của Bool.
+
+Cập nhật `wiki/cong-viec/index.md` (thêm link trang kết quả). Việc còn treo: chưa có điểm Progress
+Check Unit 2 thật (thi hôm nay) — cần hỏi Duyên khi có kết quả, cập nhật vào
+`bool-ket-qua-kiem-tra.md`.

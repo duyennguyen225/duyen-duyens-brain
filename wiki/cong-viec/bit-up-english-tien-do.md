@@ -1,7 +1,9 @@
 # Tiến độ khoá Up English (Bit)
 
 Theo dõi tiến độ khoá Tiếng Anh ôn thi CLC của Bit tại trung tâm **Up** (lớp 5A/5A2 — lớp định
-hướng chuyên, xem mục 7 [[bit-ke-hoach-thi-lop-6-clc]]). Nguồn:
+hướng chuyên, xem mục 7 [[bit-ke-hoach-thi-lop-6-clc]]). Cả 2 game ôn tập ở trang này được dựng theo
+quy trình skill [`game-hoa-bai-hoc`](../../.claude/skills/game-hoa-bai-hoc/SKILL.md) (dùng chung cho
+mọi chủ đề gom nhóm trong vault, không riêng Bit). Nguồn:
 [raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md](../../raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md)
 (Day 1→9) và
 [raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md](../../raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md)
@@ -149,10 +151,18 @@ thích. Câu Day 11 đều ghi rõ "AI tự giải, chưa qua giáo viên xác n
 tin cậy thấp hơn (mất định dạng gạch chân khi trích PDF, chỉ suy đoán). Câu tự soạn thêm cho mức
 Dễ/Trung bình (khởi động) dùng kiến thức chuẩn, rủi ro sai thấp.
 
+**Cập nhật (22/9)**: game này ban đầu THIẾU 2 tính năng bắt buộc theo skill `game-hoa-bai-hoc` bước 6
+(lưu lịch sử mọi lần chơi + nút "📋 Sao chép kết quả") — vì được dựng từ bản engine v1 lúc đó chưa có
+2 tính năng này. Đã vá lại (đọc đúng phần engine đã cập nhật của "Trạm Kiểm Soát Anh Ngữ", ghép vào
+game này, publish lại **cùng URL**, không đổi link). Xem chi tiết ở `wiki/log.md` mục [2026-09-22].
+
 **Ngân hàng câu hỏi + khung engine — đã lưu bền để tái sử dụng**:
-- Toàn bộ nội dung câu hỏi của game mới: [raw/bit/2026-09-21-up-english-game-day10-11-ngan-hang-cau-hoi.js](../../raw/bit/2026-09-21-up-english-game-day10-11-ngan-hang-cau-hoi.js).
-- Khung engine rỗng (CSS/JS dùng chung, không có nội dung câu hỏi) để dựng game tiếp theo mà không
-  cần đọc lại bất kỳ artifact nào: [raw/bit/2026-09-21-tram-vu-tru-engine-skeleton.html](../../raw/bit/2026-09-21-tram-vu-tru-engine-skeleton.html).
+- Toàn bộ nội dung câu hỏi của game mới: [raw/bit/2026-09-21-up-english-game-day10-11-ngan-hang-cau-hoi.js](../../raw/bit/2026-09-21-up-english-game-day10-11-ngan-hang-cau-hoi.js) (không đổi — chỉ phần engine được vá).
+- Khung engine rỗng dùng cho game tiếp theo: **dùng bản
+  [raw/bit/2026-09-22-tram-vu-tru-engine-skeleton-v2.html](../../raw/bit/2026-09-22-tram-vu-tru-engine-skeleton-v2.html)**
+  (đã có sẵn tính năng lưu lịch sử + nút sao chép kết quả). Bản
+  [raw/bit/2026-09-21-tram-vu-tru-engine-skeleton.html](../../raw/bit/2026-09-21-tram-vu-tru-engine-skeleton.html)
+  (v1) **đã lạc hậu, giữ lại làm lịch sử, không dùng để dựng game mới nữa**.
 - File `2026-09-21-up-english-ngan-hang-cau-hoi-day10-bosung.js` (bản nháp đầu tiên, định chèn vào
   game cũ) vẫn giữ lại làm lịch sử — nội dung câu hỏi trong đó đã được đưa hết vào file "full" ở
   trên theo cấu trúc chuẩn hoá lại (standalone thay vì chèn vào subject cũ).

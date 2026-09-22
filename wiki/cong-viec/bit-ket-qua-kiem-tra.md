@@ -26,15 +26,18 @@ mà không cần vào vault. Cập nhật cả 2 nơi mỗi khi có game mới.
 | 12/09/2026 | Tiếng Anh — Up English | Kiểm Tra Tiến Độ Số 1 (Day 1-9) | [Trạm Kiểm Soát Anh Ngữ](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) | *(chưa có — hỏi Duyên)* | Dự đoán trước thi (chưa phải lỗi thực tế): động từ trạng thái không chia tiếp diễn (be/want/believe/seem...); gone to vs been to; hiện tại hoàn thành thường vs tiếp diễn; used to/would không dùng cho trạng thái; stop+to-V vs stop+V-ing; by vs with trong câu bị động; have/get something done. |
 | *(chưa có)* | Tiếng Anh — Up English | Bit chơi thử bộ Day 10-11 (chưa phải kiểm tra chính thức) | [Trạm Chinh Phục Day 10-11](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) | *(chưa có — hỏi Duyên Bit chơi thử ra sao)* | Chưa có dữ liệu — xem mục "Việc còn thiếu" ở [[bit-up-english-tien-do]]. |
 
-## Cách Bit/bạn của Bit tự xem điểm — đã xong (22/9)
+## Cách Bit/bạn của Bit tự xem điểm — đã xong (22/9), áp dụng cho MỌI game
 
 Duyên làm rõ nhu cầu thật: Bit có thể chia sẻ link cho bạn bè cùng chơi, mỗi người **chỉ cần tự
 xem điểm của mình** qua nhiều lần chơi — không cần gom điểm mọi người vào 1 chỗ. Kế hoạch dùng
 `db` (ghi ở trên, dành cho khoảng thời gian khi còn tưởng cần gom điểm nhiều người) **không cần
 nữa và cũng không dùng được** cho tình huống bạn bè (khách ngoài không ghi được vào `db`, xem
-`.claude/skills/game-hoa-bai-hoc/SKILL.md`).
+skill [`game-hoa-bai-hoc`](../../.claude/skills/game-hoa-bai-hoc/SKILL.md) bước 9, mục "localStorage
++ Sao chép kết quả là baseline").
 
-Giải pháp đơn giản hơn nhiều, đã triển khai luôn trong game "Trạm Kiểm Soát Anh Ngữ":
+Giải pháp đơn giản hơn nhiều — theo skill này bước 6, **bắt buộc cho mọi game dựng qua quy trình
+này**, hiện đã có ở cả 2 game của Bit (game Day 10-11 được vá bổ sung ngày 22/9, xem
+[[bit-up-english-tien-do]] mục "Game riêng cho Day 10-11"):
 - Mỗi đề tự lưu **lịch sử mọi lần chơi** trên máy đang chơi (localStorage) — hiện "Lần 1: 20/20,
   Lần 2: 18/20..." ngay trên trang, không bị mất khi bấm "Làm lại". Ai chơi máy nào thấy lịch sử
   máy đó — đúng ý Duyên, và tự nhiên riêng tư giữa các bạn.
@@ -47,3 +50,5 @@ Giải pháp đơn giản hơn nhiều, đã triển khai luôn trong game "Tr�
 
 - [[bit-up-english-tien-do]] — tiến độ học theo buổi, bối cảnh của Kiểm Tra Tiến Độ Số 1.
 - [[bit-ke-hoach-thi-lop-6-clc]] — bối cảnh tổng thể kế hoạch thi lớp 6 CLC.
+- Skill [`game-hoa-bai-hoc`](../../.claude/skills/game-hoa-bai-hoc/SKILL.md) — quy trình đầy đủ dùng
+  để dựng cả 2 game ở trên (và mọi game ôn tập tương tự cho Bit/Bool sau này).
