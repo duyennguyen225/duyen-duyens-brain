@@ -13,19 +13,37 @@ Nguồn Drive: dữ liệu của Bit chủ yếu sống trên Google Drive, fold
 Mọi thao tác đọc/tổng hợp cho chủ đề Bit chỉ giới hạn trong cây thư mục này. Khi ingest, snapshot
 nội dung Drive vào `raw/bit/` (đặt tên theo ngày), không sửa file gốc trên Drive.
 
+Ngược lại, có 1 file trên Drive do AI ghi (ngoại lệ duy nhất) —
+[Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1raXOOMHBiuqTt5PeXNEza8pQHugASpBQxNYOPnOHpnU/edit)
+(Google Sheet, folder gốc "Bit") — chỉ gom link game ôn tập tương tác cho Bit tự mở chơi, không
+cần vào vault. Điểm số/kết quả + đánh giá mạnh-yếu từng lần kiểm tra chuyển hẳn về vault (không còn
+trên Drive nữa, vì Sheet không sửa/thêm dòng an toàn được) — xem
+[[bit-ket-qua-kiem-tra]] (trang này cũng đồng bộ lại link game để xem link + đánh giá cùng chỗ).
+Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết quả kiểm tra (xem skill
+`game-hoa-bai-hoc`).
+
 ## Công việc
 
 - [bit-ke-hoach-thi-lop-6-clc.md](cong-viec/bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC, hồ sơ Bit + 5 trường mục tiêu đã có, đang chờ xác nhận phạm vi trước khi dựng roadmap.
 - [bit-tkb-tuan-chuan.md](cong-viec/bit-tkb-tuan-chuan.md) — TKB tuần đã dọn gọn (khung cố định + lịch mốc thi tổng hợp), bản nháp chờ Duyên verify.
-- [bit-up-english-tien-do.md](cong-viec/bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh tại trung tâm Up: đã học 9 buổi (Phonetics → Tenses → Passive voice), nếp học/kỷ luật lớp, việc cần Duyên xác nhận.
+- [bit-roadmap-on-luyen.md](cong-viec/bit-roadmap-on-luyen.md) — Roadmap ôn luyện chia theo 8 chặng thi (neo vào mốc thi thật, mức dồn sức 1-5/chặng), dùng làm nguồn cho lịch tự động.
+- [bit-thoi-gian-bieu-hien-tai.md](cong-viec/bit-thoi-gian-bieu-hien-tai.md) — Trang sống: thời gian biểu tuần hiện tại, do skill `bit-lich-trinh` tự sinh/cập nhật mỗi tối Chủ nhật + khi có việc phát sinh.
+- [bit-up-english-tien-do.md](cong-viec/bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh tại trung tâm Up: đã học 10 buổi (Phonetics → Tenses → Passive voice → Day 10 ôn tổng hợp thi thật). 2 game ôn tập riêng: "Trạm Kiểm Soát Anh Ngữ" (Day 1-9, chưa biết kết quả KTTD1) và "Trạm Chinh Phục Day 10-11" (mới, 8 trạm/18 đề Dễ→Khó cho Day 10-11).
+- [bit-ket-qua-kiem-tra.md](cong-viec/bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), kèm danh sách link game hiện có. Đang chờ Duyên xác nhận 2 việc để tự động hoá ghi điểm.
 
 ## Khái niệm
 
-- [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động, tổng hợp từ giáo trình Up English.
+- [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động + cấu trúc viết lại câu (sentence transformation), tổng hợp từ giáo trình Up English.
 
 ## Quy trình
 
 - [bit-quy-trinh-len-lich-va-muc-tieu.md](quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md) — Vòng lặp cung cấp thông tin → verify lịch → đặt mục tiêu tuần/ngày → reflection ngày/tuần/tháng.
+
+## Production (thành phẩm chia sẻ ra ngoài)
+
+- [bit-master-schedule.md](../production/bit-master-schedule.md) — Master Schedule ổn định (khung
+  tuần + toàn bộ mốc thi + thứ tự ưu tiên trường + nguyên tắc cố định), chỉ đổi khi có thay đổi
+  chiến lược/mốc mới. Có bản Google Sheet song song trên Drive.
 
 ## Sản phẩm
 

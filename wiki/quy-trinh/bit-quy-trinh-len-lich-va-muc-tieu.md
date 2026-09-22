@@ -6,6 +6,12 @@ cần bổ sung". Thay vì chỉ dọn lại 1 lần rồi lại rối tiếp, q
 ngày/tuần/tháng. Áp dụng cùng với [[bit-tkb-tuan-chuan]] (khung TKB chuẩn) và
 [[bit-ke-hoach-thi-lop-6-clc]] (roadmap ôn thi theo giai đoạn, khi đã dựng).
 
+**Từ 2026-09-14, quy trình này được tự động hoá một phần** qua skill `bit-lich-trinh`
+(`.claude/skills/bit-lich-trinh/SKILL.md`): skill tự chạy các bước 2-4 bên dưới, tự sinh/cập nhật
+trang sống duy nhất [[bit-thoi-gian-bieu-hien-tai]] mỗi tối Chủ nhật và mỗi khi Duyên báo việc phát
+sinh — không cần Duyên tự dò 3 nguồn hay tự viết lại bảng tay. Xem [[bit-roadmap-on-luyen]] cho
+phần "giai đoạn ôn thi" (chặng thi) mà bước Verify dùng làm nguồn thứ 3.
+
 ## Vòng lặp vận hành
 
 ```
@@ -25,8 +31,8 @@ vào bản chuẩn.
 Trước khi chốt mục tiêu tuần, đối chiếu 3 nguồn:
 1. Khung cố định ([[bit-tkb-tuan-chuan]] mục 1) — năng khiếu, giờ ăn/ngủ, giờ ở trường.
 2. Lịch mốc thi ([[bit-tkb-tuan-chuan]] mục 2) — có kỳ thi/sự kiện nào rơi vào tuần này không.
-3. Giai đoạn ôn thi hiện tại (nền tảng / tăng tốc / nước rút — theo roadmap) — môn nào đang là ưu
-   tiên của giai đoạn.
+3. Chặng thi hiện tại ([[bit-roadmap-on-luyen]] — 8 chặng neo theo mốc thi thật, kèm mức dồn sức
+   1-5) — môn nào đang là ưu tiên của chặng.
 
 Phát hiện xung đột (VD: 2 hoạt động cùng giờ, lịch thi trùng buổi năng khiếu) ngay ở bước này,
 trước khi đặt mục tiêu — tránh tình trạng lên mục tiêu xong mới phát hiện không có thời gian làm.
@@ -45,7 +51,7 @@ trước khi đặt mục tiêu — tránh tình trạng lên mục tiêu xong m
 |---|---|---|
 | Ngày | Cuối mỗi ngày (có thể lồng vào slot "Chia sẻ" 22h-23h sẵn có trong TKB) | Hôm nay làm được gì so với mục tiêu ngày? Cái gì khiến con hào hứng/chán nản (đối chiếu thế mạnh cách học ở [[bit]])? Có cần điều chỉnh gì cho ngày mai không? |
 | Tuần | Cuối tuần (Chủ nhật) | Mục tiêu tuần đạt bao nhiêu %? Môn nào đang đuối cần tuần sau ưu tiên hơn? Lịch tuần sau có sự kiện gì cần verify trước (quay lại bước 2)? |
-| Tháng | Cuối mỗi tháng | So sánh với giai đoạn roadmap — có đang đúng tiến độ nền tảng/tăng tốc/nước rút không? Có kết quả thi thử mới nào cần cập nhật vào hồ sơ học lực không (xem [[bit-ke-hoach-thi-lop-6-clc]] mục 2)? |
+| Tháng | Cuối mỗi tháng | So sánh với [[bit-roadmap-on-luyen]] — có đang đúng tiến độ của chặng hiện tại không? Có kết quả thi thử mới nào cần cập nhật vào hồ sơ học lực không (xem [[bit-ke-hoach-thi-lop-6-clc]] mục 2)? |
 
 ## Nguyên tắc khi áp dụng
 

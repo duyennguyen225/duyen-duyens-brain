@@ -7,5 +7,6 @@
 
 Hub theo chủ đề (cắt ngang 4 danh mục trên, dùng khi một chủ đề cần gom lại dễ thao tác mà chưa đến mức thành sub-brain riêng):
 - [Bit](bit.md) — con trai lớn của Duyên, kế hoạch học tập & thi lớp 6 CLC.
+- [Bool](bool.md) — con gái của Duyên (7 tuổi, lớp 2CI3 Nguyễn Siêu), ôn thi & học Tiếng Anh Cambridge.
 
 Nhật ký hoạt động: [log.md](log.md)

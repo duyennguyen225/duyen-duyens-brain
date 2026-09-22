@@ -6,6 +6,10 @@ trực tiếp từ thông báo tuyển sinh chính thức trên Drive; 4 trườ
 (báo chí + trang tuyển sinh của trường), thực hiện 2026-09-03 — **số liệu tuyển sinh thay đổi theo
 từng năm, cần đối chiếu lại nguồn khi năm học 2027-2028 có thông báo chính thức.**
 
+**Cập nhật 2026-09-15**: đã có trường thứ 6 (THCS Thanh Xuân) + thứ tự ưu tiên rõ ràng giữa các
+trường — trang này giữ nguyên làm tư liệu gốc, xem bản đầy đủ/mới nhất ở
+[[bit-master-info-truong-clc]] (đã gộp cả 6 trường + thứ tự ưu tiên).
+
 ## ⚠️ Phát hiện quan trọng: Hà Nội - Amsterdam đã chính thức dừng tuyển lớp 6
 
 Không phải "chưa có thông báo mở lại" như ghi nhận trong hồ sơ ban đầu — trường đã **dừng hẳn**

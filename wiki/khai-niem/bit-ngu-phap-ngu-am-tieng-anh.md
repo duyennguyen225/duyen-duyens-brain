@@ -2,7 +2,10 @@
 
 Tổng hợp lý thuyết từ giáo trình trung tâm Up (lớp 5A/5A2, [[bit-up-english-tien-do]]) — dùng làm
 tài liệu tham khảo/ôn lại nhanh, không thay thế vở ghi của Bit. Nguồn:
-[raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md](../../raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md).
+[raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md](../../raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md)
+(mục 1-3) và
+[raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md](../../raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md)
+(mục 4).
 
 ## 1. Ngữ âm — Phonetics (IPA)
 
@@ -63,6 +66,36 @@ Các dạng đặc biệt cần nhớ:
 
 Dạng bài thi đi kèm: chuyển câu chủ động → bị động (kể cả câu có 2 tân ngữ, câu mệnh lệnh, câu có
 động từ khuyết thiếu), viết lại câu giữ nguyên nghĩa dùng từ gợi ý.
+
+## 4. Cấu trúc viết lại câu (Sentence transformation) thường gặp
+
+Xuất hiện từ Day 10-11 (đề ôn tập tổng hợp dạng đề thi thật) — dạng bài quen thuộc trong đề CLC,
+không gắn với một buổi lý thuyết riêng, gom lại thành mục tra cứu nhanh.
+
+| Cấu trúc | Ví dụ |
+|---|---|
+| So sánh kép: `The + so sánh hơn..., the + so sánh hơn...` | The more friends you have, the happier you feel. |
+| `It's no use + V-ing` (vô ích khi làm gì) | It is no use waiting for Dave; he won't come. |
+| `This is the first time + hiện tại hoàn thành` | This is the first time Tom has ever gone to school by himself. |
+| `apologize for + V-ing` (xin lỗi vì đã làm gì) | I apologize for being rude to you yesterday. |
+| `prefer A to B` (thích A hơn B) | Susan prefers pizza to burgers. |
+| So sánh nhất viết lại: `No other + N + as...as` | No other reporter is as good as Ann. |
+| `last + V (quá khứ) ... when` thay cho `haven't...since` | I last met my aunt when I was 10 years old. |
+| `too + adj + for sb + to V` | The car was too expensive for him to buy. |
+| Câu hỏi Yes/No tường thuật lại dùng `if/whether` | Maria asked if we wanted to go swimming that afternoon. |
+| `all by myself` (tự mình, không ai giúp) | I made this cake all by myself. |
+| Mệnh đề quan hệ rút gọn ở dạng bị động (`given`, `sold`...) | The information given on the website isn't always accurate. |
+| `such + tính từ + danh từ + that...` | It was such a good book that I recommended it to all my friends. |
+
+Ôn lại dưới dạng khác (không phải cấu trúc mới nhưng biến thể lạ, dễ nhầm):
+
+- Hiện tại hoàn thành tiếp diễn nhấn thời lượng: *They have been working long enough.*
+- Modal suy đoán ở hiện tại tiếp diễn: `must be + V-ing` (*He must be preparing everything now.*).
+- Giả định không có thật `as if + quá khứ đơn`: *He acts as if he knew English perfectly.*
+- Mệnh đề quan hệ sở hữu `whose`: *That's the man whose daughter works at the TV studio.*
+- Chỉ dùng mạo từ `the` với `hospital/school/prison...` khi người đó **không phải** đối tượng chính
+  của nơi đó (đến thăm, không phải bệnh nhân/học sinh/tù nhân) — phân biệt `go to hospital` (không
+  mạo từ, là bệnh nhân) vs `go to the hospital` (có mạo từ, đến thăm/làm việc).
 
 ## Liên kết
 

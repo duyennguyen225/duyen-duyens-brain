@@ -1,0 +1,49 @@
+# Kết quả kiểm tra của Bit
+
+Nhật ký điểm số + điểm mạnh/điểm yếu qua từng lần kiểm tra/thi của Bit (mọi môn, không riêng Tiếng
+Anh). Mỗi lần kiểm tra là 1 dòng mới, không xoá dòng cũ. Dùng để đánh giá cách ôn có hiệu quả
+không, và mảng kiến thức nào còn yếu cần ưu tiên ôn lại. Xem thêm [hub Bit](../bit.md).
+
+Trang này **thay thế** Google Sheet "Kết Quả Kiểm Tra - Bit" đã tạo trên Drive (đã xoá) — chuyển
+về vault vì ở đây có thể thêm/sửa dòng chính xác mà không sợ mất dữ liệu, không như Sheet (chỉ tạo
+mới đè lên được). Link game được đồng bộ luôn vào đây (không chỉ trên Drive) để xem link + đánh
+giá kết quả cùng một chỗ, không phải nhảy qua lại giữa Drive và vault.
+
+## Danh sách game hiện có
+
+| Môn / Chủ đề | Game | Link |
+|---|---|---|
+| Tiếng Anh — Up English (Day 1-9) | Trạm Kiểm Soát Anh Ngữ | [Bấm vào đây để chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) |
+| Tiếng Anh — Up English (Day 10-11) | Trạm Chinh Phục Day 10-11 | [Bấm vào đây để chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) |
+
+Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bit" (folder gốc "Bit") — để Bit tự mở
+mà không cần vào vault. Cập nhật cả 2 nơi mỗi khi có game mới.
+
+## Lịch sử kết quả
+
+| Ngày | Môn / Chủ đề | Bài kiểm tra | Game | Điểm số | Ghi chú - phần hay nhầm/sai |
+|---|---|---|---|---|---|
+| 12/09/2026 | Tiếng Anh — Up English | Kiểm Tra Tiến Độ Số 1 (Day 1-9) | [Trạm Kiểm Soát Anh Ngữ](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) | *(chưa có — hỏi Duyên)* | Dự đoán trước thi (chưa phải lỗi thực tế): động từ trạng thái không chia tiếp diễn (be/want/believe/seem...); gone to vs been to; hiện tại hoàn thành thường vs tiếp diễn; used to/would không dùng cho trạng thái; stop+to-V vs stop+V-ing; by vs with trong câu bị động; have/get something done. |
+| *(chưa có)* | Tiếng Anh — Up English | Bit chơi thử bộ Day 10-11 (chưa phải kiểm tra chính thức) | [Trạm Chinh Phục Day 10-11](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) | *(chưa có — hỏi Duyên Bit chơi thử ra sao)* | Chưa có dữ liệu — xem mục "Việc còn thiếu" ở [[bit-up-english-tien-do]]. |
+
+## Cách Bit/bạn của Bit tự xem điểm — đã xong (22/9)
+
+Duyên làm rõ nhu cầu thật: Bit có thể chia sẻ link cho bạn bè cùng chơi, mỗi người **chỉ cần tự
+xem điểm của mình** qua nhiều lần chơi — không cần gom điểm mọi người vào 1 chỗ. Kế hoạch dùng
+`db` (ghi ở trên, dành cho khoảng thời gian khi còn tưởng cần gom điểm nhiều người) **không cần
+nữa và cũng không dùng được** cho tình huống bạn bè (khách ngoài không ghi được vào `db`, xem
+`.claude/skills/game-hoa-bai-hoc/SKILL.md`).
+
+Giải pháp đơn giản hơn nhiều, đã triển khai luôn trong game "Trạm Kiểm Soát Anh Ngữ":
+- Mỗi đề tự lưu **lịch sử mọi lần chơi** trên máy đang chơi (localStorage) — hiện "Lần 1: 20/20,
+  Lần 2: 18/20..." ngay trên trang, không bị mất khi bấm "Làm lại". Ai chơi máy nào thấy lịch sử
+  máy đó — đúng ý Duyên, và tự nhiên riêng tư giữa các bạn.
+- Nút **"📋 Sao chép kết quả"** (từng đề) và **"📋 Sao chép toàn bộ đánh giá"** (tổng kết cuối) —
+  Bit/Duyên bấm 1 cái là copy toàn bộ điểm + lịch sử + câu sai kèm giải thích thành văn bản, dán
+  thẳng vào chat. Đây chính là "đầu vào" Duyên muốn dùng để dựng game tiếp theo/sửa lỗi hay gặp —
+  không cần cơ chế tự động, chỉ cần Duyên dán kết quả copy được vào chat khi muốn tớ phân tích.
+
+## Liên kết
+
+- [[bit-up-english-tien-do]] — tiến độ học theo buổi, bối cảnh của Kiểm Tra Tiến Độ Số 1.
+- [[bit-ke-hoach-thi-lop-6-clc]] — bối cảnh tổng thể kế hoạch thi lớp 6 CLC.

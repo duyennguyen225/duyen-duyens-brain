@@ -141,3 +141,677 @@ Bit là **Ngô Nhật Minh** (có thể ghi tắt "Ngô Minh" trong bảng đi�
 check (10 từ) thuộc nhóm TOP điểm 10/10, vocab mini test (8 câu) thuộc nhóm TOP điểm 5-8/8. Cập
 nhật `raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md` và
 `wiki/cong-viec/bit-up-english-tien-do.md`.
+
+## [2026-09-12] production | Bộ ôn tập 12 đề (game + Blooket) cho Kiểm Tra Tiến Độ Số 1
+
+Duyên báo gấp: 12/9 Bit có "Kiểm Tra Tiến Độ Số 1" ở Up English, phạm vi toàn bộ Day 1→9 — khối
+lượng quá lớn để ôn dàn trải trong 1 tối, cần chiến lược + công cụ ôn tương tác thay vì đọc lại lý
+thuyết suông (đúng thế mạnh cách học của Bit: hình ảnh/thực hành, có target/áp lực vừa phải — xem
+[[bit-ke-hoach-thi-lop-6-clc]] mục 1).
+
+Dựng game tương tác **[Trạm Kiểm Soát Anh Ngữ](https://claude.ai/code/artifact/89fdcd7d-1d37-4be4-ad81-a7f67b824df2)**
+(Artifact, chủ đề trạm vũ trụ khớp sở thích khoa học/vũ trụ của Bit) từ đúng nội dung/đáp án đã
+trích trong `raw/bit/2026-09-11-up-english-lop5-drive-snapshot.md` — không tự bịa câu hỏi. Duyên
+sau đó yêu cầu chuyển sang **Blooket/Gimkit** để Bit chơi đúng định dạng quen thuộc ở lớp — đã từ
+chối 2 lần đề nghị đăng nhập hộ/nhận session của Duyên (vi phạm nguyên tắc không xử lý mật
+khẩu/token dù được uỷ quyền trực tiếp), thay vào đó tự tạo file import. Vòng thử-sai với Duyên phát
+hiện ra định dạng CSV tự đoán ban đầu sai — Duyên gửi đúng
+`Blooket_Spreadsheet_Import_Template.xlsx` gốc, mới lộ ra Blooket cần cột riêng `Correct Answer(s)`
+(số thứ tự đáp án đúng) và chỉ nhận **.csv xuất ra từ đúng template đó**, không nhận .xlsx trực
+tiếp — bài học quan trọng để dùng lại lần sau.
+
+Theo yêu cầu tiếp theo của Duyên, mở rộng từ 7 đề gốc (Phát Âm ×2, Thì Động Từ ×3, Câu Bị Động ×2 —
+tổng 89 câu) thành **12 đề cố định** (không random) bằng cách: (1) soi lại đúng các "Lưu ý"/"Phân
+biệt" cô giáo ghi trong phiếu lý thuyết để dựng đề **"Mảng Hay Nhầm"** (7 điểm: động từ trạng thái
+không tiếp diễn, gone/been to, hiện tại hoàn thành thường/tiếp diễn, used to/would, stop+to-V/V-ing,
+by/with bị động, have/get sth done); (2) tách riêng đề **Trọng âm chuyên sâu**; (3) dựng 3 đề
+**Tổng hợp** trộn có kiểm soát cả 3 mảng (dùng kỹ thuật interleave theo code, không random thật) mô
+phỏng đúng cấu trúc bài kiểm tra thật. Viết script Python (`make_blooket.py`, trong scratchpad) để
+sinh đồng thời cả .xlsx đúng template lẫn .csv xuất ra — tái dùng được cho các Kiểm Tra Tiến Độ sau
+nếu chỉnh lại data.
+
+Đã gửi Duyên: 12 file CSV Blooket + link game (đủ 5 trạm). **Bài học rút ra khi đóng gói phiên
+(2026-09-21)**: `make_blooket.py` và 12 file CSV/xlsx chỉ nằm trong scratchpad phiên làm việc —
+scratchpad đã bị dọn sạch khi phiên kết thúc, script mất hẳn, không snapshot kịp vào `raw/bit/`.
+Nội dung câu hỏi/đáp án/giải thích vẫn còn nguyên vẹn (đã trích trong wiki + log này và trong link
+game trên claude.ai — 2 nơi đó là bản lưu thật sự), nhưng muốn tạo Kiểm Tra Tiến Độ Số 2+ tương tự
+sẽ phải viết lại script từ đầu thay vì tái dùng. Đây là lý do chính khiến việc quy trình hoá thành
+skill (đề xuất bên dưới) đáng làm — một skill có thể quy định rõ "luôn snapshot script sinh
+đề/data câu hỏi vào raw/ trước khi kết phiên". Chưa biết kết quả bài kiểm tra — cần hỏi Duyên. Cập
+nhật `wiki/cong-viec/bit-up-english-tien-do.md` (mục Kiểm Tra Tiến Độ Số 1) và hub `wiki/bit.md`.
+
+**Đề xuất quy trình hoá thành skill**: đúng lúc đóng gói phiên này thì phát hiện `[2026-09-21]`
+ngay bên dưới có tình huống gần như y hệt xảy ra với **Bool** (Progress Check Unit 2, thi ngày mai)
+— cùng pattern "kiểm tra sắp tới, khối lượng ôn lớn, cần đề cố định + đối chiếu đúng lỗi hay mắc"
+nhưng phiên đó chỉ dừng ở dựng trang wiki, chưa lặp lại phần game/Blooket. Xem đề xuất skill
+`on-thi-truoc-kiem-tra` (chưa tạo, chờ Duyên xác nhận) ở cuối phần trả lời phiên này.
+
+## [2026-09-14] production | Skill tự động hoá lịch trình & thời gian biểu Bit
+
+Duyên yêu cầu skill lên lịch trình/thời gian biểu tự động cho Bit — cập nhật theo thời điểm, việc
+phát sinh, và đặc biệt các mốc thi quan trọng. Quyết định của Duyên: (1) tự chạy hàng tuần tối Chủ
+nhật + mỗi khi có cập nhật mới, và tự đặt câu hỏi khi thiếu thông tin; (2) mốc giai đoạn ôn thi
+neo theo chặng thi thật thay vì nền tảng/tăng tốc/nước rút chung chung. Dựng 3 phần: (1)
+`wiki/cong-viec/bit-roadmap-on-luyen.md` — roadmap 8 chặng thi từ lịch mốc thi đã có ở
+`bit-tkb-tuan-chuan.md`, mỗi chặng có mức dồn sức 1-5, nguyên tắc thể thao bất khả xâm phạm; cảnh
+báo khoảng trống dữ liệu quan trọng nhất: chưa có ngày thi thật NTT/Cầu Giấy/Giảng Võ 2 (dự đoán
+rơi vào giữa/cuối chặng 7-8, khoảng đầu-giữa 2027). (2)
+`wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md` — trang sống, bản đầu tiên cho tuần 14-20/09/2026
+(Chặng 1, mức dồn sức 2/5), kèm 3 câu hỏi verify còn treo. (3)
+`.claude/skills/bit-lich-trinh/SKILL.md` — skill 6 bước (xác định vị trí → gom việc phát sinh →
+verify 3 nguồn → dựng bản cập nhật → ghi log → báo Duyên), có nguyên tắc không tự quyết khi thiếu
+thông tin và không bao giờ cắt thể thao. Thiết lập scheduled task chạy skill này mỗi tối Chủ nhật.
+Cập nhật `wiki/quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md` (ghi nhận tự động hoá + đổi thuật
+ngữ giai đoạn → chặng), `wiki/cong-viec/bit-ke-hoach-thi-lop-6-clc.md` (bước tiếp theo), hub
+`wiki/bit.md`, `wiki/cong-viec/index.md`.
+
+## [2026-09-14] lint | Đổi thứ tự ưu tiên: DGS lên #1, TOP 1% Nguyễn Siêu thành hệ quả tự nhiên
+
+Duyên báo: sau 2 buổi offline tìm hiểu cách học/giá trị cốt lõi/mô hình DGS Adventure, Duyên và
+Bit đã thống nhất đổi ưu tiên — mục tiêu ban đầu "chạy song song TOP 1% Nguyễn Siêu + thi CLC" nay
+đổi thành **DGS ưu tiên #1 tuyệt đối, CLC vẫn song song, TOP 1% Nguyễn Siêu là hệ quả tự nhiên**
+của việc theo đuổi DGS nghiêm túc (không còn là mục tiêu cần tối ưu riêng). Đây là lần đầu "TOP 1%
+Nguyễn Siêu" được nhắc tới trong vault — trước đó mục tiêu chỉ ghi "thi CLC" chung chung, không có
+mục tiêu thứ hạng nội bộ trường.
+
+Đã đánh giá lại mức độ cộng hưởng của các hoạt động ôn luyện/thi đấu hiện có với ưu tiên mới, dựa
+trên cấu trúc ĐGNL DGS đã biết (Văn TV 30' + Toán TV 40' phạm vi lớp 4 + Anh 90', không cộng điểm
+giải thưởng, khuyến cáo không luyện phỏng vấn trước): Văn (Next Nobel) và Up English/Speaking có
+cộng hưởng cao nhất (trùng đúng 2 môn yếu sẵn có của Bit); TIMO/ITMC cộng hưởng thấp với DGS nhưng
+vẫn có giá trị cho NTT (cơ chế cộng điểm riêng); Robotics/Tin học/Karate/bóng rổ giữ nguyên vì là
+chất liệu hồ sơ thật + nguyên tắc Năng khiếu-Đam mê. Kết luận: không cần thêm hoạt động mới, chỉ
+tái phân bổ trọng tâm chú ý sang Văn+Anh khi có xung đột giờ, tuyệt đối không ép luyện phỏng vấn
+(Bit 10 tuổi, đúng khuyến cáo DGS). Cập nhật `wiki/cong-viec/bit-ke-hoach-thi-lop-6-clc.md` (mục
+tiêu), `wiki/cong-viec/bit-roadmap-on-luyen.md` (bảng đánh giá cộng hưởng mới),
+`.claude/skills/bit-lich-trinh/SKILL.md` (nguyên tắc ưu tiên DGS khi xung đột giờ),
+`wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md` (dòng ưu tiên + câu hỏi chờ tài nguyên offline).
+Đang chờ: Duyên cung cấp tài nguyên/giá trị từ 2 buổi offline DGS để dựng mục tiêu ôn luyện chi
+tiết riêng cho DGS (chưa dựng — chỉ mới đổi ưu tiên khung hiện có).
+
+## [2026-09-14] ingest | Sheet COMMON TGB_Bit + Master Kì Thi mới — sửa khung cố định, làm rõ 3 câu hỏi của Duyên
+
+Duyên vừa cập nhật lại sheet "TKB BIT_2026" trên Drive (dựng mới 2 sheet "COMMON TGB_Bit" và
+"1.Master Kì Thi" làm bản chuẩn, thay cho việc log tay từng tuần như trước) và hỏi 3 việc: (1)
+Robotics/Tin học nên "show up" thế nào trong hồ sơ DGS; (2) đang cân nhắc bỏ ôn luyện TIMO, chỉ thi
+phong trào vì trùng giai đoạn dồn sức DGS; (3) đính chính Toán Bà Giáo + MathSpace là ôn Toán thi
+CLC, không phải nền tảng chung. Snapshot toàn bộ vào
+`raw/bit/2026-09-14-tkb-bit-2026-common-va-dgs-timeline-drive-snapshot.md`, gồm cả 6 câu hỏi luận
+DGS chính thức + mô tả chi tiết cấu trúc Vòng 2/Vòng 3 (trước đây chỉ ghi "không có đề mẫu công
+khai" — nay đã có mô tả cụ thể qua chia sẻ phụ huynh).
+
+Cập nhật: `wiki/cong-viec/bit-tkb-tuan-chuan.md` mục 1 (khung cố định — sửa nhiều điểm khác bản
+suy luận cũ: Karate chỉ T4+T7 không phải T2/T4/T6, Bóng rổ chỉ T3, Toán Bà Giáo 2 đổi T6, MathSpace
+dồn 1 block T5) và mục 3 (2/4 câu hỏi cũ đã trả lời, thêm câu hỏi mới về mốc "Cầu Giấy 5/6" khả
+nghi là ngày thi thật — nếu đúng sẽ lấp khoảng trống dữ liệu lớn nhất của roadmap);
+`wiki/san-pham/bit-master-info-truong-clc.md` mục 1 (thêm 6 câu luận + cấu trúc đề chi tiết);
+`wiki/cong-viec/bit-roadmap-on-luyen.md` (sửa hàng Toán Bà Giáo/MathSpace thành "ôn CLC", quyết
+định TIMO chuyển phong trào vì trùng lịch ôn luận DGS theo đúng kế hoạch gốc của Duyên, thêm mục
+hướng dẫn cụ thể biến Robotics/Tin học thành chất liệu luận qua slot "Chia sẻ" có sẵn);
+`wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md` (khung tuần đúng theo COMMON, đặt mục tiêu tuần đầu
+tiên). Việc còn treo quan trọng nhất: xác nhận mốc "Cầu Giấy 5/6" có phải ngày thi thật không.
+
+## [2026-09-15] lint | Thứ tự ưu tiên đầy đủ giữa các trường + trường thứ 6 (THCS Thanh Xuân) + lộ trình DGS chi tiết
+
+Duyên làm rõ triết lý đánh giá DGS (quốc tế, đánh giá qua tự nhận thức bản thân + khả năng đóng
+góp cộng đồng, bằng tiếng Anh xuyên suốt) và chốt **thứ tự ưu tiên rõ ràng giữa các trường** thay
+vì "CLC song song" chung chung: 1) DGS (mục tiêu học bổng 80%) → 2) Cầu Giấy (gần nhà, đi bộ được,
+cơ sở vật chất tốt) → 3) "Thanh Xuân" (mô hình tương ứng Cầu Giấy) → 4) Nguyễn Tất Thành (chuyên
+nhẹ nhàng) → 5) Giảng Võ 2 (mới, cởi mở, nhiều CLB). Amsterdam không còn trong danh sách — chưa rõ
+loại hẳn hay tạm gác, cần xác nhận. Duyên cũng cho biết các trường CLC công lập thi cụm gần nhau
+(cuối 5~tháng 6), kiến thức nền/cách ôn gần giống nhau tới sát ngày thi.
+
+"Thanh Xuân" là **trường thứ 6, chưa từng có trong vault** — suy đoán dựa trên hộ khẩu gia đình
+(quận Thanh Xuân) là **Trường THCS Thanh Xuân**, đã giao 1 agent nền xác minh qua web search: đúng
+là trường CLC cấp quận, 203 Nguyễn Huy Tưởng. Có đầy đủ điều kiện dự thi (học bạ ≥9đ/môn x3 môn x5
+năm), cấu trúc đề (Toán/Văn/Anh, đầu tháng 6), điểm chuẩn 3 năm (53,75→51,40→57, xu hướng TĂNG
+ngược với NTT), đề thi tham khảo (mathexpress.vn có kho đề 2019-2026). Một số điểm chưa xác nhận
+được: học phí chính xác (3 nguồn mâu thuẫn), chính sách cộng điểm giải thưởng, ngày thi 2025 chính
+xác (3/6 hay 4/6). **Vẫn cần Duyên xác nhận trực tiếp đây đúng là trường Duyên nhắc tới** trước khi
+coi là chính thức — mới chỉ là suy luận có cơ sở mạnh, chưa nghe Duyên xác nhận tên.
+
+Việc "ngày thi CLC công lập cụm cuối 5~tháng 6" — kiểm tra lại dữ liệu đã có trong vault thì **đã
+từng biết nhưng chưa liên kết**: NTT thi 17/5 (2026), Cầu Giấy thi 5/6 (2026, khớp đúng ghi chú
+trong sheet kế hoạch mới nhất của Duyên), Thanh Xuân thi đầu 6 (2025). Khoảng trống dữ liệu lớn
+nhất coi như đã được thu hẹp đáng kể — chỉ còn thiếu ngày thi CHÍNH THỨC 2027 (sẽ công bố khoảng
+4-5/2027) và toàn bộ dữ liệu Giảng Võ 2 (trường mới, không có lịch sử).
+
+Dựng "Lộ trình chi tiết DGS (nay → hết T12/2026)" — 9 bước cụ thể từ thu thập chất liệu luận, viết
+nháp, nộp chính thức, ôn format ĐGNL, thi, chờ kết quả, đến chuẩn bị phỏng vấn (không luyện kịch
+bản, đúng khuyến cáo trường) — theo đúng yêu cầu Duyên "cần lộ trình rõ ràng từng step matching
+giai đoạn thi".
+
+Cập nhật: `wiki/cong-viec/bit-ke-hoach-thi-lop-6-clc.md` (thứ tự ưu tiên + triết lý DGS + cảnh báo
+Ams), `wiki/san-pham/bit-master-info-truong-clc.md` (đổi tên trang từ "5 trường" → chung; thêm mục
+6 Thanh Xuân đầy đủ; gắn nhãn ưu tiên vào mỗi trường; bảng nhìn nhanh mở rộng 6 cột), `wiki/san-pham/bit-so-sanh-truong-clc.md`
+(ghi chú trỏ sang master-info làm bản mới nhất), `wiki/cong-viec/bit-roadmap-on-luyen.md` (thứ tự
+ưu tiên, chặng 7-8 cập nhật mốc thi cụ thể + nguyên tắc tách nhánh theo ưu tiên, lộ trình DGS chi
+tiết, thu hẹp mục khoảng trống dữ liệu), 2 `index.md` liên quan. Việc còn treo: xác nhận tên trường
+Thanh Xuân, xác nhận Ams loại hay giữ, theo dõi thông báo tuyển sinh 2027 của 4 trường CLC công lập
+khoảng 4-5/2027.
+
+## [2026-09-15] production | Master Schedule ổn định + Google Sheet song song trên Drive
+
+Theo yêu cầu Duyên: dựng "Master Schedule" — bản tổng hợp ổn định (khác trang sống
+`bit-thoi-gian-bieu-hien-tai.md` đổi hàng tuần), chỉ cập nhật khi có thay đổi chiến lược hoặc mốc
+mới. Dựng `production/bit-master-schedule.md` (4 phần: khung cố định tuần, toàn bộ mốc milestone
+theo thời gian, thứ tự ưu tiên trường, nguyên tắc cố định) — gộp từ `bit-tkb-tuan-chuan.md`,
+`bit-roadmap-on-luyen.md`, `bit-master-info-truong-clc.md`.
+
+Đồng thời tạo file Google Sheet song song trên Drive (folder "Bit"):
+[Bit - Master Schedule](https://docs.google.com/spreadsheets/d/1t5tWUC8j7j8cEy5NEBs1KoYMAgoi9FN-4ZNtiQ0weUg/edit)
+— 4 tab tương ứng. Phát hiện kỹ thuật đáng chú ý khi upload qua Drive connector (dùng openpyxl dựng
+.xlsx rồi upload để convert sang Google Sheet): sheet lớn (~32 dòng) có nhiều kiểu ô khác nhau
+(banding màu nền xen kẽ + tô màu điều kiện theo dòng) bị convert lỗi **thầm lặng** — ra Google Sheet
+rỗng, không báo lỗi, không log rõ nguyên nhân. Đã cô lập nguyên nhân qua nhiều lần test (nội dung
+đơn thuần luôn ổn; thêm style đồng nhất vẫn ổn ở sheet nhỏ; cùng nội dung 32 dòng + style đa dạng
+mới lỗi, độc lập với tên sheet/thứ tự sheet). Khắc phục bằng cách dùng style đồng nhất (bỏ banding
+và tô màu điều kiện, giữ chỉ font/border/header) cho mọi sheet — quy tắc này đã ghi lại trong mục
+"Cách cập nhật" của `bit-master-schedule.md` để lần sau không lặp lại lỗi. Xoá 5 file test tạo ra
+trong quá trình debug trên Drive. Cập nhật hub `wiki/bit.md` (mục Production mới).
+
+## [2026-09-15] lint | Xác nhận tên Thanh Xuân + quyết định giữ Ams "tạm gác" có nhắc định kỳ
+
+Duyên xác nhận 2 việc còn treo: (1) tên trường "Thanh Xuân" đúng là **THCS Thanh Xuân** — bỏ hết
+các câu "cần xác nhận" liên quan trong `bit-master-info-truong-clc.md`, `bit-ke-hoach-thi-lop-6-clc.md`,
+`bit-roadmap-on-luyen.md`. (2) Amsterdam **không loại hẳn** — tạm gác vì chưa có thông tin thi
+chính thức, nhưng đây là lựa chọn **Bit rất thích**; Duyên muốn được nhắc lại định kỳ và sẽ khôi
+phục lịch nếu có tín hiệu mở lại. Thêm cơ chế nhắc vào `.claude/skills/bit-lich-trinh/SKILL.md`:
+vào lần chạy đầu tiên mỗi tháng, tự thêm câu hỏi về tình trạng Ams vào mục câu hỏi của
+`bit-thoi-gian-bieu-hien-tai.md` — không cần tác vụ định kỳ riêng, tận dụng scheduled task hàng
+tuần đã có.
+
+## [2026-09-15] lint | Đính chính ITMC, đánh giá PET, làm rõ mốc thi Thanh Xuân trong roadmap
+
+Duyên chỉ ra 3 việc: (1) ITMC (giữa 12) thực ra rơi đúng vào chặng 4 (dồn dập nhất năm, cùng lúc
+phỏng vấn DGS + TIMO QG) — đánh giá trước đó ("không trùng lịch DGS") sai, đã sửa: ITMC chuyển
+sang "phong trào" giống TIMO, không luyện đề riêng, ưu tiên tuyệt đối cho phỏng vấn DGS nếu trùng
+ngày. (2) Yêu cầu đánh giá chứng chỉ PET trong lộ trình ra trường/vào cấp 2 CLC — kết luận: PET
+không cộng điểm trực tiếp cho bất kỳ trường mục tiêu nào (chỉ NTT cộng TOEFL, không phải PET/KET),
+nhưng là đánh giá bắt buộc trong chương trình Cambridge của Nguyễn Siêu (nuôi TOP 1% tự nhiên) +
+nền tảng cho phần Anh nặng nhất của ĐGNL DGS + bước đệm dài hạn cho FCE/IELTS/TOEFL sau này — kết
+luận: không cần "phong trào hoá" như TIMO/ITMC vì không phải hoạt động đăng ký rời rạc, chỉ ưu
+tiên DGS nếu có xung đột buổi tối cụ thể. (3) Mốc thi Thanh Xuân thực ra đã có trong roadmap
+(chặng 8) nhưng chìm trong đoạn văn, không nổi bật như Cầu Giấy — tách thành danh sách rõ ràng có
+cả NTT (17/5)/Cầu Giấy (5/6)/Thanh Xuân (đầu 6)/Giảng Võ 2 (chưa có), và làm rõ thứ tự tách nhánh
+luyện đề nên theo cả ưu tiên lẫn thời điểm thi (NTT thi sớm nhất nên cần chuẩn bị riêng sớm nhất
+dù không phải ưu tiên cao nhất). Cập nhật `wiki/cong-viec/bit-roadmap-on-luyen.md` (bảng cộng
+hưởng, chặng 4, chặng 8, mục đánh giá PET mới).
+
+## [2026-09-15] lint | Phát hiện Giảng Võ 2 lệch nhịp thi (tháng 7, không phải cuối 5~đầu 6)
+
+Duyên đề nghị tạm đặt lịch Thanh Xuân + Giảng Võ 2 đồng loạt "cuối tháng 5, đầu tháng 6" cho tiện,
+hoặc để tớ tự tra cứu. Kiểm tra lại dữ liệu đã có trong vault thì phát hiện: Thanh Xuân đã đúng
+nhịp này rồi (không cần sửa), nhưng **Giảng Võ 2 thực ra đã có dữ liệu từ trước** (mùa CLC đầu tiên
+2026, ghi trong `bit-master-info-truong-clc.md` mục 3) cho thấy lịch chạy **tháng 7** — đăng ký
+01-06/07, trúng tuyển 12/07 — muộn hơn 3 trường kia khoảng 1 tháng, không phải "chưa có dữ liệu"
+như roadmap ghi trước đó. Quyết định không áp đặt "cuối 5~đầu 6" đè lên dữ liệu thật đã biết — thay
+vào đó giao 1 agent nền xác minh liệu nhịp tháng 7 này là đặc thù lứa CLC đầu tiên (công nhận CLC
+giữa năm 30/6/2026 nên chạy gấp/trễ) hay sẽ lặp lại cho mùa 2027 (năm Bit thi). Cập nhật
+`wiki/cong-viec/bit-roadmap-on-luyen.md` chặng 8 (tách riêng cảnh báo Giảng Võ 2, đặt giả thuyết
+"chặng 9 riêng sau chặng 8" chờ xác minh) và `wiki/san-pham/bit-master-info-truong-clc.md` bảng
+nhìn nhanh. Đang chờ kết quả agent nền.
+
+## [2026-09-15] ingest | Xác minh xong: Giảng Võ 2 tháng 7 là yếu tố 1 lần, ước tính 2027 quay về cùng khung với các trường khác
+
+Agent nền trả kết quả: Sở GD&ĐT Hà Nội quy định 1 **khung thời gian chung** cho khối trường CLC
+toàn thành phố hàng năm (năm 2026: khung 31/5-12/7, theo Công văn 1161/SGDĐT-QLT 25/3/2026) — từng
+trường tự chọn ngày cụ thể trong khung đó. Cầu Giấy/Thanh Xuân chọn đầu khung (đầu-giữa 6); Giảng
+Võ 2 buộc dồn lịch vào cuối khung (đăng ký 1-6/7, kết quả 12/7) vì **quyết định công nhận CLC chỉ
+ban hành 30/6/2026** — ngay trước đợt tuyển, không phải trường tự chọn lịch riêng. Vì tư cách CLC
+đã ổn định (không cần công nhận lại mỗi năm), kết luận: lập kế hoạch chính theo **"cùng khung với
+các trường CLC khác, cuối tháng 5~đầu/giữa tháng 6/2027"**, gắn cờ theo dõi công văn hướng dẫn
+tuyển sinh của Sở (dự kiến ban hành ~tháng 3/2027) để xác nhận cuối cùng. Cập nhật
+`wiki/san-pham/bit-master-info-truong-clc.md` (mục 3 Giảng Võ 2 + bảng nhìn nhanh) và
+`wiki/cong-viec/bit-roadmap-on-luyen.md` (chặng 8 gộp cả 4 trường vào cùng khung, bỏ giả thuyết
+"chặng 9 riêng", cập nhật mục khoảng trống dữ liệu — giờ chỉ còn chờ công văn Sở ~3/2027).
+
+## [2026-09-21] ingest | Khởi tạo chủ đề Bool + ôn thi Progress Check Unit 2 English (thi 22/9)
+
+Duyên giới thiệu phiên làm việc mới cho **Bool** (con gái, 7 tuổi, tên thật Nhật Linh, lớp 2CI3
+trường Tiểu học Nguyễn Siêu) — chủ đề hoàn toàn mới trong vault, chưa có nguồn nào trước đây. Duyên
+yêu cầu ingest gấp: ngày mai (22/9/2026) Bool có bài Progress Check Unit 2 môn English, cần gom
+toàn bộ nội dung chương trình học liên quan từ 2 nguồn: (1) folder "Bool" trên Drive, và (2) sách
+giáo trình Cambridge Global English Stage 2 (Learner's Book + Workbook) nằm trong folder dùng chung
+"Bit/Cambridge/Level 2".
+
+Quyết định tổ chức: dùng đúng mô hình "chủ đề gom nhóm" đã áp dụng cho Bit (tiền tố `bool-`, hub
+`wiki/bool.md`, `raw/bool/`) — chưa đủ lớn để thành sub-brain riêng.
+
+Đã đọc 21 ảnh worksheet Bool làm từ 20/8 → 20/9/2026 (Drive folder Bool/2CI3/English/Unit 1 + 2) —
+tải từng ảnh qua `download_file_content` (base64) + giải mã bằng script Python cục bộ (base64 →
+jpg) vì `read_file_content` trả về rỗng với ảnh chụp tay. Đọc thêm toàn văn Unit 2 "Good neighbours"
+(trang 25-37) trong Workbook Cambridge Stage 2 (bản SAMPLE) — riêng Learner's Book (240MB) không
+trích xuất được, để trống. Snapshot cả 2 nguồn vào `raw/bool/` (2 file mới).
+
+Phát hiện quan trọng nhất: đã có sẵn **bài Progression Check Unit 1 thật Bool từng làm** (27/8/2026,
+đạt 24/25 điểm) trong đúng bộ ảnh — dùng làm khuôn mẫu dự đoán format đề Unit 2 ngày mai (5 phần:
+ghép tranh-từ, trắc nghiệm 10 câu, chọn từ điền tranh, there is/are, viết câu trả lời). Đối chiếu 21
+worksheet với 6 mục nhỏ của Unit 2 Cambridge: khớp đủ 4/6 mục (2.1, 2.2, 2.4, 2.5 — nghề nghiệp,
+giới từ vị trí), còn thiếu worksheet cho 2.3 (địa chỉ nhà) và 2.6 (thơ "A lot of kids") — chưa rõ có
+nằm trong phạm vi thi hay không, cần hỏi thêm cô/Bool. Lỗi ngữ pháp lặp lại rõ nhất qua các worksheet:
+chia động từ -s/-es ngôi thứ 3 số ít thì hiện tại đơn, và (mới nhất, sát ngày thi nhất) nhầm lẫn
+chủ ngữ He/She khi chuyển câu tả nghề nghiệp.
+
+Dựng 2 trang wiki mới: `wiki/khai-niem/bool-tu-vung-ngu-phap-unit2-tieng-anh.md` (từ vựng nghề
+nghiệp/giới từ + ngữ pháp, có mục lỗi hay mắc) và `wiki/cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md`
+(trang công việc chính — format đề dự đoán, phạm vi ôn, trọng tâm ôn tối nay xếp theo ưu tiên, việc
+còn treo). Dựng hub `wiki/bool.md`, cập nhật `wiki/index.md` (thêm hub Bool),
+`wiki/khai-niem/index.md`, `wiki/cong-viec/index.md`.
+
+## [2026-09-21] production | Game ôn thi "Nữ Hoàng Unit 2" cho Bool + tạo skill `on-thi-truoc-kiem-tra`
+
+Duyên quyết định tạm bỏ qua 2 mục Unit 2 chưa có worksheet (2.3 địa chỉ nhà, 2.6 thơ "A lot of
+kids") và yêu cầu dựng đề ôn tập Progress Check dạng "game chinh phục hấp dẫn", thiết kế theo đúng
+cá tính Bool: cá tính, lạnh lùng kiểu "chị đại" nhưng vẫn mộng mơ, mê màu hồng và tím.
+
+Dựng Artifact **[Nữ Hoàng Unit 2](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd)** — game trình
+duyệt không cần đăng nhập, giao diện tím than + hồng neon + tím lilac phát sáng kiểu đá quý
+(Baloo 2 + Be Vietnam Pro, single dark theme). Cơ chế "bản đồ chinh phục" 5 cổng nối tiếp mở khoá
+dần (Ruby Nghề Nghiệp, Thạch Anh Vị Trí, Hồng Ngọc Sở Hữu, **Kim Cương Chia Động Từ** đánh dấu
+"Boss", Vương Miện Tổng Lực), 35 câu cố định không random, mỗi câu trả lời xong hiện lý do đúng/sai
+bằng tiếng Việt, mỗi cổng có khung "Xem lại kiến thức" xổ xuống, sao đánh giá 1-3 theo độ chính xác
+lần đầu, tiến độ lưu localStorage. Gần như toàn bộ câu hỏi lấy trực tiếp từ câu/đáp án thật trong 21
+worksheet đã ingest (xem `raw/bool/2026-09-21-unit2-english-worksheets-drive-snapshot.md`) — chỉ
+việc chuyển từ dạng điền-từ sang trắc nghiệm 4 đáp án (tự soạn thêm 3 đáp án nhiễu/mồi cho mỗi câu,
+không phải tự bịa nội dung kiến thức). Cổng "Boss" (Kim Cương Chia Động Từ) dựng riêng từ đúng 2 lỗi
+Bool lặp lại nhiều lần nhất qua các worksheet: chia động từ -s/-es ngôi 3 số ít, và bẫy đổi nhầm
+He/She theo chủ ngữ đề cho.
+
+Sau khi build xong mới phát hiện có skill `on-thi-truoc-kiem-tra` (đã được tạo sẵn trong
+`.claude/skills/`, không rõ tạo từ phiên nào — có thể do phiên trước dựng game tương tự cho Bit
+[Kiểm Tra Tiến Độ Số 1, 12/9/2026] rồi đóng gói lại). Đối chiếu lại theo skill, bổ sung 1 phần còn
+thiếu: **báo cáo tổng hợp câu sai để ôn đúng chỗ hổng** — thêm mục "Ôn lại câu này trước khi thi" ở
+màn hình kết quả mỗi cổng (chỉ hiện câu sai lần làm gần nhất) và mục tổng hợp toàn bộ câu sai của cả
+5 cổng ở màn hình vương miện cuối cùng. Republish (version 2, cùng URL). Không dựng bộ Blooket/Gimkit
+song song lần này vì Duyên không yêu cầu (khác với lần Bit).
+
+Cập nhật `wiki/cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md` (thêm mục "Bộ ôn tập dạng
+game", đánh dấu quyết định bỏ qua 2.3/2.6), hub `wiki/bool.md`, `wiki/cong-viec/index.md`. Việc còn
+treo: chưa biết Bool chơi thử thế nào / điểm số ra sao — cần hỏi Duyên sau khi Bool chơi để biết
+game có hiệu quả không và còn hổng ở đâu.
+
+## [2026-09-21] production | Tạo skill dùng chung `on-thi-truoc-kiem-tra`
+
+Khi đóng gói lại phiên làm bộ ôn tập Kiểm Tra Tiến Độ Số 1 của Bit (12/9, xem mục
+`[2026-09-12] production` ở trên — bị bỏ sót, ghi bù hôm nay), phát hiện đúng ngày hôm nay một
+phiên khác xử lý tình huống gần như y hệt cho Bool (Progress Check Unit 2) nhưng không có quy
+trình để theo nên chỉ dừng ở dựng trang wiki, không lặp lại được phần game/Blooket. Duyên xác nhận
+tạo skill dùng chung cho mọi chủ đề gom nhóm (không gắn riêng Bit hay Bool).
+
+Dựng `.claude/skills/on-thi-truoc-kiem-tra/SKILL.md` — 8 bước (xác định phạm vi → đọc nguồn thô,
+không bịa đáp án → soi lưu ý của giáo viên thành đề "Mảng Hay Nhầm" → chia đề cố định không random
+→ dựng game Artifact → nếu dùng Blooket/Gimkit thì không đăng nhập hộ + xin đúng template thật +
+test 1 file trước → **bắt buộc snapshot script/ngân hàng câu hỏi vào raw/ trước khi kết phiên** →
+cập nhật wiki + báo Duyên), đúc kết trực tiếp từ bài học mất trắng `make_blooket.py` của Bit (script
+chỉ nằm trong scratchpad, mất khi phiên kết thúc). Không gắn vào hub Bit/Bool vì là skill dùng
+chung, không thuộc riêng chủ đề nào.
+
+## [2026-09-21] ingest | Up English Day 10 + Day 11 (Bit) — ôn tập tổng hợp dạng đề thi thật
+
+Duyên báo đã đẩy thêm tài liệu Up English lên Drive (ban đầu nói "buổi 10", sau xác nhận lại là
+Day 10 đầy đủ + phiếu BTVN Day 11 chưa có đáp án). Folder Drive "UP English_Lớp 5" chưa có gì mới
+tại thời điểm hỏi đầu tiên; kiểm tra lại sau khi Duyên xác nhận thì thấy 3 file mới: Day 10 Phiếu
+BTVN + đáp án chi tiết, và Day 11 5A Phiếu BTVN (19-9) — chỉ có đề. Đọc toàn văn cả 3 file qua Drive
+connector, snapshot vào `raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md`.
+
+Khác với Day 1-9 (mỗi buổi một chủ đề lý thuyết riêng: phonetics, thì động từ, câu bị động), Day 10
+và Day 11 đều là **Practice Test đầy đủ 4 phần mô phỏng đề thi thật** (Listening/Phonetics +
+Vocab-Grammar + Reading + Writing) — ôn tổng hợp, mở rộng thêm nhiều cấu trúc viết lại câu (sentence
+transformation) chưa từng có trong tổng hợp lý thuyết trước đây. Dựng mục 4 mới "Cấu trúc viết lại
+câu thường gặp" trong `wiki/khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md` (bảng 12 cấu trúc + phần ôn
+lại biến thể lạ của ngữ pháp cũ). Cập nhật bảng tiến độ trong `wiki/cong-viec/bit-up-english-tien-do.md`
+lên 11/? buổi, thêm dòng riêng cho Kiểm Tra Tiến Độ Số 1 (12/9, không phải buổi Day chính khoá).
+
+Việc còn treo: ngày học chính xác của Day 10 (tên file không ghi ngày, có khoảng trống ~4 tuần từ
+Day 9 chưa giải thích hết); đáp án Day 11 khi Duyên có; xác nhận chủ đề Day 12 có đúng là "giới từ"
+như gợi ý trong homework Day 11 không. Cập nhật hub `wiki/bit.md`, `wiki/cong-viec/index.md`,
+`wiki/khai-niem/index.md`.
+
+## [2026-09-21] lint | Đính chính trạng thái Day 11 + AI tự giải đáp án phiếu Day 11
+
+Duyên đính chính: Bit **mới học đến Day 10** — phiếu Day 11 trung tâm gửi trước để làm quen nội
+dung cho buổi tiếp theo, chưa phải bài đã học chính thức. Vì vậy không cần chờ đáp án chính thức
+Day 11/12 từ trung tâm nữa. Sửa `wiki/cong-viec/bit-up-english-tien-do.md`: đổi trạng thái về
+"đã học 10/? buổi", sửa dòng Day 11 trong bảng thành "chưa học — phiếu làm quen trước", bỏ 2 mục
+"việc còn thiếu" không còn liên quan (đáp án Day 11, chủ đề Day 12).
+
+Duyên yêu cầu AI tự nghiên cứu đáp án cho phiếu Day 11 (vì chưa có đáp án chính thức) để Bit có cái
+đối chiếu tạm. Tự giải toàn bộ 4 phần (Phonetics, Reading, Grammar-Vocabulary, Writing) dựa trên quy
+tắc ngữ pháp/collocation chuẩn — thêm mục "Đáp án tự giải phiếu Day 11 (AI research — chưa qua giáo
+viên xác nhận)" vào `wiki/cong-viec/bit-up-english-tien-do.md`, có ghi rõ mức độ tin cậy khác nhau
+theo từng phần: phần trắc nghiệm/ngữ pháp tin cậy cao (có quy tắc rõ ràng); 2 câu ngữ âm mục 1.2 chỉ
+là suy đoán hợp lý vì bản trích PDF mất định dạng gạch chân nên không biết chính xác phần nào của
+từ được hỏi; phần viết câu tự do (IV.4.2) chỉ đưa câu mẫu, chấp nhận biến thể khác nếu đúng ngữ
+pháp. Không đưa đáp án tự giải này vào file raw snapshot (raw/ chỉ chứa đúng nguồn thô từ Drive,
+không chứa nội dung AI tự suy luận) — giữ trong wiki đúng theo phân vai "wiki là kiến thức do AI
+tổng hợp".
+
+## [2026-09-21] production | Mở rộng game "Trạm Kiểm Soát Anh Ngữ" cho buổi 9-10, đúng quy trình skill on-thi-truoc-kiem-tra
+
+Duyên yêu cầu tạo đề ôn tập nội dung buổi 9 + buổi 10, tách riêng theo mảng kỹ năng (từ vựng, ngữ
+pháp...), mỗi mảng đi từ Dễ → Khó, cuối cùng có đề Tổng Hợp. Chạy skill `on-thi-truoc-kiem-tra`.
+
+Phát hiện quan trọng khi đọc lại trạng thái vault trước khi bắt tay làm: `wiki/cong-viec/bit-up-english-tien-do.md`
+và `wiki/bit.md` đã có sẵn nội dung mới hơn những gì phiên này biết — bao gồm: (1) file
+`raw/bit/2026-09-12-up-english-ngan-hang-cau-hoi-kttd1.js` đã tồn tại, chứa bản khôi phục đầy đủ
+SUBJECTS (12 đề, 104 câu) của game Kiểm Tra Tiến Độ Số 1 lấy ngược lại từ chính Artifact đã publish
+— khắc phục đúng lỗ hổng "mất script trong scratchpad" ghi ở mục `[2026-09-12] production`; (2) hub
+`wiki/bit.md` đã ghi nhận quy ước mới: 1 Google Doc "Game Ôn Tập - Bit" trên Drive (folder gốc
+"Bit", id doc `1pgoqHHXa3stvXmGwzGdfx8aiuRYMZ99ffTJzc9QTR24`) gom link mọi game ôn tập, là **ngoại
+lệ duy nhất** AI được ghi lên Drive (mọi chỗ khác trên Drive chỉ đọc). Không rõ hai việc này được
+làm ở phiên nào — có thể một phiên/tác vụ khác đã chạy song song. Đã xác minh cả hai đều là thật
+(đọc trực tiếp file/Doc), không phải ảo giác, nên giữ nguyên và tiếp tục xây dựng trên nền đó thay
+vì làm lại từ đầu.
+
+Theo đúng hướng dẫn tái sử dụng đã ghi sẵn trong file `.js` khôi phục ("mở rộng thêm subject/đề mới
+vào SUBJECTS rồi republish CÙNG URL"): đọc lại toàn bộ Artifact "Trạm Kiểm Soát Anh Ngữ" đang publish
+(762 dòng), mở rộng thêm — không tạo game mới — 4 subject hoàn toàn mới (Trạm Từ Vựng, Trạm Ngữ Pháp
+Nâng Cao, Trạm Đọc Hiểu, Trạm Viết — đều cho Day 10, mỗi trạm 2-3 đề đi từ Dễ → Khó) + 2 đề mới chèn
+vào 2 subject cũ (Trạm Phát Âm thêm Đề 4, Trạm Tổng Hợp thêm Đề 4). Game hiện có 9 trạm, 26 đề,
+~216 câu. Mọi câu lấy nguyên từ đề Day 10 thật (đã có đáp án chính thức từ cô, xem
+`raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md`) đều ghi rõ "đề Day 10 thật" +
+số câu gốc trong phần giải thích; câu tự soạn thêm cho mức Dễ/Trung bình (khởi động trước khi vào
+câu khó thật) dùng kiến thức ngữ pháp chuẩn, rủi ro sai thấp, có ghi rõ "tự soạn" trong `ref`. Nội
+dung buổi 9 (ôn Day 1-8) không cần thêm gì vì đã có sẵn đủ trong 12 đề cũ.
+
+Republish thành công **cùng 1 Artifact** — URL mới theo định dạng rút gọn:
+https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD (thay cho URL `.../code/artifact/...` cũ, cùng
+1 game, Bit không cần đổi bookmark nếu đã lưu link ngắn). localStorage key giữ nguyên
+(`bit_up_english_mission_v2`) nên điểm 12 đề cũ của Bit không bị mất.
+
+Snapshot khối SUBJECTS mới thêm (không phải toàn bộ, chỉ phần bổ sung) vào
+`raw/bit/2026-09-21-up-english-ngan-hang-cau-hoi-day10-bosung.js` — đúng bước 7 bắt buộc của skill,
+kèm ghi chú cách ráp lại với file gốc `...kttd1.js` nếu cần dựng lại từ đầu.
+
+Không sửa được Google Doc "Game Ôn Tập - Bit" trên Drive để cập nhật dòng ghi chú (vẫn đang ghi "Day
+1 đến 9") — bộ công cụ Drive connector hiện có (`update_file`) chỉ đổi được tên file/thư mục cha,
+không có API ghi nội dung Google Doc. Báo Duyên tự sửa dòng đó (đổi thành "Day 1 đến 10", cập nhật
+link mới, thêm mô tả 9 trạm) hoặc nhờ tạo lại doc nếu cần.
+
+Cập nhật `wiki/cong-viec/bit-up-english-tien-do.md` (mục mới "Bộ ôn tập buổi 9-10", link game mới),
+hub `wiki/bit.md`. Việc còn treo: Bit chơi thử 9 trạm mới thế nào, trạm/đề nào còn yếu.
+
+## [2026-09-21] lint | Duyên yêu cầu tách riêng game Day 10-11 — revert game cũ, dựng game mới, rút bài học tối ưu token
+
+Ngay sau khi hoàn tất mục trên, Duyên phản hồi: việc mở rộng game cũ "chạy lâu" bất thường so với
+"kiến thức 2 bài" — hỏi lý do. Giải thích: phần lớn thời gian không phải để hiểu nội dung Day 9-10,
+mà để (1) đọc lại toàn bộ 762 dòng artifact cũ trước khi sửa, (2) soạn ~112 câu hỏi mới có kiểm
+chứng theo đúng cấu trúc Dễ→Khó × từng kỹ năng Duyên yêu cầu, (3) ghi lại đúng quy tắc lưu bền của
+vault. Duyên sau đó đề nghị: **tách hẳn game Day 10-11 ra khỏi game cũ**, không edit link cũ nữa,
+chỉ giữ 1-2 đề mix nhẹ với Day 9 trong game mới (thay vì mở rộng game cũ). Hỏi thêm liệu gợi ý này
+có tối ưu kế thừa/ít ảnh hưởng data cũ/tốn ít token nhất không.
+
+Đánh giá: gợi ý của Duyên tối ưu cả 3 tiêu chí — loại bỏ hoàn toàn rủi ro với data/tiến độ đã lưu
+của game cũ, và tránh vòng lặp tốn token đọc+ghi lại toàn bộ artifact lớn mỗi lần cập nhật. Bổ sung
+thêm: tái dùng đúng ngân hàng câu hỏi Day 10 đã soạn sẵn (không soạn lại), tái dùng khung engine
+CSS/JS từ trí nhớ hội thoại (không gọi thêm `Artifact read`), dùng `localStorage` key riêng cho
+game mới để không lẫn tiến độ.
+
+Thực hiện: (1) **Revert game "Trạm Kiểm Soát Anh Ngữ"** về đúng bản gốc (762 dòng, 7 đề, chỉ
+Day 1-9) bằng cách áp ngược đúng các Edit đã làm trước đó (không phải viết lại từ đầu — tiết kiệm
+token đáng kể so với gõ lại toàn bộ 762 dòng), verify lại bằng `wc -l` khớp 761 (762 dòng, dòng cuối
+không xuống dòng) trước khi republish. (2) **Dựng game mới độc lập "Trạm Chinh Phục Day 10-11"**
+(https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) — 8 trạm, 18 đề, ~160 câu: 5 trạm Day 10
+(Từ Vựng/Ngữ Pháp Nâng Cao/Ngữ Âm/Đọc Hiểu/Viết, mỗi trạm Dễ→Khó), 1 trạm Tổng Hợp **chỉ 1 đề**
+(15 câu, trộn nhẹ với Day 9 đúng yêu cầu "1-2 đề"), và bổ sung mới hoàn toàn 2 trạm cho **Day 11**
+(Ngữ Pháp & Từ Vựng, Đọc Hiểu & Viết — nội dung phiếu làm quen trước, đáp án do AI tự giải, đã có
+sẵn từ lượt trả lời Duyên trước đó trong phiên này). `localStorage` key mới: `bit_up_english_day10_11_v1`.
+
+**Rút ra bài học quy trình quan trọng** (Duyên hỏi thẳng để xác nhận): từ nay, khi dựng GAME MỚI độc
+lập (không mở rộng game đang có), **nguồn tham chiếu đúng là ngân hàng câu hỏi/raw đã snapshot, KHÔNG
+phải đọc lại artifact cũ** — chỉ khi mục tiêu là sửa/mở rộng đúng 1 game hiện có (giữ nguyên URL) mới
+cần `Artifact read` để lấy khung hiện tại. Để việc này áp dụng được cả cho phần khung giao diện (không
+chỉ nội dung câu hỏi), đã snapshot thêm 1 file khung engine RỖNG (CSS/JS dùng chung, không có
+SUBJECTS) — `raw/bit/2026-09-21-tram-vu-tru-engine-skeleton.html` — để lần sau dựng game mới hoàn
+toàn không cần đọc lại bất kỳ artifact nào, kể cả để lấy khung giao diện.
+
+Snapshot ngân hàng câu hỏi đầy đủ của game mới vào
+`raw/bit/2026-09-21-up-english-game-day10-11-ngan-hang-cau-hoi.js` (thay thế về mặt cấu trúc cho
+bản nháp `2026-09-21-up-english-ngan-hang-cau-hoi-day10-bosung.js` — file cũ giữ lại làm lịch sử,
+không xoá). Cập nhật lại `wiki/cong-viec/bit-up-english-tien-do.md` (viết lại mục game Day 10-11 cho
+đúng thực tế mới — 2 game riêng biệt thay vì 1 game mở rộng) và hub `wiki/bit.md`.
+
+**Việc chưa làm được**: không cập nhật được Google Sheet "Game & Kết Quả Ôn Tập - Bit" trên Drive để
+thêm dòng cho game mới — bộ công cụ Drive connector hiện có không có API ghi nội dung Sheet (chỉ có
+`update_file` cho title/parent). Cần Duyên tự thêm dòng, hoặc nhờ hướng dẫn cách khác (vd xuất
+openpyxl rồi upload đè — rủi ro mất dữ liệu Duyên đã nhập nếu không đọc trước, nên chưa thử).
+
+**Đề xuất cập nhật skill** `on-thi-truoc-kiem-tra`: thêm nguyên tắc "mặc định dựng game MỚI độc lập
+cho nội dung mới, chỉ mở rộng game cũ khi người dùng muốn giữ đúng 1 link" + bước snapshot khung
+engine rỗng riêng biệt khỏi ngân hàng câu hỏi — chưa cập nhật file skill, để lần sau làm nếu Duyên
+xác nhận đây nên là mặc định lâu dài.
+
+## [2026-09-21] lint | Khôi phục ngân hàng câu hỏi Up English, đóng lỗ hổng tái sử dụng cho lần sau
+
+Duyên yêu cầu xử lý để Bit chơi lại được để ôn thi tiếp, và để có thể tái dùng ngân hàng câu hỏi
+cho các Kiểm Tra Tiến Độ sau — đúng lỗ hổng đã tự phát hiện khi đóng gói phiên trước (script
+`make_blooket.py` mất trắng vì chỉ nằm trong scratchpad).
+
+Đọc ngược lại (`Artifact action:"read"`) chính Artifact "Trạm Kiểm Soát Anh Ngữ" đang live để lấy
+lại nguyên văn toàn bộ khối data (helpers `mk`/`mkWord` + mảng `SUBJECTS`, 12 đề, ~104 câu) — vẫn
+còn nguyên vẹn vì Artifact tồn tại độc lập với scratchpad phiên. Snapshot khối này vào
+`raw/bit/2026-09-12-up-english-ngan-hang-cau-hoi-kttd1.js`, có sẵn hướng dẫn tái sử dụng ngay đầu
+file (3 tình huống: ôn lại cùng bài kiểm tra — chỉ cần mở link cũ, tự lưu tiến độ qua localStorage;
+mở rộng cho Kiểm Tra Tiến Độ Số 2+ — chèn thêm subject/đề mới vào `SUBJECTS` rồi republish CÙNG
+URL, không tạo link mới; và nhắc lặp lại việc snapshot này ở mỗi lần dùng tiếp theo). Phần
+script/file CSV Blooket thì xác nhận không khôi phục được — chỉ ngân hàng câu hỏi cốt lõi (phần
+quan trọng hơn) là cứu được.
+
+Cập nhật `wiki/cong-viec/bit-up-english-tien-do.md` (mục Kiểm Tra Tiến Độ Số 1 — trỏ sang file
+snapshot mới, xoá caveat "sẽ mất" đã lỗi thời) và
+`.claude/skills/on-thi-truoc-kiem-tra/SKILL.md` (bước 5: nguyên tắc "một chủ đề — một link game
+duy nhất, phình to dần qua các đợt kiểm tra, không tạo link rời rạc"; bước 7: dẫn thẳng tới ví dụ
+đã khôi phục làm mẫu). Nguyên tắc rút ra quan trọng nhất cho các lần sau: **Artifact đã publish là
+một dạng lưu bền hợp lệ** (không chỉ scratchpad/wiki mới tính) — nhưng vẫn nên có thêm bản data
+riêng trong `raw/` để không phải đọc ngược lại toàn bộ HTML mỗi lần muốn chỉnh sửa/mở rộng.
+
+## [2026-09-21] production | 3 vòng chỉnh sửa game "Nữ Hoàng Unit 2" theo phản hồi trực tiếp của Duyên
+
+Sau khi publish game, Duyên phản hồi trực tiếp 3 việc trong cùng phiên, đều đã sửa và republish
+cùng URL (https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd):
+
+1. Cổng 2 (Thạch Anh Vị Trí) có 5 câu mô tả "nhìn tranh/nhìn bản đồ" nhưng không có hình thật đi
+   kèm — lỗi từ lúc soạn nội dung, mô tả suông không đủ để xác định vị trí tương đối. Thêm bản đồ
+   khu phố dạng lưới 3x3 (đúng cấu trúc bản đồ gốc trong worksheet, có "đường" phân cách + highlight
+   2 toà nhà được hỏi) cho 3 câu, và 2 hình minh hoạ SVG nhỏ (mèo/ghế băng, bóng/hộp) cho 2 câu còn
+   lại — vẽ tay bằng shape đơn giản, không dùng thư viện ngoài.
+2. Cổng 5 (Vương Miện Tổng Lực) chưa có hiệu ứng ăn mừng khi hoàn thành — thực ra trước đó màn hình
+   "final" đã được dựng nhưng **chưa từng có action nào trỏ tới nó** (luôn rơi vào `levelResult`
+   bình thường, kể cả ở cổng cuối) — lỗi logic từ bản đầu. Sửa `nextQuestion()` để cổng cuối cùng
+   dẫn thẳng tới màn `final`; thêm pháo hoa + confetti bắn từ 2 góc màn hình (Canvas 2D thuần, tôn
+   trọng `prefers-reduced-motion`) và vương miện bung ra kiểu mở quà (keyframe scale+rotate).
+3. Bổ sung dạng câu hỏi **gõ đáp án bằng bàn phím** (không chọn A/B/C) — thêm 6 câu mới (tổng
+   35→40 câu): 3 câu chính tả nghề nghiệp ở Cổng 1 (reporter, firefighter, bus driver — đúng 3 từ
+   Bool hay viết sai) và 3 câu chia động từ ở Cổng 4/Boss (study/tells/follows) — buộc gõ chủ động
+   thay vì chỉ nhận diện trong 4 lựa chọn, sát hơn với lỗi thật Bool hay mắc. Có so khớp linh hoạt
+   (bỏ khoảng trắng thừa, không phân biệt hoa/thường) nhưng vẫn đòi chính tả đúng tuyệt đối.
+
+Cả 3 lần đều chỉ sửa trực tiếp file HTML trong scratchpad rồi publish lại cùng đường dẫn (version
+2→5), không tạo Artifact mới. Cập nhật `wiki/cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md`
+(mô tả lại đúng số câu/tính năng mới). Việc còn treo: vẫn chưa có phản hồi Bool chơi thử thế nào.
+
+## [2026-09-21] production | Gom link game vào Google Doc trên Drive cho Bit tự mở
+
+Duyên muốn Bit dễ lấy link game ôn tập mà không cần qua vault. Tạo Google Doc **"Game Ôn Tập -
+Bit"** (id `1pgoqHHXa3stvXmGwzGdfx8aiuRYMZ99ffTJzc9QTR24`) trong folder gốc "Bit" trên Drive, gom
+link [Trạm Kiểm Soát Anh Ngữ] — sẽ bổ sung thêm mục mỗi khi có game mới thay vì tạo doc mới.
+
+Đây là **ngoại lệ duy nhất** AI được phép ghi trực tiếp lên Drive (mọi nơi khác trên Drive vẫn là
+nguồn thô chỉ đọc, theo đúng luật `raw/` ở CLAUDE.md) — đã ghi rõ ngoại lệ này trong `wiki/bit.md`.
+
+**Phát hiện kỹ thuật đáng lưu**: tạo Google Doc qua Drive API (`create_file` với
+`contentMimeType: text/html`) giữ được heading/bold/hyperlink bấm được khi convert sang Google Doc
+— dùng `text/plain` sẽ không có định dạng. Thử lần đầu có **emoji trong nội dung → bị lỗi ký tự
+(mojibake)** khi convert (kiểm tra lại bằng `read_file_content` mới phát hiện ra, không có cảnh báo
+lúc tạo file); bỏ emoji thì sạch, và xác nhận riêng **dấu tiếng Việt bình thường không bị lỗi này**
+(chỉ emoji/ký tự ngoài Basic Multilingual Plane mới có rủi ro). Đã xoá 2 bản thử lỗi trước khi chốt
+bản cuối. Cập nhật `.claude/skills/on-thi-truoc-kiem-tra/SKILL.md` bước 8 với quy trình + lưu ý kỹ
+thuật này để áp dụng luôn cho Bool hoặc chủ đề sau. Cập nhật `wiki/bit.md` và
+`wiki/cong-viec/bit-up-english-tien-do.md`.
+
+## [2026-09-21] lint | Chuyển "Game Ôn Tập - Bit" sang dạng bảng, xác nhận link vẫn bấm được trong bảng
+
+Duyên muốn bảng cho dễ nhìn khi doc này phình to dần theo thời gian, và hỏi Doc hay Sheet hợp hơn.
+Tư vấn giữ Google Doc (đọc/bấm trên điện thoại dễ hơn Sheet, không phải kéo ngang) — Sheet chỉ hợp
+hơn nếu sau này cần kiêm theo dõi điểm số/kết quả từng lần kiểm tra.
+
+Tạo lại doc với bảng 3 cột (Chủ đề | Game | Ghi chú). Vì `create_file` không có API sửa nội dung
+(chỉ `update_file` sửa metadata title/parent), phải tạo file mới rồi trash file cũ — id đổi từ
+`1wv3dJ8nO08aO3aPB8eKIyL1zAK7ilYOkssqNG50wXYM` sang `1pgoqHHXa3stvXmGwzGdfx8aiuRYMZ99ffTJzc9QTR24`,
+đã cập nhật lại toàn bộ chỗ trỏ tới id cũ trong vault (`wiki/bit.md`,
+`wiki/cong-viec/bit-up-english-tien-do.md`, log này, skill `on-thi-truoc-kiem-tra`).
+
+**Xác minh kỹ trước khi báo Duyên**: `read_file_content` (bản tóm tắt tự nhiên) hiển thị link trong
+ô bảng dưới dạng ngoặc vuông có escape (`\[text\]\(url\)`) trông như link bị hỏng — nghi ngờ ban
+đầu là <a> lồng trong <td> không convert đúng. Kiểm chứng bằng `download_file_content` với
+`exportMimeType: text/html` rồi giải mã base64, thấy rõ `<a href="https://www.google.com/url?q=...">`
+thật sự tồn tại trong HTML — kết luận: escape ngoặc vuông chỉ là cách `read_file_content` tự bảo vệ
+cú pháp bảng markdown khi tóm tắt, không phản ánh trạng thái thật của link. **Bài học cho lần
+sau**: đừng tin `read_file_content` để xác minh link trong bảng — phải `download_file_content` +
+giải mã base64 + tìm thẻ `<a href` mới chắc chắn.
+
+## [2026-09-21] lint | Chuyển "Game Ôn Tập - Bit" từ Doc sang Sheet để kiêm theo dõi điểm số/lỗi sai
+
+Duyên xác nhận muốn kiêm luôn việc theo dõi điểm số/kết quả + ghi chú phần hay nhầm qua từng lần
+kiểm tra — đúng nhu cầu đã tư vấn trước đó là nên dùng Sheet thay vì Doc cho việc này.
+
+Tạo Google Sheet **"Game & Kết Quả Ôn Tập - Bit"**
+(id `1xDCsWbbfpCvTBqldxh8iU3IF5IaC4E5wJbHxJdj20_w`), 6 cột: Ngày kiểm tra | Môn/Chủ đề | Tên bài
+kiểm tra | Game (công thức `=HYPERLINK`) | Điểm số | Ghi chú - phần hay nhầm/sai. Dòng đầu tiên:
+Kiểm Tra Tiến Độ Số 1, điểm số để trống chờ Duyên, ghi chú điền tạm 7 điểm hay nhầm đã dự đoán
+trước (đánh dấu rõ đây là dự đoán, không phải lỗi thật). Trash Doc cũ, cập nhật lại toàn bộ chỗ trỏ
+tới Doc cũ trong `wiki/bit.md`, `wiki/cong-viec/bit-up-english-tien-do.md`,
+`.claude/skills/on-thi-truoc-kiem-tra/SKILL.md` (không sửa các mục log lịch sử — giữ nguyên vì đúng
+với thời điểm đã ghi).
+
+**Sự cố kỹ thuật + bài học quan trọng**: thử tạo Sheet bằng cách dựng .xlsx đẹp (openpyxl, có
+bold/màu header) rồi upload qua `base64Content` — chuỗi base64 dài (~7400 ký tự) bị lỗi khi tự gõ
+lại trong lời gọi tool (lặp ký tự ở cuối chuỗi, "not a valid base64 string") tới 2 lần liền. **Rút
+kinh nghiệm: không tự tay chép lại chuỗi base64 dài trong lời gọi tool — rủi ro lỗi transcription
+rất cao.** Chuyển hướng dùng `textContent` + `contentMimeType: text/csv` (bao gồm cả công thức
+`=HYPERLINK(...)` viết thẳng trong text CSV) — Drive convert đúng, Sheets nhận đúng là công thức
+(xác minh bằng `download_file_content` xuất `text/csv`, thấy giá trị đã tính "Trạm Kiểm Soát Anh
+Ngữ" chứ không phải công thức thô). Đánh đổi: mất định dạng bold/màu header đẹp như bản .xlsx, chấp
+nhận được vì ưu tiên tạo thành công hơn thẩm mỹ. Đã cập nhật bước 8 của skill
+`on-thi-truoc-kiem-tra` với toàn bộ bài học này (khi nào dùng Sheet vs Doc, cách tạo Sheet an toàn
+qua CSV, cách xác minh link/công thức thật).
+
+## [2026-09-21] lint | Tách hẳn link game (Drive) khỏi kết quả/đánh giá (vault), xử lý xung đột với phiên song song
+
+Duyên hỏi tiếp: có nên tách sheet link riêng/điểm riêng, và có ghi điểm tự động được không. Tư vấn
+tách (đúng đối tượng dùng khác nhau: Bit cần link, Duyên cần theo dõi điểm) nhưng công cụ không tạo
+được 2 tab trong 1 Sheet an toàn (không có API sửa nội dung Sheet có sẵn) nên tách thành 2 **file**
+Drive riêng. Trả lời về ghi điểm tự động: có phần làm được (capability `db` trên Artifact để game
+tự lưu điểm không cần ai báo) nhưng có 2 giới hạn thật — (1) không có API nào tự "thêm dòng" vào
+Sheet, mọi cập nhật đều là tạo mới đè lên, mất phần Duyên tự sửa tay; (2) cần Duyên tự đổi quyền
+chia sẻ link game sang mức tương tác thì `db` mới ghi được, AI không đổi hộ được. Hỏi Duyên chọn
+cách nào — Duyên trả lời (câu hỏi mở, không chọn 2 lựa chọn có sẵn): muốn có "trigger" tự ghi điểm
++ đánh giá mạnh/yếu sau khi chơi xong.
+
+Duyên tiếp tục yêu cầu: chuyển hẳn phần **kết quả** sang lưu ở file cục bộ trong vault (không phải
+Sheet) — giải quyết đúng giới hạn (1) ở trên vì vault sửa/thêm dòng chính xác không mất dữ liệu.
+Dựng `wiki/cong-viec/bit-ket-qua-kiem-tra.md` — trang theo dõi điểm số + đánh giá mạnh/yếu **chung
+cho mọi môn** của Bit (không riêng Tiếng Anh), có kế hoạch tự động hoá (capability `db` + lịch định
+kỳ) ghi rõ 2 điều kiện đang chờ Duyên xác nhận (đổi quyền chia sẻ + chọn tần suất) trước khi triển
+khai — chưa sửa code game, chỉ mới lên kế hoạch.
+
+Giữa chừng phát hiện **một phiên khác đang chạy song song** trên cùng vault: đã tạo game thứ 2
+"Trạm Chinh Phục Day 10-11" (8 trạm/18 đề cho Day 10-11, xem mục riêng trong
+`bit-up-english-tien-do.md`), đổi định dạng URL Artifact cũ, và ghi đè `wiki/bit.md` trỏ lại về
+đúng Google Sheet gộp mà phiên này vừa xoá — xung đột thực sự (không phải chỉnh sửa từ chính phiên
+này). Xử lý: giữ nguyên toàn bộ nội dung Day 10-11 của phiên kia (không đụng vào), chỉ sửa lại đúng
+phần bị trỏ sai (link Drive) cho khớp trạng thái mới nhất: Sheet Drive "Game Ôn Tập - Bit" (id
+`1raXOOMHBiuqTt5PeXNEza8pQHugASpBQxNYOPnOHpnU`, chỉ chứa link, đã gồm cả 2 game) + trang vault
+`bit-ket-qua-kiem-tra.md` (điểm số/đánh giá, có đồng bộ lại danh sách link để xem cùng 1 chỗ theo
+đúng yêu cầu Duyên "để còn xem được đánh giá luôn"). Xoá 3 file Sheet nháp/trung gian đã tạo trong
+quá trình thử (id `1xDCsWbbfpCvTBqldxh8iU3IF5IaC4E5wJbHxJdj20_w`, `1ZQ_kptGKCbBkU_HxPs7BoVtdXvyD9XrAjdch1S2nQkI`,
+`1Oo7bfN7dZV9oniGRbyeiyZnnbWBzNVTJCmcZ2i4M4UA`).
+
+Cập nhật `wiki/bit.md`, `wiki/cong-viec/index.md`, `wiki/cong-viec/bit-up-english-tien-do.md` (sửa
+lại toàn bộ chỗ trỏ tới Sheet cũ), `.claude/skills/on-thi-truoc-kiem-tra/SKILL.md` bước 8 (nguyên
+tắc tách link/Drive khỏi kết quả/vault, lưu ý kỹ thuật Sheet không sửa được, kế hoạch tự động hoá
+qua `db` + 2 điều kiện chờ). **Việc còn treo**: Duyên xác nhận có muốn triển khai tự động hoá ghi
+điểm không (đổi quyền chia sẻ + chọn tần suất lịch); nếu không, bảng kết quả tiếp tục cập nhật thủ
+công qua chat như hiện tại.
+
+## [2026-09-22] production | Game tự lưu lịch sử nhiều lần chơi + nút sao chép kết quả (thay cho db/quyền chia sẻ)
+
+Duyên làm rõ nhu cầu thật: Bit có thể chia sẻ link cho bạn bè cùng chơi; mỗi bạn chỉ cần tự xem
+điểm của mình qua các lần chơi (ví dụ "Lần 1: 20/20, Lần 2: 18/20"), không cần gom điểm nhiều bạn
+vào 1 chỗ. Đã cảnh báo trước: cơ chế `db` (đã bàn hôm 21/9) không dùng được cho "khách ngoài" (bạn
+của Bit mở link từ tài khoản riêng) do giới hạn nền tảng — nhưng hoá ra không cần đến `db` nữa vì
+yêu cầu thực tế đơn giản hơn nhiều, giải quyết gọn bằng `localStorage` sẵn có.
+
+Sửa game **Trạm Kiểm Soát Anh Ngữ** (giữ nguyên URL
+https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD, bump `STORAGE_KEY` sang `_v3` có migrate từ
+`_v2` cũ):
+- Mỗi đề giờ lưu `history` (mảng các lần chơi: điểm + tổng số câu), không còn bị ghi đè khi bấm
+  "Làm lại đề này" — hiện "Lần 1: .., Lần 2: .." ngay trên thẻ đề (bản đồ) và màn kết quả.
+- Thêm nút "📋 Sao chép kết quả" (từng đề) và "📋 Sao chép toàn bộ đánh giá" (tổng kết cuối) — copy
+  thành văn bản thuần (điểm, lịch sử, danh sách câu sai kèm giải thích + tham chiếu buổi) để Duyên
+  dán thẳng vào chat làm đầu vào cho lần dựng game tiếp theo, thay cho việc gõ tay hoặc cơ chế tự
+  động phức tạp qua `db`.
+- Ai chơi trên máy nào thấy lịch sử của máy đó — đúng scope Duyên cần, không lộ dữ liệu giữa các
+  bạn với nhau (thậm chí còn tốt hơn về quyền riêng tư so với phương án `db` ban đầu).
+
+Không đổi nội dung câu hỏi (`SUBJECTS` giữ nguyên, snapshot cũ ở
+`raw/bit/2026-09-12-up-english-ngan-hang-cau-hoi-kttd1.js` vẫn đúng) — chỉ đổi phần engine/logic.
+Cập nhật `.claude/skills/on-thi-truoc-kiem-tra/SKILL.md`: thêm nguyên tắc **ưu tiên `localStorage`
++ nút sao chép kết quả trước khi nghĩ tới `db`/tự động hoá phức tạp** — đơn giản hơn, không phụ
+thuộc quyền chia sẻ, và đủ dùng cho hầu hết nhu cầu thực tế (trẻ tự xem điểm mình, phụ huynh nhận
+báo cáo qua copy-paste thủ công).
+
+## [2026-09-22] lint | Nâng lịch sử + nút sao chép kết quả thành yêu cầu chuẩn cho MỌI game (không riêng Bit/Tiếng Anh)
+
+Duyên yêu cầu áp dụng tính năng vừa thêm cho Trạm Kiểm Soát Anh Ngữ (lịch sử nhiều lần chơi +
+nút sao chép kết quả) cho mọi game sau này, môn khác cũng vậy — không phải tính năng riêng của
+Bit/Up English. Chuyển 2 tính năng này từ "tuỳ chọn nâng cao" (bước 8) thành **yêu cầu tối thiểu ở
+bước 5** của `.claude/skills/on-thi-truoc-kiem-tra/SKILL.md` — mọi game dựng qua skill này từ nay
+đều phải có: (1) `history` theo từng đề trong `localStorage`, không ghi đè khi làm lại; (2) nút sao
+chép kết quả (từng đề + tổng kết) xuất văn bản thuần cho Duyên dán vào chat. Gọn lại bước 8 để chỉ
+còn nói về giới hạn của `db` (không lặp lại nội dung đã chuyển lên bước 5).
+
+## [2026-09-22] lint | Thêm bước "Thu thập hồ sơ cá nhân hoá" vào skill on-thi-truoc-kiem-tra
+
+Duyên muốn có checklist tham chiếu để cá nhân hoá game cho từng bé (Bit, Bool, sau này có thể bé
+khác), gợi ý sẵn 3 mục: đối tượng/lứa tuổi, cá tính/sở thích/màu sắc, chủ đề môn học. Mở rộng thành
+6 mục và chèn làm **bước 2 mới** trong `.claude/skills/on-thi-truoc-kiem-tra/SKILL.md` (đẩy các
+bước sau lùi 1, đã rà soát sửa hết tham chiếu chéo số bước): (1) đối tượng & lứa tuổi, (2) cá tính
+& động lực học, (3) sở thích & thế giới yêu thích (dùng làm mascot/chủ đề hình ảnh), (4) màu sắc &
+gu thẩm mỹ, (5) chủ đề môn học & phạm vi, (6) bối cảnh chơi (một mình hay chia sẻ bạn bè — ảnh
+hưởng có nên gắn thông tin định danh vào trang không). Mọi mục **đều tuỳ chọn** — bỏ qua thì dùng
+mặc định trung tính, không dừng quy trình để chờ trả lời.
+
+Nguyên tắc quan trọng nhất của bước này: **kiểm tra vault trước khi hỏi Duyên** — hồ sơ có sẵn của
+chủ đề (ví dụ mục 1 [[bit-ke-hoach-thi-lop-6-clc]] đã có tính cách/sở thích Bit) thường đã trả lời
+phần lớn, chỉ hỏi phần còn thiếu; và lưu hồ sơ thu thập được vào đúng trang có sẵn (không tạo trang
+mới trùng lặp) để tái dùng cho các game sau, khỏi hỏi lại.
+
+## [2026-09-22] lint | Đúc kết skill on-thi-truoc-kiem-tra thành bản hoàn chỉnh
+
+Duyên chỉ ra: mục "Chủ đề môn học & phạm vi" không nên nằm trong checklist hồ sơ cá nhân hoá (điền
+hoặc bỏ qua) vì nó đổi mỗi lần chạy skill (môn học khác nhau mỗi lần), khác bản chất với hồ sơ cá
+tính ổn định (tuổi, sở thích, màu sắc — không đổi dù môn học đổi). Tách rõ 2 loại trong
+`.claude/skills/on-thi-truoc-kiem-tra/SKILL.md`:
+- **Bước 1** (đổi tên: "Xác định phạm vi thi — bắt buộc, luôn xác nhận mới mỗi lần") — môn/chủ đề/
+  ngày thi/phạm vi, không suy luận từ lần chạy trước.
+- **Bước 2** (đổi tên: "Thu thập hồ sơ cá nhân hoá — bền vững, hỏi 1 lần, tái dùng cho mọi game sau
+  của cùng bé") — bỏ mục "chủ đề môn học" ra khỏi đây (còn 5 mục: đối tượng/lứa tuổi, cá tính/động
+  lực học, sở thích/thế giới yêu thích, màu sắc/gu thẩm mỹ, bối cảnh chơi), nhấn mạnh hồ sơ này
+  không gắn với môn học nào — dùng lại nguyên vẹn kể cả khi game sau là môn khác hẳn.
+
+Nhân dịp đó rà soát lại toàn bộ skill theo yêu cầu "đúc thành bản hoàn chỉnh để lần sau gọi ra là
+dùng được": xoá 1 câu trùng lặp ở bước 6 (chủ đề hình ảnh cá nhân hoá — đã có đầy đủ ở bước 2 +
+nguyên tắc cuối, chỉ cần trỏ lại). Skill hiện có cấu trúc 9 bước rõ ràng + 6 nguyên tắc quan trọng,
+không còn tham chiếu chéo số bước sai hay nội dung lặp.
+
+## [2026-09-22] lint | Đổi tên skill on-thi-truoc-kiem-tra thành game-hoa-bai-hoc
+
+Duyên muốn tên dễ nhớ hơn. Đổi thư mục `.claude/skills/on-thi-truoc-kiem-tra/` thành
+`.claude/skills/game-hoa-bai-hoc/` (tên slug ASCII, bỏ dấu/khoảng trắng theo đúng quy ước các skill
+khác trong vault — vd `bit-lich-trinh`), cập nhật `name:` trong frontmatter và tiêu đề H1 thành
+"Game hoá bài học". Nội dung 9 bước + nguyên tắc bên trong giữ nguyên, không đổi gì về logic. Sửa
+lại chỗ trỏ tên/đường dẫn skill trong `wiki/bit.md` và `wiki/cong-viec/bit-ket-qua-kiem-tra.md`.
+Không sửa các mục log lịch sử nhắc tên cũ `on-thi-truoc-kiem-tra` — giữ nguyên vì đúng với thời
+điểm ghi; skill lịch sử ("mục [2026-09-21] production | Tạo skill dùng chung...") vẫn dùng được để
+tra cứu bối cảnh ra đời, chỉ tên gọi hiện tại đổi thôi.

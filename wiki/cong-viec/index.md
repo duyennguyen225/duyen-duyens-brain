@@ -4,4 +4,8 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 
 - [bit-ke-hoach-thi-lop-6-clc.md](bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC cho Bit, hồ sơ + 5 trường mục tiêu đã có từ Drive, đang chờ xác nhận phạm vi trước khi dựng roadmap. Xem thêm: [hub Bit](../bit.md).
 - [bit-tkb-tuan-chuan.md](bit-tkb-tuan-chuan.md) — TKB tuần của Bit đã dọn gọn (khung cố định + lịch mốc thi tổng hợp trường + kỳ thi ngoài), bản nháp chờ verify. Xem thêm: [hub Bit](../bit.md).
-- [bit-up-english-tien-do.md](bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh Up (9 buổi đã học), nếp học/kỷ luật lớp, việc cần xác nhận. Xem thêm: [hub Bit](../bit.md).
+- [bit-roadmap-on-luyen.md](bit-roadmap-on-luyen.md) — Roadmap ôn luyện 8 chặng thi + lộ trình chi tiết DGS theo bước (nay → hết T12) + thứ tự ưu tiên trường, nguồn cho lịch tự động. Xem thêm: [hub Bit](../bit.md).
+- [bit-thoi-gian-bieu-hien-tai.md](bit-thoi-gian-bieu-hien-tai.md) — Thời gian biểu tuần hiện tại của Bit, trang sống do skill `bit-lich-trinh` tự cập nhật. Xem thêm: [hub Bit](../bit.md).
+- [bit-up-english-tien-do.md](bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh Up (11 buổi đã học), nếp học/kỷ luật lớp. Có bộ ôn tập 12 đề (game + Blooket) cho Kiểm Tra Tiến Độ Số 1, chưa biết kết quả. Xem thêm: [hub Bit](../bit.md).
+- [bit-ket-qua-kiem-tra.md](bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bit (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bit](../bit.md).
+- [bool-on-thi-progress-check-unit2-tieng-anh.md](bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English của Bool (thi 22/9/2026), trọng tâm lỗi hay mắc. Có game ôn tập "Nữ Hoàng Unit 2" (5 cổng, chị đại hồng-tím). Xem thêm: [hub Bool](../bool.md).

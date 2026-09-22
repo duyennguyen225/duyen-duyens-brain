@@ -8,9 +8,9 @@ và lịch thi các kỳ ngoài trường. Mục tiêu: tách phần **cố đ�
 **biến động** (nội dung ôn thi thay đổi theo giai đoạn) — để mỗi lần cập nhật chỉ cần sửa phần
 biến động, không phải dựng lại cả bảng.
 
-**Trạng thái: bản nháp đầu tiên, cần Duyên verify** — khung dưới đây là tớ suy ra tần suất từ
-lịch rối trên Drive (nhiều tuần lặp lại gần giống nhau), có thể lệch vài chi tiết. Xem mục "Cần
-Duyên xác nhận" cuối trang trước khi dùng làm chuẩn.
+**Trạng thái: mục 1 (khung cố định) đã verify 2026-09-14** qua sheet "COMMON TGB_Bit" Duyên tự
+dựng trên Drive — không còn là suy luận. Mục 2 (lịch mốc thi) vẫn giữ nguyên, đã đối chiếu khớp với
+sheet "Master Kì Thi" cùng lần cập nhật. Xem mục 3 cho các điểm còn lại chưa rõ.
 
 ## 1. Khung cố định hàng tuần (không đổi trừ khi có sự kiện đặc biệt)
 
@@ -19,20 +19,26 @@ Duyên xác nhận" cuối trang trước khi dùng làm chuẩn.
 - 7h30-16h00 (T2-T6): học ở trường (bán trú)
 - 22h00-23h00: "Chia sẻ" gia đình cuối ngày
 
-**Năng khiếu/học thêm cố định theo buổi trong tuần** (suy ra từ TKB gốc, cần verify lại chính xác giờ):
+**Năng khiếu/học thêm cố định theo buổi trong tuần** — cập nhật 2026-09-14, đọc trực tiếp từ sheet
+"COMMON TGB_Bit" (Duyên vừa dựng lại làm bản chuẩn chính thức, xem
+[raw snapshot](../../raw/bit/2026-09-14-tkb-bit-2026-common-va-dgs-timeline-drive-snapshot.md)) —
+**thay thế hoàn toàn bảng suy luận cũ bên dưới** (khác nhiều điểm, xem mục 3):
 
-| Môn | Ngày | Khung giờ ước tính |
-|---|---|---|
-| Karate (Võ) | T2, T4, T6 | ~17h-19h |
-| Karate (buổi sáng) | Chủ nhật | 5h-6h |
-| Bóng rổ | T3, T5, T7 | ~16h30-19h (sân GreenPark) |
-| Piano | Hầu hết các tối | 1 slot ngắn, dày hơn cuối tuần |
-| Toán Bà Giáo 1 | T3 tối | 20h-21h30 |
-| Toán Bà Giáo 2 | T5 | 16h15-17h15 (+ ôn tối) |
-| MathSpace (tự học nền tảng) | T4-T6 tối | rải rác |
-| Up-Eng (lớp + bài tập) | T7 sáng (lớp) | bài tập rải các tối |
-| Speaking | T2, T6 tối | |
-| Văn (Next Nobel) | Chủ nhật là chính | + buổi bù T2/T4 khi cần |
+| Thứ | Hoạt động cố định |
+|---|---|
+| T2 | 18h-19h: Speaking - Ôn DGS |
+| T3 | 17h30-19h: Bóng rổ · 20h-21h: Toán Bà Giáo 1 (ôn Toán thi CLC) |
+| T4 | 17h15-19h15: Võ (Karate) |
+| T5 | ~17h30-20h45: MathSpace (block dài, tự học Toán thi CLC) |
+| T6 | 18h-19h: Speaking - Ôn DGS · 20h-21h30: Toán Bà Giáo 2 (ôn Toán thi CLC) |
+| T7 | 7h-10h: UP-ENG (lớp) · 15h45-17h: Piano · 17h-18h30: Võ (Karate) |
+| CN | 10h-11h30: GMA/Luyện Não (lớp) · 16h45-19h15: Văn (Next Nobel) |
+
+Ghi chú quan trọng: Toán Bà Giáo + MathSpace là ôn luyện **Toán thi Chất lượng cao** (không phải
+nền tảng chung chung) — Duyên xác nhận 2026-09-14. Toán trong ĐGNL DGS chỉ ở "mức cơ bản như trên
+lớp" (xem [[bit-master-info-truong-clc]] mục 1) nên 2 buổi này phục vụ chủ yếu nhánh CLC, không
+cần đẩy sâu thêm chỉ vì DGS. Speaking T2+T6 đã được trung tâm đặt tên "Speaking - Ôn DGS" — đây là
+slot có sẵn trong chương trình, không phải hoạt động luyện phỏng vấn tự thêm.
 
 ## 2. Lịch mốc thi tổng hợp (đã gộp trường + kỳ thi ngoài, xếp theo thời gian)
 
@@ -72,17 +78,18 @@ có nhắc đến "PET"/"Checkpoint" nhiều lần rải rác các tuần ôn t�
 bộ chứ không phải ngày thi chính thức; ngày thi chính thức Checkpoint theo lịch trường là
 10-18/05/2027.
 
-## 3. Cần Duyên xác nhận trước khi coi đây là bản chuẩn
+## 3. Cần Duyên xác nhận
 
-1. Giờ chính xác của từng buổi năng khiếu cố định (Karate/Bóng rổ/Piano/Toán Bà Giáo) — tớ suy ra
-   từ các tuần lặp lại, có thể lệch 15-30 phút hoặc đổi ngày theo mùa (hè khác với sau khai
-   giảng).
-2. Lịch có thay đổi gì sau khi khai giảng 05/09/2026 không (nhiều buổi trong TKB gốc là lịch hè,
-   trước khai giảng)?
-3. "PET"/"Checkpoint" xuất hiện dày trong TKB — đây là buổi luyện thi nội bộ hay lịch thi chính
-   thức khác với lịch trường ở trên?
-4. Có buổi/môn nào đã dừng học hoặc mới thêm gần đây (sau ngày cập nhật sheet gốc là 02/09/2026)
-   mà bản này chưa có không?
+1. ~~Giờ chính xác từng buổi năng khiếu~~ — **đã verify 2026-09-14** qua sheet COMMON TGB_Bit.
+2. ~~Lịch có đổi sau khai giảng không~~ — **đã trả lời gián tiếp**: COMMON TGB_Bit là bản Duyên tự
+   dựng sau khai giảng (modified 2026-09-14), coi là bản hiện hành.
+3. "PET"/"Scratch" xuất hiện dày trong sheet "Master Kì Thi" theo tuần (VD Tuần 7-10 hiện tại có
+   PET, Scratch) — đây là buổi luyện thi nội bộ hàng tuần hay có mốc thi chính thức riêng? Chưa rõ,
+   vẫn cần Duyên xác nhận.
+4. Bảng "danh sách trường/kỳ thi" trong sheet mới có ghi "Trường THCS Cầu Giấy: 5/6" và "Ngoại
+   Ngữ: 8~10/6" — có phải đây là **ngày thi/mốc tuyển sinh dự kiến 2027-2028** không? Nếu đúng, đây
+   là mảnh dữ liệu đầu tiên lấp khoảng trống lớn nhất ở [[bit-roadmap-on-luyen]] (chưa có ngày thi
+   thật NTT/Cầu Giấy/Giảng Võ 2) — rất quan trọng, cần xác nhận sớm.
 
 ## Bước tiếp theo
 

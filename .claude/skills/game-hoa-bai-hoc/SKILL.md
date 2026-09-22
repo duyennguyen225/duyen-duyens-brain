@@ -1,0 +1,228 @@
+---
+name: game-hoa-bai-hoc
+description: Game hoá bài học — dựng bộ ôn tập tương tác (game trình duyệt + file import Blooket/Gimkit) khi có một bài kiểm tra/thi sắp tới và khối lượng kiến thức cần ôn lớn. Dùng cho BẤT KỲ chủ đề gom nhóm nào trong vault (Bit, Bool, hoặc chủ đề mới sau này) — không gắn riêng một chủ đề. Kích hoạt khi Duyên báo dạng "ngày mai/tuần này con có kiểm tra/thi X, cần ôn Y", hoặc khi phát hiện qua ingest rằng sắp có một mốc kiểm tra gấp.
+---
+
+# Skill: Game hoá bài học (ôn thi gấp trước kiểm tra)
+
+Ra đời từ 2 tình huống thực tế gần như y hệt nhau: Bit — Kiểm Tra Tiến Độ Số 1 môn Up English
+(12/9/2026, xem [wiki/log.md](../../wiki/log.md) mục `[2026-09-12] production`) và Bool — Progress
+Check Unit 2 (21/9/2026, xem mục `[2026-09-21] ingest`). Lần đầu phải tự mò cách làm (và mất trắng
+script vì để quên trong scratchpad); lần sau không có quy trình để theo nên chỉ dừng ở dựng trang
+wiki, không lặp lại được phần game/Blooket. Skill này đóng gói lại để lần sau không phải làm lại từ
+đầu, cho bất kỳ chủ đề gom nhóm nào (xem quy ước "chủ đề gom nhóm" ở
+[CLAUDE.md](../../CLAUDE.md) gốc).
+
+## Khi nào chạy
+
+- Duyên báo có kiểm tra/thi sắp tới cho Bit, Bool, hoặc chủ đề tương lai, kèm cảm giác "khối lượng
+  ôn lớn" / "không biết ôn gì trước".
+- Tự phát hiện qua ingest tài liệu học rằng sắp có một mốc kiểm tra (đề, phiếu, lời dặn của giáo
+  viên nhắc ngày thi) — chủ động đề xuất chạy skill này thay vì chỉ dựng trang tổng hợp lý thuyết.
+
+## Các bước thực hiện
+
+### 1. Xác định phạm vi thi (bắt buộc — luôn xác nhận mới mỗi lần)
+
+Hỏi Duyên nếu chưa rõ: kiểm tra gì, môn/chủ đề gì, ngày nào, phạm vi bao nhiêu buổi/chương. Đây là
+thông tin **đổi mỗi lần chạy skill** (lần trước Up English, lần này có thể Toán/Văn/môn khác) —
+khác hẳn hồ sơ cá tính ở bước 2 (ổn định, hỏi 1 lần dùng lại mãi). Không suy luận môn/phạm vi từ
+lần chạy trước, luôn xác nhận lại. Ưu tiên thời gian còn lại — nếu chỉ còn vài giờ, chọn chiến lược
+"ít mà trúng" thay vì cố phủ 100% nội dung.
+
+### 2. Thu thập hồ sơ cá nhân hoá (bền vững — hỏi 1 lần, tái dùng cho mọi game sau của cùng bé)
+
+Khác với bước 1 (đổi mỗi lần), đây là **hồ sơ cá tính ổn định** của người sẽ chơi — không đổi theo
+môn học, nên chỉ cần hỏi/xác nhận một lần rồi dùng lại cho mọi game sau, kể cả khi môn học đổi.
+Mục tiêu: game không nên có giao diện chung chung — cá nhân hoá đúng gu của người sẽ chơi làm tăng
+động lực rõ rệt (đã kiểm chứng: chủ đề vũ trụ/khoa học cho Bit, "chị đại hồng-tím" cho Bool). Từng
+mục điền hoặc bỏ qua, không bắt buộc. **Kiểm tra vault trước khi hỏi Duyên** — trang hồ sơ có sẵn
+của chủ đề đó (ví dụ mục 1 [[bit-ke-hoach-thi-lop-6-clc]] đã có sẵn tính cách/sở thích/sức khoẻ của
+Bit) có thể đã trả lời phần lớn các mục dưới đây; chỉ hỏi Duyên phần còn thiếu, đừng hỏi lại cái đã
+biết.
+
+1. **Đối tượng & lứa tuổi** — tên/biệt danh muốn hiện trong game, tuổi/lớp, đã quen "chơi để học"
+   kiểu nào chưa (Blooket/Kahoot ở trường, game điện tử tại nhà...). Ảnh hưởng: độ phức tạp giao
+   diện, cỡ chữ, độ dài mỗi lượt chơi.
+2. **Cá tính & động lực học** — trầm tĩnh hay năng động, thích cạnh tranh/thành tích hay thích
+   khám phá/thư giãn, phản ứng tốt với áp lực/mục tiêu ở mức nào (nhẹ/vừa/cao). Ảnh hưởng: cách
+   thiết kế thưởng-phạt, có đếm ngược/đồng hồ không, tông giọng thông báo (hài hước, nghiêm túc,
+   cổ vũ nhẹ nhàng).
+3. **Sở thích & thế giới yêu thích** — đam mê/hobby thật (khoa học, thể thao, vẽ, con vật...), có
+   đang mê nhân vật/phim/game/idol nào không. Ảnh hưởng: chủ đề hình ảnh xuyên suốt, nhân vật dẫn
+   dắt (mascot), cách đặt tên các trạm/phòng/màn chơi.
+4. **Màu sắc & gu thẩm mỹ** — màu chủ đạo yêu thích, màu/phong cách không thích, thiên hướng
+   sáng/rực rỡ hay tối/huyền bí. Ảnh hưởng: bảng màu, nền sáng hay tối.
+5. **Bối cảnh chơi** — chỉ Bit/Bool chơi một mình, hay có thể chia sẻ cho bạn bè/anh chị em cùng
+   chơi chung 1 link. Ảnh hưởng: có nên gắn tên riêng/thông tin cá nhân vào nội dung trang không
+   (nếu có thể chia sẻ rộng, tránh chèn thông tin định danh không cần thiết).
+
+Nếu Duyên bỏ qua toàn bộ mục này: dùng mặc định trung tính (bảng màu dịu mắt, tông giọng thân
+thiện vừa phải, không mascot riêng) — không dừng lại chờ trả lời, cứ tiếp tục quy trình.
+
+Sau khi có hồ sơ (dù đầy đủ hay một phần), **lưu bổ sung vào đúng trang hồ sơ có sẵn của chủ đề đó**
+(không tạo trang mới trùng lặp) để dùng lại cho các game sau — kể cả game của môn học khác, hồ sơ
+này vẫn tái dùng được nguyên vẹn vì nó không gắn với môn học nào cả.
+
+### 3. Đọc lại nguồn thô đã có — không tự bịa đáp án
+
+Đọc toàn bộ tài liệu liên quan đã snapshot trong `raw/<chủ-đề>/` (phiếu lý thuyết, phiếu thực
+hành, đáp án chính thức). **Chỉ dùng câu hỏi/đáp án có nguồn thật** (từ đáp án của giáo viên/trung
+tâm). Khi cần bổ sung câu hỏi mới để đủ số lượng cho một đề, được phép tự soạn nếu đó là kiến thức
+ngữ pháp/khái niệm chuẩn, phổ thông, rủi ro sai gần như bằng 0 (nêu rõ trong log đây là câu tự
+soạn, khác với câu lấy nguyên từ đáp án gốc).
+
+### 4. Soi "Lưu ý" / "Phân biệt" của giáo viên → dựng đề "Mảng Hay Nhầm"
+
+Đọc kỹ các đoạn giáo viên tự đánh dấu là lưu ý, phân biệt, cấu trúc đặc biệt, ghi chú riêng trong
+phiếu lý thuyết — đây là tín hiệu trực tiếp về chỗ học sinh hay sai, đáng tin hơn nhiều so với tự
+đoán. Dựng riêng một đề tổng hợp các điểm này (xem ví dụ 7 điểm hay nhầm của Bit trong
+[wiki/cong-viec/bit-up-english-tien-do.md](../../wiki/cong-viec/bit-up-english-tien-do.md)).
+
+### 5. Chia thành nhiều đề cố định, không random
+
+Chia ngân hàng câu hỏi thành các đề cố định 10-15 câu/đề (không để hệ thống tự random rút từ một
+ngân hàng lớn) — đề cố định giúp ôn có trọng tâm, dễ đối chiếu lại phiếu gốc khi sai, và làm được
+lại y hệt nếu cần ôn thêm lần hai. Nếu còn thời gian, dựng thêm 2-3 đề "Tổng hợp" trộn có kiểm soát
+từ nhiều mảng (không random ngẫu nhiên — chọn thủ công hoặc chia đều theo thuật toán interleave để
+đảm bảo phủ đều các mảng) để mô phỏng đúng cấu trúc bài kiểm tra thật.
+
+### 6. Dựng game tương tác (Artifact) — MỘT link sống, mở rộng dần theo thời gian
+
+Publish một Artifact HTML chơi được ngay trên trình duyệt, không cần đăng nhập. Yêu cầu tối thiểu —
+**áp dụng cho MỌI game dựng qua skill này, không riêng Tiếng Anh/Bit** (đúc kết 22/9 sau khi bổ
+sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
+- Mỗi câu trả lời xong hiện ngay lý do đúng/sai, kèm dòng tham chiếu buổi/phiếu gốc cần mở ra đối
+  chiếu (không chỉ nói đúng/sai suông).
+- Đề cố định theo bước 5, không random toàn bộ.
+- Cuối mỗi đề có màn hình tổng kết; nếu làm hết nhiều đề, có báo cáo tổng hợp các câu sai để ôn lại
+  đúng chỗ hổng.
+- **Lưu lịch sử mọi lần chơi mỗi đề** (mảng `history: [{ts, correct, total}, ...]` trong
+  `localStorage`, KHÔNG ghi đè khi bấm "Làm lại") — hiện "Lần 1: x/y, Lần 2: x/y..." trên thẻ đề và
+  màn kết quả. Ai chơi trên máy nào thấy lịch sử của máy đó — không cần tài khoản, tự nhiên riêng
+  tư khi nhiều trẻ dùng chung 1 link (bạn bè, anh chị em).
+- **Nút "📋 Sao chép kết quả"** ở cả màn kết quả từng đề lẫn báo cáo tổng kết cuối
+  (`navigator.clipboard.writeText`, kèm fallback `document.execCommand('copy')` cho trình duyệt
+  cũ) — xuất điểm + lịch sử + danh sách câu sai kèm giải thích thành văn bản thuần, để dán thẳng
+  vào chat làm đầu vào cho lần dựng game tiếp theo/đánh giá mạnh-yếu. Đây là cách chính để đưa dữ
+  liệu chơi ra khỏi trình duyệt — ưu tiên trước khi nghĩ tới `db` (xem bước 9).
+- Cấu trúc data (mảng `SUBJECTS`, mỗi phần tử là 1 trạm/chủ đề, mỗi trạm có nhiều `des` là các đề)
+  tách riêng khỏi phần khung trang/CSS/logic chơi — để lần sau chỉ cần chèn thêm subject/đề mới vào
+  đúng mảng đó, không phải viết lại toàn bộ trang.
+- **Nếu chủ đề đã có một Artifact game từ lần kiểm tra trước** (kiểm tra trang công việc tương ứng,
+  ví dụ `bit-up-english-tien-do.md`, có link cũ không): đọc lại Artifact đó (action "read"), lấy
+  toàn bộ khung trang + mảng `SUBJECTS` hiện có, CHÈN THÊM subject/đề mới vào (không xoá đề cũ —
+  học sinh có thể vẫn cần ôn lại bài cũ), rồi publish **cùng URL** (`url` = link cũ). Mục tiêu: một
+  chủ đề chỉ nên có **một link game duy nhất** phình to dần qua các đợt kiểm tra, không tạo link
+  mới tách rời mỗi lần — tránh học sinh/Duyên phải nhớ nhiều link. Ví dụ đã làm với Bit:
+  [wiki/cong-viec/bit-up-english-tien-do.md](../../wiki/cong-viec/bit-up-english-tien-do.md) mục
+  "Kiểm Tra Tiến Độ Số 1".
+- Áp dụng đúng hồ sơ cá nhân hoá đã thu thập ở bước 2 (chủ đề hình ảnh, màu sắc, tông giọng, mascot
+  nếu có) — không dựng giao diện chung chung.
+
+### 7. Nếu Duyên muốn dùng nền tảng ngoài (Blooket/Gimkit/Kahoot...)
+
+- **Không bao giờ đăng nhập hộ hoặc nhận session/cookie/mật khẩu của Duyên**, kể cả khi được chủ
+  động đề nghị — đây là giới hạn cứng, giải thích rõ lý do (session/cookie tương đương chìa khoá
+  tài khoản) thay vì chỉ từ chối suông. Hướng dẫn Duyên tự thao tác từng bước.
+- **Không đoán format import** — xin Duyên gửi đúng file template thật của nền tảng đó (hoặc tự tìm
+  hướng dẫn chính thức) trước khi sinh hàng loạt. Bài học từ Bit: đoán sai định dạng CSV lúc đầu,
+  chỉ đúng sau khi có template thật (Blooket dùng file `.xlsx` riêng với cột `Correct Answer(s)`
+  ghi số thứ tự đáp án đúng, rồi phải export ra `.csv` mới upload được — không nhận `.xlsx` trực
+  tiếp).
+- **Luôn test 1 file trước khi sinh hàng loạt** — gửi Duyên 1 bộ nhỏ, xác nhận import + hiển thị
+  đúng trước khi nhân ra toàn bộ các đề còn lại.
+- Viết script sinh file (Python + openpyxl là đủ) thay vì tạo tay từng file, để dễ sửa/nhân bản khi
+  có thêm đề hoặc chủ đề mới.
+
+### 8. Bắt buộc: lưu bền trước khi kết phiên
+
+**Đây là bước hay bị quên nhất — đã từng làm mất trắng script của Bit vì để quên trong scratchpad,
+sau đó phải đọc ngược lại chính Artifact đã publish để khôi phục** (xem
+[raw/bit/2026-09-12-up-english-ngan-hang-cau-hoi-kttd1.js](../../raw/bit/2026-09-12-up-english-ngan-hang-cau-hoi-kttd1.js)
+— là bản khôi phục đó, kèm hướng dẫn tái sử dụng chi tiết ngay đầu file, dùng làm mẫu cho các chủ đề
+khác). Trước khi kết phiên hoặc khi Duyên nói "tạm dừng ở đây":
+- **Ưu tiên nhất**: snapshot đúng khối data câu hỏi (mảng `SUBJECTS` hoặc tương đương) của Artifact
+  game vào `raw/<chủ-đề>/` (đặt tên theo ngày + tên bài kiểm tra, ví dụ
+  `2026-09-12-up-english-ngan-hang-cau-hoi-kttd1.js`) — đây là phần quan trọng nhất, vì Artifact tự
+  nó đã là 1 bản lưu bền (tồn tại độc lập với scratchpad), nhưng có thêm bản data riêng trong vault
+  giúp bổ sung/chỉnh sửa lần sau mà không phải đọc ngược lại toàn bộ HTML.
+- Nếu có dùng nền tảng ngoài (Blooket/Gimkit...): snapshot luôn script sinh file import (nếu có)
+  vào cùng thư mục, đặt tên theo ngày (ví dụ `2026-09-12-make-blooket-up-english.py`) — phần này
+  từng bị mất và không khôi phục lại được, chỉ còn phần data câu hỏi cốt lõi là cứu được.
+
+### 9. Cập nhật wiki + báo Duyên
+
+- Cập nhật trang công việc tương ứng của chủ đề (ví dụ `bit-up-english-tien-do.md`,
+  `bool-on-thi-progress-check-unit2-tieng-anh.md`): thêm mục cho lần kiểm tra này, link Artifact,
+  đánh dấu rõ "chưa biết kết quả — cần hỏi Duyên" cho tới khi có phản hồi.
+  - Nếu về sau Duyên báo kết quả, quay lại đúng mục này để ghi nhận — đây là dữ liệu quý cho việc
+    đánh giá cách ôn có hiệu quả không, nhóm nào Bit/Bool còn yếu.
+- Cập nhật hub `wiki/<chủ-đề>.md` và `index.md` liên quan.
+- **Tách 2 nơi khác nhau cho 2 nhu cầu khác nhau** (đúc kết sau khi thử gộp 1 Sheet rồi phải tách
+  lại theo yêu cầu Duyên ngày 21/9):
+  1. **1 Google Sheet trên Drive, CHỈ chứa link game** (folder gốc chủ đề, ví dụ folder "Bit") —
+     để đứa trẻ tự mở lấy link mà không cần biết tới vault. Cột: Môn/Chủ đề | Tên Game | Link
+     (công thức `=HYPERLINK(url, "tên")`) | Ghi chú ngắn. Một dòng cho mỗi game hiện có (không phải
+     mỗi lần kiểm tra) — ví dụ: "Game Ôn Tập - Bit". Đây là **ngoại lệ duy nhất** được phép AI ghi
+     trực tiếp lên Drive (mọi thứ khác trên Drive là nguồn thô chỉ đọc) — ghi rõ ngoại lệ này trong
+     hub `wiki/<chủ-đề>.md`.
+  2. **1 trang trong vault, theo dõi điểm số + đánh giá mạnh/yếu** (ví dụ
+     `wiki/cong-viec/bit-ket-qua-kiem-tra.md`) — KHÔNG đặt trên Drive, vì Drive/Sheet không có API
+     sửa/thêm dòng an toàn (xem lưu ý kỹ thuật bên dưới), còn vault thì Edit/Write sửa chính xác
+     từng dòng không sợ mất dữ liệu. Trang này gồm 2 phần: (a) danh sách link game — đồng bộ lại y
+     hệt nội dung Sheet ở Drive, để Duyên xem link + đánh giá cùng 1 chỗ không phải nhảy qua Drive;
+     (b) bảng lịch sử kết quả, cột: Ngày | Môn/Chủ đề | Bài kiểm tra | Game (link) | Điểm số | Ghi
+     chú - phần hay nhầm/sai (điền dự đoán trước khi có kết quả thật, ghi rõ đây là dự đoán; cập
+     nhật lại thành lỗi thật khi Duyên báo kết quả). Mỗi lần kiểm tra mới = 1 dòng mới, append vào
+     đúng trang này, không tạo file mới.
+  3. Khi có game mới hoặc kết quả mới, **cập nhật cả 2 nơi** (Sheet Drive cho link, trang vault cho
+     link + kết quả) — chấp nhận trùng lặp phần link, vì mỗi nơi phục vụ một người đọc khác nhau
+     (đứa trẻ vs Duyên) không nên gộp làm một.
+- **Lưu ý kỹ thuật khi tạo/sửa Sheet qua Drive API**: `create_file` không có tool ghi giá trị ô sau
+  khi tạo, và **không có tool "sửa nội dung" cho Sheet đã tồn tại** (chỉ `update_file` sửa
+  title/parent) — mọi lần "cập nhật" thực chất là tạo file mới rồi trash file cũ, nghĩa là **mất
+  hết phần Duyên có thể đã tự sửa tay trực tiếp trong Sheet đó**. Vì vậy chỉ dùng Sheet cho dữ liệu
+  ít đổi (danh sách link); dữ liệu cần thêm dòng thường xuyên (kết quả kiểm tra) đặt trong vault.
+  - Với dữ liệu dạng bảng, **dùng `textContent` + `contentMimeType: text/csv`** (Drive tự convert
+    CSV → Google Sheet, kể cả công thức `=HYPERLINK(...)` viết trong CSV vẫn được Sheets nhận đúng
+    là công thức — xác minh bằng cách export lại `text/csv` và kiểm tra ô đó ra giá trị đã tính,
+    không phải công thức thô).
+  - **Không dùng `base64Content` cho .xlsx nếu phải tự tay gõ lại chuỗi base64** — chuỗi dài (hàng
+    nghìn ký tự) rất dễ bị lỗi transcription (lặp/thiếu ký tự) khi gõ lại trong lời gọi tool, dẫn
+    đến "not a valid base64 string". Ưu tiên CSV (text thuần, an toàn) hơn .xlsx đẹp (có bold/màu)
+    nhưng rủi ro cao khi phải tạo qua base64 thủ công.
+  - **Không dùng emoji trong nội dung** (Doc lẫn Sheet) — từng gây lỗi ký tự (mojibake) khi Drive
+    convert, trong khi dấu tiếng Việt bình thường thì không sao.
+  - **Xác minh link/công thức thật sự hoạt động trước khi báo Duyên** — đừng chỉ tin
+    `read_file_content` (bản tóm tắt có thể hiển thị link bị escape ngoặc vuông trông như hỏng dù
+    thực ra vẫn đúng). Dùng `download_file_content` với `exportMimeType` phù hợp (`text/html` cho
+    Doc để soi thẻ `<a href`, `text/csv` cho Sheet để soi giá trị đã tính của ô công thức) rồi giải
+    mã base64 ra để đọc trực tiếp.
+- **`localStorage` + nút "Sao chép kết quả" là baseline** (bắt buộc ở bước 6, mọi game) — **chỉ
+  cân nhắc `db`** thêm (declare capability trên Artifact, xem skill `artifact-capabilities`) khi
+    thực sự cần dữ liệu tồn tại NGOÀI trình duyệt của người chơi — ví dụ muốn tự động gom kết quả
+    của chính Duyên/người có quyền edit vào vault mà không cần copy-paste thủ công. Ngay cả khi đó,
+    nhớ 2 giới hạn: (1) "khách ngoài" (link công khai, không phải người trong tổ chức của chủ
+    Artifact) **không ghi được vào `db` dù được cấp quyền tương tác cao đến đâu** — không dùng
+    được cho việc gom điểm bạn bè của trẻ; (2) đưa dữ liệu vào vault vẫn cần một lượt đọc+ghi thủ
+    công hoặc theo lịch, không phải kết nối sống.
+- Ghi 1 mục vào `wiki/log.md` (loại `production`) theo đúng bài học ở bước 8 — kể cả khi lười, mục
+  log này giúp lần sau không phải dò lại từ đầu.
+- Trả lời Duyên ngắn gọn: link game, danh sách đề, gợi ý thời lượng/thứ tự làm nếu không đủ thời
+  gian làm hết (ưu tiên mảng nặng nhất hoặc mới học nhất tuỳ tình huống — hỏi Duyên nếu không rõ
+  đâu là trọng tâm).
+
+## Nguyên tắc quan trọng
+
+- **Không tự bịa đáp án** khi không chắc chắn — chỉ soạn thêm câu hỏi mới cho kiến thức chuẩn,
+  rủi ro sai gần như không có, và luôn nói rõ đây là câu tự soạn.
+- **Đề cố định, không random** — đây là yêu cầu đã được Duyên nhấn mạnh rõ ràng (ôn tập trung, dễ
+  đối chiếu), áp dụng mặc định cho mọi lần chạy skill này, không chỉ riêng lần đầu.
+- **Không xử lý mật khẩu/session/token của Duyên dưới bất kỳ hình thức nào**, kể cả khi được chủ
+  động đề nghị nhiều lần — luôn hướng dẫn Duyên tự thao tác.
+- **Luôn giải thích lý do sau mỗi câu**, không chỉ đúng/sai — mục tiêu là ôn tập hiệu quả, không
+  phải chỉ để giải trí.
+- **Lưu bền trước khi kết phiên** (bước 8) là bước bắt buộc, không phải tuỳ chọn.
+- **Cá nhân hoá theo hồ sơ thu thập ở bước 2**, không dựng giao diện chung chung — chi tiết nhỏ
+  nhưng tăng động lực chơi rõ rệt (đã kiểm chứng qua Bit và Bool).
