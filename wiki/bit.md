@@ -33,7 +33,8 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 
 ## Khái niệm
 
-- [bit-dgs-tieu-chi-chon-loc-va-luan.md](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md) — **Hồ sơ DGS**: định hướng 3C của trường, tiêu chí chọn lọc theo từng vòng, 10 tiêu chí làm nổi bật trong luận của Bit + ma trận 6 câu + đánh giá bản nháp câu 3 (2026-09-23).
+- [bit-dgs-luan-tien-do-va-ho-tro.md](cong-viec/bit-dgs-luan-tien-do-va-ho-tro.md) — **Luận DGS: tiến độ & hỗ trợ** (chốt 24/9): mốc Q2-Q3-Q4, quy trình gửi cô Cathy, gợi mở Q4, việc chờ phiên sau
+- [bit-dgs-tieu-chi-chon-loc-va-luan.md](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md) — **Hồ sơ DGS**: định hướng 3C của trường, tiêu chí chọn lọc theo từng vòng, 10 tiêu chí làm nổi bật trong luận của Bit + ma trận 6 câu + đánh giá 3 bài Q1-Q3 của Bit + nhận xét cô Cathy + outline Q4 (cập nhật 2026-09-24).
 - [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động + cấu trúc viết lại câu (sentence transformation), tổng hợp từ giáo trình Up English.
 
 ## Quy trình

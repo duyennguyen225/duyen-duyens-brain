@@ -24,6 +24,12 @@ sheet "Master Kì Thi" cùng lần cập nhật. Xem mục 3 cho các điểm c�
 - **22h00: lên giường · 22h30: ngủ (mới, 2026-09-22)** — mục tiêu ngủ sớm dậy sớm của Duyên, áp
   dụng mọi ngày kể cả cuối tuần.
 
+**Quy tắc ôn tập hàng tuần (Duyên chốt 2026-09-24, vĩnh viễn):**
+- **Môn trên lớp (trường)**: phiếu 5 môn (English, Science, Math Cambridge, Toán VN, Tiếng Việt) hoàn thành + làm bài trong ngày; từ tối T6 "Ôn tập kiến thức tuần" tổng hợp 3 môn Cambridge — Math, Science, English — rải T6/T7/CN.
+- **Môn học thêm ở trung tâm** (UP-ENG, Present, Toán Bà Giáo, Văn...): tối hôm học ôn lại nhẹ để ghi nhớ; nếu được thì hoàn thiện luôn bài tập, không thì xếp buổi gần nhất — không để đến tối trước buổi học kế tiếp mới làm.
+- **Cân bằng học – nghỉ**: không bắt buộc mỗi tối đều có giờ học; tối đã kín thì chỉ giữ ghi nhớ tối thiểu hoặc để trống.
+- Mọi phần ôn luyện đều có game đi kèm (dựng theo skill `game-hoa-bai-hoc`); chưa có game thì ôn hỏi-đáp nhanh từ phiếu bài, giữ nguyên khung giờ.
+
 **Năng khiếu/học thêm cố định theo buổi trong tuần** — cập nhật 2026-09-14, đọc trực tiếp từ sheet
 "COMMON TGB_Bit" (Duyên vừa dựng lại làm bản chuẩn chính thức, xem
 [raw snapshot](../../raw/bit/2026-09-14-tkb-bit-2026-common-va-dgs-timeline-drive-snapshot.md)) —
@@ -36,7 +42,7 @@ sheet "Master Kì Thi" cùng lần cập nhật. Xem mục 3 cho các điểm c�
 | T4 | 17h15-19h15: Võ (Karate) |
 | T5 | ~17h30-20h45: MathSpace (block dài, tự học Toán thi CLC) |
 | T6 | 18h-19h: **Present — ôn viết luận DGS** (cô Cathy) · 20h-21h30: Toán Bà Giáo 2 (ôn Toán thi CLC) |
-| T7 | 7h-10h: UP-ENG (lớp) · 15h45-17h: Piano · 17h-18h30: Võ (Karate) |
+| T7 | 7h45-9h45: UP-ENG (lớp; đính chính 2026-09-24, trước ghi 7h-10h) · 15h45-17h: Piano · 17h-18h30: Võ (Karate) |
 | CN | 10h-11h30: GMA/Luyện Não (lớp) · 16h45-19h15: Văn (Next Nobel) |
 
 Ghi chú quan trọng: Toán Bà Giáo + MathSpace là ôn luyện **Toán thi Chất lượng cao** (không phải
@@ -56,6 +62,7 @@ vẫn giữ đúng khuyến cáo của trường (không luyện phỏng vấn t
 | Thời gian | Sự kiện | Nguồn |
 |---|---|---|
 | 05/09/2026 | Khai giảng năm học | Trường |
+| 05/10/2026 | **Hạn nộp tranh "Tìm hiểu Luật về phòng, chống ma túy"** cho GV Mĩ thuật (A3, khẩu hiệu kèm theo, không ghi thông tin cá nhân; GV chọn 1 tranh/trường gửi Bộ GD&ĐT) — thể lệ Duyên gửi 2026-09-24 | Trường / Bộ GD&ĐT |
 | 05/10-12/10/2026 | Nộp bài luận DGS (viết tay) | DGS |
 | 10/10/2026 | Ngày hội đọc sách trường + **thi TIMO** | Trường / TIMO |
 | 12/10/2026 (17h) | **Hạn đăng ký online DGS** | DGS |

@@ -1040,3 +1040,99 @@ mục 6b (nguyên tắc "1 kiểu hành vi lặp lại ở nhiều bối cảnh"
 form chính thức theo yêu cầu Duyên, 5 phép thử mạch, cảnh báo không nhồi từ khoá) và mục 6c (15 câu hỏi gợi
 mở + luật hỏi + bảng ghi cho 2 buổi tìm mạch với Bit, gợi ý T5 24/9 và T7 26/9 trong slot Chia sẻ). Toàn bộ là
 suy luận [SL], chưa có rubric chính thức; chất liệu của Bit chưa có chuyện thật, chờ Bit kể.
+
+## [2026-09-24] lint | TKB tuần 21-27/9: xác nhận Present T6 25/9 vẫn học online
+
+Duyên: về bà ngoại ăn Trung thu nhưng Bit vẫn học online, lịch Present luyện DGS (18h-19h) không đổi.
+Cập nhật hàng T6 + sự kiện tuần trong `bit-thoi-gian-bieu-hien-tai.md`, gỡ câu hỏi treo số 1. Đã commit
+các thay đổi treo của 22-23/9 (`9a4266e`). Thứ tự làm tiếp với DGS: lịch → dữ liệu các câu + đánh giá
+→ bài học bổ trợ showup → research founder/quỹ/định hướng DGS.
+
+## [2026-09-24] production | Chốt lịch cuối tuần 25-27/9 + thêm dự án vẽ tranh phòng chống Ma Túy (hạn 4/10)
+
+Chặng 1 (mức 5), còn 10 ngày tới hạn tranh, 11 ngày tới hạn nộp luận DGS. Duyên chốt: T6 16h đón Bit Bool về
+thẳng bà ngoại, Present online 19h, 20h Trung thu, ngủ lại; T7 về HN kịp UP 7h, chiều học bài cả nhà, Piano →
+Võ, tối 2 phương án (hẹn nhà c Ngọc chưa chốt / nhẹ nhàng); CN đi dạo + luyện não 9h-12h, chiều Scratch + bóng
+rổ, 17h-19h Văn. Bỏ ôn UP chiều T6, dời viết nháp câu 2 sang T7 + polish CN; tranh Ma Túy 2 buổi khởi động
+(T7 chiều, CN tối). Ghi mốc 04/10 vào `bit-tkb-tuan-chuan.md` và bảng đa nhiệm ở `bit-roadmap-on-luyen.md`.
+Chờ Duyên: nơi nộp/thể lệ tranh, khoảng cách bà ngoại → HN, giờ Present T6 (18h hay 19h — trước đó log ghi
+18h-19h không đổi, tin mới ghi 19h), phương án tối T7. Buổi "tìm mạch" luận T7 26/9 giữ ở slot Chia sẻ.
+
+## [2026-09-24] ingest | Luận DGS: bài Q1-Q3 (của NM), nhận xét cô Cathy, outline Q4 cho Bit + ĐÍNH CHÍNH bài của ai
+
+Duyên báo đã cập nhật Drive folder "Ôn luyện viết luận": doc nhận xét cô Cathy, 3 bài Q1-Q3, `Q4_Outline.jpg`.
+Đọc hết, lưu `raw/bit/2026-09-24-dgs-bai-luan-nhat-minh-nhan-xet-co-cathy-va-q4-outline.md`. **Đính chính lớn:**
+Duyên xác nhận Q1-Q3 là bài của bạn **Nhật Minh (NM)**, không phải Bit — nên "bản nháp câu 3 của Bit" ở log/wiki
+22-23/9 thực ra là bài NM (khớp việc cô viết bài mẫu "NM" từ chính bài đó). **Bit chưa có bài nào trên Drive**;
+"3-4/6 câu" (22/9) chưa xác nhận. Nhận xét cô: Q2 B1-/41/50 (Cognition 9.5, Community 4.5), đánh giá Speaking 40/50 B1,
+Q1 chỉ sửa ngữ pháp; cô chấm theo 3C + CEFR. Outline Q4 = khó khăn gia đình (câu 5 form) là bài đầu tiên giao cho
+Bit. Sửa `bit-dgs-tieu-chi-chon-loc-va-luan.md` (đính chính đầu trang, mục 1/5/6b/9, mục 7 viết lại: 7a rubric cô,
+7b đối chiếu bài NM, 7c outline Q4), `bit-roadmap-on-luyen.md` (đính chính tiến độ, gạch bỏ nhận định 23/9),
+`bit-thoi-gian-bieu-hien-tai.md`, 2 index. Bỏ qua file Drive không thuộc Bit/DGS (báo cáo CNTT, gene). Còn hỏi Duyên:
+Bit đã viết gì thật; hướng khó khăn cho Q4; Q3 Passion chưa có nhận xét; doc nhận xét mục Q3 lẫn nội dung Q2.
+
+## [2026-09-24] production | TKB cuối tuần lần 3: quy tắc BTVN + ôn tuần Cambridge + game, thể lệ tranh, UP 7h45-9h45
+
+Duyên trả lời: T7 = 26/9; Present T6 19h-20h; nhà bà cách 20km, UP 7h45-9h45, rời bà 6h30; gửi thể lệ tranh (hạn thật 05/10,
+không phải 4/10; A3, khẩu hiệu, không ghi thông tin cá nhân, nộp GV Mĩ thuật). Thêm 3 quy tắc vĩnh viễn vào
+`bit-tkb-tuan-chuan.md`: BTVN hàng ngày, ôn tuần Math/Science/English từ tối T6, mọi ôn luyện có game. Thêm ôn UP tối T5 + T6
+(trước đó chưa có), tối T7 luôn có học nhẹ. Đính chính mốc tranh 4/10 → 05/10 và UP T7 7h-10h → 7h45-9h45. Game Math/Science/
+English Cambridge + Toán VN + Tiếng Việt chưa dựng — chờ Duyên gửi phiếu bài tuần (ưu tiên Math trước T6 17h45).
+
+## [2026-09-24] lint | ĐẢO LẠI đính chính sáng nay: NM = Nhật Minh = Bit — Q1-Q3 LÀ bài của Bit; đánh giá 3 bài
+
+Duyên hỏi lại "chưa có bài nào của Bit là sao?" — mình đã hiểu nhầm "NM/Nhật Minh" là bạn khác dù vault đã ghi Bit tên
+thật là Ngô Nhật Minh (log/bit-up-english-tien-do). Sửa lại mục "ingest" cùng ngày: raw, `bit-dgs-tieu-chi-chon-loc-va-luan.md`
+(đầu trang, mục 1/5/6b/9, mục 7 viết lại thành đánh giá 3 bài của Bit), `bit-roadmap-on-luyen.md`, `bit-thoi-gian-bieu-hien-tai.md`,
+2 index. Kết luận đánh giá: Q3 (Passion) và Q2 mang giọng Bit nhất; Q1 bám mẫu cô, sai đề/độ dài so với form → viết lại;
+Community là lỗ hổng chung (cô chấm 4.5/10 ở Q2); Q3 chưa có nhận xét cô; Q3 cần verify "CLB đọc" của DGS. Các dòng
+"của NM / không phải Bit" trong mục log 24/9 phía trên là **SAI**, đọc theo mục này. Bài học: gặp viết tắt tên → grep vault
+trước khi suy ra đó là người khác.
+
+## [2026-09-24] production | Chỉnh quy tắc ôn tập: cân bằng học – nghỉ, môn trường vs môn trung tâm
+
+Duyên: không bắt buộc mỗi tối học nhẹ. Môn trường: phiếu bài trong ngày + ôn tuần cuối tuần. Môn trung tâm: ôn nhẹ tối hôm học, bài tập hoàn thiện luôn/buổi gần nhất, không dồn tối trước buổi kế. Cập nhật `bit-tkb-tuan-chuan.md` mục 1 + lịch tuần 24-27/9 (bỏ ôn UP tối T5/T6, chiều T7 thêm khoảng nghỉ, vẽ tranh buổi 1 chuyển tối T7-B).
+
+## [2026-09-24] lint | Rút lại nhận định "Q1 của Bit bám mẫu cô / cô chỉ sửa 7 lỗi"
+
+Duyên đính chính: bài mẫu NM/PN của cô Cathy là văn bản cô viết lại **sau khi brainstorm với Bit và Phúc Nguyên**, để demo
+cách làm — nội dung là của Bit, không phải template có sẵn; và nhận xét "perfect" trong doc là vòng cuối sau nhiều vòng cô
+sửa/bổ sung. Sửa `bit-dgs-tieu-chi-chon-loc-va-luan.md` (mục 1, 7a, 7b, 7c) và roadmap: bỏ "template/trùng mẫu", giữ lại 3 điểm
+thật: đề lớp ≠ đề form, chưa có phần Bit góp cho trường (đọc lại: đúng, chưa có câu nào), cần kể lại được khi phỏng vấn.
+Các nhận định 22-23/9 "trùng bài mẫu/chép template" (log 2026-09-23, raw 2026-09-23 mục 4) đọc theo mục này.
+
+## [2026-09-24] lint | Q1: sửa lại điểm "số lý do" (3 lý do vs form hỏi 1-2)
+
+Duyên chỉ ra mình lẫn "1-2 đoạn" với "1-2 lý do" và cho rằng không phải "đề khác nhau". Đánh giá lại trong `bit-dgs-tieu-chi-chon-loc-va-luan.md` mục 7c: điểm cần sửa là Bit đưa 3 lý do trong khi form câu 3 hỏi "one or two reasons" (chốt 1 lý do chính + tối đa 1 phụ); giới hạn "1-2 đoạn" là dặn chung của form, nêu riêng. Xác nhận: câu "strong at Maths, weak at English → 70% tiếng Anh" có trong bài Q1 của Bit (không có trong mẫu cô), Duyên sẽ đề xuất Bit bổ sung phần góp cho trường.
+
+## [2026-09-24] production | Tăng tốc luận DGS cuối tuần: mốc hết CN sửa Q2, Q3 + viết Q4; thêm bài tập Văn tồn
+
+Duyên: cuối tuần chấp nhận lịch căng. Thêm slot luận T7 sáng/chiều/tối (B) + CN sáng/20h; bài tập Văn buổi CN 20/9 chưa làm -> CN 8h30; ôn tuần Cambridge xen môn trung tâm; bỏ vẽ tranh CN (dồn 28/9-2/10). Cập nhật `bit-thoi-gian-bieu-hien-tai.md`.
+
+## [2026-09-24] production | Chốt quy trình gửi luận cô Cathy: T7 gửi Q2+Q3, CN sửa lần 2 + gửi Q4; nhắc phiếu bài tối T6
+
+Q2/Q3/Q4 theo thứ tự lớp cô Cathy (bài của Nhật Minh = Bit). Tối CN ưu tiên luận, vẽ sau. Phiếu bài tuần này chưa có -> Duyên gửi tối T6, game dựng sau; Math T6 ôn hỏi-đáp không game. Thêm mục "Nhắc Duyên" ở `bit-thoi-gian-bieu-hien-tai.md`.
+
+## [2026-09-24] production | Q4: buổi gợi mở T5 tối + Bit làm phần đã rõ T6 17h trước Present
+
+Duyên: Q4 cô-Bit đã trao đổi, còn ý chưa rõ, Duyên gợi mở; Bit cần làm 1 phần trước Present T6 19h. T5 slot Chia sẻ = gợi mở Q4; T6 17h00-17h35 Bit làm; BTVN + Math dời 17h35-18h15. Phương án A/B chờ Duyên chốt. Cập nhật `bit-thoi-gian-bieu-hien-tai.md`.
+
+## [2026-09-24] lint | Đọc lại doc nhận xét cô Cathy sau khi Duyên cập nhật
+
+Doc hết đoạn dán lặp/lỗi font; Q2 = Speaking 40/50, heading "Q3_Parsion" = nhận xét bài viết Q2 (41/50). Q3 Passion vẫn chưa có nhận xét riêng. Cập nhật mục 7a + mục 9.6 của trang DGS.
+
+## [2026-09-24] query | Đối chiếu file Q3 Passion với pptx 12 Day Game plan
+
+Đọc lại toàn văn pptx: số Q lớp ≠ số câu form (Q1 Why DGS=câu 3; Q2 story=câu 2; Q3 Family=câu 4; Q4 Difficulties=câu 5; Q5 English=câu 1; Q6 Anything else=câu 6). Q2 "My amazing afternoon" khớp nhánh "a skill you discovered"; Q4 outline khớp. "Q3.Passion" (Dragon Ball) không khớp Q3 pptx (Family) — gần nhất Q6 "Hidden Talents/passion"; heading "Q3_Parsion" trong doc nhận xét có thể là gõ sai "Passion" và nhận xét Q2 bị dán nhầm dưới đó. Thêm mục 7f vào `bit-dgs-tieu-chi-chon-loc-va-luan.md`. Còn thiếu bài: Q3 Family, Q5 English, Q6 Anything else.
+
+## [2026-09-24] ingest | Nhận xét đúng của cô cho Q2, Q3
+
+Duyên dán lại nhận xét (bản trước là version cũ). Q2: B1-, 41/50 (Cognition 9.5, Community 4.5), bỏ mục Speaking 40/50 cũ. Q3 Passion: A2+→B1-, 42/50, cô khen bản sắc cá nhân, Character (tinh thần lạc quan như Goku) và có Community; 5 lỗi ngữ pháp trùng gợi ý của mình. Cập nhật mục 7a/7b/7c/7f/9 trang DGS. Raw 24/9 giữ nguyên (ghi nhận xét bản cũ) — đọc theo mục này. Còn chờ: cô giao Passion cho đề nào.
+
+## [2026-09-24] production | Gợi mở Q4 (covid): bộ câu hỏi theo 3 ký ức của Duyên
+
+Soạn bộ câu hỏi gợi mở cho Duyên hỏi Bit tối T5, lưu tóm tắt ở mục 7d `bit-dgs-tieu-chi-chon-loc-va-luan.md`. Sản phẩm trước Present T6: chọn 1 chuyện chính + mind map 3 nhánh.
+
+## [2026-09-24] production | Chốt phiên: tách trang tiến độ & hỗ trợ luận DGS + commit
+
+Tạo `wiki/cong-viec/bit-dgs-luan-tien-do-va-ho-tro.md` (tham chiếu riêng cho phần luận: mốc Q2/Q3/Q4 hết CN 27/9, quy trình gửi cô Cathy, chất liệu covid, nguyên tắc hỗ trợ, việc chờ phiên sau). Link từ hub Bit + index cong-viec. Lịch tuần giữ ở `bit-thoi-gian-bieu-hien-tai.md`. Chờ Duyên: phương án A/B tối T7, phiếu bài tối T6, lời Bit sau buổi gợi mở, nhận xét cô lần 2.

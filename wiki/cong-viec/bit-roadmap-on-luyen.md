@@ -37,7 +37,7 @@ DGS, Check Progress CLC, từng Chặng).
 | Tuần | DGS | Kỳ thi khác (Trường/TIMO/ITMC/Cambridge) | Check Progress CLC | Tải |
 |---|---|---|---|---|
 | 21-27/9 (nay) | Rà câu 3 (Why DGS) + bắt đầu câu 2 (Day 3-4) | — | — | 🔴 (đã nước rút, không còn "nhẹ") |
-| 28/9-4/10 | **Dồn 4 câu còn lại** (Day 5-12) — tuần nặng nhất của luận | — | — | 🔴🔴 |
+| 28/9-4/10 | **Dồn 4 câu còn lại** (Day 5-12) — tuần nặng nhất của luận | **Hạn nộp tranh phòng chống ma túy 05/10 (T2, nộp GV Mĩ thuật)** (việc mới 24/9, khởi động 26-27/9 để tuần này chỉ còn hoàn thiện, chốt trước T6 2/10) | — | 🔴🔴 |
 | 5-12/10 | Hoàn thiện + viết tay + **nộp luận** · hạn đăng ký 12/10 17h | TIMO trường 10/10 (phong trào) + ngày hội đọc sách | — | 🟡 |
 | 12-18/10 | Ôn format ĐGNL → **thi ĐGNL 18/10** | English Championship 12-17/10 | — | 🟡 |
 | 19-24/10 | Chờ kết quả, nhịp bình thường | Robotics khối 4,5 | — | 🟢 |
@@ -391,14 +391,16 @@ với nhịp 12-Day Game Plan. Duyên sẽ gửi nội dung đã viết + nhận
 nhật chính xác câu nào đã xong, câu nào còn — bảng tuần dưới đây **sẽ điều chỉnh lại** khi có đủ
 thông tin đó, tạm thời vẫn giữ để tham khảo hướng chung.
 
-**Cập nhật 2026-09-23 — quét lại Drive**: bản nháp câu 3 của Bit gần như chép template cô Cathy, sai đề ("top 3" vs form thật "one or two reasons") và quá dài (form: ≤ 1-2 đoạn/câu, viết bằng tiếng Anh) → câu 3 cần **viết lại**, không chỉ "rà lại". Tiêu chí chọn lọc của trường + 10 tiêu chí làm nổi bật trong luận + ma trận 6 câu + quy trình duyệt: xem [[bit-dgs-tieu-chi-chon-loc-va-luan]].
+**Cập nhật 2026-09-24 — Drive có 3 bài luyện của Bit + nhận xét cô Cathy**: Q1 Why DGS, Q2 My amazing afternoon (cô: B1-, 41/50; Cognition 9.5, **Community 4.5**), Q3 Passion/Dragon Ball (chưa có nhận xét); cô giao outline Q4 (khó khăn gia đình = câu 5 form). NM = Nhật Minh = Bit (bản sửa sáng nay từng hiểu nhầm NM là bạn khác — đã đảo lại). Đánh giá chi tiết + việc cần sửa (Q1 viết lại theo form "one or two reasons"; Q2/Q3 thêm Community; verify CLB đọc truyện): [[bit-dgs-tieu-chi-chon-loc-va-luan]] mục 7. Nhận định 23/9 "câu 3 chép template" **đã rút lại** (Duyên: mẫu của cô được viết từ brainstorm với Bit, cô đã sửa nhiều vòng); còn lại: đề lớp "top 3" ≠ form "one or two reasons", dài ~5 đoạn, chưa có phần Bit góp cho trường.
+
+Tiêu chí chọn lọc của trường + 10 tiêu chí làm nổi bật trong luận + ma trận 6 câu + quy trình duyệt: xem [[bit-dgs-tieu-chi-chon-loc-va-luan]].
 
 Nguyên tắc mỗi câu trả lời (giáo trình cô Cathy): **Brainstorm → Speak Out → Draft → Polish**, cấu
 trúc 3 phần — Intro (hook) → Thesis (1 câu chủ đề rõ) → Conclusion (chốt, để lại ấn tượng).
 
 | Tuần | Nội dung (map theo Day 1-12 của cô Cathy) | Kênh thực hiện |
 |---|---|---|
-| 21-27/9 (tuần này) | Rà lại + hoàn thiện câu 3 "Why DGS" (Day 2, đã có draft) → bắt đầu Day 3-4: brainstorm + viết câu 2 "3 điều về con" (kể dưới dạng 1 câu chuyện, không liệt kê) | Present T6 (25/9) + viết mỗi tối qua slot Chia sẻ 22h-23h |
+| 21-27/9 (tuần này) | **Bit làm outline Q4 (câu 5 khó khăn gia đình) cô vừa giao 24/9** (nói trước → nháp 1-2 đoạn → gửi cô nhận xét) song song với việc **viết lại Q1 "Why DGS"** (Day 2, đã có draft nhưng bám mẫu, sai đề) → bắt đầu Day 3-4: brainstorm + viết câu 2 "3 điều về con" (kể dưới dạng 1 câu chuyện, không liệt kê) | Present T6 (25/9) + viết mỗi tối qua slot Chia sẻ 22h-23h |
 | 28/9-4/10 | Dồn 4 câu còn lại: Day 5-6 (câu 4 - gia đình), Day 7-8 (câu 5 - khó khăn), Day 9-10 (câu 1 - hành trình tiếng Anh, cần số liệu cụ thể: học bao lâu/mấy giờ mỗi tuần/% học ở trường bằng tiếng Anh), Day 11-12 (câu 6 - điều khác) | **Tuần tải nặng nhất** — chỉ còn 2 buổi Present (T2 28/9 + T6 2/10) cho 4 câu, cần viết đều mỗi tối qua Chia sẻ 22h-23h đúng như Duyên đề xuất |
 | 5-11/10 | Hoàn thiện + đọc lại cả 6 câu cùng nhau (Duyên gợi mở, **không viết hộ**) → chốt bản đánh máy → viết tay bản chính → nộp (tránh T7-CN, trường không nhận bài) | Cuối tuần trước chốt bản đánh máy; đầu tuần viết tay + nộp |
 | 12-18/10 | Ôn format ĐGNL: Toán TV 40' + Văn TV 30' + Anh 90', mức cơ bản như trên lớp — quen nhịp thời gian, không cần luyện đề khó | Khung cố định sẵn có |

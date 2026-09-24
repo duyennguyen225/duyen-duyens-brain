@@ -5,7 +5,12 @@ Trang tham chiếu cho phần **viết luận** của chiến dịch DGS ([[bit-
 final, thông báo tuyển sinh, giáo trình cô Cathy, ghi chép + chia sẻ của phụ huynh/học sinh K6, K8) —
 nguồn thô: [raw 2026-09-23](../../raw/bit/2026-09-23-dgs-drive-quet-lai-chia-se-k6-k8-va-ban-nhap-cau-3.md),
 [raw 2026-09-22](../../raw/bit/2026-09-22-dgs-luan-12-day-game-plan-drive-snapshot.md),
-[raw thông báo](../../raw/bit/2026-09-03-dgs-thong-bao-tuyen-sinh-2027-2028.md).
+[raw thông báo](../../raw/bit/2026-09-03-dgs-thong-bao-tuyen-sinh-2027-2028.md),
+[raw 2026-09-24](../../raw/bit/2026-09-24-dgs-bai-luan-nhat-minh-nhan-xet-co-cathy-va-q4-outline.md) (3 bài Q1-Q3 của
+Bit, nhận xét cô Cathy, outline Q4).
+
+> **Lưu ý danh tính (24/9):** **NM = Nhật Minh = Bit.** Bản sửa sáng 24/9 của mình từng hiểu nhầm "NM là bạn khác"
+> và ghi "Bit chưa có bài nào" — **sai**, đã đảo lại. Bit có 3 bài (Q1-Q3) trên Drive; đánh giá ở mục 7.
 
 **Nhãn độ tin cậy** dùng xuyên suốt: **[CT]** = văn bản chính thức của trường · **[CS]** = lời người trong
 cuộc (phụ huynh/học sinh K6, K8, đã đỗ) · **[SL]** = suy luận của mình từ [CT]+[CS], chưa xác nhận.
@@ -20,8 +25,10 @@ Không có [CT] nào công bố rubric chấm luận — mọi "tiêu chí" bên
   mới học được" và "giúp con tốt hơn ngày hôm nay".
 - Luận là bằng chứng đầu tiên hội đồng có về "con là ai", và **phỏng vấn sẽ hỏi lại từng chi tiết trong
   luận** [CS]. Vì vậy tiêu chí số 1 của luận Bit là **chân thật + kể lại được**, không phải văn hay.
-- Bản nháp câu 3 hiện tại lệch cả 3 chiều: gần như chép template, sai đề/độ dài (xem mục 7), và toàn bộ
-  là "DGS cho con cái gì", thiếu "con mang gì đến DGS".
+- Bit hiện có 3 bài luyện (Q1 Why DGS, Q2 My amazing afternoon, Q3 Passion) — **Q3 và Q2 mang giọng riêng của Bit
+  nhất; Q1 là bài cô Cathy đã brainstorm + sửa nhiều vòng cùng Bit** (nội dung là của Bit), nhưng đề lớp ≠ đề form thật (mục 7).
+- Cô Cathy chấm theo **3C + CEFR + điểm /50** (Q2: 41/50, Cognition 9.5, **Community 4.5**; Q3: 42/50, khen Character + có Community) — Community
+  yếu rõ ở Q1-Q2, khớp tiêu chí 6 ở mục 5.
 
 ## 2. Định hướng & triết lý trường
 
@@ -82,7 +89,7 @@ mới; chỗ nào chưa có dữ kiện ghi rõ "cần Duyên/Bit bổ sung".
 | 2 | **Kể lại được, nhất quán với phỏng vấn** | Hội đồng đối chiếu luận trong phỏng vấn [CS] | Chỉ viết cái Bit tự kể lại được bằng lời không nhìn giấy; không mâu thuẫn giữa 6 câu; mọi con số/sự kiện đều thật | Kiểm tra bằng "kể lại 2 phút" sau mỗi câu |
 | 3 | **Cognition: quá trình nghĩ, không chỉ kết luận** | "Nghĩ gì – tại sao" [CS]; "kể chuyện hoặc đưa quan điểm → tư duy giải quyết vấn đề ra sao" [CS] | Mỗi câu chuyện có 1 khoảnh khắc "lúc đó con nghĩ…, nên con…", có lý do | Toán (thế mạnh tự nhận), Robotics/Scratch (giải vấn đề thật, cần chi tiết ghi từ slot Chia sẻ) |
 | 4 | **Growth mindset có bằng chứng** | Trường mong đổi "tốt hơn hôm nay"; thành tích cần "bài học" [CS] | 1 sự kiện cụ thể Bit từng sai/thua/bí và làm gì tiếp; nêu bài học, không khoe kết quả | Chưa có sự kiện cụ thể → cần Bit nhớ/kể (Karate thi đấu? bóng rổ? Toán? Tiếng Anh) |
-| 5 | **Tự nhận thức (biết mình mạnh/yếu)** | Triết lý đánh giá: tự nhận thức năng lực/giá trị bản thân ([[bit-master-info-truong-clc]] mục 1) | Nói thẳng 1 điểm mạnh + 1 điểm yếu thật, kèm cách Bit đang tự cải thiện | **Đã có, giữ lại**: "strong at Maths, weak at English" ở bản nháp câu 3 là câu chân thật nhất |
+| 5 | **Tự nhận thức (biết mình mạnh/yếu)** | Triết lý đánh giá: tự nhận thức năng lực/giá trị bản thân ([[bit-master-info-truong-clc]] mục 1) | Nói thẳng 1 điểm mạnh + 1 điểm yếu thật, kèm cách Bit đang tự cải thiện | **Đã có, giữ lại**: "I'm strong at Maths and I am weak at English" (Q1) là câu chân thật nhất; Q2 tự nhận "absent-minded" cũng vậy |
 | 6 | **Community: mang gì đến trường, không chỉ nhận gì** | Trụ Community; trường tìm "khả năng đóng góp cho cộng đồng" ([[bit-master-info-truong-clc]]); >30 CLB, có thể mở CLB riêng [CS] | Ít nhất 1 chi tiết Bit *cho/góp/giúp* (đội, bạn, em, CLB Bit muốn lập) chứ không chỉ "DGS giúp con" | Bóng rổ/Karate (đồng đội), chia sẻ gia đình 20-30' mỗi tối; cần Bit nêu 1 ý tưởng CLB/đóng góp |
 | 7 | **Character trong quan hệ gia đình** | Câu 4-5-6 là chỗ nhân cách lộ ra; bác David hỏi tình huống gia đình [CS] | Một khoảnh khắc nhỏ, cụ thể, có cảm xúc (ai làm gì, Bit nói/làm gì), không liệt kê "bố mẹ làm nghề…" | Cần Duyên/Bit cung cấp (vault chưa có dữ kiện gia đình cho luận) |
 | 8 | **Hiểu DGS ở mức cụ thể, không chung chung** | Hội đồng đọc hàng trăm bài "muốn phát triển tiềm năng" — chi tiết cụ thể phân biệt bạn thật sự tìm hiểu | 1-2 chi tiết thật của DGS gắn với con người Bit (VD Bit yếu Anh → môi trường ~70% tiếng Anh; thích Toán → toán tư duy/AP; muốn CLB nào) | 70% tiếng Anh (đã có); cần thêm chi tiết chỉ có ở buổi tham quan/offline nếu Bit đã đi |
@@ -103,7 +110,7 @@ kẻ cho cả 6 câu — kiểm tra lại bằng cách in form thật).
 |---|---|---|---|---|
 | 1. Bao nhiêu % ngày học bằng tiếng Anh? Học bao lâu, ở đâu? | Nền tảng và hành trình tiếng Anh thật | 9, 5 | Số liệu thật (Up English, lớp Cambridge ở trường, Speaking với cô Cathy…); 1 câu về cách Bit học/tiến bộ | Thổi phồng số giờ; liệt kê chứng chỉ |
 | 2. 3 điều về con giúp trường hiểu con | "Con là ai" — tín hiệu 3C rõ nhất | 1, 3, 4, 6 | Chọn 3 điều **khác nhau** (không cùng loại), mỗi điều 1 chi tiết/mini-story; hoặc 1 câu chuyện có 3 mặt | Liệt kê tính từ ("hardworking, kind…") không bằng chứng |
-| 3. 1-2 lý do phù hợp với DGS | Bit hiểu DGS đến đâu, cân bằng nhận và cho | 8, 5, 6 | **1-2 lý do, tập trung 1 hướng** (cô Cathy dặn): VD Bit mạnh Toán + muốn cải thiện tiếng Anh trong môi trường 70% tiếng Anh + Bit mang… | Khuôn 5 đoạn; lý do chung chung; toàn "DGS giúp con" |
+| 3. 1-2 lý do phù hợp với DGS | Bit hiểu DGS đến đâu, cân bằng nhận và cho | 8, 5, 6 | **1-2 lý do, tập trung 1 hướng** (cô Cathy dặn): VD Bit mạnh Toán + muốn cải thiện tiếng Anh trong môi trường ~70% tiếng Anh + điều Bit mang đến… | Khuôn 5 đoạn; lý do chung chung; toàn "DGS giúp con" |
 | 4. Về gia đình | Nhân cách, giá trị được nuôi dưỡng | 7, 1, 2 | Chọn 1 trong 3 hướng của cô Cathy (giá trị gia đình dạy con / khó khăn vượt qua / truyền thống), kể 1 khoảnh khắc cụ thể | Giới thiệu nghề nghiệp như CV; kể quá nhiều thành viên |
 | 5. Khó khăn của con/gia đình | Sự thành thật, cách vượt khó, kiên cường | 4, 2, 7 | Nếu có việc thật: nêu ngắn + cách gia đình xử lý; nếu không có gì lớn: trả lời ngắn, tự tin (giáo trình cho phép) | Bịa/thổi phồng, than vãn; mâu thuẫn hồ sơ tài chính |
 | 6. Điều gì khác muốn trường biết | Mặt chưa lộ ở 5 câu trên; ước mơ/đam mê | 6, 3, 10 | Tài năng ít người biết / giá trị cốt lõi / ước mơ 10 năm (giáo trình cô Cathy): ưu tiên chất liệu chưa dùng ở câu 2 (Robotics, Scratch, thể thao) | Lặp lại ý đã có; liệt kê thành tích |
@@ -137,10 +144,10 @@ nhưng áp cho cả bộ 6 câu chứ không chỉ 1 câu.
 | 6 | *Is there anything else you would like us to know about you or your family?* | Mặt mềm/bất ngờ: đam mê, ước mơ, điều chưa ai biết (dùng chất liệu chưa xuất hiện ở câu 2) | "Còn nhiều hơn những gì đã đọc" |
 
 **Cá tính khác template ở 4 điểm:** (1) chi tiết chỉ Bit mới có — tên, nơi, hành động, 1 câu Bit đã nói thật;
-(2) 1 điểm yếu thật kèm cách Bit đang xử lý (như câu "strong at Maths, weak at English" ở bản nháp); (3)
+(2) 1 điểm yếu thật kèm cách Bit đang xử lý (như câu "strong at Maths, weak at English" ở Q1); (3)
 giọng bé 10 tuổi — câu ngắn, từ Bit thật sự dùng; (4) có suy nghĩ ở giữa câu chuyện: "lúc đó con nghĩ…, nên
 con…" (trường chấm "nghĩ gì, tại sao"). **Cân bằng nhận/cho**: mỗi chỗ "DGS giúp con…" cần kèm 1 chi tiết
-"con mang đến…" (phần Community bản nháp còn thiếu).
+"con mang đến…" (phần Community là chỗ cô Cathy chấm thấp ở Q2 — mục 7).
 
 **Đừng nhồi từ khoá của trường.** Dùng chữ "community/character/growth mindset" sẽ giống đọc thuộc trang web
 trường — càng cố "khớp triết lý" bài càng thành template. Kiểm tra: xoá hết từ khoá mà bài vẫn thể hiện 3C
@@ -151,8 +158,7 @@ là của riêng Bit; (2) *Đổi tên* — thay tên bằng bạn khác mà bà
 1 chi tiết bất kỳ, Bit kể mở rộng được 2 phút không nhìn giấy; (4) *3C* — mỗi trụ ≥ 2 bằng chứng hành vi ở
 ≥ 2 câu khác nhau; (5) *Không lặp* — cùng kiểu hành vi thì được lặp, cùng 1 câu chuyện thì không.
 
-**Giả thuyết chất liệu từ vault (chưa có chuyện thật — cần Bit kể, không tự bịa):** Toán mạnh + tiếng Anh yếu
-mà Bit tự biết rõ; Karate/bóng rổ (kỷ luật, đồng đội); Robotics/Scratch (giải vấn đề thật); nhịp chia sẻ gia
+**Giả thuyết chất liệu từ vault (chưa có chuyện thật — cần Bit kể, không tự bịa):** Karate/bóng rổ (kỷ luật, đồng đội); Robotics/Scratch (giải vấn đề thật); nhịp chia sẻ gia
 đình mỗi tối (nhân cách, câu 4).
 
 ## 6c. Buổi "tìm mạch" với Bit — bộ câu hỏi gợi mở cho Duyên
@@ -202,22 +208,102 @@ thấy… không?") · im lặng ~5 giây sau mỗi câu trước khi hỏi ti�
 Cách chọn mạch: gom 6-8 khoảnh khắc → tìm **điều lặp lại** (cách phản ứng, cách nghĩ, cách đối xử) → đó là
 kiểu hành vi cốt lõi → mỗi câu luận chọn 1 khoảnh khắc phù hợp vai trò (bảng 6b), tránh trùng chuyện.
 
-## 7. Đánh giá bản nháp câu 3 hiện tại của Bit (docx, 03/09) theo tiêu chí
+## 7. Bài Q1-Q3 của Bit + nhận xét cô Cathy — đánh giá (2026-09-24)
 
-| Tiêu chí | Kết quả | Nhận xét |
-|---|---|---|
-| 1. Chân thật, giọng riêng | 🔴 thấp | Phần lớn câu trùng nguyên văn/gần nguyên văn bài mẫu "NM" của cô Cathy (danh sách câu trùng ở raw); có nhiều cụm sáo |
-| 2. Kể lại được/nhất quán | 🟡 rủi ro | Các câu "skills", "solid academic foundation" khó để Bit tự kể lại bằng lời riêng |
-| 3. Cognition | 🟡 | Có ý "khó khăn → không bỏ cuộc → nghĩ nhiều cách" nhưng chung chung |
-| 4. Growth mindset | 🟡 | Có lời hứa, chưa có sự kiện thật của Bit |
-| 5. Tự nhận thức | 🟢 tốt | "Strong at Maths, weak at English" — thật, cụ thể, **giữ lại** |
-| 6. Community | 🔴 | Toàn bộ là "DGS giúp con"; không có gì Bit mang đến/góp cho trường |
-| 8. Hiểu DGS cụ thể | 🟡 | Chỉ có "70% tiếng Anh"; ví dụ "câu hỏi khó không ai trả lời được" chưa rõ nguồn — verify với Bit trước khi giữ |
-| 9. Đúng hình thức/đề | 🔴 | Trả lời "top 3 reasons" (đề cũ) trong khi form thật hỏi "one or two reasons"; ~5 đoạn vs tối đa 1-2 đoạn; có lỗi ngữ pháp nhỏ ("is teaches", "their was") — sửa nhưng **giữ giọng** |
-| 10. Cách kể thành tích | n/a | Không có |
+Nguồn: [raw 2026-09-24](../../raw/bit/2026-09-24-dgs-bai-luan-nhat-minh-nhan-xet-co-cathy-va-q4-outline.md) (nguyên văn
+3 bài + nhận xét). Q1-Q3 là **đề luyện của lớp cô Cathy**, không phải 6 câu form thật. Đánh giá theo tiêu chí mục 5
+(của mình, [SL]) + điểm cô chấm [CS].
 
-Kết luận: **viết lại từ đầu** (không "rà lại"), giữ lại đúng 1 câu tự nhận thức thật ở tiêu chí 5, còn lại
-Bit nói bằng lời riêng trước rồi mới viết (nói → viết, đúng vòng "Speak Out" của giáo trình).
+### 7a. Cô Cathy đã nói gì
+
+| Bài | CEFR | Điểm | Nhận xét chính của cô |
+|---|---|---|---|
+| Q1 Why DGS (top 3 reasons) | — | — | Bài đã qua **nhiều vòng cô sửa/bổ sung** (Duyên xác nhận); nhận xét trong doc là **vòng cuối**: 7 lỗi ngữ pháp còn lại (are taught, and become…, developing, more attention to, there was, helps, is THAT) → "then it'll be perfect" |
+| Q2 My amazing afternoon | B1- | 41/50 | Mạnh: bản sắc cá nhân, reflection, **Cognition 9.5/10** (*experience → observation → interpretation → future application*). Yếu: **Community 4.5/10** |
+| Q3 Passion (Dragon Ball) | A2+ → B1- | 42/50 | Mạnh: bản sắc cá nhân (Dragon Ball, thời gian đọc mỗi ngày, lý do giảm đọc, bài học từ Goku); cấu trúc *Passion → Current situation → How DGS can support → Lesson learned → Positive influence on others → Conclusion*; đoạn mạnh nhất *"avoid being affected by negative comments and maintain an optimistic mindset"* = **Character**; có cả **Community** (thái độ tích cực ảnh hưởng người khác, chia sẻ truyện). Sửa: about three months ago I used to read… for about 45 minutes · Now I only read it for about 10-15 minutes · prepare well · DGS has · Goku always maintains/maintained |
+
+*(Bản nhận xét trước Duyên dán nhầm version cũ — có thêm "Speaking 40/50" cho Q2, đã bỏ; và nhận xét Q3 bị thiếu. Đọc lại 24/9 sau khi Duyên dán đúng.)* Cô chấm theo **trục 3C của trường**, sửa ngữ pháp rất chi tiết nhưng **giữ nguyên chất liệu và giọng** của Bit. Cô
+dặn chọn 1 hướng cho cả bài và "cứ theo template" khi viết sau này. **Bài mẫu "NM" (Skills) và "PN" (beyond classroom) không phải template có sẵn**: cô brainstorm với Bit và Phúc Nguyên trước, rồi viết lại thành text để *demo cách làm* → nội dung mẫu NM chính là ý của Bit (Duyên xác nhận 24/9; mình từng hiểu sai là Bit chép mẫu).
+
+### 7b. Bảng theo tiêu chí mục 5
+
+| Tiêu chí | Q1 Why DGS | Q2 Amazing afternoon | Q3 Passion |
+|---|---|---|---|
+| 1. Chân thật, giọng riêng | 🟡 ý là của Bit (brainstorm cùng cô); câu chữ đã qua cô đánh bóng ("solid academic foundation", "full potential") — Bit cần kể lại được bằng lời mình | 🟢 giọng Bit rõ (hài, "magical") | 🟢 riêng nhất: Dragon Ball, Goku, số phút thật |
+| 2. Kể lại được | 🟡 câu kiểu "solid academic foundation" khó tự kể | 🟢 sự kiện thật, dễ kể | 🟢 dễ kể; cần chuẩn bị "vì sao Goku…" |
+| 3. Cognition | 🟡 chung chung | 🟢 mạnh nhất (cô 9.5) | 🟡 có ý (lạc quan như Goku) nhưng chuỗi lý lẽ đứt |
+| 4. Growth mindset | 🟡 lời hứa, chưa có sự kiện | 🟡 bài học "giữ tâm trí trên sân" | 🟢 giảm đọc 45'→10-15' để ôn thi = biết ưu tiên |
+| 5. Tự nhận thức | 🟢 "strong at Maths, weak at English" | 🟢 thừa nhận absent-minded | 🟡 ngầm |
+| 6. Community | 🟡 chưa có câu nào nói Bit *mang đến/góp* gì (đọc lại 24/9); cả bài là "DGS giúp con" | 🔴 cô chấm 4.5/10 — không có chi tiết đội/bạn | 🟢 cô ghi nhận có Community (thái độ tích cực ảnh hưởng người khác, chia sẻ truyện) — mình thấy lý lẽ phần này còn mỏng |
+| 8. Hiểu DGS cụ thể | 🟡 chỉ "70% tiếng Anh"; chuyện "câu hỏi khó không ai trả lời" chưa rõ nguồn | n/a | 🟡 "I think DGS have a reading club" — **chưa xác minh** |
+| 9. Đúng hình thức | 🔴 đề cũ "top 3" (form: "one or two reasons"), ~5 đoạn | 🟡 4 đoạn, hơi dài | 🟡 6 đoạn ngắn |
+
+### 7c. Nhận xét từng bài
+
+**Q1 — bài đã chín nhất về ngôn ngữ, nội dung là của Bit** (cô brainstorm + sửa nhiều vòng; "perfect" là vòng cuối).
+Mình rút lại nhận định "bám mẫu, đọc như template". Còn lại 3 điểm cần xét khi chuyển sang form thật [SL]:
+(1) **Số lý do**: form câu 3 hỏi "**one or two** reasons … *well-suited*", bài đưa **3 lý do** song song (First / Secondly /
+Another reason) — trả lời nhiều hơn số được hỏi. Không phải lỗi nặng (nội dung vẫn trúng chủ đề, và cả 3 cùng một hướng
+"phát triển tiềm năng") nhưng là điểm dễ bị chấm là *không đọc kỹ đề*; nên chốt **1 lý do chính + ≤ 1 lý do phụ**, ý thừa
+gộp làm ví dụ. (Ngoài ra form còn dặn chung mỗi câu "no more than one or two paragraphs" → bài ~5 đoạn cũng cần cô đọng.
+Bài đang mở bằng câu chung "Choosing the right school…" mà chưa nêu rõ lý do chính như mẫu "The main reason … is that…".); (2) **Bit mang đến gì?** — đọc lại toàn bài: mọi câu đều là DGS giúp Bit
+(kỹ năng, môi trường, tư duy tích cực), chưa có câu nào về điều Bit góp cho trường/bạn bè; với đề lớp "why you want to attend"
+thì hợp lý, nhưng form câu 3 hỏi mức *phù hợp* nên nên thêm 1 câu Bit đóng góp (nếu có chuyện thật — hỏi Bit) ; (3) **Phỏng vấn
+sẽ hỏi lại** — Bit cần tự kể được bằng lời mình phần "strong at Maths / weak at English → 70% tiếng Anh" và chuyện "câu hỏi
+khó không ai trả lời được, thầy cô dạy đừng bỏ cuộc" (nghe ở đâu? nếu không kể lại được thì bỏ). Ngữ pháp sửa theo cô.
+
+**Q2 — bài kể chuyện tốt, dùng lại được cho câu 2 hoặc 6 form.** Cộng: 2 khoảnh khắc rất riêng, hài, thật thà (thừa nhận
+lơ đễnh, bóng sượt mặt). Cần nghĩ: (1) **mạch hơi nghịch**: gọi là "kỹ năng thần kỳ" (ghi bàn khi lơ đễnh) nhưng bài học
+là "luôn tập trung" — thêm 1 câu "lúc đó con nghĩ…, nên…" để nối; (2) chuyện Science "đúng hết trong hơn 1 phút" dễ nghe
+như khoe và **phỏng vấn sẽ hỏi lại** (bài gì? vì sao lúc đó nhanh?) — Bit phải kể được bằng lời; (3) **Community bằng 0**
+như cô nói: thêm 1-2 câu Bit *cho/giúp* người khác (đồng đội, bạn, em Bool…) từ chuyện thật, không bịa. Ngữ pháp:
+thì quá khứ, theo danh sách cô.
+
+**Q3 — mang giọng Bit nhất, tiềm năng cao cho câu 6 ("điều khác muốn trường biết") hoặc 1 trong 3 điều của câu 2.**
+Cộng: đam mê thật, chi tiết cụ thể (45' → 10-15'/ngày vì ôn thi = trung thực, biết ưu tiên), liên hệ Goku → tinh thần
+không nản, có ý chia sẻ với người khác (Community). Cần sửa: (1) **chuỗi lý lẽ đứt**: "cần mạnh hơn", "tránh bình luận
+tiêu cực", "lạc quan như Goku" → "khi bị trick vẫn vui" → cho bạn mượn truyện → kết "DGS giúp con positive mindset" mà không
+nối lại với đam mê/CLB đọc; chọn 1 ý (Goku không bỏ cuộc/lạc quan) + 1 ví dụ thật của Bit; (2) "I think DGS have a reading
+club" **chưa kiểm chứng** — kiểm tra CLB thật, hoặc đổi thành "con muốn lập CLB đọc truyện tranh" (khớp ý mở CLB riêng,
+[CS] mục 3); (3) mở bằng "It's about fighting" + 57 nhân vật nhạt và dễ gây hiểu lầm — mở bằng lý do Bit thích Goku hay hơn;
+(4) "when they trick me" mơ hồ (trêu? lừa?) — hỏi Bit kể 1 lần cụ thể. Lỗi ngữ pháp (cô đã nhận xét đúng các lỗi này — 5/5 trùng gợi ý của mình):
+I've read → I read/used to read · prepare good → prepare well · DGS have → has · Goku always maintain → maintains.
+
+### 7d. Nhìn xuyên 3 bài (mạch, mục 6b) [SL]
+
+- **Kiểu hành vi lặp lại đã lộ ra**: *không bỏ cuộc / giữ thái độ tích cực* (Q1, Q3), *giữ tập trung* (Q2). Là ứng viên
+  "mạch" thật của Bit — cần buổi tìm mạch (6c) để có chuyện thật thay vì tuyên bố ("positive mindset" ở Q1 là từ của mẫu
+  cô; ở Q3 mới là của Bit).
+- **Community là lỗ hổng chung cả 3 bài** → ưu tiên số 1 khi sửa. Character có (thật thà) nhưng chưa qua gia đình;
+  Cognition khá.
+- Chất liệu đã dùng: bóng rổ, Science, Dragon Ball, Toán/Anh. Chưa dùng: Karate, Robotics/Scratch, gia đình, Bool — để dành
+  cho câu 4-6, tránh lặp.
+- Khi viết form thật, lấy giọng Q2-Q3 làm chuẩn, không lấy giọng Q1.
+
+### 7e. Outline Q4 (`Q4_Outline.jpg`, cô giao 24/9) — ứng với câu 5 form "khó khăn"
+
+Khung: **Intro** (giới thiệu gia đình, nêu khó khăn ở mức chung + thời điểm) → **Body** (A. chuyện gì · B. gia đình xử lý,
+ai hỗ trợ ai · C. con học được gì) → **Conclusion** (tóm tắt + bài học + thông điệp tích cực), kèm sentence starters và
+10 câu hỏi; nhắc lồng 3C. Số "Q4" là số bài trong lớp, ứng với **câu 5 form**.
+- Lưu ý: giáo trình cho phép "OK to say No" nếu không có khó khăn lớn; outline mặc định *có* khó khăn → **Duyên chọn hướng**
+  (khó khăn có thật, vừa phải, Bit kể lại được, khớp hồ sơ tài chính — hoặc trả lời ngắn, tự tin).
+- Cách làm: Bit nói theo 10 câu hỏi → Duyên ghi đúng lời → Bit nháp 1-2 đoạn → gửi cô nhận xét (theo 3C) → sửa. Không
+  chép sentence starters nguyên văn cả bài. Đây cũng là dịp thêm Community/Character đang thiếu.
+
+### 7f. Đối chiếu số Q của lớp cô Cathy (pptx "12 Day Game plan … (PN_NM)") với bài Bit & form thật (24/9)
+
+Đọc lại toàn văn pptx (Drive, id `1eX0FyS54ftholIaRgvzsOrynv7Lz0wUS`). Số Q trong lớp = số Q trong pptx, **không trùng số câu form**:
+
+| Q trong pptx (ngày) | Nội dung pptx | = câu form | Bài của Bit / trạng thái |
+|---|---|---|---|
+| Q1 (Day 2) | Why DGS — "top 3 reasons" | câu 3 | ✅ Q1 Why DGS (đã cô sửa nhiều vòng) |
+| Q2 (Day 3-4) | Tell us a story — "a challenge you overcame, **a skill you discovered**, or a moment that changed you" | câu 2 (3 điều về con) | ✅ Q2 My amazing afternoon = đúng nhánh "a skill you discovered" (cô 41/50 & Speaking 40/50) |
+| Q3 (Day 5-6) | Family's story — giá trị gia đình dạy / khó khăn / truyền thống | câu 4 | ❓ chưa có bài nào theo đề này |
+| Q4 (Day 7-8) | Facing difficulties | câu 5 | 🔜 `Q4_Outline.jpg` cô vừa giao — khớp |
+| Q5 (Day 9-10) | English journey (bao lâu, giờ/tuần, % ngày) | câu 1 | ❌ chưa làm |
+| Q6 (Day 11-12) | Anything else — **hidden talents (special skill, hobby, passion)** / core values / big dream 10 năm | câu 6 | ❓ chưa làm |
+
+**File "Q3.Passion" (Dragon Ball) không khớp Q3 của pptx** (Family's story). Nội dung *passion/hobby* khớp nhất với **Q6 "Hidden Talents"** (form câu 6), và cũng dùng được làm 1 trong 3 điều ở câu 2. Giả thuyết [SL]: cô giao "Passion" như bài luyện độc lập (file đặt tên Q3 theo thứ tự nộp, không theo pptx), hoặc Q3 trong pptx đã được đổi nhánh. (Cập nhật: heading trong doc nhận xét đã sửa thành "Q3_Passion" và có nhận xét riêng, 42/50 — vậy cô coi đây là bài Q3 của lớp; mình chưa rõ cô đặt nó vào đề nào của pptx.) Cần Duyên/cô xác nhận. Hệ quả cho kế hoạch: sau Q4, còn thiếu bài theo đề **Q3 Family, Q5 English, Q6 Anything else** (Passion có thể tái dùng cho Q6).
 
 ## 8. Quy trình duyệt mỗi câu (Definition of Done)
 
@@ -237,7 +323,19 @@ Bit nói bằng lời riêng trước rồi mới viết (nói → viết, đún
 3. Ngôn ngữ phỏng vấn (tiếng Anh/tiếng Việt) và lịch phỏng vấn có đổi được không (ghi chép offline: "được
    đổi lịch").
 4. Bản luận có được nộp đánh máy kèm viết tay không (form yêu cầu viết tay).
-5. Chưa có nhận xét nào của cô Cathy đối với bài của Bit; chưa thấy 2-3 câu luận Duyên nói Bit đã làm.
-   Cập nhật trang này khi có.
+5. **Tiến độ thật của Bit**: Duyên từng nói Bit "đã làm 3-4/6 câu" (22/9) — Drive có 3 bài luyện Q1-Q3 (đề lớp cô Cathy) +
+   outline Q4 mới giao; chưa phải bản cho form thật. Xác nhận còn bài nào ở nơi khác không.
+6. Nhận xét Q3 Passion **đã có** (Duyên dán lại đúng 24/9): A2+→B1-, 42/50. Còn cần hỏi cô: bài Passion giao cho đề nào (mục 7f). Q1 bản 24/9 (docx "31082026") giống hệt bản 03/09: Bit chưa nộp bản đã sửa ngữ pháp?
+7. Outline Q4 chuẩn bị cho câu 5 form; câu tương ứng của Q3 "Passion" và các câu 1, 4, 6 form: cô sẽ giao dần —
+   hỏi cô lịch giao bài để khớp bảng 12-Day (bảng số Q lớp ≠ số câu form).
 
 Xem thêm: [[bit-roadmap-on-luyen]] (lộ trình DGS theo tuần), [[bit-master-info-truong-clc]], [hub Bit](../bit.md).
+
+## 7d. Gợi mở Q4 (câu 5 form — "khó khăn gia đình"): giai đoạn covid (soạn 2026-09-24 cho buổi Chia sẻ T5 24/9)
+
+Bối cảnh: cô Cathy đã chia sẻ Bit chọn khó khăn giai đoạn covid. Duyên có 3 ký ức mạnh và ảnh cũ để gợi nhớ: (1) không được xuống sân/ra ngoài, không sang nhà bạn đối diện; (2) ba bị sốt tấy chân nằm viện chục ngày, Bit nhớ ba, khóc; (3) ba mẹ bị covid, Bit cách ly tầng 3 nhà ông bà với bà giúp việc, gọi zoom cho ba mẹ, vừa buồn vừa dỗ Bool. Luật hỏi như 6c (ghi đúng lời Bit, không gợi đáp án, im ~5 giây, "còn gì nữa không?", không đánh giá, không nhắc từ khoá trường/3C). **Không nói trước "3 điều mẹ nhớ" — để Bit tự nêu; ảnh dùng để gợi nhớ sau khi Bit kể tự do.**
+
+Trình tự ~30': (1) Bit kể tự do → (2) xem ảnh, Bit chọn ảnh làm mình nhớ nhất → (3) đào sâu từng chuyện Bit nhắc theo khung nghĩ–làm–cảm → (4) chuyển sang "gia đình xử lý ra sao" + "con học được gì" → (5) Bit chọn 1 chuyện chính.
+Câu hỏi chi tiết theo từng chuyện xem trong phiên chat 24/9 (tóm tắt): mỗi chuyện hỏi "một ngày như thế nào / trong đầu nghĩ gì / làm gì tiếp theo, vì sao / ai giúp con, con giúp ai / lúc đó thấy thế nào, nhìn lại thấy gì".
+**Sản phẩm trước Present T6 19h**: chọn 1 chuyện chính + mind map 3 nhánh (What happened / How family handled it / What I learned) bằng từ khoá + (nếu còn sức) Intro 2-3 câu theo sentence starters của cô. Ghi lại nguyên lời Bit.
+Gợi ý cho Duyên (không nói với Bit): chuyện (3) nhiều chất liệu nhất cho khung What/How/Learn (có hành động, ai giúp ai); chuyện (1) hợp làm phụ trong Intro. Nhưng **để Bit tự chọn**.
