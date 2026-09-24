@@ -38,7 +38,7 @@ Tiếng Anh:
 
 ## Công việc
 
-- [bool-on-thi-progress-check-unit2-tieng-anh.md](cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English (thi 22/9/2026), format đề dự đoán từ bài Unit 1 thật (24/25đ), trọng tâm lỗi hay mắc. Có game ôn tập ["Nữ Hoàng Unit 2"](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) (5 cổng, phong cách chị đại hồng-tím).
+- [bool-on-thi-progress-check-unit2-tieng-anh.md](cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English (thi 22/9/2026), format đề dự đoán từ bài Unit 1 thật (24/25đ), trọng tâm lỗi hay mắc. Có game ôn tập ["Nữ Hoàng Unit 2"](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) (5 cổng cơ bản + 4 cổng nâng cao thêm 23/9, phong cách chị đại hồng-tím).
 - [bool-ket-qua-kiem-tra.md](cong-viec/bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), đồng bộ danh sách link game với Sheet trên Drive.
 
 ## Khái niệm

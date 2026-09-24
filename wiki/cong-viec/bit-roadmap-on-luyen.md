@@ -23,6 +23,51 @@ có ước tính vững (cuối 5~đầu 6, xem chặng 7-8) và có **thứ t�
 lựa chọn Bit rất thích — skill `bit-lich-trinh` nhắc lại theo chu kỳ hàng tháng, khôi phục ngay
 vào danh sách nếu có tín hiệu mở lại. Chi tiết đầy đủ: [[bit-ke-hoach-thi-lop-6-clc]].
 
+## 🗺️ Bảng tổng hợp đa nhiệm (đề xuất 2026-09-22 — nhìn mọi track cùng lúc theo tuần)
+
+Roadmap bên dưới tách theo chặng + từng track riêng (DGS, Check Progress CLC...) nên khó nhìn
+**cùng lúc con đang chạy bao nhiêu việc song song** — đúng vấn đề Duyên chỉ ra. Bảng này gộp lại
+tất cả thành 1 dòng thời gian duy nhất, mỗi hàng là 1 tuần/cụm tuần, các cột là các track chạy
+song song. Coi đây là "bản đồ tổng" — chi tiết từng ô vẫn nằm ở mục tương ứng bên dưới (Lộ trình
+DGS, Check Progress CLC, từng Chặng).
+
+**Đọc cột "Tải"**: 🟢 1 track · 🟡 2 track chạy song song · 🔴 3+ track hoặc có 1 mốc quyết định lớn
+(luận/thi/phỏng vấn) · 🔴🔴 mức nặng nhất, ưu tiên tuyệt đối, các track khác nhường chỗ nếu xung đột.
+
+| Tuần | DGS | Kỳ thi khác (Trường/TIMO/ITMC/Cambridge) | Check Progress CLC | Tải |
+|---|---|---|---|---|
+| 21-27/9 (nay) | Rà câu 3 (Why DGS) + bắt đầu câu 2 (Day 3-4) | — | — | 🔴 (đã nước rút, không còn "nhẹ") |
+| 28/9-4/10 | **Dồn 4 câu còn lại** (Day 5-12) — tuần nặng nhất của luận | — | — | 🔴🔴 |
+| 5-12/10 | Hoàn thiện + viết tay + **nộp luận** · hạn đăng ký 12/10 17h | TIMO trường 10/10 (phong trào) + ngày hội đọc sách | — | 🟡 |
+| 12-18/10 | Ôn format ĐGNL → **thi ĐGNL 18/10** | English Championship 12-17/10 | — | 🟡 |
+| 19-24/10 | Chờ kết quả, nhịp bình thường | Robotics khối 4,5 | — | 🟢 |
+| 25/10-1/11 | — | — | — | 🟢 |
+| 2-8/11 | — | Giữa HK1 Toán/TV 2-7/11 | Check #1 (~8/11, Toán) | 🟡 |
+| 9-14/11 | Có thể có kết quả ĐGNL + thư mời phỏng vấn (dự kiến T11) | Tin học QT 9-14/11 + chứng chỉ KET/PET 14/11 | — | 🔴 |
+| 15-22/11 | — | — | — | 🟢 |
+| 23/11-5/12 | — | Cambridge Speaking 23-28/11 + Written 30/11-5/12 | — | 🟡 |
+| 6-13/12 | Phỏng vấn có thể rơi vào đây (verify ngay khi có thư mời) | TIMO QG 6/12 (phong trào) | — | 🔴 |
+| 14-19/12 | **Phỏng vấn DGS** (nếu chưa xong tuần trước) — quyết định đỗ/trượt | KT HK1 chương trình VN 14-19/12 + ITMC giữa 12 (phong trào) | — | 🔴🔴 nặng nhất năm |
+| 21/12-9/1 | — | Nghỉ đông 21-26/12 | — | 🟢 nghỉ |
+| 10/1 | — | — | Check #2 (Văn, nhẹ) | 🟢 |
+| 11-24/1 | — | — | — | 🟢 |
+| 25-31/1 | — | TIMO Global (phong trào) | — | 🟢 |
+| 1-10/2 | — | Nghỉ Tết 3-10/2 | — | 🟢 nghỉ |
+| 11-27/2 | — | — | Check #3 (~28/2, Anh) | 🟢 |
+| 1-13/3 | **Kết quả cuối cùng DGS** (dự kiến, tháng 3) | Giữa HK2 Toán/TV 8-13/3 | — | 🔴 |
+| 29/3-10/4 | — | Cambridge HK2 29/3-10/4 | Check #4 (~4/4, Toán+Văn) | 🔴 |
+| 10-24/4 | — | KET/PET/YLE 10/4 (chỉ nếu chưa đỗ 14/11) + KT HK2 chương trình VN 19-24/4 | Check #5 (~18/4) | 🔴 |
+| Giữa 5-18/5 | — | IMSO giữa 5 + Checkpoint 10-18/5 | Check #6 (~2/5) + Check #7 (~12/5) | 🔴 |
+| 17/5 | — | **Thi NTT** | — | 🔴 |
+| 24/5-đầu 6 | — | Tổng kết năm học 24-29/5 | Check #8 (~28/5) | 🟡 |
+| Đầu-giữa 6 | — | **Thi Cầu Giấy / Thanh Xuân / Giảng Võ 2** | — | 🔴🔴 đích cuối |
+
+**Đọc nhanh 3 điểm chính**: (1) 2 tuần 28/9-12/10 (viết+nộp luận) và 14-19/12 (phỏng vấn+ITMC+KT
+trường) là 2 điểm nghẽn nặng nhất — không thêm bất cứ việc gì khác vào 2 tuần này; (2) từ cuối 3
+đến giữa 6/2027 gần như không có tuần nghỉ thật — Check Progress CLC dày dần đúng lúc chờ/có kết
+quả DGS, cần theo dõi sức khoẻ tinh thần Bit sát hơn giai đoạn này; (3) thể thao không xuất hiện
+trong bảng vì **luôn chạy song song ở mọi ô**, không bao giờ bị các track khác chiếm chỗ.
+
 ## Cách đọc bảng
 
 - **Mức dồn sức**: 1 (bình thường) → 5 (cao điểm, ưu tiên tuyệt đối, có thể tạm giãn phần năng
@@ -30,12 +75,16 @@ vào danh sách nếu có tín hiệu mở lại. Chi tiết đầy đủ: [[bit
 - Thể thao (Karate, bóng rổ) giữ nguyên xuyên suốt mọi chặng, kể cả chặng dồn sức cao nhất —
   đây là nơi xả stress, không phải khoản có thể cắt khi bận.
 
-## Chặng 1 — Chuẩn bị & nền tảng (14/09 – 04/10/2026)
+## Chặng 1 — Nước rút viết luận DGS (14/09 – 04/10/2026) 🔴 mốc lớn #1 (đã bắt đầu)
 
-- **Mức dồn sức**: 2
-- Không có kỳ thi lớn trong chặng. Trọng tâm: chốt xong khung TKB chuẩn (verify 4 điểm còn treo ở
-  [[bit-tkb-tuan-chuan]] mục 3), chuẩn bị nội dung luận DGS (nộp đầu chặng sau), duy trì đều
-  Toán/Science/Eng theo khung cố định.
+- **Mức dồn sức**: 5 — **sửa lại 2026-09-22** (trước ghi mức 2 "chuẩn bị & nền tảng", không còn
+  đúng). Duyên chỉ ra: **việc ôn luyện trong chặng này chính là output đi thẳng vào bài luận** —
+  không phải bước đệm nhẹ nhàng trước cao điểm, mà **đã là cao điểm**. Hôm nay 22/9, chỉ còn 2 tuần
+  tới hạn nộp (5/10) — đang ở giữa chặng nước rút, không còn ở giai đoạn chuẩn bị.
+- Trọng tâm duy nhất: viết luận DGS theo giáo trình 12-Day Game Plan của cô Cathy — xem lịch từng
+  tuần ở bảng tổng hợp đa nhiệm phía trên và [[bit-roadmap-on-luyen]] mục "Lộ trình chi tiết DGS".
+  Không còn việc "chuẩn bị nền tảng" nào khác song song — Toán/Anh vẫn giữ nhịp khung cố định
+  nhưng không phải trọng tâm chặng này.
 
 ## Chặng 2 — DGS: luận + đăng ký + ĐGNL (05/10 – 18/10/2026) 🔴 mốc lớn #1
 
@@ -46,14 +95,27 @@ vào danh sách nếu có tín hiệu mở lại. Chi tiết đầy đủ: [[bit
 - Đây là chặng dồn sức đầu tiên: ưu tiên tuyệt đối luyện đề theo cấu trúc DGS + ôn Toán/Science
   cho TIMO + English Championship. Thể thao giữ nguyên.
 
-## Chặng 3 — Robotics, giữa HK1, chứng chỉ (19/10 – 14/11/2026)
+## Chặng 3 — Hạ nhiệt có kiểm soát + 3 lộ trình đà cho chặng sau (19/10 – 14/11/2026)
 
-- **Mức dồn sức**: 3
-- 19-24/10: Robotics khối 4,5 · 02-07/11: KT giữa HK1 Toán/TV · 09-14/11: Tin học QT TP HN cấp
-  trường · 14/11: chứng chỉ KET, PET.
-- Chặng "hạ nhiệt có kiểm soát" sau cao điểm DGS — vẫn nhiều đầu việc nhưng rải đều, không có 1
-  mốc áp đảo. Trong tháng 11 có thể có **kết quả ĐGNL DGS + thư mời phỏng vấn** (dự kiến) — theo
-  dõi sát, cập nhật ngay khi có tin.
+- **Mức dồn sức**: 4 — nâng từ 3 lên 4 (2026-09-22). Duyên chỉ ra roadmap trước đây thiếu **điểm
+  ôn luyện đà** trước khi vào thẳng kỳ thi — chặng này không chỉ "hạ nhiệt" mà phải gánh 3 lộ
+  trình đà chuẩn bị cho chặng 4 và cho phỏng vấn DGS, xem 3 mục mới bên dưới.
+- Mốc chính trong chặng: 19-24/10 Robotics khối 4,5 · 02-07/11 KT giữa HK1 Toán/TV · 09-14/11 Tin
+  học QT TP HN cấp trường · **14/11 chứng chỉ KET/PET**.
+- **[Đà #1] Ôn đề PET/KET** (~01-13/11, 2 tuần trước thi): rà đề mẫu PET/KET tại nhà 15-20
+  phút/tối (tài nguyên sẵn có ở Up English + chương trình Cambridge trường, xem
+  [[bit-tai-nguyen-luyen-thi-up-english]]) — không phải lớp học mới, chỉ làm quen format đề trước
+  khi thi thật, đúng tinh thần "đây là chính khoá bắt buộc" đã đánh giá ở mục PET.
+- **[Đà #2] Bắt đầu ôn cho HK1 ở chặng 4**: từ sau 14/11, rà bài tổng hợp Toán/Tiếng Việt/Cambridge
+  (Speaking/Written) chuẩn bị cho chặng 4 (Cambridge HK1 23/11-5/12 + KT HK1 chương trình VN
+  14-19/12) — bắt đầu ngay trong chặng 3, không đợi bước sang chặng 4 mới ôn.
+- **[Đà #3] Bắt đầu chuẩn bị phỏng vấn DGS** (không phải luyện kịch bản — đúng khuyến cáo trường):
+  ngay sau khi nộp luận (đầu chặng 2), duy trì đọc lại nội dung luận đã nộp + luyện nói tự nhiên
+  qua Present + tiếp tục ghi chép chất liệu thật (xem mục "Robotics, Tin học Quốc tế → chất liệu
+  thật cho luận DGS" bên dưới) suốt chặng 3 — để tới chặng 4 khi có thư mời phỏng vấn, Bit đã sẵn
+  sàng về tinh thần và có sẵn chất liệu, không phải bắt đầu từ số 0 trong 1-2 tuần ngắn ngủi.
+- Trong tháng 11 có thể có **kết quả ĐGNL DGS + thư mời phỏng vấn** (dự kiến) — theo dõi sát, cập
+  nhật ngay khi có tin.
 
 ## Chặng 4 — Cambridge HK1, TIMO Quốc gia, phỏng vấn DGS, ITMC (23/11 – 19/12/2026) 🔴🔴 mốc dồn dập nhất năm
 
@@ -66,13 +128,26 @@ vào danh sách nếu có tín hiệu mở lại. Chi tiết đầy đủ: [[bit
   (phỏng vấn quyết định đỗ/trượt). Cân nhắc tạm giãn Piano/MathSpace tự học nếu quá tải, nhưng giữ
   nguyên Karate + bóng rổ. Verify lịch phỏng vấn DGS ngay khi trường báo ngày cụ thể (ưu tiên số 1,
   có thể đổi lịch mọi thứ khác để tránh trùng, kể cả bỏ hẳn TIMO QG/ITMC nếu trùng ngày).
+- **Phỏng vấn không bắt đầu từ số 0**: đà đã chạy suốt chặng 3 (đọc lại luận, Present, ghi chép
+  chất liệu — xem "Đà #3" ở chặng 3). Trong chặng này chỉ là giai đoạn củng cố cuối, tăng tần suất
+  đọc lại luận + trò chuyện mở tại nhà lên gần sát ngày phỏng vấn, vẫn **không kịch bản hoá**.
 
-## Chặng 5 — Nghỉ đông & TIMO Global (21/12/2026 – 10/02/2027)
+## Chặng 5 — Nghỉ có kiểm soát, duy trì đà đều đặn (21/12/2026 – 10/02/2027)
 
-- **Mức dồn sức**: 1 (nghỉ có kiểm soát) → 3 (quanh TIMO Global)
-- 21-26/12: nghỉ đông · cuối 01/2027: **TIMO Global** · 03-10/02: nghỉ Tết.
-- Chặng phục hồi sau chặng 4 — ưu tiên nghỉ ngơi thật, chỉ ôn nhẹ quanh TIMO Global, không học dồn
-  trong Tết.
+- **Mức dồn sức**: 1-2 duy trì đều (không phải 0) — **sửa lại 2026-09-22**: Duyên chỉ ra không nên
+  để trống lịch cả chặng, kẻo Bit "trùng lại" (mất nhịp/quên bài) sau kỳ nghỉ dài. Nghỉ thật ≠ nghỉ
+  học hoàn toàn — vẫn cần vài target chính chạy đều đặn, nhẹ, không áp lực.
+- 21-26/12: **nghỉ đông** — 15-20 phút/ngày đọc sách tiếng Anh hoặc 1 bài Toán nhẹ, không ép, ưu
+  tiên thời gian gia đình.
+- 27/12-24/1 (giữa 2 kỳ nghỉ): **duy trì đều 3 buổi/tuần x 20-30 phút**, xoay vòng Toán-Văn-Anh —
+  chỉ ôn lại bài đã học (không dạy nội dung mới), dùng Check #2 (~10/1, Văn) làm 1 điểm neo giữa
+  giai đoạn này, không phải việc thêm.
+- 25-31/1: **TIMO Global** (phong trào) — có thể tăng nhẹ buổi Toán sát ngày thi nếu Bit muốn,
+  không bắt buộc.
+- 03-10/02: **nghỉ Tết** — nghỉ trọn, không đặt lịch ôn nào, tôn trọng thời gian gia đình; đọc sách
+  tự nguyện thì tốt nhưng không ép.
+- Mục tiêu chặng: bước ra khỏi chặng 5 vẫn giữ được phản xạ/nhịp làm bài, không phải xây lại từ
+  đầu khi vào chặng 6 — khác hẳn với "nghỉ trắng" hoàn toàn.
 
 ## Chặng 6 — Chờ kết quả DGS & giữa HK2 (11/02 – 13/03/2027)
 
@@ -80,20 +155,47 @@ vào danh sách nếu có tín hiệu mở lại. Chi tiết đầy đủ: [[bit
 - Tháng 3/2027: **kết quả cuối cùng DGS** (dự kiến) · 08-13/03: KT giữa HK2 Toán/TV.
 - Rẽ nhánh quan trọng: nếu **đỗ DGS** → có thể hạ nhẹ áp lực các trường công lập, tập trung giữ
   phong độ. Nếu **chưa đỗ/chưa chắc chắn** → dồn toàn lực chuẩn bị NTT/Cầu Giấy/Giảng Võ 2 từ đây.
+- **[Mới] Đà cho chặng 7**: từ sau Giữa HK2 (14/3) tới hết chặng — bắt đầu ôn Cambridge
+  (Maths/Science/Speaking/Written) chuẩn bị cho HK2 test ở chặng 7, và rà lại tổng thể Toán-Văn-Anh
+  theo hướng CLC (dùng kết quả Check #3 vừa làm cuối chặng 6 để biết môn nào cần ưu tiên rà). Đặc
+  biệt chú ý **14-28/3** — khoảng trống giữa 2 chặng (chặng 6 kết thúc 13/3, chặng 7 bắt đầu 29/3)
+  — không được bỏ trống, coi như phần đuôi của chặng 6.
 
 ## Chặng 7 — Nước rút Cambridge HK2 & chứng chỉ (29/03 – 24/04/2027)
 
-- **Mức dồn sức**: 4-5
-- 29/03-10/04: Cambridge HK2 (Maths/Science/Speaking/Written) · 10/04: KET/PET/YLE ·
-  19-24/04: KT HK2 chương trình Việt Nam.
-- Đây là chặng chuẩn bị chung cho các trường CLC công lập (Cầu Giấy/Thanh Xuân/NTT/Giảng Võ 2) —
-  kiến thức nền và cách ôn giữa 4 trường **gần như giống nhau** ở giai đoạn này (theo Duyên,
-  2026-09-15), chưa cần tách riêng theo trường.
+- **Mức dồn sức**: 4-5, tăng dần theo tuần (xem chi tiết theo tuần bên dưới — **bổ sung 2026-09-22**
+  theo yêu cầu Duyên "cần rất chi tiết chiến lược tăng tốc ôn luyện và nghỉ ngơi tối ưu").
+- Đây là chặng chuẩn bị **chung** cho các trường CLC công lập (Cầu Giấy/Thanh Xuân/NTT/Giảng Võ 2) —
+  kiến thức nền và cách ôn giữa 4 trường gần như giống nhau ở giai đoạn này (theo Duyên, 2026-09-15),
+  chưa cần tách riêng theo trường — việc tách trường bắt đầu ở cuối chặng này (xem tuần 4).
+
+**Chi tiết theo tuần (nguyên tắc: tăng tải dần, không đột ngột — có 1 tuần giảm tải giữa chặng để
+tránh kiệt sức trước khi vào chặng 8 thật):**
+
+| Tuần | Ngày | Mốc thi | Mức tải | Trọng tâm ôn |
+|---|---|---|---|---|
+| 1 | 29/3-4/4 | Cambridge HK2 bắt đầu | 🟡 vừa | Ôn theo lịch thi Cambridge — trường đã có khung sẵn, không cần thêm ngoài giờ. Check #4 (~4/4, Toán+Văn) làm điểm đo trước khi tăng tải |
+| 2 | 5-11/4 | Cambridge HK2 tiếp + **10/4: KET/PET/YLE** (nếu cần thi lại) | 🔴 nặng | 2 kỳ thi chồng nhau — ưu tiên Cambridge (chính khoá) trước, KET/PET/YLE chỉ ôn nhẹ nếu thực sự cần thi lại (xem điều kiện ở [[bit-tkb-tuan-chuan]] mục 2) |
+| 3 | 12-18/4 | Cambridge HK2 vừa xong, chưa có mốc mới | 🟢 **tuần giảm tải (deload) có chủ đích** | Không thêm đề mới — đây là khoảng thở trước tuần 4 dồn dập. Nghỉ 1 buổi cuối tuần hoàn toàn tự do, tranh thủ ngủ bù nếu tuần 1-2 thiếu ngủ |
+| 4 | 19-24/4 | KT HK2 chương trình VN + Check #5 (~18/4) | 🔴 nặng | Tải tăng lại cho tuần cuối chặng — nhưng đã có sức từ tuần giảm tải trước đó |
+
+**Cuối tháng 4 (25-30/4) — sắp xếp cho chặng 8, theo yêu cầu Duyên:**
+1. Tổng kết toàn bộ Check #1-5 đã làm — xác định rõ môn/dạng đề nào Bit còn yếu nhất, đó là trọng
+   tâm ôn chặng 8, không dàn trải đều 3 môn nữa.
+2. Xác nhận lịch thi chính thức 2027 của 4 trường CLC công lập — Sở GD&ĐT dự kiến ra công văn
+   khoảng tháng 3, nên tới thời điểm này nhiều khả năng đã có; cập nhật ngay vào chặng 8 nếu có.
+3. **Bắt đầu tách nhánh ôn theo trường** — dù thi sát nhau, thứ tự bắt đầu chuẩn bị nên theo **ngày
+   thi** chứ không theo thứ tự ưu tiên: NTT thi sớm nhất (17/5) nên cần bắt đầu luyện riêng đề NTT
+   ngay từ cuối tháng 4, dù ưu tiên #4; Cầu Giấy/Thanh Xuân (ưu tiên #2-3, thi đầu-giữa 6) có thể
+   bắt đầu luyện riêng muộn hơn 1-2 tuần.
+4. Lên lịch nghỉ ngơi cụ thể cho chặng 8 trước khi vào (xem nguyên tắc taper ở chặng 8) — không để
+   đến lúc vào chặng mới mới tính.
 
 ## Chặng 8 — Nước rút & về đích (giữa 05/2027 – tháng 6/2027) 🔴 mốc lớn cuối cùng
 
-- **Mức dồn sức**: 5
-- Giữa 5: IMSO · 10-18/05: Checkpoint khối 5 · 24-29/05: Tổng kết năm học (hoàn thành 40 tuần).
+- **Mức dồn sức**: 5, nhưng **không phải 5 phẳng suốt chặng** — có taper (giảm tải) rõ rệt ngay
+  trước mỗi kỳ thi thật và 1 ngày phục hồi ngay sau, theo yêu cầu Duyên "cần chi tiết chiến lược
+  tăng tốc và nghỉ ngơi tối ưu" (bổ sung 2026-09-22). Chi tiết theo tuần bên dưới.
 - **Mốc thi CLC công lập** (ước tính từ lịch mẫu năm gần nhất, xem [[bit-master-info-truong-clc]] —
   cập nhật ngay khi có lịch chính thức 2027, dự kiến công bố 04-05/2027):
   - **17/5 (mẫu 2026): Nguyễn Tất Thành** (ưu tiên #4)
@@ -101,20 +203,44 @@ vào danh sách nếu có tín hiệu mở lại. Chi tiết đầy đủ: [[bit
     hoạch của Duyên)
   - **Đầu 6, mẫu 2025 là 3-4/6: THCS Thanh Xuân** (ưu tiên #3)
   - **Cuối 5~đầu/giữa 6/2027 (ước tính): Giảng Võ 2** (ưu tiên #5) — mùa đầu tiên (2026) chạy tháng
-    7 do công nhận CLC muộn (30/6/2026, ngay trước đợt tuyển) khiến trường phải dồn lịch vào cuối
-    khung thời gian chung của Sở GD&ĐT (31/5-12/7/2026) — yếu tố một lần, không phải nhịp riêng của
-    trường. Xác nhận lại khi Sở ra công văn hướng dẫn tuyển sinh 2027 (dự kiến ~03/2027, xem log
-    2026-09-15).
-- **Đây là 3-4 tuần dồn dập nhất cho mục tiêu CLC** — cả 4 trường CLC công lập nhiều khả năng thi
-  trong cùng khung cuối 5~giữa 6/2027 (NTT 17/5 → Cầu Giấy 5/6 → Thanh Xuân đầu 6 → Giảng Võ 2 ước
-  tính cùng khung, xem cảnh báo ở trên). Cần **tách nhánh theo đúng thứ tự ưu tiên**: dồn lực luyện
-  đề riêng Cầu Giấy trước (ưu tiên #2, thi sau NTT nên còn thời gian chỉnh), rồi Thanh Xuân (thi
-  gần như cùng lúc Cầu Giấy — cần rõ đề 2 trường có đủ khác nhau để tách buổi ôn hay ôn chung
-  được), rồi NTT (thi sớm nhất 17/5, cần bắt đầu luyện riêng theo dạng đề NTT sớm hơn 2 trường
-  kia), Giảng Võ 2 luyện sau cùng nếu còn thời gian (ưu tiên thấp nhất + chưa có đề mẫu chính thức
-  để luyện riêng).
-- Nếu đã đỗ DGS ở chặng 6, có thể cân nhắc giảm nhẹ áp lực nhánh này tuỳ quyết định của Duyên lúc
-  đó (không tự quyết trước).
+    7 do công nhận CLC muộn, yếu tố một lần — xác nhận lại khi Sở ra công văn ~03/2027.
+
+**Nguyên tắc tăng tốc & nghỉ ngơi tối ưu (áp dụng cho cả chặng 7-8, cốt lõi của phần bổ sung này):**
+
+1. **Tăng dần, không đột ngột** — tải chỉ tăng theo từng tuần (xem bảng chặng 7), không nhảy thẳng
+   từ bình thường lên cực đại.
+2. **Taper 2-3 ngày trước mỗi kỳ thi thật** — giảm hẳn khối lượng ôn mới, chỉ rà lại lỗi sai đã ghi
+   (không học nội dung mới sát ngày thi), ưu tiên tuyệt đối giấc ngủ, giữ tâm lý nhẹ nhàng.
+3. **1 ngày phục hồi hoàn toàn ngay sau mỗi kỳ thi lớn** — dù thi xong thấy tốt hay không tốt,
+   không lao ngay vào ôn mục tiêu kế tiếp; để não và tinh thần nghỉ trước khi chuyển hướng.
+4. **Giữ nguyên giờ ngủ 22h lên giường/22h30 ngủ xuyên suốt** — kể cả tuần thi thật, không thức
+   khuya học thêm dù kết quả quan trọng đến đâu (nguyên tắc gốc đã có ở [[bit-tkb-tuan-chuan]]).
+5. **Thể thao (Karate, bóng rổ) giữ nguyên 100%** — giai đoạn này càng cần van xả áp lực hơn bao
+   giờ hết, không phải lúc để cắt.
+6. **Sau mỗi Check Progress, việc quan trọng nhất là sửa lỗi sai cụ thể** — không phải làm thêm đề
+   mới; 1 đề làm kỹ + sửa hết lỗi có giá trị hơn 3 đề làm qua loa.
+
+**Chi tiết theo tuần:**
+
+| Tuần | Ngày | Mốc | Tải | Ghi chú taper/nghỉ |
+|---|---|---|---|---|
+| 1 | Giữa 5 | IMSO (phong trào, như TIMO/ITMC — không cần ôn riêng) | 🟢 | Thi cọ sát, không tính vào tải |
+| 2 | 10-18/5 | Checkpoint khối 5 (chính khoá, không ôn thêm) + Check #6 (~2/5, đề Cầu Giấy trọn buổi) | 🟡 | Check #6 là buổi "thi thử" đầu tiên đúng format — sau đó dành 2-3 ngày chỉ sửa lỗi, không ôn thêm nội dung mới |
+| 3 | 12-16/5 | Check #7 (~12/5, đề NTT trọn buổi) → **taper 3 ngày (14-16/5)** | 🔴 → giảm | Sau Check #7: chỉ rà lỗi sai, không học mới; ưu tiên ngủ đủ, giữ tâm lý nhẹ |
+| — | **17/5** | **Thi NTT thật** | 🔴🔴 | Sáng thi xong: **nghỉ trọn 18-19/5**, không ôn gì — phục hồi trước khi chuyển hướng sang Cầu Giấy/Thanh Xuân |
+| 4 | 20-27/5 | Chuyển hướng ôn Cầu Giấy/Thanh Xuân (ưu tiên #2-3) + 24-29/5 Tổng kết năm học | 🟡 tăng dần | Bắt đầu nhẹ, tăng dần tới cuối tuần |
+| 5 | 28/5 | Check #8 (đề Cầu Giấy/Thanh Xuân trọn buổi) → **taper** | 🔴 → giảm | Giống mẫu Check #7: sau thi thử chỉ sửa lỗi, không ôn mới |
+| — | **Đầu-giữa 6** | **Thi Cầu Giấy / Thanh Xuân / Giảng Võ 2 thật** | 🔴🔴 | Áp dụng taper 2-3 ngày trước mỗi kỳ thi giống mẫu NTT — nếu 2 trường thi sát nhau, ưu tiên nghỉ giữa 2 kỳ thi hơn là nhồi ôn thêm |
+| — | Sau khi hoàn tất tất cả | — | 🟢 **xả hơi hẳn** | Nghỉ ngơi trọn vẹn, ăn mừng đã hoàn thành 1 năm nỗ lực — quan trọng về tâm lý cho 1 đứa trẻ 10 tuổi, không chuyển thẳng sang việc khác |
+
+Cần **tách nhánh theo đúng thứ tự chuẩn bị** (đã điều chỉnh 2026-09-22 — thứ tự bắt đầu ôn theo
+**ngày thi**, không theo thứ tự ưu tiên trường): NTT trước (thi sớm nhất 17/5, dù ưu tiên #4) → rồi
+Cầu Giấy (ưu tiên #2, thi sau) → Thanh Xuân gần như cùng lúc Cầu Giấy (cần rõ đề 2 trường khác nhau
+đủ để tách buổi ôn hay ôn chung được) → Giảng Võ 2 sau cùng nếu còn thời gian (ưu tiên thấp nhất +
+chưa có đề mẫu chính thức).
+
+Nếu đã đỗ DGS ở chặng 6, có thể cân nhắc giảm nhẹ áp lực nhánh này tuỳ quyết định của Duyên lúc đó
+(không tự quyết trước).
 
 ## Đánh giá cộng hưởng với DGS (cập nhật 2026-09-14)
 
@@ -190,6 +316,12 @@ kế hoạch. Đánh giá:
   một cách tự nhiên); (2) nền tảng tiếng Anh chuẩn quốc tế từ PET **hỗ trợ trực tiếp** phần Anh 90'
   nặng nhất của ĐGNL DGS và phần Anh của Cầu Giấy/Thanh Xuân/NTT — cùng 1 nền lực chứ không phải 2
   việc tách rời.
+- **Đính chính 2026-09-22**: đừng nhầm mốc 14/11 (chứng chỉ PET chính quy) với mốc **10-18/05/2027
+  "Checkpoint" theo lịch trường Cambridge (khối 5)** — Duyên xác nhận đây là 2 việc khác nhau, cả
+  2 đều là mốc thật (không phải buổi luyện nội bộ). Checkpoint kiểm tra Maths/Science/English theo
+  chuẩn Cambridge gắn với chương trình học ở trường — không thay thế phần ôn Toán/Anh riêng cho CLC
+  vì không có Văn/Tiếng Việt và không theo format đề CLC, nhưng vẫn là 1 điểm đo năng lực Toán/Anh
+  hữu ích để tham chiếu (xem mốc Check Progress CLC ngay dưới).
 - **Nhìn xa hơn tới việc "ra trường/vào cấp 2"**: PET (bậc B1) là bước tiếp theo tự nhiên sau
   KET (A2) trong lộ trình Cambridge — nếu Bit tiếp tục hướng học thuật tiếng Anh mạnh ở cấp 2 (dù
   đỗ trường nào), nền PET vững sẽ là bước đệm tốt cho FCE/IELTS/TOEFL sau này — kể cả TOEFL, thứ
@@ -214,6 +346,35 @@ GD&ĐT Hà Nội quy định hàng năm cho khối trường CLC (Công văn hư
 3. Môn thi cụ thể + đề mẫu của Giảng Võ 2 hệ CLC — vẫn chưa công khai (xem mục 3 trong
    [[bit-master-info-truong-clc]]).
 
+## Mốc Check Progress Toán-Văn-Anh cho CLC (đề xuất 2026-09-22, ngoài lịch thi chính thức)
+
+Theo yêu cầu Duyên — bên cạnh lịch giữa kỳ/cuối kỳ của trường (đánh giá theo chương trình chung,
+không phải độ khó CLC) và Checkpoint Cambridge (không có Văn, xem đính chính PET ở trên), cần thêm
+mốc **tự đặt** để đo đúng năng lực theo đúng format/độ khó đề CLC thật — dùng ngân hàng đề đã có ở
+[[bit-diem-chuan-3-nam-va-de-thi]] (NTT, Cầu Giấy, NKSP, Ams) làm đề mock. **Đây là đề xuất ban đầu,
+chưa phải lịch chốt** — không thêm vào bảng mốc chính thức ở [[bit-tkb-tuan-chuan]] mục 2 để tránh
+lẫn với mốc thật, chờ Duyên duyệt tần suất trước khi đưa vào lịch tuần.
+
+Nguyên tắc: không chèn vào chặng 2 (DGS luận) và chặng 4 (dồn dập nhất năm) — đã kín; tần suất tăng
+dần khi gần thi thật (chặng 7-8), giãn ra ở chặng nghỉ (chặng 5); mỗi mốc 1 buổi cuối tuần, xoay
+vòng từng môn để tránh dồn cả 3 cùng lúc.
+
+| Mốc | Thời điểm | Chặng | Môn/đề | Mục đích |
+|---|---|---|---|---|
+| Check #1 | ~08/11/2026 | 3 | Toán (đề NTT/Cầu Giấy gần nhất) | Baseline đầu tiên, trước khi vào chặng 4 dồn dập |
+| Check #2 | ~10/01/2027 | 5 (nghỉ) | Văn | Nhẹ nhàng, chỉ để giữ nhịp trong kỳ nghỉ dài |
+| Check #3 | ~28/02/2027 | 6 | Anh | Trước Giữa HK2, giữ phong độ CLC song song chờ kết quả DGS |
+| Check #4 | ~04/04/2027 | 7 (đầu) | Toán + Văn | Tăng tần suất, mock format chung (chưa tách trường) |
+| Check #5 | ~18/04/2027 | 7 (cuối) | Anh + đề tổng hợp | Ngay sau KT cuối kỳ trường, bắt đầu tách theo ưu tiên (Cầu Giấy trước) |
+| Check #6 | ~02/05/2027 | 8 | Đề Cầu Giấy trọn buổi (Toán+Văn+Anh) | Thi thử đúng format, quen nhịp phòng thi |
+| Check #7 | ~12/05/2027 | 8 | Đề NTT trọn buổi | Sát ngày thi NTT (17/5) — không học kiến thức mới, chỉ làm quen đề |
+| Check #8 | ~28/05/2027 | 8 | Đề Cầu Giấy/Thanh Xuân trọn buổi | Sát ngày thi 2 trường (đầu-giữa 6) |
+
+**Cách dùng**: ghi điểm + môn yếu vào [[bit-ket-qua-kiem-tra]] (đã có sẵn, nhật ký điểm số của Bit)
+ngay sau mỗi buổi để thấy đường cong tiến bộ theo thời gian, không chỉ điểm rời rạc. 1 Check cho
+điểm thấp bất thường là tín hiệu điều chỉnh trọng tâm ôn 3-4 tuần tiếp theo ngay, không đợi Check
+kế tiếp mới phát hiện.
+
 ## Lộ trình chi tiết DGS (nay → hết T12/2026) — theo giáo trình thật "12-Day Game Plan" của cô Cathy
 
 **Cập nhật 2026-09-22 — DGS là mục tiêu tối thượng của giai đoạn này, dồn mũi nhọn năng lượng tối
@@ -224,9 +385,13 @@ luận thật (đã đối chiếu form PDF chính thức, khác thứ tự bả
 [raw snapshot](../../raw/bit/2026-09-22-dgs-luan-12-day-game-plan-drive-snapshot.md) và
 [[bit-master-info-truong-clc]] mục 1.
 
-⚠️ **Cần Duyên xác nhận trước khi coi lịch dưới là chuẩn**: chỉ tìm thấy chất liệu Bit đã viết cho
-câu 3 "vì sao chọn DGS" (draft + video, làm ngày 3/9) — chưa rõ đã làm tới đâu ở 5 câu còn lại. Nếu
-đã làm thêm, lịch dưới cần rút ngắn tương ứng.
+**Cập nhật tiến độ 2026-09-22 (Duyên xác nhận)**: Bit đã làm **3-4/6 câu** (hơn số mình tìm thấy
+trên Drive — mới chỉ có draft câu 3 "vì sao chọn DGS") — nhưng **tiến độ tổng thể đang hơi trễ** so
+với nhịp 12-Day Game Plan. Duyên sẽ gửi nội dung đã viết + nhận xét/đánh giá của cô Cathy để cập
+nhật chính xác câu nào đã xong, câu nào còn — bảng tuần dưới đây **sẽ điều chỉnh lại** khi có đủ
+thông tin đó, tạm thời vẫn giữ để tham khảo hướng chung.
+
+**Cập nhật 2026-09-23 — quét lại Drive**: bản nháp câu 3 của Bit gần như chép template cô Cathy, sai đề ("top 3" vs form thật "one or two reasons") và quá dài (form: ≤ 1-2 đoạn/câu, viết bằng tiếng Anh) → câu 3 cần **viết lại**, không chỉ "rà lại". Tiêu chí chọn lọc của trường + 10 tiêu chí làm nổi bật trong luận + ma trận 6 câu + quy trình duyệt: xem [[bit-dgs-tieu-chi-chon-loc-va-luan]].
 
 Nguyên tắc mỗi câu trả lời (giáo trình cô Cathy): **Brainstorm → Speak Out → Draft → Polish**, cấu
 trúc 3 phần — Intro (hook) → Thesis (1 câu chủ đề rõ) → Conclusion (chốt, để lại ấn tượng).

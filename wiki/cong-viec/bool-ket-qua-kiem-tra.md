@@ -13,7 +13,7 @@ giữa Drive và vault.
 
 | Môn / Chủ đề | Game | Link |
 |---|---|---|
-| Tiếng Anh — Unit 2 (Jobs, Prepositions, Possessives, Present Simple) | Nữ Hoàng Unit 2 | [Bấm vào đây để chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) |
+| Tiếng Anh — Unit 2 (Phần 1 cơ bản: Jobs, Prepositions, Possessives, Present Simple; Phần 2 nâng cao: đọc hiểu, viết câu, bẫy ngữ pháp, boss) | Nữ Hoàng Unit 2 | [Bấm vào đây để chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) |
 
 Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bool" (folder gốc "Bool", id
 `1_GKcPKEaRi-qAu9P24PcGPoqZeKl57rh`) — để Bool tự mở mà không cần vào vault. Cập nhật cả 2 nơi mỗi

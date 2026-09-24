@@ -255,6 +255,47 @@ bỏ hướng Sheet lớn, chuyển sang wiki + thẻ mục tiêu tuần cho Bit
 Việc còn treo quan trọng nhất: xác nhận tiến độ luận thật của Bit (đã viết tới câu nào), xác nhận
 hình thức ôn Tin học Quốc tế/Scratch.
 
+## [2026-09-22] lint | Thêm "ôn luyện đà" vào mọi chặng + chiến lược taper cho chặng 7-8
+
+Duyên chỉ ra roadmap đang thiếu điểm ôn luyện đà trước khi vào thẳng kỳ thi (thấy rõ nhất ở chặng
+3 có KET/PET nhưng không có đoạn ôn đề, và chặng 5 để trống lịch nghỉ đông có nguy cơ làm Bit
+"trùng lại" sau nghỉ). Sửa toàn bộ 8 chặng trong `bit-roadmap-on-luyen.md`:
+- Chặng 1: xác nhận lại mức dồn sức 5 (Duyên: viết luận chính là output, không phải bước đệm).
+- Chặng 3: thêm 3 "đà" — ôn đề PET/KET trước 14/11, bắt đầu ôn HK1 cho chặng 4, bắt đầu chuẩn bị
+  tinh thần phỏng vấn DGS (không kịch bản hoá) — nâng mức dồn sức 3→4.
+- Chặng 4: nối lại với đà phỏng vấn đã chạy từ chặng 3.
+- Chặng 5: đổi từ "nghỉ trắng" sang "duy trì đều 3 buổi/tuần x 20-30 phút xoay Toán-Văn-Anh", chỉ
+  nghỉ trọn đúng tuần Tết.
+- Chặng 6: thêm đà ôn Cambridge + CLC tổng thể cho chặng 7, xử lý luôn khoảng trống 14-28/3 giữa 2
+  chặng (trước đó không thuộc chặng nào).
+- Chặng 7: chia chi tiết theo tuần (bảng mới) với 1 tuần giảm tải có chủ đích giữa chặng, thêm mục
+  "cuối tháng 4 sắp xếp cho chặng 8" (tổng kết Check 1-5, xác nhận lịch thi 2027, bắt đầu tách
+  nhánh theo trường — thứ tự theo NGÀY THI chứ không theo ưu tiên, vì NTT thi sớm nhất dù ưu tiên
+  thấp hơn).
+- Chặng 8: viết lại hoàn toàn theo nguyên tắc taper thể thao (tăng dần → taper 2-3 ngày trước mỗi
+  kỳ thi thật → nghỉ phục hồi 1 ngày sau mỗi kỳ thi → giữ nguyên giờ ngủ + thể thao xuyên suốt →
+  sau mỗi Check chỉ sửa lỗi không làm thêm đề mới) — bảng chi tiết theo tuần cho cả giai đoạn thi
+  NTT (17/5) và Cầu Giấy/Thanh Xuân/Giảng Võ 2 (đầu-giữa 6), kết thúc bằng 1 giai đoạn "xả hơi hẳn"
+  sau khi hoàn tất tất cả các kỳ thi — quan trọng về tâm lý cho 1 trẻ 10 tuổi.
+
+Duyên yêu cầu tổng kết lại session để mang sang session khác — đã trả lời trực tiếp trong hội thoại
+(không tạo file riêng, vì toàn bộ nội dung đã sống trong wiki, tổng kết chỉ là điểm lại).
+
+## [2026-09-22] lint | Tách rõ 2 mốc PET (11 vs 5) + đề xuất mốc Check Progress CLC
+
+Duyên xác nhận: mốc 14/11/2026 (chứng chỉ PET chính quy, Cambridge English Qualifications) và mốc
+10-18/05/2027 (Checkpoint theo lịch trường Cambridge, khối 5) là **2 việc khác nhau, cả 2 đều thật**
+— trước đó `bit-tkb-tuan-chuan.md` ghi hàm ý mốc tháng 5 "có thể chỉ là luyện tập nội bộ", nay đã
+sửa lại rõ ràng. Cập nhật `bit-tkb-tuan-chuan.md` mục 2 (ghi chú) + mục 3 (đánh dấu đã xác nhận),
+`bit-roadmap-on-luyen.md` mục "Đánh giá PET" (đính chính).
+
+Theo yêu cầu Duyên, đề xuất thêm 8 mốc "Check Progress" Toán-Văn-Anh riêng cho CLC (ngoài lịch thi
+chính thức của trường) — dùng ngân hàng đề CLC thật đã có ở `bit-diem-chuan-3-nam-va-de-thi.md`,
+tần suất tăng dần khi gần thi thật, tránh 2 chặng đã quá tải (chặng 2 DGS luận, chặng 4 dồn dập).
+Thêm mục mới trong `bit-roadmap-on-luyen.md`, liên kết với `bit-ket-qua-kiem-tra.md` để ghi điểm
+theo dõi đường cong tiến bộ. Đây là đề xuất ban đầu, chưa đưa vào bảng mốc chính thức — chờ Duyên
+duyệt tần suất trước khi đưa vào lịch tuần.
+
 ## [2026-09-14] ingest | Sheet COMMON TGB_Bit + Master Kì Thi mới — sửa khung cố định, làm rõ 3 câu hỏi của Duyên
 
 Duyên vừa cập nhật lại sheet "TKB BIT_2026" trên Drive (dựng mới 2 sheet "COMMON TGB_Bit" và
@@ -921,3 +962,81 @@ của Bool.
 Cập nhật `wiki/cong-viec/index.md` (thêm link trang kết quả). Việc còn treo: chưa có điểm Progress
 Check Unit 2 thật (thi hôm nay) — cần hỏi Duyên khi có kết quả, cập nhật vào
 `bool-ket-qua-kiem-tra.md`.
+
+## [2026-09-22] production | Dựng lại TKB tuần 21-27/9 cho Bit — sửa giờ ngủ + nguyên tắc làm bài + rà Science
+
+Theo yêu cầu Duyên (dựng TKB chi tiết tuần này, "trao đổi đánh giá trước rồi mới action") — đã hỏi
+3 câu qua AskUserQuestion trước khi dựng: (1) xử lý xung đột giờ ngủ với slot "Chia sẻ gia đình"
+22h-23h cũ, (2) có cần thêm buổi Science tuần này không, (3) phạm vi tuần (từ hôm nay hay cả Thứ 2
+đã qua). Duyên chọn: dời Chia sẻ sớm hơn, tự rà khung thi gốc cho câu Science, dựng cả Thứ 2 21/9
+làm mẫu tham khảo.
+
+**Rà khung thi gốc cho Science** (theo yêu cầu Duyên "soi vào khung thi... để suggest sát nhất"):
+đối chiếu sheet "Master Kì Thi" gốc (19 tuần từ ~01/8) — track "Science" chỉ vào rotation ở Tuần
+15-16 (~9-22/11/2026), ngay trước Kiểm tra HK1 Cambridge Written test (30/11-05/12, theo lịch năm
+học trường) — không có Checkpoint/kiểm tra Science nào gần trong 7-8 tuần tới. Kết luận: **không
+thêm buổi Science tuần này**, đúng nhịp gốc Duyên đã định.
+
+**3 thay đổi chính đưa vào [[bit-thoi-gian-bieu-hien-tai]]** (tuần 21-27/9) và
+[[bit-tkb-tuan-chuan]] mục 1 (thay đổi vĩnh viễn):
+1. Ngủ sớm: "Chia sẻ gia đình" không còn cố định 22h-23h — dời sang 20-30 phút ngay sau hoạt động
+   cuối ngày, để 22h lên giường/22h30 ngủ.
+2. Nguyên tắc "học hôm nào tối đó làm bài, ôn lại trước buổi tiếp theo" — áp dụng cho Present (luận
+   DGS)/Toán Bà Giáo/Văn/UP-ENG; không áp dụng cho môn kỹ năng (Karate/Bóng rổ/Piano/GMA). Với buổi
+   kết thúc muộn (Toán Bà Giáo 20-21h/21h30) chỉ rà lỗi nhanh tối đó, làm bài đầy đủ chiều hôm sau.
+3. UP-ENG rải 3 lần ôn nhỏ trong tuần (không dồn 1 buổi) — chuẩn bị khả năng Thứ 7 26/9 lớp dạy
+   chính thức Day 11.
+
+Nội dung luận DGS tuần này (hoàn thiện câu 3 "Why DGS" + bắt đầu câu 2 "3 điều về con") lấy đúng
+theo bảng "Lộ trình chi tiết DGS" (12-Day Game Plan) mới dựng cùng ngày ở [[bit-roadmap-on-luyen]].
+
+Phát hiện thêm cần Duyên xác nhận: 25/9 (T6, ngày nặng nhất tuần — Present + Toán Bà Giáo 2) trùng
+Trung thu theo lịch trường — chưa rõ có hoạt động gia đình tối đó không, đã đưa vào câu hỏi mở của
+trang thời gian biểu.
+
+## [2026-09-23] production | TKB tuần 21-27/9: T6 25/9 nghỉ Toán Bà Giáo 2 + gộp bảng chi tiết
+
+Duyên báo T6 25/9 nghỉ Toán Bà Giáo 2, cả nhà về bà ngoại ăn Trung thu -> bỏ phần bài tối T6, dời viết
+nháp câu 2 luận DGS sang T7; buổi Present T6 giữ trong bảng, chờ Duyên xác nhận. Theo góp ý bảng cũ khó
+nhìn, gộp 2 bảng (khung cố định + trọng tâm ôn tập) trong `bit-thoi-gian-bieu-hien-tai.md` thành 1 bảng
+chi tiết theo ngày (dòng = ngày, cột = khung giờ), không còn ô trống.
+
+## [2026-09-23] production | Nữ Hoàng Unit 2 (Bool): thêm Phần 2 Nâng cao (Cổng 6-9)
+
+Duyên yêu cầu game bổ trợ mức khó hơn cho Progress Check Unit 2 của Bool. Chèn 4 cổng nâng cao (38 câu
+**tự soạn**, kiến thức chuẩn; có phần mở rộng ngoài giáo trình: does/doesn't, -es/-ies, a/an) vào cùng
+Artifact, giữ nguyên 5 cổng cũ + tiến độ localStorage (sửa loadProgress/boot chịu số cổng tăng). Thêm hộp
+`passage` cho đọc hiểu, chia map 2 phần, màn "Siêu Nữ Hoàng" riêng cho Phần 2, so khớp câu gõ bỏ dấu chấm
+cuối. Snapshot data: `raw/bool/2026-09-23-unit2-english-ngan-hang-cau-hoi-nang-cao.js`. Cập nhật trang
+công việc Unit 2, kết quả, hub Bool, index công việc. Sheet Drive "Game Ôn Tập - Bool" giữ nguyên (link
+không đổi). Chưa có phản hồi độ khó từ Duyên/Bool.
+
+## [2026-09-23] ingest | DGS: quét lại Drive 1.DGS + hồ sơ tiêu chí chọn lọc & tiêu chí luận cho Bit
+
+Duyên yêu cầu check folder DGS và làm hồ sơ đánh giá tiêu chí/định hướng/cách chọn lọc của trường để rút ra
+tiêu chí làm nổi bật trong luận. Quét lại toàn bộ cây "1.DGS": chỉ có 1/6 câu luận của Bit trên Drive (câu
+"Why DGS"), không có nhận xét cô Cathy. Đọc lại nguyên văn form PDF: trả lời **bằng tiếng Anh, ≤ 1-2 đoạn/câu**,
+câu 3 hỏi "one or two reasons". Phát hiện: bản nháp câu 3 của Bit trùng nhiều câu nguyên văn với bài mẫu
+"NM" của cô Cathy, và đi theo đề cũ "top 3 reasons". Tạo `wiki/khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md`
+(định hướng 3C, tiêu chí theo vòng gắn nhãn CT/CS/SL, 10 tiêu chí luận, ma trận 6 câu, đánh giá bản nháp,
+DoD, điểm cần hỏi hotline) + snapshot `raw/bit/2026-09-23-dgs-drive-quet-lai-chia-se-k6-k8-va-ban-nhap-cau-3.md`.
+Cập nhật index khái niệm, hub Bit, ghi chú ở roadmap. **Chưa sửa** trang tổng quan
+`bit-master-info-truong-clc.md` (con số học bổng 75-80% chưa có nguồn chính thức — chờ xác nhận hotline) và
+`bit-thoi-gian-bieu-hien-tai.md` (còn ghi Chặng 1 mức 2/5, lệch roadmap — sẽ sửa khi cập nhật lịch tuần).
+
+## [2026-09-23] production | Nữ Hoàng Unit 2: chỉnh Phần 2 Nâng cao theo góp ý của Duyên
+
+Duyên: không được đưa ngữ pháp ngoài chương trình (Bool mới lớp 2, dễ bối rối) + chấm câu gõ cả câu phải
+có dấu chấm cuối. Gỡ does/doesn't, a/an, -es/-ies, đoạn dài, "Not in text"; soạn lại Cổng 6–9 (còn 37 câu)
+chỉ dùng kiến thức Unit 2 đã học; thêm cờ `needPeriod` cho câu gõ cả câu. Republish cùng link, cập nhật
+snapshot raw + trang công việc Unit 2. Bài học: "nâng cao" cho Bool = khó về cách hỏi, không phải thêm
+kiến thức mới — cần kiểm tra mọi câu tự soạn có nằm trong phạm vi worksheet đã học không.
+
+## [2026-09-23] query | DGS: mạch xuyên suốt 6 câu luận + bộ câu hỏi "tìm mạch" cho Bit
+
+Duyên hỏi triết lý/định hướng trường được lồng vào từng câu đề thế nào và Bit cần thể hiện mạch logic nào để
+show cá tính mà vẫn hợp giá trị của trường. Lưu vào `wiki/khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md`:
+mục 6b (nguyên tắc "1 kiểu hành vi lặp lại ở nhiều bối cảnh", bảng vai trò từng câu kèm đề gốc tiếng Anh theo
+form chính thức theo yêu cầu Duyên, 5 phép thử mạch, cảnh báo không nhồi từ khoá) và mục 6c (15 câu hỏi gợi
+mở + luật hỏi + bảng ghi cho 2 buổi tìm mạch với Bit, gợi ý T5 24/9 và T7 26/9 trong slot Chia sẻ). Toàn bộ là
+suy luận [SL], chưa có rubric chính thức; chất liệu của Bit chưa có chuyện thật, chờ Bit kể.

@@ -81,6 +81,27 @@ câu **gõ đúng dạng động từ chia** (study/tells/follows) thay vì ch�
 thay vì chỉ nhận diện; tập trung đúng 2 lỗi Bool hay mắc nhất (chia -s/-es ngôi 3 số ít, và bẫy
 đổi nhầm He/She theo chủ ngữ đề cho); (5) Vương Miện Tổng Lực — ôn tổng hợp + there is/are, 6 câu.
 
+### Phần 2 · Nâng cao (thêm 23/9/2026, chỉnh lại cùng ngày) — cùng link, Cổng 6–9
+
+Duyên yêu cầu thêm game bổ trợ mức khó hơn. Chèn vào **cùng Artifact**, không xoá 5 cổng cũ; tiến độ
+đã chơi giữ nguyên. Bản đồ chia 2 phần; Phần 2 mở cổng đầu ngay; xong cổng 9 hiện màn "Siêu Nữ Hoàng
+Nâng Cao" riêng (sao/báo cáo tính riêng từng phần).
+
+**Quyết định của Duyên (23/9)**: "nâng cao" chỉ được khó hơn về *cách hỏi*, **không được đưa ngữ pháp
+ngoài chương trình** vì Bool mới lớp 2, dễ bối rối. Bản đầu có does/doesn't, a/an, -es/-ies (goes,
+watches, flies, teaches), đoạn đọc dài, "Not in text" → đã **gỡ hết** và thay bằng kiến thức Unit 2
+Bool đã học. **Chấm câu gõ cả câu phải có dấu chấm cuối** (câu gõ 1 từ thì không cần).
+
+- **Cổng 6 Sapphire Đọc Hiểu** (7 câu): đoạn văn ngắn 6 câu về gia đình Green, True/False, 2 câu gõ.
+- **Cổng 7 Emerald Xếp Câu & Viết** (9 câu): xếp câu, gõ cả câu trả lời (2 câu bắt buộc dấu chấm),
+  chữ hoa/dấu chấm, quy tắc -er/-r (painter, dancer, baker).
+- **Cổng 8 Topaz Bẫy Ngữ Pháp** (10 câu): thêm -s cho he/she, số nhiều giữ nguyên, am/is/are, its.
+- **Cổng 9 Boss Siêu Nữ Hoàng** (11 câu): đố vui bản đồ nhiều manh mối, bẫy He/She theo tên, there are.
+
+37 câu **tự soạn** (không từ đáp án giáo viên), kiến thức chuẩn trong phạm vi đã học. Data:
+[2026-09-23-unit2-english-ngan-hang-cau-hoi-nang-cao.js](../../raw/bool/2026-09-23-unit2-english-ngan-hang-cau-hoi-nang-cao.js).
+Chưa biết Bool chơi có ổn không — cần hỏi Duyên phản hồi độ khó.
+
 ## Việc còn treo — cần Duyên xác nhận hoặc hỏi thêm
 
 - 2.3 (địa chỉ nhà, viết thư giới thiệu bản thân) và 2.6 (thơ "A lot of kids") — **tạm bỏ qua theo

@@ -17,7 +17,12 @@ sheet "Master Kì Thi" cùng lần cập nhật. Xem mục 3 cho các điểm c�
 **Mọi ngày:**
 - 6h00-7h00: Tắm nắng + Luyện não (bài tập trí nhớ)
 - 7h30-16h00 (T2-T6): học ở trường (bán trú)
-- 22h00-23h00: "Chia sẻ" gia đình cuối ngày
+- ~20-30 phút ngay sau hoạt động cuối ngày, kết thúc trước 22h: "Chia sẻ" gia đình cuối ngày — **đổi
+  từ khung cố định 22h-23h cũ (đính chính 2026-09-22, theo yêu cầu Duyên ngủ sớm hơn)**, giờ cụ thể
+  linh hoạt theo ngày vì phụ thuộc hoạt động tối hôm đó kết thúc lúc nào (VD sau Toán Bà Giáo 2 T6
+  kết thúc muộn hơn các ngày khác).
+- **22h00: lên giường · 22h30: ngủ (mới, 2026-09-22)** — mục tiêu ngủ sớm dậy sớm của Duyên, áp
+  dụng mọi ngày kể cả cuối tuần.
 
 **Năng khiếu/học thêm cố định theo buổi trong tuần** — cập nhật 2026-09-14, đọc trực tiếp từ sheet
 "COMMON TGB_Bit" (Duyên vừa dựng lại làm bản chuẩn chính thức, xem
@@ -73,25 +78,36 @@ vẫn giữ đúng khuyến cáo của trường (không luyện phỏng vấn t
 | Tháng 3/2027 | **Kết quả cuối cùng DGS** (dự kiến) | DGS |
 | 08/03-13/03/2027 | Kiểm tra giữa HK2 Toán, Tiếng Việt | Trường |
 | 29/03-10/04/2027 | Kiểm tra HK2 Cambridge (Maths/Science/Speaking/Written) | Trường |
-| 10/04/2027 | Thi chứng chỉ KET, PET, YLE | Trường |
+| 10/04/2027 | Thi chứng chỉ KET, PET, YLE — **chỉ áp dụng nếu chưa đỗ chứng chỉ ở 14/11/2026** | Trường |
 | 19/04-24/04/2027 | Kiểm tra HK2 chương trình Việt Nam | Trường |
 | Giữa tháng 5/2027 | IMSO | IMSO |
 | 10/05-18/05/2027 | Thi Checkpoint Maths/Science/English khối 5 | Trường |
 | 24/05-29/05/2027 | Tổng kết năm học (hoàn thành 40 tuần) | Trường |
 
-Ghi chú: PET/Checkpoint theo lịch trường Cambridge (khối 5, tháng 5/2027) — trong sheet TKB gốc
-có nhắc đến "PET"/"Checkpoint" nhiều lần rải rác các tuần ôn tập, có thể là các buổi luyện tập nội
-bộ chứ không phải ngày thi chính thức; ngày thi chính thức Checkpoint theo lịch trường là
-10-18/05/2027.
+**Đã xác nhận 2026-09-22 (Duyên) — 2 mốc PET khác nhau, không nhầm lẫn**:
+1. **14/11/2026: thi chứng chỉ PET chính quy** (Cambridge English Qualifications — cấp chứng chỉ
+   ngoài, không phải bài kiểm tra nội bộ trường).
+2. **10-18/05/2027: PET/Checkpoint theo lịch trường Cambridge** (khối 5) — thuộc chương trình
+   Cambridge Primary Checkpoint, đánh giá theo chuẩn Cambridge nhưng gắn với chương trình học ở
+   trường (3 môn Maths/Science/English), không phải chứng chỉ rời như PET ở mục 1.
+
+2 mốc này **không thay thế cho nhau** khi lên kế hoạch ôn — mốc 11 là luyện thi lấy chứng chỉ,
+mốc 5 là kiểm tra tiến độ chương trình Cambridge tại trường.
+
+**Đã xác nhận 2026-09-22 (Duyên)**: mốc 10/04/2027 "chứng chỉ KET, PET, YLE" là **đợt thi lại/dự
+phòng** — tiền đề là đã có đợt chính 14/11/2026, nếu Bit đỗ chứng chỉ ngay đợt đó thì **sẽ không
+thi lại 10/04/2027 nữa**. Giữ mốc này trong bảng ở dạng "chỉ áp dụng nếu chưa đỗ" — không cần lên
+kế hoạch ôn riêng cho 10/04 trừ khi có kết quả 14/11 cho thấy cần thi lại.
 
 ## 3. Cần Duyên xác nhận
 
 1. ~~Giờ chính xác từng buổi năng khiếu~~ — **đã verify 2026-09-14** qua sheet COMMON TGB_Bit.
 2. ~~Lịch có đổi sau khai giảng không~~ — **đã trả lời gián tiếp**: COMMON TGB_Bit là bản Duyên tự
    dựng sau khai giảng (modified 2026-09-14), coi là bản hiện hành.
-3. "PET"/"Scratch" xuất hiện dày trong sheet "Master Kì Thi" theo tuần (VD Tuần 7-10 hiện tại có
-   PET, Scratch) — đây là buổi luyện thi nội bộ hàng tuần hay có mốc thi chính thức riêng? Chưa rõ,
-   vẫn cần Duyên xác nhận.
+3. ~~"PET" xuất hiện dày...~~ — **đã xác nhận 2026-09-22**: 2 mốc PET (14/11 chứng chỉ chính quy,
+   10-18/05 Checkpoint trường) là 2 việc thật, khác nhau, xem mục 2. Còn lại **"Scratch"** vẫn chưa
+   rõ — buổi luyện thi nội bộ hàng tuần hay có mốc thi chính thức riêng (khả năng liên quan Tin học
+   Quốc tế 09-14/11)? Vẫn cần Duyên xác nhận.
 4. Bảng "danh sách trường/kỳ thi" trong sheet mới có ghi "Trường THCS Cầu Giấy: 5/6" và "Ngoại
    Ngữ: 8~10/6" — có phải đây là **ngày thi/mốc tuyển sinh dự kiến 2027-2028** không? Nếu đúng, đây
    là mảnh dữ liệu đầu tiên lấp khoảng trống lớn nhất ở [[bit-roadmap-on-luyen]] (chưa có ngày thi
