@@ -13,15 +13,23 @@ Nguồn Drive: dữ liệu của Bit chủ yếu sống trên Google Drive, fold
 đề Bit chỉ giới hạn trong cây thư mục này. Khi ingest, snapshot nội dung Drive vào `raw/bit/` (đặt
 tên theo ngày), không sửa file gốc trên Drive.
 
-**2 cách đọc Drive** (dùng cách nào tuỳ tình huống, ưu tiên cách 2 nếu máy có sẵn):
+**3 cách đọc/ghi Drive** (dùng cách nào tuỳ tình huống):
 1. **Connector MCP** (`mcp__claude_ai_Google_Drive__*`) — cần phiên đã kết nối; từng bị "session
    expired" không tự phục hồi được (25-26/9/2026, có thể do đổi tài khoản Google) — khi gặp lỗi này,
-   không tự thử reconnect lặp lại nhiều lần, hỏi Duyên hoặc chuyển sang cách 2.
+   không tự thử reconnect lặp lại nhiều lần, thử cách 2 (đọc) hoặc cách 3 (ghi).
 2. **Mount Google Drive Desktop cục bộ** — trên máy này (thư mục làm việc gốc "Sieu Thi VW Online"),
    Google Drive đồng bộ sẵn tại `G:\My Drive`, trong đó `G:\My Drive\Bit\` = đúng folder "Bit" ở
    trên. Đọc thẳng bằng Read/Bash như file thường (ví dụ
-   `Read("/g/My Drive/Bit/Toán_MathSpace/...")`), không cần connector, ổn định hơn nhiều. Cách này
-   được dùng lần đầu 26/9/2026 khi connector lỗi — xem
+   `Read("/g/My Drive/Bit/Toán_MathSpace/...")`), không cần connector, ổn định hơn nhiều — nhưng
+   CHỈ ĐỌC được (file Google-native như Sheet chỉ là file trỏ cục bộ, không sửa được qua đường này).
+3. **Composio** (`config/composio.py`, entity `duyen-brain`) — dùng khi cần GHI (đặc biệt Google
+   Sheet gốc, ví dụ Sheet "Game Ôn Tập - Bit" dưới đây) mà connector MCP đang lỗi. Cách dùng:
+   `from config.composio import execute_tool; execute_tool("GOOGLESHEETS_BATCH_UPDATE", {...})`.
+   Thiết lập lần đầu 27/9/2026 (copy nguyên khung từ project "AI agent"/Vietwise, xem comment đầu
+   file `config/composio.py`) — **`config/`, `.env`, `requirements.txt` ở gốc vault KHÔNG PHẢI
+   rác**, đừng `git clean`/xoá khi dọn dẹp. `.env` chứa `COMPOSIO_API_KEY` (dùng chung tài khoản đã
+   có) + `COMPOSIO_ENTITY_ID=duyen-brain` (đã gitignore, không commit).
+   Cả 2 cách đọc và ghi này được dùng lần đầu 26-27/9/2026 khi connector lỗi — xem
    [raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md](../raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md).
 
 Ngược lại, có 1 file trên Drive do AI ghi (ngoại lệ duy nhất) —
@@ -35,6 +43,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 
 ## Công việc
 
+- ⭐ [bit-chien-luoc-tong-the.md](cong-viec/bit-chien-luoc-tong-the.md) — **Tầng trên cùng (27/9)**: chiến lược tư duy lại từ đầu — cây mục tiêu A/B/C/D, 5 giai đoạn + 4 cổng quyết định, chỉ số từng giai đoạn, ngân sách tải, sổ rủi ro, phân vai/model agent. Các trang dưới là kho dữ kiện.
 - [bit-ke-hoach-thi-lop-6-clc.md](cong-viec/bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC, hồ sơ Bit + 5 trường mục tiêu đã có, đang chờ xác nhận phạm vi trước khi dựng roadmap.
 - [bit-tkb-tuan-chuan.md](cong-viec/bit-tkb-tuan-chuan.md) — TKB tuần đã dọn gọn (khung cố định + lịch mốc thi tổng hợp), bản nháp chờ Duyên verify.
 - [bit-roadmap-on-luyen.md](cong-viec/bit-roadmap-on-luyen.md) — Roadmap ôn luyện chia theo 8 chặng thi (neo vào mốc thi thật, mức dồn sức 1-5/chặng), dùng làm nguồn cho lịch tự động.
@@ -49,6 +58,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-dgs-tieu-chi-chon-loc-va-luan.md](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md) — **Hồ sơ DGS**: định hướng 3C của trường, tiêu chí chọn lọc theo từng vòng, 10 tiêu chí làm nổi bật trong luận của Bit + ma trận 6 câu + đánh giá 3 bài Q1-Q3 của Bit + nhận xét cô Cathy + outline Q4 (cập nhật 2026-09-24).
 - [bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md](khai-niem/bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md) — **Toán MathSpace lớp 5**: bản đồ 2 chuyên đề (phân số/hỗn số/lời văn; số thập phân/%), chìa khoá từng dạng (khử liên tiếp, 3 dạng hai tỉ số, công việc chung, tỉ lệ), nguồn đề thi thật.
 - [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động + cấu trúc viết lại câu (sentence transformation), tổng hợp từ giáo trình Up English.
+- [gen-bit.md](khai-niem/gen-bit.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bit](../bit.md).
 
 ## Quy trình
 

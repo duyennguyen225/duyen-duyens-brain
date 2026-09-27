@@ -1,0 +1,2 @@
+composio==0.21.1  # PHẢI ghim — bản 1.0.0rc trở lên đổi API tools.execute(), hỏng config/composio.py
+python-dotenv>=1.0

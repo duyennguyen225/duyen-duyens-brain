@@ -1196,3 +1196,73 @@ khác hẳn TIMO/ITMC (không phải dạng luyện đề). Sửa lại khuyến
 **nhắc Bit nhớ lịch** gần ngày thi (12-17/10) để giữ phong độ luyện skill English hiện có và thể
 hiện tốt nhất — việc này giao cho skill `bit-lich-trinh` chèn nhắc vào thời gian biểu tuần đó khi
 tới lượt.
+
+## [2026-09-27] lint | Cập nhật lịch CN 27/9: Q2/Q3 đã gửi cô, MathSpace bù thay GMA, nghỉ bóng rổ chiều
+
+Duyên báo: Q2, Q3 đã gửi cô (bỏ việc gửi tối CN, chỉ còn Q4); tối T7 26/9 có sự cố "chiến tranh lạnh
+gia đình" nên Bit nghỉ buổi MathSpace, học bù sáng CN 8h30-11h00 (thay cho GMA/Luyện Não, GMA nghỉ);
+chiều CN nghỉ bóng rổ, giữ Scratch, dời bài tập Văn (buổi CN 20/9 còn nợ) vào chỗ trống chiều. Cũng
+xác nhận T7 không hẹn nhà c Ngọc (phương án B). Trước khi sửa, đã hỏi lại giờ học bù cụ thể và gợi ý
+Duyên cân nhắc giãn nhẹ 1-2 việc tối nay (đúng nguyên tắc "target vừa phải" mới viết) vì lịch CN vốn
+đã dày — Duyên chỉ xác nhận thay đổi giờ học, không yêu cầu giãn thêm nên giữ nguyên các mục còn lại.
+Sửa hàng CN 27/9 + mục "⏰ Nhắc Duyên" + "Mục tiêu tuần" mục 1 + "Câu hỏi cần Duyên trả lời" mục 2 +
+thêm lịch sử cập nhật lần 8 trong `bit-thoi-gian-bieu-hien-tai.md`. Duyên báo sẽ cung cấp dữ liệu
+giải mã gen + lối sống biểu sinh cả gia đình cho 1 phiên phân tích riêng sau — chưa cần làm gì ở
+phiên này, ghi nhận để không quên.
+
+## [2026-09-27] production | Chiến lược tổng thể tư duy lại từ đầu (tầng trên cùng)
+
+Duyên yêu cầu bỏ khung cũ, nghĩ lại hoàn toàn dưới góc nhìn chuyên gia; các trang cũ chỉ là tham
+khảo. Tạo `wiki/cong-viec/bit-chien-luoc-tong-the.md`. Nhận định chính: (1) "80% học bổng" do Hội
+đồng xét theo hồ sơ tài chính gia đình [CT], nên một nửa mục tiêu #1 là việc của ba mẹ và trước giờ
+chưa có kế hoạch nào; (2) DGS chọn theo độ phù hợp, ĐGNL chỉ là ngưỡng lọc, nên đòn bẩy lớn nhất là
+trải nghiệm thật, đặc biệt Community (điểm yếu 4,5/10) → đề xuất "dự án cộng đồng nhỏ do Bit tự
+chọn" gắn Scratch/tiếng Anh, một việc chạm 6 đích; (3) hệ thống đang hết công suất (~20h lớp ngoài
+giờ/tuần), nên dùng "ngân sách tải": việc mới phải thay việc cũ; (4) chưa có bài thi thử ĐGNL nào
+trước 18/10; (5) mốc hành chính DGS (đăng ký 12/10) chưa ai theo dõi. Kiến trúc mới: cây mục tiêu
+A/B/C/D, 5 giai đoạn + 4 cổng quyết định (G4 cần chốt trước ngưỡng tài chính), 3 kịch bản CLC,
+chỉ số dẫn trước từng giai đoạn, sổ rủi ro 6 mục, phân model (Opus điều phối / Haiku tra cứu /
+Sonnet sản xuất; agent không ghi thẳng vào wiki). Link từ hub Bit + index cong-viec.
+
+## [2026-09-27] ingest | Giải mã gen (GMG) cả gia đình — 11 hồ sơ, chủ đề gom nhóm mới "gen"
+
+Duyên xin ingest toàn bộ dữ liệu giải mã gen từ folder Drive "Giải mã gene" trên tài khoản
+**ngohoangthanhp2@gmail.com** (khác tài khoản Drive công ty đang dùng cho các chủ đề khác). Kết nối
+Drive này lần đầu qua Composio (dùng lại repo "Siêu Thị VW Online AI agent" đã có sẵn tích hợp
+Composio), tạo entity riêng `duyen-personal-drive` (tách biệt hoàn toàn entity `vietwise` của công
+ty) — xem hướng dẫn kết nối trong [gen.md](gen.md). Chốt tổ chức theo "chủ đề gom nhóm" (không lập
+sub-brain riêng): `raw/giai-ma-gen/<người>/`, trang wiki tiền tố `gen-*.md`, hub `wiki/gen.md`.
+
+6 agent chạy song song, mỗi agent 1-3 người: Ông ngoại+Bà ngoại, Bác Thủy+Đan Anh, Duyên, Thành,
+Bit+Bool, Ngọc+Minh+Minh Khôi — tổng 11 hồ sơ. Đọc đầy đủ "Danh sách gen"/"Bản đồ lối sống"/transcript
+tư vấn; các báo cáo gen thô cực nặng (G-Pro/G-Stroke/G-Sleep/Genetica Kid đầy đủ, 80-90MB/người) và
+audio/video chỉ catalog link, không tải nội dung. Cập nhật thêm mục "Khái niệm" của hub
+[bit.md](bit.md) và [bool.md](bool.md) (Nhật Minh = Bit, Nhật Linh = Bool trong dữ liệu Drive).
+
+Phát hiện đáng chú ý cần Duyên lưu ý: Ông ngoại có nhiều chỉ số sức khoẻ bất thường thật + gen nguy
+cơ phình mạch não (chưa có MRI/CT sọ não); Duyên có G-Stroke 8/73 gen bất lợi 0 gen bảo vệ (đột quỵ)
++ thiếu máu thiếu sắt kéo dài 2 năm khám; Thành + Bác Thủy đều có đột biến ALDH2 (Asian Flush). Xác
+nhận nickname "Mỡ" = Minh Khôi (2 agent độc lập cùng kết luận từ đối chiếu file/transcript). Phát
+hiện mâu thuẫn tên giữa 2 nhánh (coach gọi nhầm Bác Thủy là "Ngọc" và gọi mẹ Minh Khôi là "Thủy") —
+chưa xác minh được, ghi câu hỏi mở trong [gen.md](gen.md) mục "Ghi chú/câu hỏi mở". Cũng phát hiện 1
+báo cáo "lối sống theo gen" của Đan Anh có genotype sai lệch so với báo cáo gen thật cùng người —
+nghi vấn chất lượng dữ liệu của thương hiệu coaching đó, đã ghi rõ trong [[gen-dan-anh]].
+
+Sự cố vận hành: 1 agent lỡ cài Composio + tạo file `.env` (chứa API key) ngay trong repo DUYÊN'S
+BRAIN thay vì dùng venv/config sẵn có của repo "AI agent" — đã phát hiện và dọn sạch (`.env` chưa bị
+git track/commit nên không rò rỉ) trước khi commit. Rút kinh nghiệm: lần sau ingest qua Composio,
+nhắc rõ hơn trong prompt agent là dùng NGUYÊN VẸN python/venv của repo khác, không tự cài gì vào vault.
+
+## [2026-09-27] production | Thiết lập Composio để ghi Google Sheet khi connector MCP lỗi
+
+Connector Drive MCP vẫn "session expired" không phục hồi được. Duyên tham chiếu phiên "Gia đình giải
+mã gen" (project riêng `LIFEAI's BRAIN/Song-thuan-gene`) đã dùng Composio SDK để nối Drive/Sheets —
+copy nguyên khung `config/composio.py` từ project "AI agent" (Vietwise, bản gốc có sẵn cả GOOGLESHEETS),
+đổi `ENTITY_ID` thành `duyen-brain`, dùng lại `COMPOSIO_API_KEY` đã có. Thêm `requirements.txt`
+(`composio==0.21.1`, `python-dotenv`), `.env` (gitignore), `.gitignore` thêm dòng loại trừ +
+cảnh báo không xoá 3 file này khi dọn dẹp (đã bị 1 phiên song song `git clean` mất 1 lần giữa chừng,
+phải tạo lại). Duyệt OAuth 2 lần cho GOOGLESHEETS mới thành công (2 lần đầu "hết hạn vì chưa hoàn tất
+trong 10 phút" — nghi do màn cảnh báo "unverified app" của Google cần bấm thêm Advanced). Xác nhận
+account nối đúng `ngohoangthanhp2@gmail.com`. Dùng `GOOGLESHEETS_BATCH_UPDATE` thêm dòng game Toán
+("Trạm Vũ Trụ Toán") vào Sheet "Game Ôn Tập - Bit" (tab "Untitled", A4:D4, công thức HYPERLINK) —
+đã đọc lại xác nhận công thức tính đúng. Cập nhật `wiki/bit.md` mục "Nguồn Drive" (thêm cách 3).

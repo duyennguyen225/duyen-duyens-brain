@@ -4,3 +4,10 @@
 *.tmp
 Thumbs.db
 .DS_Store
+
+# Composio (kết nối Drive/Sheets khi connector MCP tích hợp bị lỗi — xem config/composio.py).
+# KHÔNG PHẢI RÁC — đừng git clean/xoá config/, .env, requirements.txt ở gốc vault.
+.env
+__pycache__/
+*.pyc
+
