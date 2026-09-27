@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speed Rounds — bản in</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  :root { --display: "Bungee", "Arial Black", sans-serif; --body: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif; --ink: #22213a; --muted: #6b6784; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #d9d7e6; font-family: var(--body); color: var(--ink); }
+  .guide { max-width: 210mm; margin: 16px auto; padding: 16px 20px; background: #fff; border-radius: 12px; font-size: 14px; line-height: 1.55; }
+  .guide h1 { font: 400 22px var(--display); margin: 0 0 6px; color: #b3771a; }
+  .guide ol { margin: 8px 0 0; padding-left: 20px; }
+  .sheet { width: 210mm; height: 297mm; margin: 12px auto; background: #fff; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: repeat(3, 63mm); grid-template-rows: repeat(3, 88mm);
+    justify-content: center; align-content: center; page-break-after: always; break-after: page; }
+  .sheet .tag { position: absolute; top: 5mm; left: 0; right: 0; text-align: center; font-size: 8pt; color: #999; }
+  .cell { width: 63mm; height: 88mm; outline: .2mm dashed #bbb; outline-offset: -.1mm; padding: 1.2mm; }
+  .blank { background: #fff; }
+
+  /* Front */
+  .front { height: 100%; border-radius: 3.5mm; background: var(--cc); padding: 1.8mm; }
+  .front .p { height: 100%; border-radius: 2.4mm; background: #fff; display: flex; flex-direction: column; padding: 2.6mm 3mm 2.4mm; position: relative; overflow: hidden; }
+  .front .p::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 17mm; background: color-mix(in srgb, var(--cc) 22%, white); }
+  .front .p::before { content: none; }
+  .ban { position: relative; margin: -2.6mm -3mm 1.6mm; height: 30mm; overflow: hidden; border-bottom: .5mm solid var(--cc);
+    background: repeating-conic-gradient(from 0deg at 50% 60%, #ffffff22 0 8deg, transparent 8deg 20deg),
+      radial-gradient(circle at 50% 60%, color-mix(in srgb, var(--cc) 70%, white) 0%, var(--cc) 45%, color-mix(in srgb, var(--cc) 60%, #14152f) 100%); }
+  .ban .hero { position: absolute; left: 50%; top: 60%; transform: translate(-50%, -50%); width: 17mm; height: 17mm; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, color-mix(in srgb, var(--cc) 60%, white)); color: #14152f; display: grid; place-items: center; box-shadow: 0 0 0 .8mm #14152f, 0 0 0 1.5mm #fff; }
+  .ban .hero svg { width: 10mm; height: 10mm; }
+  .ban .sat { position: absolute; width: 7.5mm; height: 7.5mm; border-radius: 50%; background: #14152f; color: #fff; display: grid; place-items: center; border: .45mm solid #fff; }
+  .ban .sat svg { width: 4.4mm; height: 4.4mm; }
+  .ban .s1 { left: 4.5mm; top: 13.5mm; } .ban .s2 { right: 3.5mm; top: 14.5mm; } .ban .s3 { right: 12mm; top: 8mm; }
+  .ban .top { position: absolute; left: 2.4mm; right: 2.4mm; top: 2mm; }
+  .ban .cls .n { color: #14152f; } .ban .cls .s { color: #14152fcc; }
+  .ban .stars { position: absolute; left: 2.4mm; bottom: 1.4mm; display: flex; gap: .4mm; color: #ffc940; }
+  .ban .stars svg { width: 3.2mm; height: 3.2mm; fill: #ffc940; stroke: #14152f; stroke-width: 1.5; }
+  .ban .pw { position: absolute; right: 2mm; bottom: 1.4mm; font: 400 5.4pt var(--display); background: #14152f; color: #fff; padding: .5mm 1.2mm; border-radius: 1mm; }
+  .xp { font: 400 6.2pt var(--display); background: #ffc940; color: #2a1d00; padding: .3mm 1.2mm; border-radius: 1mm; }
+  .top { position: relative; display: flex; align-items: center; gap: 2mm; }
+  .emb { width: 10.5mm; height: 10.5mm; border-radius: 50%; background: var(--cc); color: #fff; display: grid; place-items: center; flex: none; box-shadow: 0 0 0 .7mm #fff, 0 0 0 1.2mm var(--cc); }
+  .emb svg { width: 6mm; height: 6mm; }
+  .cls { flex: 1; min-width: 0; }
+  .cls .n { font: 400 8.2pt/1.1 var(--display); color: var(--ink); }
+  .cls .s { font-size: 6pt; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .lang { font: 400 8pt var(--display); background: var(--ink); color: #fff; padding: .8mm 1.4mm; border-radius: 1.2mm; }
+  .q { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; font-size: 11pt; line-height: 1.32; padding: 2mm .5mm; }
+  .kh { border-top: .25mm dashed #0003; padding-top: 1.6mm; display: grid; gap: 1.2mm; }
+  .kh .kn { display: flex; justify-content: space-between; font-size: 6pt; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9mm; }
+  .steps span { font-size: 6.4pt; font-weight: 700; text-align: center; padding: .8mm 0; border-radius: 1.2mm; background: color-mix(in srgb, var(--cc) 20%, white); border: .2mm solid var(--cc); }
+  .ft { display: flex; justify-content: space-between; align-items: center; font-size: 6.6pt; font-weight: 700; color: var(--muted); }
+  .ft .code { font: 400 6.6pt var(--display); color: var(--cc); filter: brightness(.8); }
+
+  /* Back */
+  .back { height: 100%; border-radius: 3.5mm; background: var(--cc); padding: 1.8mm; }
+  .back .p { height: 100%; border-radius: 2.4mm; background: #fdfaf1; padding: 2.4mm 2.8mm; display: flex; flex-direction: column; gap: 1.6mm; }
+  .bh { display: flex; justify-content: space-between; align-items: center; }
+  .bh .t { font: 400 7.6pt var(--display); }
+  .bh .code { font: 400 6.4pt var(--display); color: var(--muted); }
+  .sec h4 { margin: 0 0 .6mm; font-size: 5.6pt; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .bs { list-style: none; margin: 0; padding: 0; display: grid; gap: .5mm; }
+  .bs li { display: grid; grid-template-columns: 11mm 1fr; gap: 1.2mm; font-size: 7pt; align-items: baseline; }
+  .bs b { font-size: 6pt; text-align: center; border-radius: 1mm; background: color-mix(in srgb, var(--cc) 28%, white); }
+  .good { margin: 0; font-size: 7.1pt; line-height: 1.35; }
+  .dig { margin: 0; font-size: 7.1pt; line-height: 1.32; font-weight: 700; padding: 1.2mm 1.6mm; border-radius: 1.6mm; background: color-mix(in srgb, var(--cc) 18%, white); }
+  .rule { margin-top: auto; font-size: 5.8pt; color: var(--muted); border-top: .25mm dashed #0002; padding-top: 1mm; text-align: center; }
+
+  @media print {
+    body { background: #fff; }
+    .guide { display: none; }
+    .sheet { margin: 0; }
+    .sheet .tag { display: none; }
+  }
+</style>
+</head>
+<body>
+<section class="guide">
+  <h1>Cách in thẻ 2 mặt</h1>
+  <ol>
+    <li>Mở file này bằng <b>Chrome</b> → bấm <b>Ctrl + P</b>.</li>
+    <li>Khổ giấy <b>A4</b>, lề (Margins) <b>None/Không</b>, tỉ lệ (Scale) <b>100% / Mặc định</b>, bật <b>Background graphics / Đồ hoạ nền</b>.</li>
+    <li>In 2 mặt: chọn <b>Print on both sides → Flip on long edge (lật theo cạnh dài)</b>. Máy không in 2 mặt tự động: in các trang lẻ (1,3,5,7) trước, lật xấp giấy theo cạnh dài, cho vào lại rồi in các trang chẵn (2,4,6,8).</li>
+    <li>8 trang = 4 tờ, mỗi tờ 9 thẻ. Nên in thử 1 tờ (trang 1-2) để kiểm tra mặt sau khớp mặt trước, rồi mới in hết.</li>
+    <li>Cắt theo đường nét đứt. Giấy dày (160-250gsm) hoặc ép plastic sẽ bền hơn.</li>
+  </ol>
+</section>
+<div id="sheets"></div>
+
+<script src="bit-speed-rounds-data.js"></script>
+<script>
+(function () {
+  const CL = window.SR_CLASSES, KH = window.SR_KHUNG, CARDS = window.SR_CARDS;
+  const ICONS = window.SR_ICONS, MS = window.SR_MASCOTS, XPF = window.SR_XP;
+  const svg = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${ICONS[n]}</svg>`;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const labels = k => k === 1 ? ["Ý", "Vì sao", "Ví dụ", "Vậy nên"] : ["Chuyện", "Nghĩ", "Làm", "Học"];
+
+  const front = c => { const cl = CL[c.c], ms = MS[c.c], xp = XPF(c), n = xp >= 200 ? 3 : xp >= 150 ? 2 : 1;
+    const star = `<svg viewBox="0 0 24 24">${ICONS.star}</svg>`;
+    return `<div class="front" style="--cc:${cl.color}"><div class="p">
+    <div class="ban">
+      <div class="sat s1">${svg(ms.sats[0])}</div><div class="sat s2">${svg(ms.sats[1])}</div><div class="sat s3">${svg(ms.sats[2])}</div>
+      <div class="hero">${svg(ms.hero)}</div>
+      <div class="top"><div class="cls"><div class="n">${esc(cl.name)}</div><div class="s">Câu ${c.c.slice(1)} form DGS</div></div><div class="lang">${c.lang === "vi" ? "VN" : "EN"}</div></div>
+      <div class="stars">${star.repeat(n)}</div><div class="pw">${esc(ms.power)}</div>
+    </div>
+    <div class="q">${esc(c.q)}</div>
+    <div class="kh">
+      <div class="steps">${labels(c.k).map(l => `<span>${l}</span>`).join("")}</div>
+      <div class="ft"><span>20s nghĩ · 60s nói</span><span class="xp">+${xp} XP</span><span class="code">${c.id}</span></div></div>
+  </div></div>`; };
+
+  const back = c => { const cl = CL[c.c], kh = KH[c.k], st = c.lang === "vi" ? kh.vi : kh.en; return `<div class="back" style="--cc:${cl.color}"><div class="p">
+    <div class="bh"><span class="t">GỢI Ý CHO BA MẸ</span><span class="code">${c.id}</span></div>
+    <div class="sec"><h4>Khung ${c.k}</h4><ul class="bs">${labels(c.k).map((l, i) => `<li><b>${l}</b><span>${esc(st[i])}</span></li>`).join("")}</ul></div>
+    <div class="sec"><h4>Câu trả lời tốt thường có</h4><p class="good">${esc(c.good)}</p></div>
+    <div class="sec"><h4>Nói chung chung thì hỏi 1 câu</h4><p class="dig">${esc(c.dig)}</p></div>
+    <div class="sec"><h4>Dấu vân tay</h4><p class="good">Chi tiết chỉ Bit có: tên người thật, con số, âm thanh, cảm giác, so sánh từ thế giới của Bit (Goku, robot, vũ trụ…).</p></div>
+    <div class="rule">Ghi đúng lời Bit · không sửa từ · không gợi đáp án</div>
+  </div></div>`; };
+
+  let html = "";
+  for (let s = 0; s * 9 < CARDS.length; s++) {
+    const group = CARDS.slice(s * 9, s * 9 + 9);
+    const cells = Array.from({ length: 9 }, (_, i) => group[i]);
+    html += `<div class="sheet"><div class="tag">Tờ ${s + 1} — MẶT TRƯỚC</div>${cells.map(c => `<div class="cell">${c ? front(c) : ""}</div>`).join("")}</div>`;
+    // Mặt sau: đảo cột trong từng hàng để khớp khi lật theo cạnh dài
+    const mirrored = [];
+    for (let r = 0; r < 3; r++) for (let col = 2; col >= 0; col--) mirrored.push(cells[r * 3 + col]);
+    html += `<div class="sheet"><div class="tag">Tờ ${s + 1} — MẶT SAU</div>${mirrored.map(c => `<div class="cell">${c ? back(c) : ""}</div>`).join("")}</div>`;
+  }
+  document.getElementById("sheets").innerHTML = html;
+})();
+</script>
+</body>
+</html>

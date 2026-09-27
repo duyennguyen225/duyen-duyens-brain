@@ -304,7 +304,7 @@ tháng (rà chiến lược + sổ rủi ro) · tại mỗi cổng (họp quyế
 
 1. ~~Duyệt trục lõi "Tư duy & Giọng riêng"~~ ✅ Duyên duyệt 27/9.
 2. Dự án cộng đồng nhỏ do Bit dẫn (P3): nguyên tắc "Bit tự chọn, ba mẹ gợi mở".
-3. Ảnh 4x6 + ngày nộp bản viết tay (5-9/10): ai phụ trách.
+3. ~~Ảnh 4x6 + ngày nộp bản viết tay (5-9/10): ai phụ trách~~ ✅ Duyên lo (27/9).
 4. Tiêu chí chọn trường cuối cùng (mục 4): chốt trước 28/2/2027.
 5. ~~Gọi hotline DGS~~ → **hoãn tới G3** (Duyên, 27/9), đã đưa vào Lịch nhắc bên dưới.
 
@@ -317,7 +317,7 @@ việc nào tới hạn trong tuần sắp tới thì đưa lên mục "⏰ Nh�
 
 | Nhắc từ | Việc | Trạng thái |
 |---|---|---|
-| 28/9 | Ảnh 4x6 + chọn ngày nộp bản luận viết tay (5-9/10, ngày thường) | Chờ |
+| 28/9 | Ảnh 4x6 + chọn ngày nộp bản luận viết tay (5-9/10, ngày thường) | **Duyên phụ trách** (27/9) · đã đưa vào lịch tuần 28/9-4/10 |
 | 19/10 | Gợi mở để Bit chọn hướng dự án "Game lan toả đam mê" (hạn chọn 25/10) | Chờ |
 | 26/10 | Đổi thẻ Speed Rounds sang dạng đề giữa HK1; từ 1/11 sang dạng PET | Chờ |
 | 1/11 | Bắt đầu theo dõi lịch Hội thi Tin học trẻ mùa 2027 (Bảng A Scratch) | Chờ |

@@ -4,125 +4,122 @@
 đổi nên đi qua skill để log lại đúng nguồn). Đây là bản chốt của tuần hiện tại: khung cố định +
 trọng tâm ôn thi theo chặng + việc phát sinh, đã kiểm tra không chồng lấn theo
 [[bit-quy-trinh-len-lich-va-muc-tieu]] bước 2. Tự động cập nhật mỗi tối Chủ nhật và bất cứ khi nào
-Duyên báo thay đổi.
+Duyên báo thay đổi. Tầng trên cùng: [[bit-chien-luoc-tong-the]] (mâu thuẫn thì trang đó thắng).
 
-> Cập nhật lần cuối: **2026-09-27 (lần 8)** · Nguồn: yêu cầu trực tiếp của Duyên (Q2/Q3 đã gửi cô;
-> tối T7 nghỉ MathSpace do sự cố gia đình, học bù CN sáng; GMA nghỉ; chiều CN nghỉ bóng rổ).
+> Cập nhật lần cuối: **2026-09-27 (lần 9, tối CN — dựng tuần mới)** · Nguồn: chạy skill định kỳ +
+> Duyên báo 27/9 21h (Q4 chưa gửi cô, Bit đang làm, mục tiêu gửi tối nay; Duyên lo ảnh 4x6).
 
 ## Đang ở đâu
 
 | | |
 |---|---|
-| Tuần này | Thứ 2 21/09 – Chủ nhật 27/09/2026 (T2-T4 đã qua, T5 24/9 là hôm nay — phần còn lại của tuần là T5 tối → CN) |
-| Chặng hiện tại | [[bit-roadmap-on-luyen#chặng-1-nước-rút-viết-luận-dgs-1409--04102026--mốc-lớn-1-đã-bắt-đầu\|Chặng 1 — Nước rút viết luận DGS]] (mức dồn sức: 5/5) |
-| Mốc gần nhất | **11 ngày** tới hạn nộp **tranh phòng chống ma túy** cho GV Mĩ thuật (05/10, T2) · **11 ngày** tới hạn nộp luận DGS bắt đầu (05/10) · **24 ngày** tới thi ĐGNL DGS (18/10) |
-| Sự kiện trong tuần | **25/9 (T6): Trung thu** — nghỉ Toán Bà Giáo 2, 16h đón Bit + Bool đi thẳng về bà ngoại (cách nhà 20km), ngủ lại · **26/9 (T7)**: rời nhà bà **6h30** để kịp UP-ENG **7h45-9h45** · **27/9 (CN)**: 9h-12h đi luyện não |
-| Việc phát sinh tuần này | **Vẽ tranh phòng chống ma túy** — đã có thể lệ đầy đủ (xem mục riêng bên dưới), khởi động T7 + CN |
-| Ưu tiên hiện tại | **DGS #1** — tuần này là tuần cuối track "DGS_Ôn LUẬN" gốc, ngay trước 2 tuần tải nặng nhất (28/9-4/10 và 5-12/10). Xem [[bit-roadmap-on-luyen]] mục "Lộ trình chi tiết DGS". |
+| Tuần này | Thứ 2 28/09 – Chủ nhật 04/10/2026 |
+| Giai đoạn | **P1 — Hồ sơ DGS** (27/9 – 12/10) theo [[bit-chien-luoc-tong-the]] mục 4-5 · tỷ trọng DGS/CLC 80/20 · 🔴🔴 **tuần tải nặng nhất cả năm** · = [[bit-roadmap-on-luyen]] Chặng 1 (mức dồn sức 5/5) |
+| Mốc gần nhất | **T2 05/10 (còn 7 ngày tính từ T2 28/9)**: nộp **tranh phòng chống ma túy** + mở cửa nộp **luận DGS viết tay** (5-9/10, ngày thường) · **12/10**: cổng G1 (hồ sơ đủ) · **18/10: thi ĐGNL DGS** (còn 20 ngày) |
+| Luận — hiện trạng | Q1-Q3 (lớp cô Cathy) đã có; Q2, Q3 đã gửi cô bản sửa lần 1 · **Q4 (câu 5 form — khó khăn gia đình thời covid): Bit đang hoàn thiện tối 27/9, gửi cô tối nay** · Còn **3 câu form chưa có bài**: câu 4 *Family's story*, câu 1 *English journey* (cần số liệu), câu 6 *Anything else* (Q3 Passion là ứng viên). Chỉ còn **2 buổi Present** tuần này (T2 28/9, T6 2/10) |
+| Việc phát sinh chưa xử lý | Nội dung MathSpace học bù sáng CN 27/9 → Duyên cập nhật sau để dựng game tuần mới |
+| Ưu tiên | Đường găng = **luận** > tranh (có hạn cứng) > ôn tuần. CLC giữ nguyên các lớp đang có, **không mở việc CLC mới** (chỉ số P1). Không thêm việc mới vào tuần 🔴🔴 (quy tắc 5, mục 6 chiến lược) |
 
 ## ⏰ Nhắc Duyên
 
-- **Tối T6 25/9 (sau Present 20h hoặc khi có phiếu bài)**: gửi phiếu bài tuần này (Math, Science, English, Toán, Tiếng Việt) để dựng game ôn tuần theo skill `game-hoa-bai-hoc` — cần có **trước T7 14h30** (game Science + English) và **CN 12h45** (tổng hợp). Mình không tự nhắn được khi bạn chưa mở phiên — hãy mở phiên và nhắn "nhắc phiếu bài" là mình dựng ngay; nếu muốn mình được nhắc tự động (routine chạy nền) thì báo mình để thiết lập.
-- ~~**T7 sau 14h30**: gửi cô Cathy Q2, Q3~~ **đã gửi (Duyên xác nhận 27/9)** · **CN**: gửi Q4 (sau 8h30).
+- **Tối nay 27/9**: gửi cô Cathy **Q4** (Bit đang làm). Nếu quá 21h40 chưa xong → gửi bản đang có, ghi chú với cô là bản nháp; không kéo Bit quá giờ lên giường 22h.
+- **Từ T2 28/9 — Duyên phụ trách**: chụp **3 ảnh 4x6** cho hồ sơ DGS + **chọn 1 ngày thường 5-9/10 để nộp bản luận viết tay** (trường không nhận T7-CN). Gợi ý: nộp **T5 8/10 hoặc T6 9/10** để còn 5-7/10 chép tay bản chính, và vẫn còn 1 ngày dự phòng.
+- **T2 5/10 sáng**: mang tranh A3 lên trường nộp GV Mĩ thuật (không ghi tên lên mặt tranh — hỏi cô cách dán nhãn).
+- **Phiếu bài tuần + nội dung MathSpace buổi bù 27/9**: gửi mình khi có để dựng game theo skill `game-hoa-bai-hoc` (ôn tuần Cambridge T7-CN + game MathSpace tuần mới). Chưa có game thì slot ôn giữ nguyên, ôn hỏi-đáp nhanh.
+- Thẻ **Speed Rounds #1** (chủ đề 6 câu luận) và **đề thi thử ĐGNL** đang được dựng — sẽ gửi Duyên duyệt trước khi dùng.
+
+## Trục lõi "Tư duy & Giọng riêng" — việc hằng ngày tuần này (không thêm giờ)
+
+Theo [[bit-chien-luoc-tong-the]] mục 3, chỉ số P1: Speed Rounds ≥4 buổi/tuần · nhật ký chất liệu ≥5/7 tối.
+
+- **Speed Rounds (10 phút trong slot 6h00-7h00 luyện não)**: rút 1 thẻ bộ #1 → Bit 20 giây nghĩ → 60 giây nói theo khung *Ý – Vì sao – Ví dụ – Vậy nên* hoặc *Chuyện – Nghĩ – Làm – Học*. Ngày chẵn tiếng Việt, ngày lẻ tiếng Anh. **Tuần này ưu tiên thẻ của câu Bit sắp viết tối đó** → sáng nói, tối viết (nói ra chất liệu trước, viết đỡ bí). Ba mẹ ghi nhanh 3 chỉ số (độ trễ, đủ khung 0-4, dấu vân tay có/không), không chấm trước mặt Bit.
+- **Nhật ký chất liệu (2-3 phút trong slot Chia sẻ tối)**: *"Hôm nay có lúc nào con nghĩ khác mọi người / bí rồi gỡ được / giúp được ai không?"* — ghi **đúng lời Bit**, không sửa câu. Tuần này là kho trực tiếp cho câu 4 và câu 6.
+- Ngày nào tối quá kín (T3, T5, T6): chỉ giữ nhật ký 1 câu, bỏ Speed Rounds sáng nếu Bit mệt — **ngủ thắng**.
 
 ## Quy tắc ôn tập & game (Duyên chốt 24/9 — áp dụng từ tuần này trở đi)
 
 1. **Các môn trên lớp (trường)** — phiếu bài 5 môn: English, Science, Math (Cambridge), Toán và Tiếng
    Việt (VN). Hoàn thành phiếu học + làm bài **trong ngày** (giờ BTVN sau trường), không dồn cuối tuần.
-   **Cuối tuần (từ tối T6) "Ôn tập kiến thức tuần"**: tổng hợp 3 môn Cambridge — Math, Science,
-   English — rải T6/T7/CN, gọn (20-40 phút/lần).
+   **Cuối tuần "Ôn tập kiến thức tuần"**: tổng hợp 3 môn Cambridge — Math, Science, English — gọn
+   (20-40 phút/lần).
 2. **Các môn học thêm ở trung tâm** (UP-ENG, Present/luận DGS, Toán Bà Giáo, Văn, MathSpace...) — **ngay
    tối hôm học** ôn lại nhẹ nhàng để ghi nhớ (10-20 phút); **nếu còn sức thì hoàn thiện luôn bài tập**,
-   nếu không thì xếp vào **buổi gần nhất** để làm bài tập + học lại kiến thức lớp đó. **Không để đến tối
-   trước buổi học kế tiếp của tuần sau mới làm.**
+   nếu không thì xếp vào **buổi gần nhất**. **Không để đến tối trước buổi học kế tiếp của tuần sau mới làm.**
 3. **Cân bằng nghỉ ngơi và học** — không bắt buộc mỗi tối đều có giờ học. Tối nào đã có lớp dài
-   hoặc hoạt động nặng (MathSpace, Karate, Trung thu...) thì chỉ giữ phần ghi nhớ tối thiểu hoặc để trống,
-   chuyển việc sang buổi nhẹ hơn gần nhất. Mỗi ngày phải có khoảng tự do/chill thật, không xếp kín.
-4. **Mọi phần ôn luyện đều có game đi kèm** (🎮). Đã có sẵn: game UP-ENG Day 10-11
-   ([ngân hàng câu hỏi](../../raw/bit/2026-09-21-up-english-game-day10-11-ngan-hang-cau-hoi.js)). Chưa có:
-   game Math/Science/English Cambridge tuần này, Toán VN, Tiếng Việt — cần nội dung phiếu bài tuần
-   để dựng theo skill `game-hoa-bai-hoc` (xem câu hỏi 1 bên dưới). **Slot nào chưa kịp có game thì
-   ôn bằng hỏi-đáp nhanh từ phiếu bài, giữ nguyên khung giờ**, game đến sau thì thay vào.
+   hoặc hoạt động nặng thì chỉ giữ phần ghi nhớ tối thiểu hoặc để trống. Mỗi ngày phải có khoảng
+   tự do/chill thật, không xếp kín.
+4. **Mọi phần ôn luyện đều có game đi kèm** (🎮) — dựng theo skill `game-hoa-bai-hoc` khi có nội
+   dung. **Slot nào chưa kịp có game thì ôn bằng hỏi-đáp nhanh, giữ nguyên khung giờ.**
 
-## Lịch tuần chi tiết (24-27/9/2026) — khung cố định + BTVN + ôn tập có game
+## Lịch tuần chi tiết (28/9 – 4/10/2026)
 
-Nguồn khung cố định: [[bit-tkb-tuan-chuan]] mục 1. Nguyên tắc: "học hôm nào tối đó làm bài, ôn lại
-trước buổi tiếp theo" áp dụng cho môn có bài tập (Present/luận DGS, Toán Bà Giáo, Văn, UP-ENG),
-không áp cho Karate/Bóng rổ/Piano/GMA. **Science: không thêm buổi học mới** (rotation gốc chỉ vào
-Tuần 15-16, ~9-22/11) — chỉ ôn lại phiếu bài Science tuần này. **Mọi ngày**: 6h00-7h00 tắm nắng + luyện
-não · 22h00 lên giường · 22h30 ngủ · Chia sẻ gia đình 20-30 phút ngay sau hoạt động cuối ngày.
+Nguồn khung cố định: [[bit-tkb-tuan-chuan]] mục 1. **Mọi ngày**: 6h00-7h00 tắm nắng + luyện não
+(gồm 10' Speed Rounds) · 22h00 lên giường · 22h30 ngủ · Chia sẻ gia đình 20-30 phút ngay sau hoạt
+động cuối ngày (gồm 2-3' nhật ký chất liệu).
 
-*(T2-T4 đã qua — xem lịch sử cập nhật ngày 22-23/9 nếu cần đối chiếu; bảng dưới chỉ giữ phần còn lại của tuần.)*
+**Luận tuần này**: 6 slot, tổng ~4h30. Nội dung cụ thể từng slot phụ thuộc cô Cathy giao gì ở 2 buổi
+Present (T2, T6). Thứ tự mặc định nếu cô không chỉ định khác: **sửa Q4 theo nhận xét → câu 4 Family's
+story → câu 1 English journey → câu 6 Anything else** (câu 6 có thể dựng từ Q3 Passion). Mỗi câu
+theo nhịp **nói trước (Speed Round sáng / Chia sẻ) → viết nháp → cô nhận xét**. Mục tiêu tuần: **cả 3
+câu mới có bản nháp đầu đến tay cô trước CN 4/10**, để tuần 5-9/10 chỉ còn hoàn thiện + chép tay.
 
-| Ngày | Sáng – trưa | Chiều (sau 16h) | Lớp / năng khiếu cố định | Ôn tập & làm bài tối | Chia sẻ gia đình |
+| Ngày | Sáng – trưa | Chiều (sau 16h) | Lớp / năng khiếu cố định | Tối (sau lớp) | Chia sẻ gia đình |
 |---|---|---|---|---|---|
-| **T5 24/9** (hôm nay) | 7h30-16h00 trường | 16h00-16h45 **BTVN/phiếu bài** trong ngày · 16h45-17h30 nghỉ, ăn nhẹ · **soạn đồ về bà ngoại**: sạc thiết bị (máy học Present), phiếu bài + sách Cambridge, đồ vẽ nếu có | 17h30-20h45 **MathSpace** (tự học Toán CLC) | **Không thêm bài Toán** — MathSpace 3h15 đã là tối dài. **Chỉ có buổi Duyên gợi mở Q4** ngay trong slot Chia sẻ (nói chuyện, không ép viết): làm rõ các ý con chưa nói được; nếu Bit còn hứng thì tự ghi ý/viết nháp phần đã rõ 15-20' (không bắt buộc, không quá 21h40) rồi nghỉ, lên giường 22h | 20h45-21h15 (gợi mở Q4 — Duyên) |
-| **T6 25/9** ⭐ Trung thu | 7h30-16h00 trường | **16h00 đón Bit + Bool → đi thẳng về bà ngoại** · **17h00-17h35 Bit làm phần Q4 đã rõ ý** (sau buổi gợi mở T5; mang bản này vào Present 19h) · 17h35-17h55 **BTVN/phiếu bài** (nếu có) | ~~Toán Bà Giáo 2~~ **nghỉ** · **19h00-20h00 Present online** từ nhà bà ngoại (ôn luận DGS — mang phần Q4 Bit đã làm + bản sửa dở Q2, Q3 hỏi cô Cathy) | **17h55-18h15 Ôn tuần #1 — Math (Cambridge)** hỏi-đáp nhanh từ vở/sách (chưa có phiếu bài + game; game dựng tối T6 cho các buổi sau) — ngắn 20', vì là tối Trung thu · 18h15-19h ăn tối, nghỉ, chuẩn bị Present · sau Present: ghi nhớ nhẹ 5-10' (Bit kể lại điều cô Cathy dạy trên đường đi/lúc ăn bánh) — **bài tập Present (outline Q4) dời sang T7 chiều 13h30**, buổi gần nhất · **20h00 đi chơi Trung thu**, không thêm bài · ngủ lại nhà bà ngoại | Ăn Trung thu cùng gia đình (thay slot Chia sẻ) · cố gắng về nhà bà 21h30, lên giường **22h** để dậy 5h50 |
-| **T7 26/9** | **5h50 dậy** · 6h00-6h20 luyện não nhanh + ăn sáng · **6h30 rời nhà bà (20km)** · **7h45-9h45 UP-ENG** (Bit) · cùng lúc Bool + ba mẹ đi công viên chơi chút (mẹ/ba ghé mua **giấy A3 + màu** cho tranh) → về nhà làm việc/học tập · 10h15-10h45 nghỉ, ăn nhẹ · **10h45-11h15 làm bài tập UP-ENG + ghi chú Day 11 ngay khi còn nhớ** (hoàn thiện luôn trong hôm nay) · **11h15-12h00 luận: sửa Q3** (tiếp bản đang sửa dở) · nghỉ trưa | **13h30-15h30 cả nhà học bài, ôn tập cùng nhau**: 13h30-14h30 **luận: sửa Q2** (tiếp bản đang sửa dở) · **14h30-14h40 gửi cô Cathy Q2 + Q3** (bản sửa theo nhận xét lần 1) · 14h40-15h10 **🎮 Ôn tuần #2 — Science + English (Cambridge)** · 15h10-15h40 nghỉ, ăn nhẹ, chuẩn bị đi Piano | 15h45-17h00 **Piano** → 17h00-18h30 **Karate** (Bit + Bool cùng đi Võ) | **A — có hẹn nhà c Ngọc (chưa chốt)**: không thêm bài tối (đã kín UP + Piano + Karate + đi chơi); game UP Day 11 dời CN 12h45; **viết nháp Q4 dời sang CN sáng 7h-8h30** (thời lượng CN sáng đã tính sẵn); vẽ tranh buổi 1 dời sang 28/9-2/10. **B — không hẹn (tối căng có chủ đích để tăng tốc luận)**: 19h00-19h20 🎮 game UP Day 11 · **19h20-20h20 luận: viết nháp Q4** (theo outline đã hỏi cô Cathy T6) · 20h20-21h vẽ tranh buổi 1 (**chỉ khi Q4 nháp xong đúng giờ — vẽ ưu tiên sau luận**, không thì nghỉ) · 21h-21h30 chill (nghe nhạc/đọc sách) · lên giường 22h | 21h30-22h00 (A: linh hoạt theo giờ về) |
-| **CN 27/9** | 6h00-7h30 cả nhà đi dạo sớm (gộp tắm nắng + luyện não) · 7h00-8h30 **luận: hoàn thiện viết Q4** (Q2, Q3 **đã gửi cô** — không còn việc gửi tối nay nữa) · **8h30 gửi cô Q4** · **8h30-11h00 MathSpace (học bù)** — thay cho GMA/Luyện Não hôm nay (**GMA nghỉ**), bù lại buổi tối T7 26/9 phải nghỉ do sự cố gia đình · nghỉ trưa · 12h45-13h25 **🎮 Ôn tuần #3 — tổng hợp Cambridge** (Math/Science/English) | **14h00-15h15 Scratch** (giữ nguyên) · **bóng rổ nghỉ chiều nay** · **15h15-16h00 làm bài tập Văn của buổi CN 20/9** (dời từ sáng vì trùng giờ MathSpace bù) | 17h00-19h00 **Văn (Next Nobel)** | 19h30-20h00 ôn lại nhẹ bài Văn vừa học (ghi nhớ) · **20h00-20h50 luận: đọc lại Q2, Q3 đã gửi + tiếp tục hoàn thiện Q4** (nếu cô nhận xét kịp trong hôm nay thì sửa luôn, không thì để bình thường) · 20h50-21h15 rà nhẹ, chuẩn bị tuần mới · 21h15-21h25 tổng kết tuần ngắn (theo [[bit-quy-trinh-len-lich-va-muc-tieu]]) | 21h30-21h50 (rút gọn, lên giường 22h) |
+| **T2 28/9** | 7h30-16h00 trường | 16h00-16h40 BTVN/phiếu bài · 16h40-17h40 **✍️ Luận #1**: sửa Q4 nếu cô đã nhận xét; chưa có thì **nói rồi ghi ý câu 4 Family's story** (khung Chuyện – Nghĩ – Làm – Học) để mang vào Present · 17h40-18h00 nghỉ, ăn nhẹ | **18h00-19h00 Present** (cô Cathy: Q4 + giao câu mới) | 19h00-19h40 ăn tối · 19h40-20h25 **🎨 Tranh buổi 1**: chốt ý tưởng "nói không + tìm người giúp" (Bit tự nghĩ) + khẩu hiệu nháp + phác lên A3 · 20h25-20h45 ghi nhớ nhẹ điều cô Cathy dặn | 21h00-21h30 |
+| **T3 29/9** | 7h30-16h00 trường | 16h00-16h40 BTVN · 16h40-17h15 **✍️ Luận #2** (35'): viết nháp câu cô giao T2 (tiếp phần ý đã nói) | 17h30-19h00 **Bóng rổ** · 20h00-21h00 **Toán Bà Giáo 1** | 19h00-20h00 ăn tối, nghỉ · sau Toán: ghi nhớ 5-10', **bài tập Toán BG1 dời T4** | 21h10-21h35 (rút gọn: nhật ký 1 câu) |
+| **T4 30/9** | 7h30-16h00 trường | 16h00-16h35 BTVN + **bài tập Toán BG1** · 16h35-17h05 **✍️ Luận #3** (30'): hoàn thiện nháp câu 1 → gửi cô nếu xong | **17h15-19h15 Võ (Karate)** | 19h15-20h00 ăn tối · 20h00-20h45 **🎨 Tranh buổi 2**: đi nét + tô màu chính · 20h45-21h15 **chill thật** | 21h15-21h45 |
+| **T5 1/10** | 7h30-16h00 trường | 16h00-16h40 BTVN · 16h40-17h15 **✍️ Luận #4** (35'): nháp câu tiếp theo (mang vào Present T6) | **17h30-20h45 MathSpace** | **Không thêm bài** (tối dài) · ghi nhớ MathSpace 5' | 20h50-21h15 (nhật ký 1 câu) |
+| **T6 2/10** | 7h30-16h00 trường | 16h00-16h30 BTVN · 16h30-17h15 **🎨 Tranh buổi 3**: hoàn thiện + viết khẩu hiệu đẹp → **tranh xong, cất phẳng** · 17h15-17h55 nghỉ, ăn nhẹ | **18h00-19h00 Present** · **20h00-21h30 Toán Bà Giáo 2** | 19h00-20h00 ăn tối · sau Toán: không thêm bài, **bài tập Toán BG2 dời T7** | 21h30-21h50 (rút gọn) |
+| **T7 3/10** | **7h45-9h45 UP-ENG** · 10h15-10h45 bài tập UP + ghi chú (xong trong ngày) · 10h45-11h45 **✍️ Luận #5** (60'): sửa theo nhận xét cô T6 + nháp câu còn lại · nghỉ trưa | 13h30-14h10 **🎮 Ôn tuần — Math + Science (Cambridge)** · 14h10-14h40 bài tập Toán BG2 · 14h40-15h30 nghỉ, chuẩn bị Piano | **15h45-17h00 Piano** → **17h00-18h30 Võ (Karate)** | 19h30-19h50 🎮 game UP-ENG tuần này · **dự phòng tranh** 20h00-20h40 (chỉ khi T6 chưa xong; không thì chill) | 21h00-21h30 |
+| **CN 4/10** | 6h00-7h00 luyện não + Speed Round · 7h30-8h45 **✍️ Luận #6**: hoàn thiện câu cuối → **gửi cô** + tự kiểm Q-bài đã chín: **kể lại 2 phút không nhìn giấy** (bài kiểm (a) của chỉ số P1) · 10h00-11h30 **GMA/Luyện Não** (theo khung — xem câu hỏi 2) · 12h45-13h20 **🎮 Ôn tuần — English (Cambridge)** | **14h00-15h15 Scratch** (cả nhà) · bóng rổ (xem câu hỏi 2) · 15h30-16h15 bài tập Văn buổi CN 27/9 (nếu còn) | **17h00-19h00 Văn (Next Nobel)** | 19h30-19h50 ôn nhẹ Văn · 20h00-20h30 **rà tuần + "Bit's Take"** (10' Bit nêu 1 quan điểm riêng, ba mẹ chỉ hỏi "vì sao") · kiểm tra tranh sẵn sàng nộp sáng mai | 21h00-21h30 (tổng kết tuần theo [[bit-quy-trinh-len-lich-va-muc-tieu]]) |
 
 Ghi chú xếp lịch:
-- **Toán tuần này** đã đủ Toán Bà Giáo 1 + MathSpace; Toán Bà Giáo 2 nghỉ (Trung thu). Không bù thêm buổi. Phiếu Toán VN làm ở các slot BTVN.
-- **Piano/Karate T7** giữ nguyên giờ cố định theo [[bit-tkb-tuan-chuan]] (15h45-17h00, 17h00-18h30). **UP-ENG T7 chính xác 7h45-9h45** (khung cũ ghi 7h-10h — sửa lại).
-- **Văn CN** ghi 17h-19h theo tin Duyên (khung gốc 16h45-19h15) — nếu cần dư di chuyển thì chỉnh giờ đón.
-- **UP-ENG (trung tâm)**: ôn nhẹ + hoàn thiện bài tập **ngay ngày học T7** (bài tập 10h45, game 19h00 tối T7 nếu phương án B; A thì dời CN 8h15) — không cần ôn dồn T5/T6 (bỏ 2 buổi ôn UP tối T5, T6 đã thêm lúc trước theo quy tắc mới).
-- **Tranh** đặt ở các khung "nhẹ" (chiều T7, tối CN), không đụng Karate/bóng rổ, không chiếm khung DGS chính (Present, luận).
+- **Không đụng thể thao**: bóng rổ T3, Karate T4 + T7 giữ nguyên. Piano giữ nguyên (chưa cần nhường chỗ vì luận vào slot BTVN chiều + cuối tuần).
+- **Tranh xếp T2 – T4 – T6** (các tối/chiều nhẹ nhất), hoàn thiện trước **T6 2/10**, T7 tối là dự phòng; nộp T2 5/10. Nếu tối T7 26/9 đã chốt được ý tưởng/phác (xem câu hỏi 1) thì buổi T2 dành luôn cho đi nét, T6 thành dư.
+- **Luận vào slot 16h40 sau BTVN** các ngày thường (30-60') — khung trước giờ lớp, Bit còn tỉnh; **không** xếp luận sau 20h các tối có lớp.
+- **Tối T3, T5, T6 là tối nặng** (2 lớp hoặc MathSpace dài): không thêm bất cứ gì, chỉ ghi nhớ tối thiểu.
+- **Ôn tuần Cambridge** dời hẳn sang T7-CN (T6 tuần này quá kín với Present + Toán BG2).
+- **Văn CN** giữ 17h-19h theo tin Duyên tuần trước (khung gốc 16h45-19h15).
+- Phiếu Toán VN làm ở slot BTVN. MathSpace T5 giữ nguyên; game MathSpace tuần mới chờ nội dung buổi bù 27/9.
 
 ## Dự án: vẽ tranh "Tìm hiểu Luật về phòng, chống ma túy" (thể lệ nhận 24/9)
 
-- **Hạn nộp: 05/10/2026 (T2)** — nộp cho **Giáo viên Mĩ thuật** (GV chọn 1 tác phẩm xuất sắc nhất của trường gửi dự thi; cuộc thi do Bộ GD&ĐT tổ chức, học sinh tiểu học). *(Đính chính: hôm qua ghi hạn 4/10 theo tin nhắn miệng, thể lệ ghi 05/10 — đã sửa vào [[bit-tkb-tuan-chuan]] và [[bit-roadmap-on-luyen]].)*
-- **Yêu cầu**: giấy **A3**, chất liệu tự chọn, **do chính Bit vẽ**, kèm **1 khẩu hiệu/thông điệp ngắn** phù hợp chủ đề. **Không ghi/vẽ thông tin cá nhân lên bài** (không ký tên, không ghi tên/lớp lên mặt tranh — hỏi lại cô Mĩ thuật cách dán nhãn sau). Bài đã nộp **không được trả lại**.
-- **Tiêu chí chấm** (dùng làm khung buổi vẽ, không phải để "làm cho đúng"): (1) thể hiện thông điệp phòng, chống ma túy; (2) ý tưởng sáng tạo phù hợp lứa tuổi; (3) thể hiện **kỹ năng tự bảo vệ bản thân — biết nói "không" và tìm sự trợ giúp khi cần**; (4) bố cục, màu sắc, hình ảnh hài hoà, thẩm mỹ.
-- **Giải thưởng**: Nhất 9tr + bằng khen Bộ trưởng; 2 giải Nhì 4,5tr; 3 giải Ba 3tr; 4 giải Khuyến khích 1tr — chỉ 1 tranh/trường được gửi, nên GV chọn lọc.
-- **Kế hoạch buổi vẽ** (tổng ~4 buổi × 45-60 phút, chốt xong **trước T6 2/10** để dự phòng, mang lên trường **T2 5/10**):
-  1. **T7 26/9 tối (chỉ phương án B, ~40')** — chốt ý tưởng: Bit tự nghĩ tình huống "nói không + tìm người giúp" (không gợi sẵn đáp án) + viết khẩu hiệu nháp, phác trên giấy nháp. Ba mẹ chỉ hỏi gợi mở. Phương án A thì bỏ, dồn sang CN.
-  2. *(CN 27/9 không xếp buổi vẽ — dành cho luận, cập nhật 24/9 lần 5)*
-  3. **28/9-2/10 (3 buổi ngắn 30-45', sẽ xếp cụ thể ở lần cập nhật sau)** — phác lên A3 (nếu tối T7 phương án A chưa phác), đi nét/tô màu, viết khẩu hiệu đẹp. Do cuối tuần này bị luận chiếm, cần đủ 3 buổi trong tuần luận nặng nhất — chọn các tối nhẹ (T4 sau Karate, T2, T6).
-- Gợi ý nhẹ cho ba mẹ (không áp đặt): trước buổi 1, cả nhà đọc nhanh 5 phút bản tóm tắt Luật Phòng, chống ma túy dành cho trẻ em (do Bit tự chọn ý muốn vẽ) — tinh thần "Bit tự thể hiện", không phải "vẽ theo mẫu".
+- **Hạn nộp: 05/10/2026 (T2)** — nộp cho **Giáo viên Mĩ thuật** (GV chọn 1 tác phẩm xuất sắc nhất của trường gửi dự thi; cuộc thi do Bộ GD&ĐT tổ chức, học sinh tiểu học).
+- **Yêu cầu**: giấy **A3**, chất liệu tự chọn, **do chính Bit vẽ**, kèm **1 khẩu hiệu/thông điệp ngắn** phù hợp chủ đề. **Không ghi/vẽ thông tin cá nhân lên bài**. Bài đã nộp **không được trả lại**.
+- **Tiêu chí chấm** (dùng làm khung buổi vẽ, không phải để "làm cho đúng"): (1) thông điệp phòng, chống ma túy; (2) ý tưởng sáng tạo phù hợp lứa tuổi; (3) **kỹ năng tự bảo vệ bản thân — biết nói "không" và tìm sự trợ giúp khi cần**; (4) bố cục, màu sắc, hình ảnh hài hoà.
+- **Giải thưởng**: Nhất 9tr + bằng khen Bộ trưởng; 2 Nhì 4,5tr; 3 Ba 3tr; 4 Khuyến khích 1tr — 1 tranh/trường.
+- **Kế hoạch 3 buổi tuần này** (xem bảng lịch): **T2 28/9** chốt ý tưởng + khẩu hiệu + phác A3 → **T4 30/9** đi nét + tô màu chính → **T6 2/10** hoàn thiện + khẩu hiệu đẹp · T7 tối dự phòng · **T2 5/10 nộp**.
+- Gợi ý nhẹ cho ba mẹ: trước buổi 1, cả nhà đọc nhanh 5 phút tóm tắt Luật Phòng, chống ma túy cho trẻ em, Bit tự chọn ý muốn vẽ — tinh thần "Bit tự thể hiện", không phải "vẽ theo mẫu". Ý tưởng tranh cũng là chất liệu cho câu 6 luận / dự án "Game lan toả đam mê" hướng 3 sau này ([[bit-chien-luoc-tong-the]] mục 3.5).
 
 ## Mục tiêu tuần này
 
-1. **Luận DGS — mốc cứng hết CN 27/9** (cuối tuần chấp nhận lịch căng): cả 3 bài Q2, Q3, Q4 (số theo lớp cô Cathy) **đến tay cô trong CN**. Cập nhật 27/9: **Q2, Q3 đã gửi cô** (Duyên xác nhận) — chỉ còn **Q4** cần hoàn thiện + gửi cô sáng CN (8h30). Xong thì bước vào tuần 28/9-4/10 (tuần tải nặng nhất) với cả 3 câu đã qua ít nhất 1 vòng nhận xét.
-2. **Ôn tập cân bằng học – nghỉ** — môn ở trường: phiếu bài trong ngày, cuối tuần ôn tuần Cambridge (T6 Math, T7 Science + English, CN tổng hợp); môn trung tâm (UP-ENG, Present, Văn): ôn nhẹ tối hôm học, bài tập hoàn thiện luôn hoặc buổi gần nhất, không để dồn cuối. Kèm game; tối nào kín thì để nghỉ.
-3. **Vẽ tranh phòng chống ma túy (hạn 05/10)** — khởi động T7 tối (phương án B) chốt ý tưởng + phác thảo; cuối tuần này ưu tiên luận nên **không xếp buổi vẽ CN** — phần đi nét/tô màu dời sang 28/9-2/10, hoàn thiện trước T6 2/10.
-4. **Ngủ đủ** — 22h lên giường/22h30 ngủ; riêng T6 chấp nhận linh hoạt nhưng về sớm nhất có thể vì sáng T7 dậy 5h50; bù ở tối T7 (lên giường 22h).
+1. **Luận DGS (đường găng)**: Q4 đến tay cô (tối 27/9) · sửa Q4 theo nhận xét · **3 câu form còn lại (câu 4, 1, 6) mỗi câu có bản nháp đầu gửi cô trước CN 4/10** · ít nhất 1 câu qua bài kiểm "kể lại 2 phút không nhìn giấy". Luật giữ giọng: không ai viết hộ.
+2. **Tranh phòng chống ma túy xong trước T6 2/10**, nộp T2 5/10.
+3. **Trục lõi**: Speed Rounds ≥4 buổi · nhật ký chất liệu ≥5/7 tối · 1 "Bit's Take" CN.
+4. **Điều kiện sống**: lên giường đúng 22h ≥5/7 đêm · không bỏ buổi thể thao nào vì luận · mỗi ngày có khoảng chill thật. Sau sự cố 26/9: nếu có căng thẳng, **kết nối trước, việc sau** (xem [gia-dinh-giao-tiep-cam-xuc.md](../quy-trinh/gia-dinh-giao-tiep-cam-xuc.md)).
 
 ## Câu hỏi cần Duyên trả lời
 
-1. **Phiếu bài & nội dung tuần cho game**: Duyên chụp/gửi phiếu bài tuần này (Math, Science, English, Toán, Tiếng Việt) hoặc nội dung Bit học trên lớp — mình dựng các game ôn tuần theo skill `game-hoa-bai-hoc`. **Duyên xác nhận chưa có phiếu, sẽ gửi tối T6** — dựng game Science + English trước T7 14h40 và tổng hợp trước CN 12h45; Math T6 17h45 ôn hỏi-đáp không game. Mình dựng luôn khi bạn gửi, hay muốn duyệt thể loại game trước?
-2. ~~**Tối T7 26/9 — phương án A hay B**~~ **đã chốt: phương án B** (không hẹn c Ngọc; Duyên xác nhận 27/9). Thực tế tối đó có sự cố gia đình nên MathSpace bù sang sáng CN — xem lịch tuần đã sửa.
-3. **Tranh**: cô Mĩ thuật hướng dẫn cách nhận diện bài khi không ghi tên lên tranh chưa? Bit đã có ý tưởng gì sẵn (hay để Bit tự nghĩ T7 chiều)? Có sẵn giấy A3 + màu ở nhà không hay ba mẹ mua T7 sáng?
-4. **Q4**: Duyên gợi mở cho Bit tối T5 (slot Chia sẻ) — nhắn mình nếu cần mình soạn danh sách câu hỏi gợi mở (dựa trên outline cô Cathy + mục 6c của [[bit-dgs-tieu-chi-chon-loc-va-luan]], không viết hộ Bit). · "Tin học Quốc tế (Scratch)" (thi cấp trường 09-14/11) — game Scratch CN này là dự án riêng hay gắn với kỳ thi đó?
+1. **Tranh**: tối T7 26/9 Bit đã chốt ý tưởng/phác gì chưa (tối đó có sự cố nên có thể chưa)? Nhà đã có giấy A3 + màu chưa?
+2. **CN 4/10**: GMA 10h-11h30 học lại bình thường chưa (tuần trước nghỉ)? **Bóng rổ chiều CN** mấy giờ (khung chuẩn chỉ có bóng rổ T3 — tuần trước có nhắc bóng rổ CN)?
+3. **Present T2 28/9**: sau buổi học, Duyên nhắn mình cô Cathy giao câu nào + nhận xét Q4 thế nào → mình chỉnh nội dung các slot ✍️ Luận #2-#6 cho khớp.
+4. **Câu 1 English journey cần số liệu**: Bit học tiếng Anh từ năm nào, bao nhiêu giờ/tuần, % ngày học ở trường bằng tiếng Anh — Duyên gom giúp trước T4 (để Bit tự viết, số liệu phải đúng).
 
 ## Việc phát sinh (inbox — cộng dồn giữa các lần cập nhật định kỳ)
 
-*(Trống — Duyên báo việc mới bất cứ lúc nào, skill sẽ chèn vào đây rồi gộp vào bảng lịch tuần ở
-lần chạy tiếp theo, không cần đợi tối Chủ nhật.)*
+- Nội dung MathSpace học bù sáng CN 27/9 → Duyên gửi sau → dựng game MathSpace tuần mới.
 
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
 
+- **2026-09-27 (lần 9, tối CN — tuần mới 28/9-4/10)** — Dựng tuần P1 🔴🔴 theo [[bit-chien-luoc-tong-the]] (lần đầu skill đọc trang chiến lược + Lịch nhắc). Q4 chưa gửi cô sáng CN như kế hoạch — Bit hoàn thiện, gửi tối 27/9. 6 slot luận (chủ yếu 16h40 sau BTVN + cuối tuần) cho sửa Q4 + 3 câu form còn lại; tranh 3 buổi T2/T4/T6, dự phòng T7; Speed Rounds + nhật ký chất liệu vào slot sẵn có; ôn tuần Cambridge dời hẳn T7-CN. Nhắc Duyên: Duyên lo ảnh 4x6 + chọn ngày nộp luận viết tay. Bỏ câu hỏi cũ về "Tin học Quốc tế (Scratch)" (đã rõ: mốc 9-14/11 là IC3 Spark + AI, xem chiến lược P3).
 - **2026-09-27 (lần 8)** — Duyên báo: Q2, Q3 đã gửi cô (bỏ việc gửi tối CN); tối T7 26/9 có sự cố "chiến tranh lạnh gia đình" nên Bit nghỉ MathSpace, học bù sáng CN 8h30-11h; GMA sáng CN nghỉ; chiều CN nghỉ bóng rổ, giữ Scratch, dời bài tập Văn (buổi CN 20/9) vào chỗ trống chiều. Sửa lại hàng CN 27/9 + mục tiêu tuần 1 + câu hỏi 2 (phương án B đã chốt). Cũng chốt: T7 không hẹn nhà c Ngọc (phương án B).
 - **2026-09-24 (lần 7)** — Q4 đã trao đổi cô–Bit nhưng Bit chưa làm rõ một số ý; Duyên gợi mở, Bit cần làm được 1 phần trước Present T6 19h → T5 tối dùng slot Chia sẻ cho buổi gợi mở, T6 17h00-17h35 Bit làm phần Q4 đã rõ (dời BTVN + Math ôn hỏi-đáp xuống 17h35-18h15). Phương án A/B: Duyên tự cập nhật khi chốt.
 - **2026-09-24 (lần 6)** — Duyên: Q2, Q3, Q4 theo số thứ tự lớp cô Cathy (bài của Nhật Minh = Bit); quy trình gửi cô: T7 gửi Q2+Q3, CN sửa lần 2 + gửi Q4, cả 3 bài đến cô trong CN. Tối CN ưu tiên luận, vẽ sau. Phiếu bài tuần này chưa có, Duyên gửi tối T6 → game dựng sau; Math T6 ôn hỏi-đáp; thêm mục ⏰ Nhắc Duyên.
 - **2026-09-24 (lần 5)** — Duyên: mốc cứng hết CN 27/9 = sửa xong Q2, Q3 + viết hoàn thiện Q4; cuối tuần cho phép lịch căng. Thêm slot luận T7 (sáng Q3, chiều Q2, tối B nháp Q4) + CN sáng hoàn thiện Q4 + CN 20h rà cuối; thêm bài tập Văn buổi CN 20/9 (chưa làm) vào CN 8h30; ôn tuần Cambridge xen môn trung tâm (UP game, Văn); bỏ vẽ tranh CN, dồn sang 28/9-2/10.
-- **2026-09-24 (lần 4)** — Duyên chỉnh quy tắc ôn tập: bỏ "mỗi tối đều có học nhẹ", cân bằng nghỉ – học; môn trường = phiếu bài trong ngày + ôn tuần cuối tuần; môn trung tâm = ôn nhẹ tối hôm học, bài tập hoàn thiện luôn hoặc buổi gần nhất, không dồn tới tối trước buổi kế. Bỏ ôn UP tối T5/T6, T6 Math 20', bài tập UP làm sáng T7, Present dời sang T7 chiều, bỏ vẽ chiều T7 để chiều nghỉ, tối T5 để trống.
-- **2026-09-24 (lần 3)** — Duyên trả lời 4 câu hỏi + thêm yêu cầu: UP T7 thật là **7h45-9h45**, rời nhà bà (20km) **6h30**; Present T6 **19h-20h** chốt; nhận thể lệ tranh → hạn thật **05/10** (không phải 4/10), A3, khẩu hiệu, không ghi thông tin cá nhân, nộp GV Mĩ thuật. Thêm 3 quy tắc: BTVN hàng ngày, ôn tuần Cambridge (Math/Science/English) từ tối T6, mọi ôn luyện có game. Thêm ôn UP tối T5 + T6 (trả lời câu hỏi "đã có ôn chưa" — trước đó chưa), tối T7 luôn có học nhẹ, xếp lại T7/CN theo khung mới.
-- **2026-09-24 (lần 2)** — Ingest Drive luận DGS: 3 bài Q1-Q3 của Bit + nhận xét cô Cathy; cô giao outline Q4. Chưa đổi khung giờ tuần, chỉ cập nhật nội dung luận + câu hỏi treo số 4.
-- **2026-09-24** — Duyên chốt lịch 25-27/9: T6 đón Bit Bool 16h đi thẳng về bà ngoại, 19h Present online, 20h Trung thu, ngủ lại; T7 về HN sáng cho UP, chiều học bài cả nhà, Piano → Võ, tối 2 phương án (hẹn nhà c Ngọc chưa chốt / bài vở nhẹ); CN đi dạo + luyện não 9h-12h, chiều Scratch + bóng rổ, 17h-19h Văn. Thêm dự án vẽ tranh phòng chống Ma Túy.
-- **2026-09-22** — Dựng lại TKB cho tuần 21-27/9 (tuần trước đã cũ, dừng ở 14-20/9). 3 thay đổi
-  chính theo yêu cầu Duyên: (1) sửa giờ ngủ — dời Chia sẻ gia đình từ cố định 22h-23h sang linh
-  hoạt 20-30 phút ngay sau hoạt động cuối ngày, thêm mốc lên giường 22h/ngủ 22h30 (cập nhật cả vào
-  [[bit-tkb-tuan-chuan]] mục 1 vì là thay đổi vĩnh viễn); (2) áp dụng nguyên tắc "học hôm nào tối đó
-  làm bài, ôn lại trước buổi tiếp theo" cho Present/Toán Bà Giáo/Văn/UP-ENG; (3) rà khung thi gốc
-  (sheet Master Kì Thi) xác nhận Science chưa cần thêm buổi tuần này (chỉ vào rotation Tuần 15-16,
-  ~9-22/11). Nội dung luận DGS tuần này lấy đúng theo bảng "Lộ trình chi tiết DGS" mới dựng cùng
-  ngày ở [[bit-roadmap-on-luyen]] (câu 3 + bắt đầu câu 2).
-- **2026-09-14 (lần 2)** — Duyên cung cấp sheet COMMON TGB_Bit + Master Kì Thi mới cập nhật trên
-  Drive → thay khung cố định suy luận bằng bản xác thực (nhiều điểm khác: Karate T4+T7 thay vì
-  T2/T4/T6, Bóng rổ chỉ T3, Toán Bà Giáo 2 đổi sang T6). Đặt mục tiêu tuần đầu tiên (ôn luận DGS +
-  thu thập chất liệu từ Robotics/Tin học, giữ Văn/Speaking, dừng luyện TIMO riêng).
-- **2026-09-14 (lần 1)** — Khởi tạo trang, dựng cùng [[bit-roadmap-on-luyen]] và skill
-  `bit-lich-trinh`. Chưa có mục tiêu tuần vì còn chờ verify khung TKB.
+- **2026-09-24 (lần 4)** — Duyên chỉnh quy tắc ôn tập: bỏ "mỗi tối đều có học nhẹ", cân bằng nghỉ – học; môn trường = phiếu bài trong ngày + ôn tuần cuối tuần; môn trung tâm = ôn nhẹ tối hôm học, bài tập hoàn thiện luôn hoặc buổi gần nhất, không dồn tới tối trước buổi kế.
+- **2026-09-24 (lần 3)** — Duyên trả lời 4 câu hỏi + thêm yêu cầu: UP T7 thật là **7h45-9h45**, rời nhà bà (20km) **6h30**; Present T6 **19h-20h** chốt; nhận thể lệ tranh → hạn thật **05/10**, A3, khẩu hiệu, không ghi thông tin cá nhân, nộp GV Mĩ thuật. Thêm 3 quy tắc: BTVN hàng ngày, ôn tuần Cambridge từ tối T6, mọi ôn luyện có game.
+- **2026-09-24 (lần 2)** — Ingest Drive luận DGS: 3 bài Q1-Q3 của Bit + nhận xét cô Cathy; cô giao outline Q4.
 
-Xem thêm: [[bit-tkb-tuan-chuan]] (khung gốc), [[bit-roadmap-on-luyen]] (chặng thi),
-[[bit-quy-trinh-len-lich-va-muc-tieu]] (quy trình vận hành), [hub Bit](../bit.md).
+Xem thêm: [[bit-chien-luoc-tong-the]] (tầng trên cùng), [[bit-tkb-tuan-chuan]] (khung gốc),
+[[bit-roadmap-on-luyen]] (chặng thi), [[bit-quy-trinh-len-lich-va-muc-tieu]] (quy trình vận hành),
+[hub Bit](../bit.md).

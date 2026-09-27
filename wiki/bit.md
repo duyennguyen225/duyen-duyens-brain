@@ -59,6 +59,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md](khai-niem/bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md) — **Toán MathSpace lớp 5**: bản đồ 2 chuyên đề (phân số/hỗn số/lời văn; số thập phân/%), chìa khoá từng dạng (khử liên tiếp, 3 dạng hai tỉ số, công việc chung, tỉ lệ), nguồn đề thi thật.
 - [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động + cấu trúc viết lại câu (sentence transformation), tổng hợp từ giáo trình Up English.
 - [gen-bit.md](khai-niem/gen-bit.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bit](../bit.md).
+- [bit-ho-so-ca-nhan-hoa.md](khai-niem/bit-ho-so-ca-nhan-hoa.md) — **Hồ sơ cá nhân hoá** (27/9): màu yêu thích (xanh lá/vàng/đỏ/xanh dương), cá tính "cool boy", chủ đề/nhân vật yêu thích (Dragon Ball, Ninjago/Lloyd, Pokémon, vũ trụ, Robotic) — dùng linh động khi chọn theme/icon cho game mới. **Bộ thiết kế game dùng chung** (27/9): màu, font, icon sở thích thật, lên cấp theo đai Karate, nhạc 8-bit — code ở `production/bit-game-kit.js`.
 
 ## Quy trình
 

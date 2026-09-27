@@ -1310,3 +1310,116 @@ trong 10 phút" — nghi do màn cảnh báo "unverified app" của Google cần
 account nối đúng `ngohoangthanhp2@gmail.com`. Dùng `GOOGLESHEETS_BATCH_UPDATE` thêm dòng game Toán
 ("Trạm Vũ Trụ Toán") vào Sheet "Game Ôn Tập - Bit" (tab "Untitled", A4:D4, công thức HYPERLINK) —
 đã đọc lại xác nhận công thức tính đúng. Cập nhật `wiki/bit.md` mục "Nguồn Drive" (thêm cách 3).
+
+## [2026-09-27] production | Tiếp nhận bàn giao "CHIẾN LƯỢC DGS và thi CLC_Step 1" + lịch tuần 28/9-4/10
+
+Phiên mới tiếp nhận bàn giao qua tin nhắn chéo phiên (không tạo file bàn giao, theo tiền lệ). Duyên
+chốt: chạy song song 3 việc — (a) thẻ Speed Rounds #1 và (c) đề thi thử ĐGNL giao agent Sonnet chạy
+nền (đầu ra ở scratchpad, phiên chính duyệt trước khi đưa vào vault); (b) lịch tuần do phiên chính
+chạy skill `bit-lich-trinh`. Duyên báo: Q4 chưa gửi cô sáng CN, Bit đang làm tối 27/9, gửi cô tối
+nay; **Duyên lo ảnh 4x6**; nội dung MathSpace học bù 27/9 sẽ gửi sau để dựng game; commit a2df834
+chưa push, push khi xong việc ở phiên này.
+
+Lịch tuần ([[bit-thoi-gian-bieu-hien-tai]] lần 9): giai đoạn P1 🔴🔴, lần đầu skill đọc trang chiến
+lược + mục Lịch nhắc. 6 slot luận (chủ yếu 16h40 sau BTVN + cuối tuần) cho sửa Q4 + 3 câu form còn
+lại (câu 4 Family's story, câu 1 English journey, câu 6 Anything else); tranh T2/T4/T6, dự phòng T7;
+Speed Rounds + nhật ký chất liệu vào slot sẵn có; ôn tuần Cambridge dời hẳn T7-CN. Câu hỏi chờ
+Duyên: tranh tối 26/9 đã làm gì; GMA + bóng rổ CN 4/10; nội dung cô giao ở Present T2; số liệu câu 1.
+Trang chiến lược: đánh dấu mục nhắc 28/9 + quyết định số 3 (ảnh 4x6) = Duyên phụ trách.
+
+## [2026-09-27] production | Game "Người Bạn Bí Ẩn — Tuần 3" (Bool, English)
+
+Duyên gửi 4 phiếu mới trên Drive (`Bool/2CI3/`): 3 trang worksheet Week 3 đã làm+chấm 22/9
+(`E_W3_22092026_1/2/3.jpg`) + bảng KTT khối 2CI tuần 3 (`Eng_KTT_Tuần 3 27092026.png`), yêu cầu
+tổng hợp và dựng game ôn tập. Đọc trực tiếp cả 4 ảnh qua Read tool (không qua OCR) + đọc lại
+Cambridge Workbook Stage 2 tr.32-36 (mục 2.5/2.6/2.7, đọc được vì Workbook 43MB dưới ngưỡng 100MB,
+khác Learner's Book 240MB vẫn không đọc được). Trước khi dựng game, hỏi Duyên 3 quyết định (theo
+[[feedback_discuss_before_acting]]): (1) có đưa mục 2.6 "A lot of kids" vào không — mục này 21/9
+từng bị chủ động bỏ qua vì chưa chắc trong phạm vi thi; (2) có đưa từ vựng "nơi chốn trong thị
+trấn" (không thuộc Unit 2 chính thức) vào để học không; (3) tạo artifact riêng hay gộp vào "Nữ
+Hoàng Unit 2" cũ. Duyên chọn: đưa cả 2.6 và từ vựng nơi chốn vào ("việc học không phải chỉ để con
+đi thi"), và tạo **artifact riêng** để dễ phân biệt 2 game.
+
+Dựng game [Người Bạn Bí Ẩn — Tuần 3](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) — tái dùng
+nguyên khung kỹ thuật (CSS/JS) của "Nữ Hoàng Unit 2" (đọc lại qua Artifact tool action "read") để
+giữ đúng cơ chế đã kiểm chứng (lưu tiến độ localStorage, lịch sử không ghi đè, nút sao chép kết
+quả, pháo hoa/confetti khi xong) nhưng viết nội dung hoàn toàn mới: 5 trạm, 46 câu tự soạn (Ga Tàu
+Thị Trấn, Trạm Bệnh Viện & Thú Y, Núi Từ Mới, Hành Tinh Xanh, Tháp Viết Thư Bí Ẩn) theo chủ đề hành
+trình viết thư cho "người bạn chưa quen" (gắn mẫu thư "Dear unknown friend" của bài 2.6). Snapshot
+data + nguồn vào `raw/bool/2026-09-27-tuan3-english-ngan-hang-cau-hoi-nguoi-ban-bi-an.js` và
+`raw/bool/2026-09-27-tuan3-ktt-va-worksheet-drive-snapshot.md`. Cập nhật
+[[bool-tu-vung-ngu-phap-unit2-tieng-anh]] (mục 6b/6c từ vựng mới + mục 6.5 lỗi is/are mới phát
+hiện), [[bool-on-thi-progress-check-unit2-tieng-anh]], [[bool-ket-qua-kiem-tra]], `wiki/bool.md`.
+
+Đã cập nhật Sheet Drive "Game Ôn Tập - Bool" (tạo file mới thay thế, id đổi thành
+`1kPvGq0wFt-Bi2NQdOvm4Dta01IPOBPlY8zzW8rQWwl4`, xác minh lại công thức HYPERLINK tính đúng qua
+`download_file_content` text/csv) — gồm cả 2 game, cập nhật id mới vào `wiki/bool.md`.
+
+Còn treo: chưa có phản hồi độ khó/kết quả chơi từ Duyên/Bool cho cả 2 game.
+
+## [2026-09-27] lint | Sửa link chết game "Trạm Vũ Trụ Toán" (MathSpace, Bit)
+
+Duyên báo link Artifact game Toán MathSpace không mở được. Kiểm tra bằng `Artifact read` (báo "not
+found") và `Artifact list` (không có trong danh sách sở hữu) xác nhận: link cũ
+`https://claude.ai/artifact/9jHLEJoPb8oC6Hsd8iYnJT` (ghi trong wiki là đã publish + republish version 2
+ngày 25-26/9) **chưa từng thực sự tồn tại** — nhiều khả năng lệnh publish/republish ở phiên trước lỗi
+âm thầm mà không bị phát hiện vì không verify lại sau khi publish. Dựng lại game từ 2 file snapshot có
+sẵn trong `raw/bit/` (khung engine `2026-09-22-tram-vu-tru-engine-skeleton-v2.html` ghép với ngân hàng
+câu hỏi đã sửa đúng `2026-09-26-toan-mathspace-ngan-hang-cau-hoi-giuaki1-v2.js`, không cần soạn lại nội
+dung) — publish thành Artifact URL mới: https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4. Cập nhật
+link mới vào [[bit-mathspace-tien-do]], [[bit-ket-qua-kiem-tra]], và Google Sheet "Game Ôn Tập - Bit"
+trên Drive (qua Composio `GOOGLESHEETS_BATCH_UPDATE`, verify lại bằng `GOOGLESHEETS_BATCH_GET` với
+`valueRenderOption:'FORMULA'` — đọc đúng công thức HYPERLINK, không chỉ tin text hiển thị). Bài học
+áp dụng cho mọi game sau này (ghi vào skill `game-hoa-bai-hoc`): sau khi publish/republish Artifact,
+verify lại bằng `Artifact list` hoặc mở thử link trước khi báo Duyên là xong.
+
+## [2026-09-27] lint | Hồ sơ cá nhân hoá của Bit + âm thanh nền bắt buộc cho mọi game
+
+Duyên cung cấp thông tin cá nhân hoá của Bit (nối tiếp việc sửa link ở trên): màu yêu thích (xanh
+lá, vàng, đỏ, xanh dương), cá tính "cool boy", chủ đề/nhân vật yêu thích (Dragon Ball, Ninjago —
+đặc biệt thích Lloyd/Ninja Xanh Lá, Pokémon), sở thích vũ trụ/không gian và Robotic. Dựng trang dùng
+chung mới [[bit-ho-so-ca-nhan-hoa]] (khai-niệm), link từ `wiki/bit.md` và `wiki/khai-niem/index.md`
+— nguyên tắc dùng: xài linh động, đổi theme/icon giữa các game, không cố định mãi 1 chủ đề.
+
+Đồng thời Duyên yêu cầu thêm **âm thanh nền để kích thích thính giác**, áp dụng cho mọi game từ nay.
+Dựng khung engine mới `raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v3.html` (SUPERSEDES v2, dùng
+Web Audio API thuần — không cần file âm thanh ngoài): module `Sound` gồm nhạc nền 8-bit lặp nhẹ (bắt
+đầu sau cú chạm đầu tiên vì trình duyệt chặn autoplay), hiệu ứng đúng/sai/hoàn thành đề, nút bật/tắt
+🔊/🔇 trong HUD (nhớ lựa chọn qua `localStorage` key `game_audio_muted_v1`, dùng chung mọi game).
+Ghi yêu cầu này thành bắt buộc ở skill `game-hoa-bai-hoc` bước 6, và trỏ bước 2 sang trang hồ sơ cá
+nhân hoá mới.
+
+Áp dụng luôn cho game gần nhất: republish "Trạm Vũ Trụ Toán" (cùng URL
+https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4, giữ nguyên `STORAGE_KEY` nên không mất lịch sử
+chơi cũ của Bit) bằng engine v3 — đã verify lại bằng `Artifact read` sau khi publish, nội dung câu
+hỏi + module `Sound` đều đúng. Cập nhật [[bit-mathspace-tien-do]] mục Lịch sử.
+
+## [2026-09-27] production | Speed Rounds #1 thành game lật thẻ + bản in 2 mặt; bộ thiết kế game dùng chung cho Bit
+
+Duyên duyệt 36 thẻ Speed Rounds, yêu cầu làm thành game lật thẻ (mặt trước câu hỏi, mặt sau gợi ý
+cho ba mẹ — dạng "câu trả lời tốt thường có gì" + câu đào sâu, **không** phải đáp án mẫu để giữ luật
+giữ giọng) và bản in 2 mặt. Sản phẩm: `production/bit-speed-rounds-game.html` (Artifact
+https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM), `bit-speed-rounds-ban-in.html/.pdf` (A4, 9
+thẻ/tờ, mặt sau đảo cột để lật cạnh dài), dữ liệu chung `bit-speed-rounds-data.js`. Duyên góp ý 3
+vòng: thêm icon sở thích + âm thanh (→ linh vật mỗi nhóm, XP lên đai Karate, nhạc 8-bit tự hạ khi
+Bit nói); tab bộ thẻ chỉ hiện 12 thẻ (lọc nhiều-chọn gây hiểu nhầm → luôn hiện đủ 36, lọc 1-chọn rút
+thẻ ngay); không chọn được riêng nhóm "Vì sao DGS" (đã sửa). Cơ chế mở khoá thẻ theo tiến độ: đề xuất
+rồi gác lại (mâu thuẫn với nhu cầu chọn nhóm tự do).
+
+Tổng hợp thành **bộ thiết kế game dùng chung** theo yêu cầu Duyên: mục mới trong
+[bit-ho-so-ca-nhan-hoa](khai-niem/bit-ho-so-ca-nhan-hoa.md) (sở thích đời thật + bảng chốt màu/font/
+icon/lên cấp/âm thanh/điều hướng) + code `production/bit-game-kit.js`. Ghi nhận: Speed Rounds dựng
+trước khi thấy trang hồ sơ (tạo cùng ngày ở phiên khác) nên có 2 màu nhóm ngoài 4 màu Bit thích.
+
+Đề thi thử ĐGNL: Duyên hỏi căn cứ → trả lời nguồn (thông báo chính thức + sheet phụ huynh đề K7 +
+ghi chép offline của Duyên) và thừa nhận chưa research web; phát hiện ghi chép của Duyên nói Văn có
+dạng tưởng tượng (lệch với lần sửa trước). Giao agent Sonnet research đề DGS trên web (đang chạy).
+
+## [2026-09-27] production | Bảng màu Bit (bàn giao) + đề thi thử ĐGNL lần 3 tạm chốt
+
+Tách mục "Bảng màu Bit" riêng trong [bit-ho-so-ca-nhan-hoa](khai-niem/bit-ho-so-ca-nhan-hoa.md):
+vai trò từng màu (nền đêm vũ trụ, vàng năng lượng làm nhấn, 4 màu Bit thích cho chủ đề, mặt giấy cho
+ba mẹ), 5 quy tắc phối (nền tối, 2-3 màu chủ đạo/game, dạng phát sáng, tránh hồng/pastel). Đề thi thử
+ĐGNL lần 3 (đối chiếu thêm ghi chép offline của Duyên + research web — không có đề thật công khai,
+lưu `raw/bit/2026-09-27-dgs-dgnl-de-thi-nghien-cuu-web.md`); tự nâng độ khó 2 câu Toán tư duy. Duyên:
+"tạm vậy đã" — chưa có cách biết đề sát tới đâu.
