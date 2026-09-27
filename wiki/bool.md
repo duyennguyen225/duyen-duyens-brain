@@ -36,6 +36,10 @@ Tiếng Anh:
 - **Bối cảnh chơi**: chưa hỏi (chơi một mình hay chia sẻ bạn bè) — hiện chưa gắn thông tin định
   danh nhạy cảm nào vào game ngoài tên hiển thị.
 
+## Quy trình
+
+- [gia-dinh-giao-tiep-cam-xuc.md](quy-trinh/gia-dinh-giao-tiep-cam-xuc.md) — Bản nháp quy tắc giao tiếp/cảm xúc giữa Bit-Bool-ba mẹ, chờ Duyên góp ý (còn thiếu dữ liệu mức phản ứng áp lực của Bool). Xem thêm: [hub Bit](bit.md).
+
 ## Công việc
 
 - [bool-on-thi-progress-check-unit2-tieng-anh.md](cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English (thi 22/9/2026), format đề dự đoán từ bài Unit 1 thật (24/25đ), trọng tâm lỗi hay mắc. Có game ôn tập ["Nữ Hoàng Unit 2"](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) (5 cổng cơ bản + 4 cổng nâng cao thêm 23/9, phong cách chị đại hồng-tím).

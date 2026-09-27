@@ -77,12 +77,12 @@ Duyên đã cung cấp qua Google Drive (folder "Bit", kết nối trực tiếp
 [2026-09-03-ho-so-bit-2026-drive-snapshot.md](../../raw/bit/2026-09-03-ho-so-bit-2026-drive-snapshot.md),
 bao trùm gần hết 7 nhóm checklist:
 
-1. Hồ sơ Bit — **đã đầy đủ**: tính cách (trầm tính, tư duy già dặn, bền chí nhưng hay để sát deadline, thức khuya), thế mạnh cách học (học qua hình ảnh/âm thanh/thực hành, khó nhớ text thuần, hiệu quả hơn khi có target/áp lực vừa phải), sức khoẻ (136cm/28kg, đang nong hàm, sức bền tốt, cần lưu ý giờ ngủ)
+1. Hồ sơ Bit — **đã đầy đủ**: 10 tuổi, tính cách "Cool Boy" — khá lạnh lùng nhưng cũng rất thích chạy nhảy/vui chơi, tư duy già dặn, bền chí nhưng hay để sát deadline, thức khuya; thế mạnh cách học (học qua hình ảnh/âm thanh/thực hành, khó nhớ text thuần, hiệu quả hơn khi có target/áp lực vừa phải); sức khoẻ (136cm/28kg, đang nong hàm, sức bền tốt, cần lưu ý giờ ngủ). Màu yêu thích: **xanh lá, vàng, xanh dương (xanh công nghệ)** — dùng bảng màu này cho mọi game/artifact dựng cho Bit, không dùng cam/tím. Nhân vật/chủ đề yêu thích: siêu anh hùng, ninja, Pokemon (dùng làm gợi ý đặt tên trạm/mascot khi hợp cảnh, không lạm dụng vì Bit khá "cool", không cần quá sặc sỡ/trẻ con).
 2. Học lực hiện tại — có: môn mạnh Toán/Science, yếu Văn (thi CLC) và thời động từ Eng; điểm thi Kangaroo/Timo/Kidzone Voice. (Đính chính: số "NKSP 66/100, NTT 23,75/30" trước đây ghi nhầm là điểm thi thử của Bit — thực ra là điểm chuẩn 2026 do Duyên tự tổng hợp, xem [[bit-so-sanh-truong-clc]]. Bit chưa có dữ liệu thi thử thực tế nào được ghi nhận.)
 3. Chương trình học ở trường — có: Nguyễn Siêu, song song Bộ GD (Kết Nối Tri Thức) + Cambridge (Toán/Science/Eng)
 4. Trường/mục tiêu — **đã tổng hợp đầy đủ**, xem [[bit-so-sanh-truong-clc]]. Phát hiện quan trọng: **Ams đã chính thức dừng tuyển lớp 6 từ 2024-2025**, không phải "chưa mở lại" như ghi nhận ban đầu — cần Duyên quyết định loại khỏi danh sách hay không. Nguyễn Tất Thành có tỷ lệ chọi cao nhất (~1/20) và mạnh nhất về AI (Microsoft Showcase School 3 lần liên tiếp); Cầu Giấy yêu cầu hộ khẩu Hà Nội, điểm chuẩn đang giảm 2 năm liên tiếp; Giảng Võ 2 còn thiếu nhiều dữ liệu (trường mới)
 5. Lịch học hiện tại — **đã dọn thành khung chuẩn**, xem [[bit-tkb-tuan-chuan]] (bản nháp, cần Duyên verify vài điểm)
-6. Đam mê — có đầy đủ: Karate đai nâu 1, bóng rổ, cờ vua, Robotics/vũ trụ, đọc sách
+6. Đam mê — có đầy đủ: Karate (đai nâu 1, chuẩn bị lên đai đen), bóng rổ, bóng đá, chạy nhảy/vui chơi nói chung, cờ vua, đọc sách; **siêu yêu thích** Science/khoa học vũ trụ-không gian và Robotics, cả Game (điện tử) — đây là nhóm chủ đề ưu tiên số 1 khi chọn hình ảnh/mascot cho game ôn tập (đã dùng: engine "Trạm Vũ Trụ", xem [raw/bit/2026-09-22-tram-vu-tru-engine-skeleton-v2.html](../../raw/bit/2026-09-22-tram-vu-tru-engine-skeleton-v2.html)).
 7. Tài liệu ôn luyện — có: Cambridge level 5-6, MathSpace, Next Nobel (Văn), Up (Eng — đã ingest
    chi tiết 9 buổi đầu, xem [[bit-up-english-tien-do]])
 

@@ -1136,3 +1136,63 @@ Soạn bộ câu hỏi gợi mở cho Duyên hỏi Bit tối T5, lưu tóm tắt
 ## [2026-09-24] production | Chốt phiên: tách trang tiến độ & hỗ trợ luận DGS + commit
 
 Tạo `wiki/cong-viec/bit-dgs-luan-tien-do-va-ho-tro.md` (tham chiếu riêng cho phần luận: mốc Q2/Q3/Q4 hết CN 27/9, quy trình gửi cô Cathy, chất liệu covid, nguyên tắc hỗ trợ, việc chờ phiên sau). Link từ hub Bit + index cong-viec. Lịch tuần giữ ở `bit-thoi-gian-bieu-hien-tai.md`. Chờ Duyên: phương án A/B tối T7, phiếu bài tối T6, lời Bit sau buổi gợi mở, nhận xét cô lần 2.
+
+## [2026-09-25] ingest | Toán MathSpace lớp 5 (folder Bit/Toán_MathSpace, 38 PDF)
+
+Duyên cập nhật folder `Bit/Toán_MathSpace`; đọc giáo trình Quyển 1 (B1-B6) + "Chinh phục kỳ thi", Quyển 2 (B1-B5) + phiếu tăng cường, phiếu cô Yến (Q1 B3/B7, Q2 B5) và đề MathX giữa HK1 (BTVN Q1 B1-B7/Q2 B2-B4 chưa đọc chi tiết — cùng dạng giáo trình). Tạo raw `raw/bit/2026-09-25-mathspace-toan-lop-5-tai-lieu-drive-snapshot.md`, wiki `khai-niem/bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md` + `cong-viec/bit-mathspace-tien-do.md`; cập nhật hub Bit + 2 index. Điểm cần xác nhận: lớp của Bit (5G2 cô Yến?), phiếu Q1 B3 ghi "2/7/2026" (suy ra 2/8), nhãn đề "2026-2027" (suy ra thi xuân 2026), nội dung buổi T5 24/9 chưa có tài liệu. Folder rỗng `Toán MathSpace` (trong "2.Tuyển Sinh CLC lớp 6") chưa có file.
+
+## [2026-09-25] ingest | Hồ sơ cá nhân hoá Bit — bổ sung tính cách, sở thích, màu
+
+Duyên chủ động bổ sung (chưa được hỏi trước khi dựng game): 10 tuổi, "Cool Boy" — lạnh lùng nhưng thích chạy nhảy/vui chơi; karate đai nâu 1 chuẩn bị lên đai đen, bóng rổ, bóng đá; siêu yêu Science/khoa học vũ trụ-không gian/Robotics và Game; thích siêu anh hùng, ninja, Pokemon; màu yêu thích **xanh lá, vàng, xanh dương (xanh công nghệ)** — không cam/tím. Cập nhật mục 1 và 6 ở `bit-ke-hoach-thi-lop-6-clc.md`. Áp dụng ngay cho game Toán dựng cùng phiên (palette đổi từ cam/tím sang xanh lá/vàng/xanh dương công nghệ, giữ nguyên khung "Trạm Vũ Trụ" vì khớp đúng đam mê #1 Robotics/vũ trụ).
+
+## [2026-09-25] production | Dựng game "Trạm Vũ Trụ Toán" — 3 trạm/13 đề ôn Toán MathSpace + MathX giữa kì I
+
+Theo skill `game-hoa-bai-hoc`, dùng lại khung "Trạm Vũ Trụ" v2 (đổi màu theo hồ sơ mới của Bit). 3 trạm: (1) Số thập phân & % — 4 đề/40 câu, đáp án lấy từ giáo trình MathSpace Quyển 2 (đã có đáp án) + 1 đề dựa Minitest 17/9 tự giải lại; (2) Đề cương ôn tập giữa kì I (MathX) — 4 đề/50 câu, toàn bộ tự giải (đề cương gốc không kèm đáp án); (3) 5 Đề ôn tập giữa kì I (MathX) — 5 đề/52 câu, toàn bộ tự giải. Bỏ qua ~6 câu OCR vỡ định dạng hoặc cần xem hình vẽ (không suy đoán liều). Publish 1 Artifact duy nhất: https://claude.ai/artifact/9jHLEJoPb8oC6Hsd8iYnJT. Snapshot ngân hàng câu hỏi vào `raw/bit/2026-09-25-toan-mathspace-ngan-hang-cau-hoi-giuaki1.js`. Cập nhật `bit-mathspace-tien-do.md`, `bit-ket-qua-kiem-tra.md` (thêm dòng game + dòng chờ điểm minitest 17/9), hub Bit. **Chưa cập nhật được** Google Sheet "Game Ôn Tập - Bit" trên Drive — session Drive hết hạn giữa phiên (Duyên báo vừa đổi tài khoản) — cần làm ở phiên có Drive kế tiếp.
+
+Duyên phản hồi ngay sau đó: "lần sau nhớ hỏi trước khi tự đi giải nha" — tự giải hàng loạt câu không có đáp án gốc rồi mới báo là sai quy trình, đáng lẽ phải hỏi trước khi bắt tay vào giải. Đã lưu vào memory `feedback_discuss_before_acting.md`.
+
+## [2026-09-26] ingest | Đối chiếu đáp án chính thức MathX — sửa 4 câu sai trong game Toán
+
+Duyên upload 2 file đáp án chính thức (đề cương + 5 đề MathX) lên Drive. Connector MCP Drive vẫn "session expired" không phục hồi được (thử `search_files` nhiều lần, thử gợi ý "nối qua Composio" cũng không có tool riêng để làm việc đó) — chuyển sang đọc qua Google Drive Desktop mount cục bộ tại `G:\My Drive\Bit\...` (tìm ra nhờ xem cách repo "Siêu Thị VietWise" của Duyên kết nối Drive, ở `AI agent/` cùng thư mục cha) — đọc ổn định ngay. Đối chiếu toàn bộ 102 câu ở 2 trạm "Đề cương giữa kì" + "5 đề giữa kì": đề cương (B1-B4, 50 câu) khớp 100% đáp án chính thức; 5 đề (C1-C5, 52 câu) phát hiện 4 câu bị đọc nhầm thứ tự tử/mẫu số phân số lúc OCR ban đầu (6/5↔5/6, 3/4+5/6 thay vì 3/4+6⅕, 9/4×4/3 thay vì 4/9×3/4, 7/3 thay vì 3/7) — sửa cả câu hỏi lẫn đáp án, republish Artifact (version 2, cùng URL). Snapshot mới: `raw/bit/2026-09-26-toan-mathspace-ngan-hang-cau-hoi-giuaki1-v2.js` + `raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md` (bảng đối chiếu chi tiết). Cập nhật hub Bit (thêm ghi chú 2 cách đọc Drive), `bit-mathspace-tien-do.md`. Đề "A4 Tổng hợp" (dựa Minitest 17/9) vẫn chưa có đáp án chính thức, còn là AI tự giải.
+
+## [2026-09-26] production | Quy trình điều phối chiến lược + khung giao tiếp cảm xúc gia đình (bản nháp) + nguyên tắc dự phòng thể thao
+
+Duyên yêu cầu vai trò điều phối rõ ràng (chiến lược → mục tiêu lớn → target chặng → action → lịch,
+phân việc Duyên quyết/AI làm/agent nền, tiết kiệm token), thêm thứ tự ưu tiên thể thao (Võ > Bóng
+rổ > Piano, không cắt hẳn), ưu tiên giải trường nuôi đam mê Tin học/Scratch, và quy tắc giao tiếp/
+cảm xúc mềm giữa Bit-Bool-ba mẹ. Đọc lại toàn bộ hệ thống hiện có trước khi làm — phát hiện phần lớn
+pipeline chiến lược→hành động đã tồn tại rải rác (`bit-ke-hoach-thi-lop-6-clc.md`,
+`bit-roadmap-on-luyen.md`, `bit-thoi-gian-bieu-hien-tai.md`, `bit-quy-trinh-len-lich-va-muc-tieu.md`)
+và mô hình giao agent nền cho việc tra cứu khách quan đã được áp dụng nhiều lần trong log — chỉ
+chưa viết tường minh thành quy tắc.
+
+Hỏi Duyên 4 việc trước khi dựng: tên giải "Ngôi sao..." (Duyên nhớ là "Ngôi sao tri thức"/"Star of
+Knowledge"), có áp ngay thứ tự ưu tiên thể thao mới không (Duyên: chờ tình huống thật), cách bắt đầu
+khung giao tiếp cảm xúc (Duyên: để AI đề xuất khung nháp trước), mức orchestration mong muốn (Duyên:
+viết tường minh quy tắc phân việc).
+
+Dựng mới `wiki/quy-trinh/bit-quy-trinh-dieu-phoi-chien-luoc.md` (5 lớp pipeline + phân việc 3 bên +
+nguyên tắc escalate, có ví dụ thật trích từ log). Dựng `wiki/quy-trinh/gia-dinh-giao-tiep-cam-xuc.md`
+(bản nháp, 6 nguyên tắc dựa trên hồ sơ tính cách Bit đã có, đánh dấu rõ thiếu dữ liệu mức phản ứng
+áp lực của Bool — chưa suy diễn). Thêm nguyên tắc dự phòng thể thao (Piano giãn trước → Bóng rổ →
+Karate giữ lâu nhất, không cắt hẳn) vào `bit-roadmap-on-luyen.md`, đánh dấu rõ CHƯA áp dụng vào lịch
+hiện tại theo đúng quyết định Duyên. Giao 1 agent nền xác minh giải "Ngôi sao tri thức" — kết quả:
+KHÔNG có giải tên chính xác này; 2 ứng viên gần nhất là (1) Kỳ thi Học bổng Ngôi Sao Hà Nội (khẩu
+hiệu "ngôi sao trí tuệ" — dễ nhầm âm, nhưng là thi học bổng vào 1 trường cụ thể, không phải Tin
+học/Scratch) và (2) Hội thi Tin học trẻ toàn quốc (Bảng A tiểu học thi Scratch, đúng hướng đam mê
+Bit nhưng tên không giống) — chưa ghi vào wiki, chờ Duyên xác nhận đúng giải nào trước.
+
+Cập nhật hub Bit, hub Bool, `wiki/quy-trinh/index.md`.
+
+## [2026-09-26] lint | Đính chính giải "Ngôi sao..." = English Championship khối 5 (đã có trong vault)
+
+Duyên xác nhận: không phải "Ngôi sao tri thức" — nhớ nhầm sang giải khối 1-4, giải Duyên muốn ưu
+tiên thực ra là **English Championship khối 5** (trường Nguyễn Siêu, 12-17/10/2026) — sự kiện này
+đã có sẵn trong vault (lịch mốc thi, roadmap chặng 2, master schedule) nhưng chỉ là 1 dòng ngày,
+chưa được đánh giá cộng hưởng. Thêm dòng "English Championship khối 5" vào bảng đánh giá cộng hưởng
+DGS trong `bit-roadmap-on-luyen.md`: 🟢 rất cao (cùng nhóm với Up English/Speaking). Duyên xác nhận
+ngay sau đó: đây là **thi tập thể tại trường, không có format, không có nội dung ôn tập riêng** —
+khác hẳn TIMO/ITMC (không phải dạng luyện đề). Sửa lại khuyến nghị: không ôn gì thêm, chỉ cần
+**nhắc Bit nhớ lịch** gần ngày thi (12-17/10) để giữ phong độ luyện skill English hiện có và thể
+hiện tốt nhất — việc này giao cho skill `bit-lich-trinh` chèn nhắc vào thời gian biểu tuần đó khi
+tới lượt.

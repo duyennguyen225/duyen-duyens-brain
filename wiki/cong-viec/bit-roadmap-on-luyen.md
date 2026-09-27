@@ -75,6 +75,12 @@ trong bảng vì **luôn chạy song song ở mọi ô**, không bao giờ bị 
 - Thể thao (Karate, bóng rổ) giữ nguyên xuyên suốt mọi chặng, kể cả chặng dồn sức cao nhất —
   đây là nơi xả stress, không phải khoản có thể cắt khi bận.
 
+**Nguyên tắc dự phòng xung đột lịch năng khiếu (đề xuất 2026-09-26, CHƯA áp dụng — Duyên xác nhận
+chờ có tình huống thật mới quyết):** nếu thực sự cần giãn 1 môn năng khiếu vì xung đột lịch ôn thi,
+thứ tự giãn là **Piano trước → Bóng rổ → Karate (Võ) giữ nguyên lâu nhất** — nhưng **không bao giờ
+cắt hẳn** bất kỳ môn nào, chỉ giãn tạm thời tần suất/thời lượng rồi khôi phục. Đây là nguyên tắc dự
+phòng, chưa áp vào lịch hiện tại vì chưa có xung đột thật xảy ra.
+
 ## Chặng 1 — Nước rút viết luận DGS (14/09 – 04/10/2026) 🔴 mốc lớn #1 (đã bắt đầu)
 
 - **Mức dồn sức**: 5 — **sửa lại 2026-09-22** (trước ghi mức 2 "chuẩn bị & nền tảng", không còn
@@ -266,6 +272,7 @@ cân nhắc giữ nguyên tần suất hiện tại (không cắt đam mê) như
 | KT giữa/cuối kỳ chương trình VN, Checkpoint | 🟡 Vừa | Phục vụ "TOP 1% Nguyễn Siêu" (giờ là hệ quả, không phải mục tiêu riêng) — vẫn cần học nghiêm túc vì là việc ở trường, nhưng không cần ôn thêm ngoài giờ học | Học như bình thường ở trường, không thêm buổi ôn riêng |
 | TIMO (trường → QG → Global) | 🟠 Thấp với DGS, cao với NTT — **quyết định 2026-09-14: chuyển sang "thi phong trào"** | Theo kế hoạch tuần gốc của Duyên (sheet Master Kì Thi), giai đoạn ôn TIMO (Tuần 5-10, 31/8-11/10) trùng khít giai đoạn ôn luận DGS (Tuần 3-8) — đúng lúc DGS cần dồn sức nhất. DGS không cộng điểm giải thưởng; TIMO chỉ có giá trị cụ thể cho NTT (tối đa 2,0đ) | **Đồng ý với hướng Duyên đang nghiêng**: giữ đăng ký (đã đóng phí, thi 10/10 ngay trước cao điểm DGS luận nên không mất thêm gì), nhưng **dừng đầu tư giờ ôn luyện riêng từ bây giờ** — để Toán Bà Giáo/MathSpace (vẫn chạy đều) làm nền, không cần buổi luyện đề TIMO tách riêng. Coi kết quả là trải nghiệm, không phải mục tiêu |
 | ITMC | 🟠 Thấp với DGS — **đính chính 2026-09-15: cũng chuyển "phong trào" như TIMO** | Nhận định trước đó (không trùng lịch DGS) sai — ITMC thi giữa 12, rơi đúng vào chặng 4 (23/11-19/12), chặng dồn dập nhất năm, cùng lúc phỏng vấn DGS (quyết định đỗ/trượt) + TIMO QG. Dồn 3 việc lớn cùng lúc cho 1 trẻ 10 tuổi là quá tải | Giữ đăng ký nếu đã đăng ký (không mất thêm gì), nhưng **không luyện đề riêng** — ưu tiên tuyệt đối cho phỏng vấn DGS. Nếu ITMC rơi sát ngày phỏng vấn, cân nhắc bỏ hẳn buổi thi |
+| **English Championship khối 5** (trường Nguyễn Siêu, 12-17/10) | 🟢 Rất cao — **giải trường nuôi đam mê tiếng Anh** | **Đính chính 2026-09-26 (Duyên xác nhận)**: thi tập thể tại trường, **không có format, không có nội dung ôn tập riêng** — không phải dạng luyện đề như TIMO/ITMC | **Không ôn gì thêm** — chỉ cần **nhắc Bit nhớ lịch** gần ngày thi để giữ phong độ luyện skill English hiện có (Up English/Speaking) và thể hiện tốt nhất. Việc của skill `bit-lich-trinh`: thêm 1 dòng nhắc vào thời gian biểu tuần 12-17/10 |
 | Robotics, Tin học Quốc tế TP HN | 🟢 Cộng hưởng gián tiếp — **chất liệu thật cho luận + phỏng vấn DGS**, xem mục riêng bên dưới | 2/6 câu luận DGS + toàn bộ Vòng 3 phỏng vấn đều là câu hỏi mở dạng "kể một câu chuyện" — Robotics/Tin học là nguồn chất liệu thật, không phải dòng CV liệt kê thành tích | Giữ nguyên tần suất — **thêm 1 việc mới**: ghi lại 2-3 câu chuyện cụ thể (không phải thành tích) từ các hoạt động này ngay trong lúc còn nhớ rõ, xem cách làm bên dưới |
 | Karate, bóng rổ | ⚪ Không liên quan tới ĐGNL, cộng hưởng gián tiếp qua sức khoẻ + có thể là chất liệu luận | Không thi cử liên quan, nhưng là nơi xả stress bắt buộc + chất liệu chân thực cho bài luận nếu Bit muốn viết về nó | **Bất khả xâm phạm** — giữ nguyên 100%, không đổi dù DGS là ưu tiên #1 |
 
