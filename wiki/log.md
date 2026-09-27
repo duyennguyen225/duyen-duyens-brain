@@ -1423,3 +1423,23 @@ ba mẹ), 5 quy tắc phối (nền tối, 2-3 màu chủ đạo/game, dạng ph
 ĐGNL lần 3 (đối chiếu thêm ghi chép offline của Duyên + research web — không có đề thật công khai,
 lưu `raw/bit/2026-09-27-dgs-dgnl-de-thi-nghien-cuu-web.md`); tự nâng độ khó 2 câu Toán tư duy. Duyên:
 "tạm vậy đã" — chưa có cách biết đề sát tới đâu.
+
+## [2026-09-27] lint | Áp BitKit (bàn giao "CHIẾN LƯỢC DGS và CLC_Step 1") vào game Toán MathSpace
+
+Duyên phản hồi game "Trạm Vũ Trụ Toán" (vừa sửa link chết + thêm âm thanh ở 2 mục log phía trên)
+màu nền "già", icon chưa cập nhật — yêu cầu tham chiếu bộ icon/màu/cá tính đã chốt ở bàn giao phiên
+"CHIẾN LƯỢC DGS và CLC_Step 1" (chính là bộ **BitKit**, `production/bit-game-kit.js`, xem
+[[bit-ho-so-ca-nhan-hoa]] mục "Bộ thiết kế game dùng chung" — phiên đó dựng ở game Speed Rounds #1
+song song, engine "Trạm Vũ Trụ" chưa kịp cập nhật theo).
+
+Dựng khung engine `v4` (`raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v4.html`, SUPERSEDES v3):
+đổi bảng màu `:root` + font sang đúng `BitKit.PALETTE`/`FONTS` (nền `#12132b`, nhấn vàng năng lượng
+`#ffc940`, 4 màu Bit thích cho chủ đề), icon subject/station đổi từ emoji sang SVG `BitKit.icon()`,
+và **bỏ hẳn module `Sound` tự viết riêng của v3** để dùng thẳng `BitKit.Sound` (nhúng
+`bit-game-kit.js`, 2 nút riêng nhạc nền/hiệu ứng như Speed Rounds #1) — tránh mỗi engine tự chế 1
+bản âm thanh riêng không đồng bộ. Áp dụng cho "Trạm Vũ Trụ Toán": icon planet/compass/rocket + màu
+xanh dương/xanh lá/vàng cho 3 trạm, republish **cùng URL** (version 3, giữ `STORAGE_KEY`), lần này
+publish kèm `production/bit-game-kit.js` làm file phụ (`files`) — verify lại bằng `Artifact list`
+(2 file: `index.html` 66KB + `bit-game-kit.js` 13KB). Cập nhật [[bit-mathspace-tien-do]],
+[[bit-ho-so-ca-nhan-hoa]] mục "Âm thanh", và skill `game-hoa-bai-hoc` bước 6 (dùng `BitKit.Sound`
+cho game của Bit thay vì tự viết).

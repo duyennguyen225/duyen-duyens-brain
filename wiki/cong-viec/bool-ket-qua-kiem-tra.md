@@ -14,6 +14,7 @@ giữa Drive và vault.
 | Môn / Chủ đề | Game | Link |
 |---|---|---|
 | Tiếng Anh — Unit 2 (Phần 1 cơ bản: Jobs, Prepositions, Possessives, Present Simple; Phần 2 nâng cao: đọc hiểu, viết câu, bẫy ngữ pháp, boss) | Nữ Hoàng Unit 2 | [Bấm vào đây để chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) |
+| Tiếng Anh — Tuần 3 (từ vựng nơi chốn, đọc hiểu, bài "A lot of kids", tiền tố un-, viết thư, ôn tổng hợp) | Người Bạn Bí Ẩn — Tuần 3 | [Bấm vào đây để chơi](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) |
 
 Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bool" (folder gốc "Bool", id
 `1_GKcPKEaRi-qAu9P24PcGPoqZeKl57rh`) — để Bool tự mở mà không cần vào vault. Cập nhật cả 2 nơi mỗi
@@ -26,6 +27,7 @@ thứ khác trên Drive là nguồn thô chỉ đọc, không sửa/xoá) — th
 | Ngày | Môn / Chủ đề | Bài kiểm tra | Game | Điểm số | Ghi chú - phần hay nhầm/sai |
 |---|---|---|---|---|---|
 | 22/09/2026 | Tiếng Anh — Unit 2 | Progress Check Unit 2 (Nguyễn Siêu) | [Nữ Hoàng Unit 2](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) | *(chưa có — hỏi Duyên)* | Dự đoán trước thi (chưa phải lỗi thực tế, xem [[bool-tu-vung-ngu-phap-unit2-tieng-anh]]): (1) đổi nhầm chủ ngữ He/She khi chuyển câu tả nghề nghiệp — lỗi mới nhất, rõ nhất trong worksheet 20/9; (2) chia động từ -s/-es thì hiện tại đơn với chủ ngữ số ít; (3) dùng "There is" thay vì "There are" khi liệt kê nhiều đồ vật khác loại. |
+| 22/09/2026 | Tiếng Anh — Tuần 3 | Phiếu "Reading and Writing Practice" Week 3 (Nguyễn Siêu, 3 trang) | [Người Bạn Bí Ẩn — Tuần 3](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) | Gần như đúng hết (đã chấm "Checked -3") | Lỗi thực tế duy nhất: "The magazines **is** on the table" → đúng phải là **are** (hoà hợp chủ ngữ số nhiều với động từ to be, không riêng cấu trúc there is/are). Xem [[bool-tu-vung-ngu-phap-unit2-tieng-anh]] mục 6.5. |
 
 ## Cách Bool tự xem điểm — dùng chung cơ chế với Bit (đã có sẵn trong game)
 

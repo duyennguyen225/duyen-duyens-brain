@@ -102,14 +102,47 @@ Bool đã học. **Chấm câu gõ cả câu phải có dấu chấm cuối** (c
 [2026-09-23-unit2-english-ngan-hang-cau-hoi-nang-cao.js](../../raw/bool/2026-09-23-unit2-english-ngan-hang-cau-hoi-nang-cao.js).
 Chưa biết Bool chơi có ổn không — cần hỏi Duyên phản hồi độ khó.
 
+## Tuần 3 (21-25/9/2026) — ôn mở rộng sau khi thi, không chỉ để phục vụ bài thi
+
+**Bool đã thi Progress Check Unit 2 ngày 22/9** (cùng ngày làm phiếu "Reading and Writing Practice"
+Week 3). Bảng "Nội dung kiến thức tuần khối 2CI" (KTT, nhận 27/9) xác nhận tuần 3 dạy đủ: 2.5 Jobs
+-er/-r, **2.6 "A lot of kids"** (trước đó 21/9 từng bị bỏ qua), Progression Check Unit 2, Reading/
+Writing Practice, Review Prepositions. Nguồn: raw snapshot
+[2026-09-27-tuan3-ktt-va-worksheet-drive-snapshot.md](../../raw/bool/2026-09-27-tuan3-ktt-va-worksheet-drive-snapshot.md).
+
+**Quyết định của Duyên (27/9)**: đưa cả 2.6 và từ vựng nơi chốn trong thị trấn (Exercise 3 phiếu
+Week 3, không thuộc Unit 2 chính thức) vào game ôn tập, dù Progress Check đã thi xong — "việc học
+không phải chỉ để con đi thi, Progress Check chỉ là 1 bài test tổng hợp kiến thức, không phải
+target duy nhất". Chi tiết từ vựng/ngữ pháp mới xem [[bool-tu-vung-ngu-phap-unit2-tieng-anh]] mục
+6b/6c.
+
+**Bool làm phiếu Week 3 (22/9) gần như đúng hết** — chỉ 1 lỗi: viết "The magazines **is** on the
+table" thay vì "**are**" (hoà hợp chủ ngữ số nhiều với động từ to be, xem mục 6.5 trang từ vựng).
+
+**Bộ ôn tập mới — [Người Bạn Bí Ẩn — Tuần 3](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy)**
+(Artifact riêng, không gộp vào "Nữ Hoàng Unit 2" theo yêu cầu Duyên để dễ phân biệt 2 game). Chủ đề:
+hành trình 5 trạm qua thị trấn để viết thư cho "người bạn chưa quen" (gắn với mẫu thư "Dear unknown
+friend" của bài 2.6), giữ nguyên phong cách hồng-tím + cơ chế bản đồ/sao/lịch sử/copy kết quả như
+game cũ. 46 câu cố định, tự soạn theo đúng kiến thức đã học (không từ đáp án giáo viên — rủi ro sai
+gần như không có, xem chi tiết nguồn trong raw snapshot
+[2026-09-27-tuan3-english-ngan-hang-cau-hoi-nguoi-ban-bi-an.js](../../raw/bool/2026-09-27-tuan3-english-ngan-hang-cau-hoi-nguoi-ban-bi-an.js)):
+
+1. **Ga Tàu Thị Trấn** — từ vựng nơi chốn (funfair, bus stop, shopping centre, café, library, train
+   station, airport, cinema, swimming pool...), 10 câu.
+2. **Trạm Bệnh Viện & Thú Y** — đọc hiểu 2 đoạn văn thật (phòng chờ bệnh viện + bài "Vet"), 8 câu.
+3. **Núi Từ Mới** — từ vựng bài 2.6 (kids, apartment building, street, country, sea/ocean, river,
+   mountain, best friends, wonder, know) + tiền tố un-, 10 câu.
+4. **Hành Tinh Xanh** — bài hát "whole world in our hands" + chủ đề bảo vệ môi trường, 8 câu.
+5. **Tháp Viết Thư Bí Ẩn** (Boss) — cấu trúc thư + ôn tổng hợp (giới từ, there is/are, đố vui nhân
+   vật Paul), 10 câu.
+
+Chưa biết Bool chơi có ổn không — cần hỏi Duyên phản hồi độ khó và kết quả.
+
 ## Việc còn treo — cần Duyên xác nhận hoặc hỏi thêm
 
-- 2.3 (địa chỉ nhà, viết thư giới thiệu bản thân) và 2.6 (thơ "A lot of kids") — **tạm bỏ qua theo
-  quyết định của Duyên**, không đưa vào game ôn tập. Nếu đề thi thật có phần này, cần bổ sung sau.
-- Bài thơ "A Lot of Kids" nằm ở **trang 40 Learner's Book** (Cambridge Stage 2) — file Learner's
-  Book (240MB) chưa đọc được nội dung qua công cụ, nếu cần ôn phần này thì phải xem trực tiếp sách
-  giấy hoặc tìm cách khác trích xuất PDF.
-- Phần "Check your progress" gốc trong Workbook Cambridge (2.7) là dạng bài **nghe** — nếu trường
-  dùng bài nghe thật của Cambridge thay vì tự soạn, cần chuẩn bị thêm kỹ năng nghe (chưa rõ, worksheet
-  trường tự soạn từ trước đến nay đều là dạng đọc/viết, không có audio).
-- Chưa biết kết quả chơi thử/điểm số của Bool — chưa có phản hồi.
+- 2.3 (địa chỉ nhà, viết thư giới thiệu bản thân) — vẫn chưa có worksheet trường giao riêng, chưa
+  đưa vào ôn tập.
+- Bài thơ "A Lot of Kids" nguyên văn vẫn nằm ở **trang 40 Learner's Book** — file 240MB vẫn vượt
+  giới hạn trích xuất text (100MB) của công cụ, chưa đọc được nguyên văn; game Trạm 3/4 dựa trên
+  phần bài tập liên quan trong Workbook (không phải nguyên văn bài thơ).
+- Chưa biết kết quả chơi thử/điểm số của Bool cho cả game cũ và game Tuần 3 — chưa có phản hồi.

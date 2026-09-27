@@ -24,7 +24,9 @@ Phương án trung gian — nhỏ hơn sub-brain, lớn hơn 1 trang lẻ rải 
 - Trang wiki liên quan đặt tên với tiền tố `<chủ-đề>-` (ví dụ `cong-viec/bit-ke-hoach-thi-lop-6-clc.md`), vẫn nằm trong đúng danh mục theo loại kiến thức như bình thường.
 - `wiki/<chủ-đề>.md` — 1 trang hub duy nhất, liệt kê lại mọi trang `<chủ-đề>-*.md` đang rải rác ở 4 danh mục, để gom lại dễ thao tác. Cập nhật hub này mỗi khi thêm/sửa một trang thuộc chủ đề đó. Link hub này ở `wiki/index.md`, mục "Hub theo chủ đề".
 
-Ví dụ đang dùng: [Bit](wiki/bit.md) — kế hoạch học tập & ôn thi lớp 6 CLC cho Bit (con trai lớn của Duyên, lớp 5). Nguồn thô: `raw/bit/`.
+Ví dụ đang dùng:
+- [Bit](wiki/bit.md) — kế hoạch học tập & ôn thi lớp 6 CLC cho Bit (con trai lớn của Duyên, lớp 5). Nguồn thô: `raw/bit/`.
+- [Gen](wiki/gen.md) — hồ sơ giải mã gen (GMG) của 11 thành viên gia đình, nguồn từ 1 folder Google Drive riêng (tài khoản khác tài khoản công ty, kết nối qua Composio entity riêng). Nguồn thô: `raw/giai-ma-gen/`.
 
 ### Danh sách sub-brain hiện có
 

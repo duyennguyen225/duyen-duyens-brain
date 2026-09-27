@@ -41,11 +41,13 @@ dùng), 🤖⚙️ (Robotic).
 ## Âm thanh
 
 Duyên yêu cầu (27/9) thêm **âm thanh nền để kích thích thính giác**, áp dụng cho mọi game từ nay.
-Đã đưa vào khung engine dùng chung — xem
-[raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v3.html](../../raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v3.html)
-(module `Sound`: nhạc nền 8-bit lặp nhẹ bắt đầu sau cú chạm đầu tiên, hiệu ứng đúng/sai/hoàn thành
-đề, nút bật/tắt 🔊/🔇 trong HUD, nhớ lựa chọn mute qua `localStorage` dùng chung mọi game). Chi tiết
-kỹ thuật + lý do xem `wiki/log.md` mục [2026-09-27] và skill `game-hoa-bai-hoc` bước 6.
+Bản đầu (engine `v3`) tự viết 1 module `Sound` riêng cho khung "Trạm Vũ Trụ" — nay đã
+**SUPERSEDED bởi `BitKit.Sound`** (mục "Bộ thiết kế game dùng chung" ở trên) khi bàn giao "CHIẾN LƯỢC
+DGS và CLC_Step 1" chốt bộ thiết kế dùng chung cùng ngày. Engine hiện hành
+([raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v4.html](../../raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v4.html))
+dùng thẳng `BitKit.Sound` (nhúng `bit-game-kit.js`) thay vì tự chế — không viết lại nhạc riêng cho
+từng khung engine nữa. Chi tiết kỹ thuật + lý do xem `wiki/log.md` mục [2026-09-27] và skill
+`game-hoa-bai-hoc` bước 6.
 
 ## Sở thích đời thật (nguồn: [[bit-ke-hoach-thi-lop-6-clc]] mục 6 + [[bit-chien-luoc-tong-the]] mục 3)
 
@@ -120,6 +122,7 @@ sau lấy Ninjago/xanh lá làm chủ đạo) — kit là nền kỹ thuật + n
 ## Liên kết
 
 - [hub Bit](../bit.md)
-- [[bit-mathspace-tien-do]] — game đầu tiên dùng theme vũ trụ (trước khi có trang hồ sơ này).
+- [[bit-mathspace-tien-do]] — game đầu tiên dùng theme vũ trụ (trước khi có trang hồ sơ này); đã cập
+  nhật lại sang màu/icon/âm thanh BitKit (engine v4) cùng ngày.
 - Skill [`game-hoa-bai-hoc`](../../.claude/skills/game-hoa-bai-hoc/SKILL.md) — bước 2 (thu thập hồ
   sơ cá nhân hoá) và bước 6 (yêu cầu kỹ thuật bắt buộc mọi game, gồm âm thanh).

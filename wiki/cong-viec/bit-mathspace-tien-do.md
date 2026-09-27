@@ -49,7 +49,7 @@ Ghi kết quả từng lần vào [[bit-ket-qua-kiem-tra]].
 
 Duyên yêu cầu 3 game (25/9): (1) ôn nội dung minitest 17/9 (Số thập phân + 3 dạng % cơ bản), (2) đề cương ôn tập
 giữa kì I (MathX), (3) đề thi giữa kì I (MathX, 5 đề). Đã dựng **1 Artifact duy nhất "Trạm Vũ Trụ Toán"**
-([chơi tại đây](https://claude.ai/artifact/9jHLEJoPb8oC6Hsd8iYnJT)) gồm 3 trạm/13 đề cố định (không random):
+([chơi tại đây](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4)) gồm 3 trạm/13 đề cố định (không random):
 
 | Trạm | Số đề | Nguồn đáp án |
 |---|---|---|
@@ -61,7 +61,7 @@ giữa kì I (MathX), (3) đề thi giữa kì I (MathX, 5 đề). Đã dựng *
 
 **Cập nhật 26/9**: Duyên upload 2 file đáp án chính thức của MathX (đề cương + 5 đề) lên Drive. Đã đối
 chiếu toàn bộ 102 câu ở 2 trạm này: đề cương (B1-B4) khớp 100%; 5 đề (C1-C5) phát hiện 4 câu bị đọc nhầm
-thứ tự tử/mẫu số khi OCR — đã sửa và republish (version 2, cùng URL). Chi tiết đối chiếu:
+thứ tự tử/mẫu số khi OCR — đã sửa. Chi tiết đối chiếu:
 [raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md](../../raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md).
 Snapshot ngân hàng câu hỏi mới nhất (đã sửa):
 [raw/bit/2026-09-26-toan-mathspace-ngan-hang-cau-hoi-giuaki1-v2.js](../../raw/bit/2026-09-26-toan-mathspace-ngan-hang-cau-hoi-giuaki1-v2.js)
@@ -79,7 +79,32 @@ Snapshot ngân hàng câu hỏi mới nhất (đã sửa):
   Folder rỗng thứ hai `Toán MathSpace` (trong "2.Tuyển Sinh CLC lớp 6") chưa có file.
 - **2026-09-25 (cập nhật)** — Duyên xác nhận lớp 5G2; buổi T5 24/9 Bit nghỉ, học bù 27/9 (nội dung/điểm cập nhật sau).
   Dựng 3 game ôn tập theo yêu cầu (xem mục trên).
-- **2026-09-26** — Duyên upload đáp án chính thức MathX; đối chiếu và sửa 4 câu sai trong game (republish version 2).
+- **2026-09-26** — Duyên upload đáp án chính thức MathX; đối chiếu và sửa 4 câu sai trong game (định republish
+  version 2, cùng URL — nhưng theo phát hiện 27/9 bên dưới, việc republish này thực ra không thành công).
   Đổi cách đọc Drive: dùng mount Google Drive Desktop cục bộ `G:\My Drive` thay vì connector MCP (connector bị
-  "session expired" không phục hồi được suốt 2 phiên, khả năng do đổi tài khoản Google 25/9) — xem [[bit]] hub,
-  cần thêm ghi chú cách này vào đó.
+  "session expired" không phục hồi được suốt 2 phiên, khả năng do đổi tài khoản Google 25/9) — xem [[bit]] hub
+  (đã bổ sung ghi chú cách đọc Drive vào đó).
+- **2026-09-27** — Duyên báo link Artifact không mở được. Kiểm tra: `Artifact read` báo "not found", và
+  Artifact không nằm trong danh sách artifact sở hữu (`Artifact list`) — link cũ
+  `https://claude.ai/artifact/9jHLEJoPb8oC6Hsd8iYnJT` **chưa từng thực sự được publish thành công** (khả năng
+  lỗi khi publish/republish ở phiên 25-26/9 nhưng không phát hiện ra vì không verify lại). Dựng lại game từ 2
+  file snapshot trong `raw/bit/` (khung engine `2026-09-22-tram-vu-tru-engine-skeleton-v2.html` + ngân hàng câu
+  hỏi `2026-09-26-toan-mathspace-ngan-hang-cau-hoi-giuaki1-v2.js`, đã có sẵn đáp án đã sửa đúng) — publish
+  thành Artifact **URL mới**: [Trạm Vũ Trụ Toán](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4). Đã cập
+  nhật link mới ở trang này, [[bit-ket-qua-kiem-tra]], và Google Sheet "Game Ôn Tập - Bit" trên Drive (qua
+  Composio `GOOGLESHEETS_BATCH_UPDATE`, đọc lại bằng `GOOGLESHEETS_BATCH_GET` với `valueRenderOption:'FORMULA'`
+  để verify đúng công thức HYPERLINK trỏ URL mới, không chỉ tin theo text hiển thị). Bài học: sau khi
+  publish/republish Artifact, nên verify lại bằng `Artifact list` hoặc mở thử link trước khi coi là xong.
+- **2026-09-27 (cùng ngày, sau đó)** — Duyên cung cấp hồ sơ cá nhân hoá của Bit (màu yêu thích, cá tính,
+  chủ đề/nhân vật ưa thích) → lưu vào [[bit-ho-so-ca-nhan-hoa]] (trang dùng chung cho mọi game). Đồng thời
+  Duyên yêu cầu thêm âm thanh nền — dựng khung engine `v3`
+  (`raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v3.html`, module `Sound` tự viết riêng) và republish
+  game cùng URL. **Cập nhật ngay sau đó**: Duyên chê bảng màu "già" + icon chưa cập nhật, yêu cầu tham
+  chiếu bộ icon/màu/cá tính đã chốt ở bàn giao "CHIẾN LƯỢC DGS và CLC_Step 1" (BitKit —
+  `production/bit-game-kit.js`, xem [[bit-ho-so-ca-nhan-hoa]] mục "Bộ thiết kế game dùng chung"). Dựng
+  tiếp khung `v4` (`raw/bit/2026-09-27-tram-vu-tru-engine-skeleton-v4.html`, SUPERSEDES v3): đổi hẳn sang
+  bảng màu/font BitKit, icon SVG (planet/compass/rocket theo 3 trạm, màu xanh dương/xanh lá/vàng — 3
+  trong 4 màu Bit thích), và bỏ module `Sound` tự chế để dùng thẳng `BitKit.Sound` (2 nút riêng nhạc nền/
+  hiệu ứng, giống Speed Rounds #1). Republish game **cùng URL** (version 3, giữ nguyên `STORAGE_KEY` nên
+  không mất lịch sử chơi cũ), publish kèm `production/bit-game-kit.js` làm file phụ (`files`) — đã verify
+  lại bằng `Artifact list` (2 file: `index.html` + `bit-game-kit.js`).

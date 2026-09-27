@@ -37,9 +37,12 @@ môn học, nên chỉ cần hỏi/xác nhận một lần rồi dùng lại cho
 Mục tiêu: game không nên có giao diện chung chung — cá nhân hoá đúng gu của người sẽ chơi làm tăng
 động lực rõ rệt (đã kiểm chứng: chủ đề vũ trụ/khoa học cho Bit, "chị đại hồng-tím" cho Bool). Từng
 mục điền hoặc bỏ qua, không bắt buộc. **Kiểm tra vault trước khi hỏi Duyên** — trang hồ sơ có sẵn
-của chủ đề đó (ví dụ mục 1 [[bit-ke-hoach-thi-lop-6-clc]] đã có sẵn tính cách/sở thích/sức khoẻ của
-Bit) có thể đã trả lời phần lớn các mục dưới đây; chỉ hỏi Duyên phần còn thiếu, đừng hỏi lại cái đã
-biết.
+của chủ đề đó có thể đã trả lời phần lớn các mục dưới đây; chỉ hỏi Duyên phần còn thiếu, đừng hỏi
+lại cái đã biết. Với Bit: trang chính thức là
+[[bit-ho-so-ca-nhan-hoa]] (màu yêu thích, cá tính "cool boy", kho theme/nhân vật: Dragon Ball,
+Ninjago/Lloyd, Pokémon, vũ trụ, Robotic — **dùng linh động, đổi theme giữa các game**, không lặp
+mãi 1 theme); bổ sung thêm bối cảnh chung ở mục 1 [[bit-ke-hoach-thi-lop-6-clc]] (tính cách/sở
+thích/sức khoẻ nền).
 
 1. **Đối tượng & lứa tuổi** — tên/biệt danh muốn hiện trong game, tuổi/lớp, đã quen "chơi để học"
    kiểu nào chưa (Blooket/Kahoot ở trường, game điện tử tại nhà...). Ảnh hưởng: độ phức tạp giao
@@ -109,6 +112,17 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
 - Cấu trúc data (mảng `SUBJECTS`, mỗi phần tử là 1 trạm/chủ đề, mỗi trạm có nhiều `des` là các đề)
   tách riêng khỏi phần khung trang/CSS/logic chơi — để lần sau chỉ cần chèn thêm subject/đề mới vào
   đúng mảng đó, không phải viết lại toàn bộ trang.
+- **Âm thanh nền + hiệu ứng** (bắt buộc từ 27/9, theo yêu cầu Duyên — kích thích thính giác, xem
+  `wiki/log.md` mục [2026-09-27]): nhạc nền lặp nhẹ nhàng (bắt đầu khi Bit tự bấm nút nhạc — trình
+  duyệt chặn autoplay), hiệu ứng âm thanh khi trả lời đúng/sai và khi hoàn thành 1 đề, kèm 2 nút
+  bật/tắt riêng (nhạc nền / hiệu ứng) rõ ràng trong HUD. **Với game của Bit: dùng thẳng
+  `BitKit.Sound`** (nhúng `<script src="bit-game-kit.js"></script>`, đưa file vào `files` khi
+  publish Artifact) — KHÔNG tự viết module âm thanh riêng cho từng game/engine nữa (bài học 27/9:
+  engine "Trạm Vũ Trụ" từng có 1 bản tự chế riêng ở v3, phải thay bằng BitKit ở v4 ngay sau đó vì
+  trùng lặp công sức và không đồng bộ màu/icon với các game khác — xem
+  [[bit-ho-so-ca-nhan-hoa]] mục "Bộ thiết kế game dùng chung"). Với game của Bool hoặc chủ đề khác
+  chưa có kit riêng: có thể tự viết Web Audio API thuần (oscillator, không cần file âm thanh ngoài)
+  theo đúng tinh thần trên, hoặc hỏi Duyên có muốn dựng 1 kit dùng chung tương tự không.
 - **Nếu chủ đề đã có một Artifact game từ lần kiểm tra trước** (kiểm tra trang công việc tương ứng,
   ví dụ `bit-up-english-tien-do.md`, có link cũ không): đọc lại Artifact đó (action "read"), lấy
   toàn bộ khung trang + mảng `SUBJECTS` hiện có, CHÈN THÊM subject/đề mới vào (không xoá đề cũ —
@@ -119,6 +133,12 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   "Kiểm Tra Tiến Độ Số 1".
 - Áp dụng đúng hồ sơ cá nhân hoá đã thu thập ở bước 2 (chủ đề hình ảnh, màu sắc, tông giọng, mascot
   nếu có) — không dựng giao diện chung chung.
+- **Sau khi publish/republish, LUÔN verify lại** trước khi báo Duyên là xong: gọi `Artifact list` và
+  kiểm tra link vừa publish có trong danh sách sở hữu không (hoặc `Artifact read` lại đúng URL vừa
+  trả về). Bài học 27/9: game "Trạm Vũ Trụ Toán" (Bit, Toán MathSpace) từng bị ghi nhận trong wiki là
+  "đã publish, đã republish version 2" nhưng thực ra link không tồn tại — lỗi publish âm thầm không
+  bị phát hiện suốt 2 ngày vì không ai mở thử lại link, tới khi Duyên báo mới biết (xem `wiki/log.md`
+  mục [2026-09-27] cùng ngày, và [[bit-mathspace-tien-do]]).
 
 ### 7. Nếu Duyên muốn dùng nền tảng ngoài (Blooket/Gimkit/Kahoot...)
 
