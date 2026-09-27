@@ -19,6 +19,11 @@ Chạy skill này khi:
 
 ## Các trang liên quan (đọc trước khi chạy)
 
+0. [wiki/cong-viec/bit-chien-luoc-tong-the.md](../../wiki/cong-viec/bit-chien-luoc-tong-the.md) —
+   **tầng trên cùng (từ 27/9/2026)**: giai đoạn P1-P5, tỷ trọng DGS/CLC, chỉ số từng giai đoạn, trục lõi
+   "Tư duy & Giọng riêng", quy tắc ngân sách tải. Mâu thuẫn với trang khác thì trang này thắng.
+   **Mỗi lần chạy, đọc mục "Lịch nhắc Duyên"**: mọi dòng có mốc rơi vào tuần sắp tới (hoặc đã quá
+   mà chưa đánh dấu xong) → chép vào mục "⏰ Nhắc Duyên" của thời gian biểu.
 1. [wiki/cong-viec/bit-tkb-tuan-chuan.md](../../wiki/cong-viec/bit-tkb-tuan-chuan.md) — khung cố
    định hàng tuần + lịch mốc thi gốc (nguồn sự thật cho phần "cố định").
 2. [wiki/cong-viec/bit-roadmap-on-luyen.md](../../wiki/cong-viec/bit-roadmap-on-luyen.md) — 8 chặng

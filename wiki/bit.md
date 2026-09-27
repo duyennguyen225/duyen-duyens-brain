@@ -43,7 +43,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 
 ## Công việc
 
-- ⭐ [bit-chien-luoc-tong-the.md](cong-viec/bit-chien-luoc-tong-the.md) — **Tầng trên cùng (27/9)**: chiến lược tư duy lại từ đầu — cây mục tiêu A/B/C/D, 5 giai đoạn + 4 cổng quyết định, chỉ số từng giai đoạn, ngân sách tải, sổ rủi ro, phân vai/model agent. Các trang dưới là kho dữ kiện.
+- ⭐ [bit-chien-luoc-tong-the.md](cong-viec/bit-chien-luoc-tong-the.md) — **Tầng trên cùng (bản 2, 27/9)**: 2 mũi nhọn song song DGS + CLC, trục lõi "Tư duy & Giọng riêng" (Speed Rounds, nhật ký, câu chuyện chữ ký), 5 giai đoạn + 5 cổng quyết định, chỉ số từng giai đoạn, ngân sách tải, sổ rủi ro, phân vai/model agent. Các trang dưới là kho dữ kiện.
 - [bit-ke-hoach-thi-lop-6-clc.md](cong-viec/bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC, hồ sơ Bit + 5 trường mục tiêu đã có, đang chờ xác nhận phạm vi trước khi dựng roadmap.
 - [bit-tkb-tuan-chuan.md](cong-viec/bit-tkb-tuan-chuan.md) — TKB tuần đã dọn gọn (khung cố định + lịch mốc thi tổng hợp), bản nháp chờ Duyên verify.
 - [bit-roadmap-on-luyen.md](cong-viec/bit-roadmap-on-luyen.md) — Roadmap ôn luyện chia theo 8 chặng thi (neo vào mốc thi thật, mức dồn sức 1-5/chặng), dùng làm nguồn cho lịch tự động.

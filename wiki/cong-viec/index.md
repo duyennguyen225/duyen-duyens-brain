@@ -2,6 +2,7 @@
 
 Dự án, task, tiến độ, quyết định, deadline dùng chung, không thuộc riêng một sub-brain nào.
 
+- ⭐ [bit-chien-luoc-tong-the.md](bit-chien-luoc-tong-the.md) — Chiến lược tổng thể 2026-2027 của Bit (tư duy lại 27/9): cây mục tiêu, 5 giai đoạn + 4 cổng quyết định, chỉ số, rủi ro, phân vai/model agent. Tầng trên cùng. Xem thêm: [hub Bit](../bit.md).
 - [bit-ke-hoach-thi-lop-6-clc.md](bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC cho Bit, hồ sơ + 5 trường mục tiêu đã có từ Drive, đang chờ xác nhận phạm vi trước khi dựng roadmap. Xem thêm: [hub Bit](../bit.md).
 - [bit-tkb-tuan-chuan.md](bit-tkb-tuan-chuan.md) — TKB tuần của Bit đã dọn gọn (khung cố định + lịch mốc thi tổng hợp trường + kỳ thi ngoài), bản nháp chờ verify. Xem thêm: [hub Bit](../bit.md).
 - [bit-roadmap-on-luyen.md](bit-roadmap-on-luyen.md) — Roadmap ôn luyện 8 chặng thi + lộ trình chi tiết DGS theo bước (nay → hết T12) + thứ tự ưu tiên trường, nguồn cho lịch tự động. Xem thêm: [hub Bit](../bit.md).

@@ -1224,6 +1224,50 @@ A/B/C/D, 5 giai đoạn + 4 cổng quyết định (G4 cần chốt trước ng�
 chỉ số dẫn trước từng giai đoạn, sổ rủi ro 6 mục, phân model (Opus điều phối / Haiku tra cứu /
 Sonnet sản xuất; agent không ghi thẳng vào wiki). Link từ hub Bit + index cong-viec.
 
+## [2026-09-27] production | Chiến lược tổng thể bản 2: CLC là mũi nhọn thứ 2 + trục "Tư duy & Giọng riêng"
+
+Duyên sửa 3 điểm: (1) CLC **không phải dự phòng** mà là mũi nhọn thứ 2, định hướng học khác, chạy
+song song với DGS; (2) nhật ký chất liệu nên bắt đầu từ P1; (3) chiến lược còn thiếu phần làm sắc nét
+tư duy và nét riêng của Bit, cần luyện tốc độ não bộ (nghĩ nhanh, output nhanh, cấu trúc đúng). Xác
+nhận đăng ký online DGS đã xong. Viết lại `bit-chien-luoc-tong-the.md`: bảng so sánh 2 mũi nhọn, tỷ
+trọng năng lượng DGS/CLC theo giai đoạn (80/20 → 5/95), 5 cổng (thêm G5 kết quả CLC; G4 xoay quanh
+hạn xác nhận/cọc của DGS), chỉ số CLC riêng ở từng giai đoạn; thêm **trục lõi "Tư duy & Giọng riêng"**
+(2 khung dùng mọi nơi: "Ý – Vì sao – Ví dụ – Vậy nên" và "Chuyện – Nghĩ – Làm – Học"; Speed Rounds
+20s nghĩ/60s nói trong slot luyện não 6h + Chia sẻ, 3 chỉ số độ trễ/đủ khung/dấu vân tay; nhật ký
+chất liệu từ P1; "Bit's Take" hằng tuần; kho 5-7 câu chuyện chữ ký; luật giữ giọng). Sổ rủi ro thêm
+R5 (DGS đòi cọc trước kết quả CLC), R7 (CLC bị lấn át). Duyên hỏi việc tra học bổng có gồm phong cách
+tuyển và "học sinh đáng đầu tư" không → mở rộng đề bài. Chạy 3 agent nền theo phân model: Sonnet (hỗ
+trợ tài chính + phong cách tuyển + hạn cọc), Haiku (format ĐGNL), Haiku (lịch thi Tin học/Scratch).
+
+## [2026-09-27] ingest | Kết quả 3 agent: học bổng DGS là need-based, format ĐGNL, lịch thi Tin học
+
+(1) Sonnet: hỗ trợ tài chính DGS Adventure là **theo hoàn cảnh** [CT]; học bổng thành tích John Dewey
+(tới 100%) **ghi rõ loại trừ DGS Adventure** — tớ tự WebFetch kiểm tra lại câu trích (trang áp dụng
+2025-2026); tuyển sinh không xét kinh tế; không có nguồn nào cho "75-80%"; không có thông tin hạn
+xác nhận/cọc; cảnh báo `dgs.org.vn` là Delta Global School (trường khác). Snapshot vào
+`raw/bit/2026-09-27-dgs-hoc-bong-phong-cach-tuyen-nghien-cuu.md` (kèm 5 câu hỏi hotline). Kết luận
+chiến lược: mức hỗ trợ gần như hoàn toàn do hồ sơ tài chính của ba mẹ; "80%" là tiêu chí gia đình
+dùng để chọn trường, không phải chỉ tiêu thành tích của Bit. (2) Haiku: format ĐGNL từ chia sẻ K6-K8
+trong vault (Toán ~10 TN + 3 TL; Văn TN + đọc hiểu + viết 7-10 câu; Anh đọc hiểu + 2 bài viết mở, đề
+K7 thật) → đưa vào P2 + thẻ Speed Rounds. (3) Haiku: mốc 9-14/11 là vòng trường "Tài năng Tin học
+trẻ Quốc tế TP HN" thi IC3 Spark + AI (không phải Scratch) — sửa giả định sai trong chiến lược; sân
+Scratch đúng là Hội thi Tin học trẻ Bảng A, mùa 2026 hết hạn, mùa 2027 có thể vòng loại ~12/2026
+[SL]. Cập nhật `bit-chien-luoc-tong-the.md` mục 1, P2, P3, sổ rủi ro R4/R5, mục 8-9.
+
+## [2026-09-27] production | Chiến lược bản 2.1: 2 đòn bẩy học bổng, trục lõi phục vụ thi nền, "Game lan toả đam mê", Lịch nhắc
+
+Duyên bổ sung [CS]: hồ sơ tài chính DGS nộp **sau kết quả phỏng vấn**; chi tiêu/quỹ học của gia đình
+quyết định chính tỷ lệ hỗ trợ, nhưng ở mức cao trường còn xét độ NÉT/ƯU TÚ của học sinh vì số hồ sơ
+rất lớn → sửa kết luận: A2 có 2 đòn bẩy (hồ sơ tài chính + độ nét của Bit qua trục lõi và dự án).
+Duyên chọn hoãn câu hỏi hạn xác nhận/cọc tới sau phỏng vấn (G3) và nhờ nhắc lại → thêm mục 10 "Lịch
+nhắc Duyên" trong chiến lược, và sửa skill `bit-lich-trinh` (đọc trang chiến lược làm nguồn #0, chép
+mục nhắc tới hạn vào "⏰ Nhắc Duyên" mỗi tối CN). Duyên duyệt trục lõi. Thêm mục 3.4: KET/PET, học
+kỳ, Cambridge, Checkpoint được phục vụ bằng cách đổi thẻ Speed Rounds sang đúng dạng đề 2 tuần trước
+mỗi kỳ (thêm "khung Toán": Đề hỏi gì → Làm thế nào → Vì sao → Kiểm tra), phần kiến thức do lớp sẵn có
+gánh. Thêm mục 3.5 dự án "Game lan toả đam mê" (gợi ý gốc bản 1: Bit làm game Scratch về điều mình mê,
+dạy người khác, giới thiệu bằng tiếng Anh) với 3 hướng cho Bit chọn: game dạy em Bool / CLB mini ở
+lớp / game truyền thông điệp.
+
 ## [2026-09-27] ingest | Giải mã gen (GMG) cả gia đình — 11 hồ sơ, chủ đề gom nhóm mới "gen"
 
 Duyên xin ingest toàn bộ dữ liệu giải mã gen từ folder Drive "Giải mã gene" trên tài khoản
