@@ -1458,3 +1458,18 @@ quỹ Sunny Mountain nuôi DGS chỉ là [SL] (hồ sơ thuế không ghi bên n
 [bit-dgs-goc-re-truong](khai-niem/bit-dgs-goc-re-truong.md) (kèm hàm ý: Bit kể "delta" của mình);
 link từ hub Bit + trang chiến lược. Lưu memory: research gốc rễ, không bề nổi. Chờ Duyên: khung giá
 trị Vietwise/"châu ngọc" để đối chiếu.
+
+## [2026-09-28] lint | Đúc kết skill `game-hoa-bai-hoc` từ phiên dựng "Người Bạn Bí Ẩn - Tuần 3"
+
+Kết phiên, bổ sung 4 điểm vào skill dựa trên bài học thực tế của phiên trước (27/9, game Tuần 3
+Bool): (1) bước 1 — mặc định phủ đủ kiến thức đã dạy thật (có nguồn xác nhận) thay vì tự loại vì
+"chưa chắc thi", tham chiếu memory `feedback_learning_beyond_test`; (2) bước 2b mới — giới hạn kỹ
+thuật Read tool (PDF >100MB không trích xuất được text bất kể `pages` range; ảnh .jpg/.png đọc
+thẳng đáng tin hơn OCR Drive); (3) bước 6 — ngoại lệ khi Duyên muốn artifact riêng thay vì gộp vào
+game cũ (vẫn đọc lại khung CSS/JS cũ để tái dùng, nhưng localStorage key + nội dung mới, publish
+không kèm `url`); (4) bước 9 — cách xử lý khi `create_file` lên Drive làm mất dấu tiếng Việt giữa
+câu (trash + gọi lại là hết, không cần đoán sửa tay).
+
+Cũng lưu 3 memory mới trong phiên đó: "Rainbow" = Bool (tên lạ xác định qua đường dẫn Drive thật,
+không có trong vault trước đó), xưng hô luôn "tớ/cậu" (từng lỡ đổi sang "chị/em"), và học không chỉ
+để đi thi (ưu tiên phủ kiến thức hơn phạm vi thi hẹp).

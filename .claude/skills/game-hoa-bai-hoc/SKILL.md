@@ -30,6 +30,14 @@ khác hẳn hồ sơ cá tính ở bước 2 (ổn định, hỏi 1 lần dùng 
 lần chạy trước, luôn xác nhận lại. Ưu tiên thời gian còn lại — nếu chỉ còn vài giờ, chọn chiến lược
 "ít mà trúng" thay vì cố phủ 100% nội dung.
 
+**Mặc định phủ đủ những gì đã dạy thật, không chỉ phần "chắc chắn thi"** (đúc kết 27/9, xem
+`feedback_learning_beyond_test` trong bộ nhớ): khi có nguồn xác nhận một mục đã được dạy trong
+tuần/chương (ví dụ bảng "Nội dung kiến thức tuần" của trường) nhưng chưa chắc nằm trong đề kiểm
+tra, đừng tự loại mục đó ra vì "sợ ôn thừa" — hỏi Duyên, và mặc định nghiêng về đưa vào nếu không
+chắc, vì mục tiêu là nắm vững kiến thức chứ không chỉ tối ưu điểm 1 bài thi cụ thể. Nếu một mục
+từng bị loại ở lần chạy trước vì lý do này, lần sau có nguồn mới xác nhận đã dạy thì nên chủ động
+hỏi lại xem có muốn bổ sung không, thay vì mặc định giữ nguyên quyết định cũ.
+
 ### 2. Thu thập hồ sơ cá nhân hoá (bền vững — hỏi 1 lần, tái dùng cho mọi game sau của cùng bé)
 
 Khác với bước 1 (đổi mỗi lần), đây là **hồ sơ cá tính ổn định** của người sẽ chơi — không đổi theo
@@ -66,6 +74,18 @@ thiện vừa phải, không mascot riêng) — không dừng lại chờ trả 
 Sau khi có hồ sơ (dù đầy đủ hay một phần), **lưu bổ sung vào đúng trang hồ sơ có sẵn của chủ đề đó**
 (không tạo trang mới trùng lặp) để dùng lại cho các game sau — kể cả game của môn học khác, hồ sơ
 này vẫn tái dùng được nguyên vẹn vì nó không gắn với môn học nào cả.
+
+### 2b. Giới hạn kỹ thuật khi đọc nguồn — biết trước để khỏi mất công thử lại
+
+- **Read tool không trích xuất text được PDF > 100MB** (báo lỗi "exceeds maximum allowed size"),
+  bất kể chọn `pages` range nào — giới hạn tính trên toàn file, không phải trên số trang trích. Ví
+  dụ thực tế: Cambridge Stage 2 Learner's Book (240MB) không đọc được, nhưng Workbook cùng bộ
+  (43MB) đọc bình thường. Nếu 1 file quan trọng bị chặn vì size, đừng thử lại nhiều lần — tìm nội
+  dung tương đương ở file khác nhỏ hơn (worksheet, Workbook) hoặc báo Duyên biết giới hạn này thay
+  vì im lặng bỏ qua.
+- **Ảnh chụp phiếu (.jpg/.png) đọc trực tiếp bằng Read tool đáng tin hơn nhiều so với OCR tự động**
+  (`read_file_content` của Google Drive cho file Doc/PDF scan) — không có lỗi nhận dạng ký tự. Khi
+  Duyên gửi ảnh chụp phiếu đã làm/đã chấm, ưu tiên đọc thẳng ảnh thay vì tìm bản OCR.
 
 ### 3. Đọc lại nguồn thô đã có — không tự bịa đáp án
 
@@ -131,6 +151,13 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   mới tách rời mỗi lần — tránh học sinh/Duyên phải nhớ nhiều link. Ví dụ đã làm với Bit:
   [wiki/cong-viec/bit-up-english-tien-do.md](../../wiki/cong-viec/bit-up-english-tien-do.md) mục
   "Kiểm Tra Tiến Độ Số 1".
+  - **Ngoại lệ khi Duyên chủ động muốn 1 artifact riêng** (đúc kết 27/9, game "Người Bạn Bí Ẩn -
+    Tuần 3" của Bool): hỏi trước (đừng tự quyết) khi nội dung mới đủ khác biệt để có thể tách
+    riêng — nếu Duyên chọn tách, vẫn **đọc lại Artifact cũ để lấy nguyên khung CSS/JS/cơ chế**
+    (bản đồ trạm, lưu tiến độ, nút sao chép, confetti) rồi tạo file HTML mới với: tên/brand riêng,
+    `localStorage` key riêng (không trùng key cũ kẻo đè tiến độ), nội dung LEVELS hoàn toàn mới,
+    rồi publish KHÔNG kèm `url` (tạo artifact mới). Mục đích tách: Duyên muốn dễ phân biệt nhiều
+    game theo từng đợt/chủ đề thay vì 1 game phình to vô hạn — tôn trọng lựa chọn này khi được hỏi.
 - Áp dụng đúng hồ sơ cá nhân hoá đã thu thập ở bước 2 (chủ đề hình ảnh, màu sắc, tông giọng, mascot
   nếu có) — không dựng giao diện chung chung.
 - **Sau khi publish/republish, LUÔN verify lại** trước khi báo Duyên là xong: gọi `Artifact list` và
@@ -219,6 +246,10 @@ khác). Trước khi kết phiên hoặc khi Duyên nói "tạm dừng ở đây
     thực ra vẫn đúng). Dùng `download_file_content` với `exportMimeType` phù hợp (`text/html` cho
     Doc để soi thẻ `<a href`, `text/csv` cho Sheet để soi giá trị đã tính của ô công thức) rồi giải
     mã base64 ra để đọc trực tiếp.
+  - **Gặp dấu tiếng Việt bị mất/lệch sau khi `create_file`** (ví dụ "trấn" thành "tran" — mất dấu ở
+    1 từ giữa câu, hiếm gặp, chưa rõ nguyên nhân chính xác): đừng cố sửa tay bằng cách đoán lại ký
+    tự — trash file lỗi rồi gọi lại `create_file` y hệt (hoặc đổi nhẹ câu chữ quanh từ bị lỗi), rồi
+    verify lại bằng `download_file_content`. Lần gặp ở game Tuần 3 Bool (27/9), gọi lại là hết lỗi.
 - **`localStorage` + nút "Sao chép kết quả" là baseline** (bắt buộc ở bước 6, mọi game) — **chỉ
   cân nhắc `db`** thêm (declare capability trên Artifact, xem skill `artifact-capabilities`) khi
     thực sự cần dữ liệu tồn tại NGOÀI trình duyệt của người chơi — ví dụ muốn tự động gom kết quả
