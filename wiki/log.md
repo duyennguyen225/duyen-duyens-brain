@@ -1473,3 +1473,22 @@ câu (trash + gọi lại là hết, không cần đoán sửa tay).
 Cũng lưu 3 memory mới trong phiên đó: "Rainbow" = Bool (tên lạ xác định qua đường dẫn Drive thật,
 không có trong vault trước đó), xưng hô luôn "tớ/cậu" (từng lỡ đổi sang "chị/em"), và học không chỉ
 để đi thi (ưu tiên phủ kiến thức hơn phạm vi thi hẹp).
+
+## [2026-09-28] production | Khởi động dòng Game Tác tạo: kiến trúc, lộ trình, tài liệu chiến lược v1, đặc tả 2 game mẫu
+
+Duyên giao vai điều phối: xây lộ trình chiến lược "game Tác tạo" (sáng Tác → Tạo thành quả; có input
+là có output), cá nhân hoá, chuyên môn hoá theo lĩnh vực, tự nâng trình, lồng giá trị sống theo bộ
+Vietwise; thử Bit/Bool → nhân rộng bạn bè, Minewise. Điều phối theo tầng model: Haiku kiểm kê tài sản
+game trong vault; Sonnet nghiên cứu khung (constructionism, Leitner/85%, CASEL, SDT) có nguồn; Sonnet
+viết wiki + nháp production; Sonnet trích nguyên liệu MathSpace/Bool tuần 3; điều phối viên (Opus)
+thiết kế kiến trúc, xử lý 2 xung đột (XP đai Karate vs động lực nội sinh → đai chỉ lên khi thành thạo
++ Bộ sưu tập tác phẩm; Elo vs Leitner → Leitner trước, Elo khi nhân rộng), viết đặc tả game mẫu.
+Quyết định Duyên chốt: Luyện luôn có đáp án; Tạo không chấm, luôn ghi nhận tích cực 3 ý; giá trị sống
+lồng qua Soi ở bài có chất liệu; vỏ thưởng đổi theo môn và theo người; TRAO 4 cấp bước ra đời thực,
+không đổi lấy điểm. Game mẫu: Bit Toán MathSpace, Bool Tiếng Anh.
+Trang mới: hub [game-tac-tao](game-tac-tao.md), [khái niệm](khai-niem/game-tac-tao.md),
+[khung lý thuyết](khai-niem/game-tac-tao-khung-ly-thuyet.md), [kiến trúc](khai-niem/game-tac-tao-kien-truc.md),
+[lộ trình](cong-viec/game-tac-tao-lo-trinh.md), [đặc tả game mẫu](cong-viec/game-tac-tao-dac-ta-game-mau.md);
+production `production/game-tac-tao-chien-luoc-v1.md`, đưa lên doc chia sẻ
+https://claude.ai/code/artifact/e7c0931c-ffe8-4fd1-ae9c-c7f21b62c1db. Chờ Duyên: tài liệu Tác tạo +
+bộ giá trị Vietwise, Minewise là gì, sở thích thêm của Bool, 4 điểm chốt đặc tả, điểm minitest Toán 17/9.
