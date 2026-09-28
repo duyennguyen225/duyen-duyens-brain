@@ -1,5 +1,7 @@
 # Hồ sơ DGS: định hướng trường, tiêu chí chọn lọc & tiêu chí làm nổi bật trong luận của Bit
 
+> **Đọc trước (28/9):** gốc rễ trường — người sáng lập, chữ "Delta" = sự chuyển hoá của mỗi đứa trẻ, mô hình Riverdale — ở [[bit-dgs-goc-re-truong]]. DGS = Delta Global School (không phải "Dewey Global School").
+
 Trang tham chiếu cho phần **viết luận** của chiến dịch DGS ([[bit-roadmap-on-luyen]], mục tiêu học bổng
 80% — xem [[bit-master-info-truong-clc]] mục 1). Tổng hợp từ toàn bộ folder Drive "1.DGS" (form luận
 final, thông báo tuyển sinh, giáo trình cô Cathy, ghi chép + chia sẻ của phụ huynh/học sinh K6, K8) —

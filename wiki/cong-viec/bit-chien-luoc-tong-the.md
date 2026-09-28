@@ -38,6 +38,8 @@ Nhãn độ tin cậy: **[CT]** văn bản chính thức · **[CS]** lời ngư�
 | Nguồn lực đang có | Present (cô Cathy), Up English | MathSpace, Toán Bà Giáo ×2, Văn Next Nobel, Up English |
 | Mốc | Luận 5-12/10 · ĐGNL 18/10 · phỏng vấn T12 · kết quả ~T3/2027 | NTT ~17/5 · Cầu Giấy ~5/6 · Thanh Xuân đầu 6 · Giảng Võ 2 cuối 5~6 (theo mẫu 2026) |
 
+**Gốc rễ trường (28/9):** DGS = Delta Global School (không phải "Dewey Global School"; DGS Adventure đặt tại cơ sở Dewey). Người sáng lập, chữ "Delta" = sự chuyển hoá, mô hình Riverdale và hàm ý cho Bit: [[bit-dgs-goc-re-truong]].
+
 **Hệ quả 1 — học bổng (đã nghiên cứu 27/9, xem
 [raw](../../raw/bit/2026-09-27-dgs-hoc-bong-phong-cach-tuyen-nghien-cuu.md)):**
 - Với DGS Adventure, hỗ trợ là **theo hoàn cảnh (need-based)**: Hội đồng xét từng trường hợp theo hồ

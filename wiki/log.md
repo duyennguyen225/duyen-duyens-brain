@@ -1443,3 +1443,18 @@ publish kèm `production/bit-game-kit.js` làm file phụ (`files`) — verify l
 (2 file: `index.html` 66KB + `bit-game-kit.js` 13KB). Cập nhật [[bit-mathspace-tien-do]],
 [[bit-ho-so-ca-nhan-hoa]] mục "Âm thanh", và skill `game-hoa-bai-hoc` bước 6 (dùng `BitKit.Sound`
 cho game của Bit thay vì tự viết).
+
+## [2026-09-28] ingest | Gốc rễ DGS: người sáng lập, chữ "Delta", mô hình Riverdale, quỹ học bổng
+
+Duyên yêu cầu bỏ thông tin bề nổi, tìm người đằng sau DGS; đính chính DGS = **Delta Global School**
+(các phiên trước loại dgs.org.vn vì tưởng trường khác — sai; DGS Adventure là chương trình của DGS
+đặt tại cơ sở The Dewey Schools). Agent Sonnet nghiên cứu → phiên chính tự kiểm 3 nguồn then chốt
+(trang lịch sử dgs.org.vn, hồ sơ tuyển Hiệu trưởng sáng lập ISS 2018 đọc trực tiếp, ProPublica).
+Phát hiện chính: nhà sáng lập David Sonnenberg (gia đình Hunter Douglas) + Ms. Nga Tran; **"delta" =
+"transformative growth … in young people from different backgrounds"**; mô hình gốc Riverdale Country
+School (giáo dục nhân cách, Dominic Randolph); cam kết hỗ trợ tài chính 50% học sinh. Hạ mức tin:
+quỹ Sunny Mountain nuôi DGS chỉ là [SL] (hồ sơ thuế không ghi bên nhận). Raw:
+`raw/bit/2026-09-28-dgs-delta-nguoi-sang-lap-mo-hinh-nghien-cuu.md`; wiki mới
+[bit-dgs-goc-re-truong](khai-niem/bit-dgs-goc-re-truong.md) (kèm hàm ý: Bit kể "delta" của mình);
+link từ hub Bit + trang chiến lược. Lưu memory: research gốc rễ, không bề nổi. Chờ Duyên: khung giá
+trị Vietwise/"châu ngọc" để đối chiếu.
