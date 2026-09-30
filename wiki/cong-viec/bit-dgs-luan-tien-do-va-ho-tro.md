@@ -7,6 +7,8 @@ khác đọc nhanh). Hồ sơ trường, tiêu chí chọn lọc, đánh giá 3 
 
 ## Đang ở đâu
 
+> **Cập nhật 28/9:** Q2, Q3 đã gửi cô (27/9); Q4 Bit hoàn thiện tối 27/9, mục tiêu gửi cô ngay tối đó (**chưa xác nhận đã gửi**). Tuần 28/9-4/10: sửa Q4 + 3 câu form còn lại (câu 4 Family's story, câu 1 English journey — cần số liệu thật, câu 6 Anything else) — lịch từng slot ở [[bit-thoi-gian-bieu-hien-tai]]. Gốc rễ trường (chữ "Delta" = sự chuyển hoá → kể "delta" của Bit): [[bit-dgs-goc-re-truong]]. Bảng "Mốc cứng hết CN 27/9" bên dưới là lịch sử.
+
 - Hạn nộp luận (viết tay): **05/10/2026** (nộp 5-12/10, tránh T7-CN); thi ĐGNL 18/10. Chặng 1, mức dồn sức 5.
 - **Đính chính danh tính**: "NM/Nhật Minh" trong file Drive = **Bit** (không phải bạn khác). Các bài Q1-Q3 là bài của Bit.
 - **Số Q theo thứ tự lớp cô Cathy (Present)**, không phải số câu form: Q4 ứng với **câu 5 form** ("khó khăn của

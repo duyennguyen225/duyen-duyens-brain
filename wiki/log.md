@@ -1492,3 +1492,13 @@ Trang mới: hub [game-tac-tao](game-tac-tao.md), [khái niệm](khai-niem/game-
 production `production/game-tac-tao-chien-luoc-v1.md`, đưa lên doc chia sẻ
 https://claude.ai/code/artifact/e7c0931c-ffe8-4fd1-ae9c-c7f21b62c1db. Chờ Duyên: tài liệu Tác tạo +
 bộ giá trị Vietwise, Minewise là gì, sở thích thêm của Bool, 4 điểm chốt đặc tả, điểm minitest Toán 17/9.
+
+## [2026-09-30] lint | Đóng phiên "tiếp nhận bàn giao CHIẾN LƯỢC DGS Step 1" — đồng bộ tri thức
+
+Rà và sửa các claim cũ còn sót: trang chiến lược (§8 thêm 4 lượt agent 27-28/9; §9 thêm 2 quyết định
+chờ Duyên: ngày làm đề thi thử, khung giá trị Vietwise; §10 thêm nhắc 5/10 nộp tranh + luận viết tay,
+10/10 đề thi thử; P1/P2 gắn link game thẻ + đề thi thử); roadmap (mốc 9-14/11 là IC3 Spark + AI không
+phải Scratch, P1-P5 thay 8 chặng/"Check #" khi mâu thuẫn); TKB chuẩn (sửa tên mốc 9-14/11); thời gian
+biểu (link game + đề); tiến độ luận (trạng thái Q2-Q4 + 3 câu form tuần này, link gốc rễ DGS); mục
+lục khái niệm (trang gốc rễ DGS, bộ thiết kế game). Việc treo chuyển sang phiên sau: Q4 đã gửi cô
+chưa; 4 câu hỏi lịch tuần; ngày thi thử; khung Vietwise; lịch tuần 5-11/10 (tối CN 4/10).

@@ -211,7 +211,7 @@ cả hai.
 |---|---|
 | Luận | 6/6 câu qua 3 bài kiểm: (a) kể lại 2 phút không nhìn giấy; (b) đúng đề form thật, tối đa 1-2 đoạn; (c) có chi tiết Community ở ≥3/6 câu |
 | Hành chính (ba mẹ) | ~~Đăng ký online~~ ✅ đã xong · 3 ảnh 4x6 · nộp bản viết tay vào ngày thường 5-9/10 (trường không nhận T7-CN) |
-| Trục lõi | Nhật ký chất liệu ≥5/7 tối · Speed Rounds nói ≥4 buổi/tuần về chủ đề luận |
+| Trục lõi | Nhật ký chất liệu ≥5/7 tối · Speed Rounds nói ≥4 buổi/tuần về chủ đề luận — dùng [game thẻ Speed Rounds #1](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) hoặc bản in `production/bit-speed-rounds-ban-in.pdf` |
 | CLC | Giữ nguyên MathSpace, Toán Bà Giáo, Văn; không mở việc CLC mới |
 | Tranh ma túy | Nộp 5/10 |
 | Điều kiện sống | Lên giường đúng 22h ≥5/7 đêm · thể thao không bỏ buổi vì luận |
@@ -220,7 +220,7 @@ cả hai.
 
 | Mảng | Chỉ số |
 |---|---|
-| Bài thi thử | 1 bài thử bấm giờ đủ 3 môn trước 15/10 · làm hết bài trong thời gian. Format đã gom (27/9, nguồn chia sẻ phụ huynh K6-K8 trong vault [CS]): **Toán 40'** ~10 trắc nghiệm + 3 tự luận, tỉ lệ/thập phân/% mức lớp 4 · **Văn 30'** trắc nghiệm từ/câu + đọc hiểu trả lời + viết 7-10 câu sáng tạo · **Anh 90'** đọc hiểu (xung đột quan điểm giữa nhân vật, liên hệ bản thân) + 2 bài viết mở, ít ngữ pháp, không xin thêm giấy. Chưa có câu mẫu cụ thể cho Toán/Văn → tự soạn đúng dạng |
+| Bài thi thử | 1 bài thử bấm giờ đủ 3 môn trước 15/10 · làm hết bài trong thời gian. Format đã gom (27/9, nguồn chia sẻ phụ huynh K6-K8 trong vault [CS]): **Toán 40'** ~10 trắc nghiệm + 3 tự luận, tỉ lệ/thập phân/% mức lớp 4 · **Văn 30'** trắc nghiệm từ/câu + đọc hiểu trả lời + viết 7-10 câu sáng tạo · **Anh 90'** đọc hiểu (xung đột quan điểm giữa nhân vật, liên hệ bản thân) + 2 bài viết mở, ít ngữ pháp, không xin thêm giấy. Chưa có câu mẫu cụ thể cho Toán/Văn → tự soạn đúng dạng. **Đã có đề thử (28/9):** [đề](../../production/bit-dgnl-thi-thu-1-de.md) · [đáp án + căn cứ nguồn](../../production/bit-dgnl-thi-thu-1-dap-an.md); research web 27/9 không có đề thật công khai → mọi câu là mô phỏng |
 | Trục lõi | Speed Rounds thêm bản viết 3 phút (Văn TV + Anh), **đề viết mô phỏng đúng kiểu ĐGNL**: tưởng tượng ("xây 1 ngôi làng trên núi sẽ có gì đặc biệt"), viết thư ("giới thiệu Trái Đất cho thầy giáo từ hành tinh khác"), kể/nêu quan điểm ("1 cuộc tranh luận đáng nhớ", "vì sao người lớn kể chuyện ông già Noel") |
 | Taper | 16-17/10 không học nội dung mới · ngủ đủ |
 | English Championship | Chỉ nhắc lịch (Duyên đã chốt) |
@@ -297,6 +297,8 @@ muốn đầu tư vào kiểu học sinh nào, hạn xác nhận/cọc (**xong**
 đưa vào mục 1); (2) Haiku — gom format ĐGNL để dựng đề thử (**xong 27/9**, đã đưa vào P2); (3)
 Haiku — lịch Tin học Quốc tế / Hội thi Tin học trẻ (**xong 27/9**, đã đưa vào P3 mục Đam mê).
 
+**Đã chạy (27-28/9, phiên tiếp nhận bàn giao):** (4) Sonnet — bộ thẻ Speed Rounds #1 (36 thẻ) → phiên chính dựng thành game lật thẻ + bản in 2 mặt ([game](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM), `production/bit-speed-rounds-*`); (5) Sonnet — đề thi thử ĐGNL, sửa 3 vòng theo đối chiếu nguồn (`production/bit-dgnl-thi-thu-1-*.md`); (6) Sonnet — tìm đề DGS trên web: **không có đề thật công khai** ([raw](../../raw/bit/2026-09-27-dgs-dgnl-de-thi-nghien-cuu-web.md)); (7) Sonnet — gốc rễ DGS: người sáng lập, chữ "Delta", mô hình Riverdale ([[bit-dgs-goc-re-truong]]). Tất cả đã được phiên chính kiểm lại trước khi vào vault.
+
 **Nhịp:** hằng ngày (Speed Rounds + nhật ký) · tối Chủ nhật (rà chỉ số + dựng lịch tuần sau) · cuối
 tháng (rà chiến lược + sổ rủi ro) · tại mỗi cổng (họp quyết định với Duyên).
 
@@ -309,6 +311,8 @@ tháng (rà chiến lược + sổ rủi ro) · tại mỗi cổng (họp quyế
 3. ~~Ảnh 4x6 + ngày nộp bản viết tay (5-9/10): ai phụ trách~~ ✅ Duyên lo (27/9).
 4. Tiêu chí chọn trường cuối cùng (mục 4): chốt trước 28/2/2027.
 5. ~~Gọi hotline DGS~~ → **hoãn tới G3** (Duyên, 27/9), đã đưa vào Lịch nhắc bên dưới.
+6. **Ngày Bit làm đề thi thử ĐGNL** (đề đã có, Duyên "tạm vậy" 28/9): gợi ý CN 11/10 — trùng GMA 10h, Duyên chọn.
+7. **Khung giá trị Vietwise / "châu ngọc"**: Duyên gửi để đối chiếu 3 phía (giá trị gia đình – "delta" của DGS – con người thật của Bit) → định hướng luận + phỏng vấn.
 
 ---
 
@@ -320,6 +324,8 @@ việc nào tới hạn trong tuần sắp tới thì đưa lên mục "⏰ Nh�
 | Nhắc từ | Việc | Trạng thái |
 |---|---|---|
 | 28/9 | Ảnh 4x6 + chọn ngày nộp bản luận viết tay (5-9/10, ngày thường) | **Duyên phụ trách** (27/9) · đã đưa vào lịch tuần 28/9-4/10 |
+| 5/10 | Nộp tranh phòng chống ma tuý (GV Mĩ thuật) + bắt đầu cửa sổ nộp luận viết tay 5-9/10 (Duyên chọn ngày, gợi ý T5 8/10 hoặc T6 9/10) | Chờ |
+| 10/10 | Bit làm đề thi thử ĐGNL bấm giờ (gợi ý CN 11/10; đề ở `production/bit-dgnl-thi-thu-1-de.md`) | Chờ Duyên chọn ngày |
 | 19/10 | Gợi mở để Bit chọn hướng dự án "Game lan toả đam mê" (hạn chọn 25/10) | Chờ |
 | 26/10 | Đổi thẻ Speed Rounds sang dạng đề giữa HK1; từ 1/11 sang dạng PET | Chờ |
 | 1/11 | Bắt đầu theo dõi lịch Hội thi Tin học trẻ mùa 2027 (Bảng A Scratch) | Chờ |

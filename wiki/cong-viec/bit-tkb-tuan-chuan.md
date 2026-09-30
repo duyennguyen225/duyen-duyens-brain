@@ -70,7 +70,7 @@ vẫn giữ đúng khuyến cáo của trường (không luyện phỏng vấn t
 | 18/10/2026 (8h-11h30) | **Thi Đánh giá năng lực DGS** | DGS |
 | 19/10-24/10/2026 | Thi Robotics khối 4,5 | Trường |
 | 02/11-07/11/2026 | Kiểm tra giữa HK1 Toán, Tiếng Việt (khối 4,5) | Trường |
-| 09/11-14/11/2026 | Thi Tin học Quốc tế TP Hà Nội cấp trường | Trường |
+| 09/11-14/11/2026 | Thi "Tài năng Tin học trẻ Quốc tế TP Hà Nội" cấp trường — thi **IC3 Spark + AI**, không phải Scratch (xác minh 27/9, xem [[bit-chien-luoc-tong-the]] P3) | Trường |
 | 14/11/2026 | Thi chứng chỉ KET, PET | Trường |
 | Tháng 11/2026 | Kết quả ĐGNL DGS + thư mời phỏng vấn (dự kiến) | DGS |
 | 23/11-28/11/2026 | Kiểm tra HK1 Cambridge — Speaking test | Trường |

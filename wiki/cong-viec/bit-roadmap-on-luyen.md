@@ -416,7 +416,13 @@ trúc 3 phần — Intro (hook) → Thesis (1 câu chủ đề rõ) → Conclusi
 | T12 | Chuẩn bị phỏng vấn — **không luyện kịch bản**: ôn lại chính nội dung đã viết trong luận để nhớ & tự tin nói lại bằng lời riêng (không học thuộc), tiếp tục Speaking tự nhiên qua Present | Present T2+T6 |
 | T12 | Phỏng vấn — verify ngày cụ thể ngay khi có thư mời, có thể đổi lịch mọi thứ khác để tránh trùng (xem chặng 4) | — |
 
-### PET & Tin học Quốc tế (Scratch) — mốc 09-14/11, chạy song song với đuôi luận DGS
+### PET & Tin học Quốc tế — mốc 09-14/11, chạy song song với đuôi luận DGS
+
+> **Cập nhật 28/9 (thắng nội dung cũ bên dưới):** mốc 09-14/11 là vòng trường cuộc thi **"Tài năng Tin
+> học trẻ Quốc tế TP Hà Nội"** (Sở GD&ĐT + IIG) thi **IC3 Spark + AI, không phải Scratch** → tham gia
+> nhẹ, không ôn riêng. Sân chơi Scratch đúng đam mê là Hội thi Tin học trẻ Bảng A (theo dõi từ T11).
+> Khung giai đoạn P1-P5 ở [[bit-chien-luoc-tong-the]] thay cho 8 chặng + các "Check #" ở trang này
+> khi mâu thuẫn (VD "Check #1 ~8/11" = "Bài đo đầu vào CLC Toán ~8/11" của P3).
 
 Chưa có giáo trình chi tiết như luận DGS — backward chain tạm thời:
 - **PET** (thi 14/11): đã đánh giá là hoạt động chính khoá bắt buộc, không phải mốc cần ôn riêng

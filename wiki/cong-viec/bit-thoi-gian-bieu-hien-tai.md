@@ -26,7 +26,7 @@ Duyên báo thay đổi. Tầng trên cùng: [[bit-chien-luoc-tong-the]] (mâu t
 - **Từ T2 28/9 — Duyên phụ trách**: chụp **3 ảnh 4x6** cho hồ sơ DGS + **chọn 1 ngày thường 5-9/10 để nộp bản luận viết tay** (trường không nhận T7-CN). Gợi ý: nộp **T5 8/10 hoặc T6 9/10** để còn 5-7/10 chép tay bản chính, và vẫn còn 1 ngày dự phòng.
 - **T2 5/10 sáng**: mang tranh A3 lên trường nộp GV Mĩ thuật (không ghi tên lên mặt tranh — hỏi cô cách dán nhãn).
 - **Phiếu bài tuần + nội dung MathSpace buổi bù 27/9**: gửi mình khi có để dựng game theo skill `game-hoa-bai-hoc` (ôn tuần Cambridge T7-CN + game MathSpace tuần mới). Chưa có game thì slot ôn giữ nguyên, ôn hỏi-đáp nhanh.
-- Thẻ **Speed Rounds #1** (chủ đề 6 câu luận) và **đề thi thử ĐGNL** đang được dựng — sẽ gửi Duyên duyệt trước khi dùng.
+- Thẻ **Speed Rounds #1** đã xong: [game lật thẻ](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) (chọn "Ưu tiên tuần này") · [bản in 2 mặt](../../production/bit-speed-rounds-ban-in.pdf). **Đề thi thử ĐGNL** đã có ([đề](../../production/bit-dgnl-thi-thu-1-de.md)) — Duyên chọn ngày làm (gợi ý CN 11/10).
 
 ## Trục lõi "Tư duy & Giọng riêng" — việc hằng ngày tuần này (không thêm giờ)
 
