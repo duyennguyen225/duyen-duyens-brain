@@ -18,7 +18,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 | Ngày | Việc chính | Commit |
 |---|---|---|
 | 1/10/2026 | **Tiếp nhận vai chiến lược DGS (Opus điều phối, Sonnet/Haiku làm).** Ingest "Tổng hợp viết luận_Bit" + "DGS_Tổng hợp review đề thi" → đánh giá Q1-Q5 + bảng 6 câu form 2026 ([[bit-dgs-tieu-chi-chon-loc-va-luan]] mục 10), trang mới [[bit-dgs-dgnl-phan-tich-de-3-nam-va-ren-viet]], lịch 2-18/10 ([[bit-thoi-gian-bieu-hien-tai]]) | *(xem git log 1/10)* |
-| 1/10/2026 | Game mới "Ngân Hàng Vũ Trụ" (Bit, Tỉ số % Chuyên đề 2, 8 đề/72 câu, engine v5 thêm `mkFill`/`mkEssay`) + 3 vòng sửa liên tiếp cùng ngày: (1) thiếu glow, (2) bố cục lưới phẳng → bản đồ cổng/huy hiệu (tham khảo Bool), (3) "đã dùng BitKit vẫn mờ" → phát hiện BitKit tự nó thiếu 3 kỹ thuật của Speed Rounds #1, thêm `BitKit.btnLedge()` | *(điền hash thật ở lần commit tiếp theo)* |
+| 1/10/2026 | Game mới "Ngân Hàng Vũ Trụ" (Bit, Tỉ số % Chuyên đề 2, 8 đề/72 câu, engine v5 thêm `mkFill`/`mkEssay`) + 3 vòng sửa liên tiếp cùng ngày: (1) thiếu glow, (2) bố cục lưới phẳng → bản đồ cổng/huy hiệu (tham khảo Bool), (3) "đã dùng BitKit vẫn mờ" → phát hiện BitKit tự nó thiếu 3 kỹ thuật của Speed Rounds #1, thêm `BitKit.btnLedge()` | `dccc65c` |
 | 30/9/2026 | Đúc skill mới `dung-bo-thiet-ke-game` (quy trình dựng bộ màu/phát sáng cho 1 người chơi), phản ánh vào `game-hoa-bai-hoc` + hồ sơ Bit/Bool + kiến trúc Game Tác Tạo + CLAUDE.md | `d820010` |
 | 30/9/2026 | Phát hiện Bool cũng thiếu "tầng 2" (2 game đẹp do chép tay CSS, không phải kit) — đúc `production/bool-game-kit.css`, đồng bộ với BitKit | `481d398` |
 | 30/9/2026 | Vá lỗ hổng "giá trị màu có, kỹ thuật phát sáng thiếu" ở game Bit (thêm `BitKit.glowShadow/spaceGlowBg`, checklist bước 6 skill `game-hoa-bai-hoc`); đúc cơ chế chung **"Đóng gói tri thức mới"** (3 tầng: giá trị/kỹ thuật/quy tắc bắt buộc) vào [CLAUDE.md](../CLAUDE.md) + câu tự hỏi ở đầu trang này | `3d0775e` |
@@ -33,7 +33,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 | 27/9/2026 | Ingest Toán MathSpace Bit + dựng game "Trạm Vũ Trụ Toán" | `614f0c4` |
 
 Trạng thái Git: mọi commit trên **đã push lên `origin/master`**, working tree sạch — không có gì
-tồn đọng chưa commit tính đến lần kiểm tra gần nhất (30/9/2026).
+tồn đọng chưa commit tính đến lần kiểm tra gần nhất (1/10/2026).
 
 ## 🎮 Sản phẩm đang dùng ngay (game / sheet / production)
 
