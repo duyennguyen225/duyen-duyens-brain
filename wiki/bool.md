@@ -35,6 +35,38 @@ Tiếng Anh:
 - **Màu sắc & gu thẩm mỹ**: rất thích **màu hồng** và **màu tím** (mộng mơ), hợp phong cách sáng/
   rực rỡ pha tối (nền tím than sâu + hồng neon + tím lilac phát sáng kiểu đá quý) — đã dùng cho
   game "Nữ Hoàng Unit 2", Bool phản hồi thích ("màu sắc rất bắt mắt").
+
+### Bộ thiết kế game dùng chung (design kit — chốt 30/9/2026)
+
+Đúc lại từ 2 game đã kiểm chứng đẹp: "Nữ Hoàng Unit 2" (28/9) và "Người Bạn Bí Ẩn — Tuần 3" (30/9) —
+đối chiếu code thật thấy 2 game dùng **giống hệt** 1 bộ CSS (agent trước đó đọc lại Artifact cũ rồi
+chép tay mỗi lần, chưa từng đúc thành file). Nay đã đúc thành
+[production/bool-game-kit.css](../production/bool-game-kit.css) — nhúng thẳng
+(`<link rel="stylesheet" href="bool-game-kit.css">`) thay vì đọc lại game cũ để chép CSS mỗi lần.
+
+| Vai trò | Mã màu | Dùng cho |
+|---|---|---|
+| Nền chính | `#150b22` | Nền trang (kết hợp 3 lớp radial-gradient hồng/tím/vàng phủ lên, xem file) |
+| Nền thẻ | `#1f1230` → `#2a1a3d` (gradient chéo) | Thẻ/hộp/nút phụ |
+| **Hồng chủ đạo** | `#ff3fa4` (nhạt `#ffb3e0`) | Nút chính, tiêu đề gradient, glow |
+| **Tím lilac** | `#b98cff` (nhạt `#e3d3ff`) | Nút chính (cặp gradient với hồng), glow |
+| Vàng | `#ffd166` | Sao, vương miện, điểm nhấn thành tích |
+| Đỏ hồng (boss) | `#ff2d6b` | Cổng/trạm cuối, cảnh báo mềm |
+| Đúng/Sai | `#5eead4` / `#ff6b6b` | Phản hồi câu trả lời |
+| Chữ | `#f6ecff` · phụ `#c9b8e6` | Chữ chính · chữ phụ/nhãn |
+
+Font: **Baloo 2** (tiêu đề/số) + **Be Vietnam Pro** (chữ đọc), cả hai có dấu tiếng Việt (Google
+Fonts, link trong file kit). Kỹ thuật cốt lõi: nền nhiều lớp `radial-gradient` phủ lên nền tím than;
+thẻ/nút dùng `linear-gradient` chéo + `box-shadow` glow cùng tông; tiêu đề dùng
+`background-clip:text` gradient trắng→hồng→tím; mỗi cổng/trạm có 1 màu `--lv-accent` riêng (đặt
+inline qua CSS custom property) để đổi tông theo từng phần — đúng kỹ thuật "phát sáng" đã áp dụng
+song song cho Bit (`BitKit.glowShadow/spaceGlowBg` ở `production/bit-game-kit.js`), chỉ khác là
+đóng gói dạng CSS cố định thay vì hàm JS tham số hoá (vì Bool's kit không cần đổi màu linh hoạt như
+Bit — bộ màu hồng-tím giữ nguyên qua mọi game).
+
+Icon: bộ `<svg><symbol id="i-...">` nhúng ẩn đầu trang (gem, star, crown, lock, check, x, arrow,
+sparkle, copy, mail...) — chưa đóng gói riêng, copy nguyên khối từ 1 trong 2 game trên khi cần icon
+mới, bổ sung dần vào đây khi có bộ đủ ổn định.
 - **Bối cảnh chơi**: chưa hỏi (chơi một mình hay chia sẻ bạn bè) — hiện chưa gắn thông tin định
   danh nhạy cảm nào vào game ngoài tên hiển thị.
 

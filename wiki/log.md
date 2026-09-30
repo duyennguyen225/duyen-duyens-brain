@@ -1519,3 +1519,18 @@ lẫn tầng kỹ thuật (glow), không chỉ tầng giá trị. **Bài học c
 tả dễ bị bỏ qua — phải đúc thành code dùng chung + checklist bắt buộc trong skill kèm bước verify
 bằng cách đọc lại sản phẩm thật, không chỉ tin đã áp dụng. Game "Trạm Vũ Trụ Toán" hiện tại **chưa
 được retrofit** lại với kỹ thuật glow (ngoài phạm vi lần này, để hỏi Duyên riêng).
+
+## [2026-09-30] lint | Phát hiện Bool cũng thiếu "tầng 2" — đúc bool-game-kit.css
+
+Duyên chỉ ra: cách tạo màu của Bit (BitKit, code dùng chung) và Bool đang không giống nhau, dù cả 2
+đều ra kết quả đẹp ("Nữ Hoàng Unit 2" và "Người Bạn Bí Ẩn — Tuần 3" đều được khen "màu sắc rất bắt
+mắt"). Đối chiếu code thật của cả 2 game Bool: `:root` và toàn bộ class CSS **giống hệt nhau** — xác
+nhận nguyên nhân đẹp đồng nhất là do agent **đọc lại Artifact cũ rồi chép tay CSS** mỗi lần dựng game
+mới, không phải từ 1 file kit dùng chung như Bit. Đã vá: đúc nguyên khối CSS đã kiểm chứng thành
+[production/bool-game-kit.css](../production/bool-game-kit.css); thêm mục "Bộ thiết kế game dùng
+chung" vào [[bool]] (bảng màu hex + kỹ thuật, đối chiếu song song với Bit); cập nhật bước 6 skill
+`game-hoa-bai-hoc` — Bool giờ nhúng thẳng kit CSS, không đọc lại Artifact cũ để chép CSS nữa (chỉ đọc
+lại khi cần chép nội dung câu hỏi/icon); thêm nguyên tắc "đúc kit ngay khi Duyên xác nhận đẹp lần
+đầu, không đợi tới lần 2" vào cả SKILL.md và [[game-tac-tao-kien-truc]] — vì Bool mất từ 28/9 tới
+30/9 (2 game, 1 lần khen) mới được đúc, đúng kiểu "rơi rớt" mà cơ chế "Đóng gói tri thức mới" (thêm
+cùng ngày, xem [CLAUDE.md](../CLAUDE.md)) muốn tránh.

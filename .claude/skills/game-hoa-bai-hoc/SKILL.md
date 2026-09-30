@@ -150,9 +150,16 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   phẳng 1 màu), thẻ/nút chính có `box-shadow` glow theo màu accent, có tối thiểu 2-3 màu accent khác
   nhau nếu game có nhiều nhóm/mục/cổng. Với game của Bit: dùng thẳng `BitKit.glowShadow()` /
   `BitKit.spaceGlowBg()` (`production/bit-game-kit.js`) — KHÔNG tự chế CSS gradient riêng mỗi lần,
-  cùng nguyên tắc với `BitKit.Sound` ở trên. Với Bool/chủ đề khác chưa có kit riêng: tự viết CSS theo
-  đúng kỹ thuật (gradient nền nhiều lớp + box-shadow glow + chữ tiêu đề dùng `background-clip:text`
-  gradient) — tham khảo game "Nữ Hoàng Unit 2" làm mẫu đã kiểm chứng đẹp.
+  cùng nguyên tắc với `BitKit.Sound` ở trên. **Với game của Bool: nhúng thẳng
+  `production/bool-game-kit.css`** (`<link rel="stylesheet" href="bool-game-kit.css">`, đưa file vào
+  `files` khi publish Artifact) — đúc từ 2 game đã kiểm chứng đẹp (Nữ Hoàng Unit 2, Người Bạn Bí Ẩn
+  Tuần 3). **KHÔNG đọc lại Artifact cũ để chép tay CSS nữa** (cách làm cũ, bỏ từ 30/9 vì không phải
+  nguồn chân lý duy nhất, dễ lệch dần qua từng lần chép) — chỉ đọc lại Artifact cũ khi cần chép phần
+  **nội dung** (mảng `LEVELS`, bộ icon `<svg><symbol>`), không phải để chép CSS. Với chủ đề mới chưa
+  có kit riêng (chưa phải Bit/Bool): tự viết CSS theo đúng kỹ thuật (gradient nền nhiều lớp +
+  box-shadow glow + chữ tiêu đề dùng `background-clip:text` gradient), rồi **đúc ngay thành file kit
+  riêng cho người đó ngay khi Duyên xác nhận đẹp** — không đợi tới lần thứ 2 mới đúc (bài học từ
+  Bool: mất tới 30/9 mới đúc dù đã có 2 game đẹp từ 28/9).
   - **Sau khi publish, verify lại bằng cách đọc lại chính Artifact vừa tạo** (Artifact `read`, không
     chỉ tin đã "dùng đúng bảng màu"): soi CSS xem nền có gradient, nút/thẻ có box-shadow glow chưa —
     cùng tinh thần với việc verify link tồn tại ở mục dưới. Tự khai "đã áp dụng hồ sơ cá nhân hoá"

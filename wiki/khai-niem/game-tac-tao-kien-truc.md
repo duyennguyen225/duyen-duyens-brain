@@ -17,14 +17,21 @@ phần này lại, không viết lại từ đầu mỗi lần.
 | **Gói giá trị** | Khe cắm Vietwise: mỗi giá trị gồm 1 tình huống lựa chọn + 1 câu phản tư + hành vi quan sát được | Giá trị đang muốn nhấn | *Chờ nguồn Vietwise — xem [Game Tác Tạo, mục "Khe cắm giá trị Vietwise"](game-tac-tao.md)* |
 | **Vỏ chủ đề** | Ẩn dụ tiến bộ, icon, đơn vị điểm, âm thanh (tầng vỏ của hệ thưởng) | Môn + người chơi, luân phiên | Vũ trụ, Ninjago, Pokémon, Karate (Bit); đá quý/vương miện (Bool) — xem bảng ở [Game Tác Tạo](game-tac-tao.md) |
 
-**Bộ giao diện dùng chung**: tổng quát hoá `BitKit` (hiện ở
-[production/bit-game-kit.js](../../production/bit-game-kit.js), riêng cho Bit) thành một bộ dùng
-chung được cho nhiều vỏ chủ đề khác nhau, thay vì mỗi vỏ một bộ code riêng. **2 tầng phải kế thừa cả
-hai, không chỉ 1** (chốt 30/9 sau khi phát hiện game Bit thiếu tầng 2 dù có tầng 1): (1) **giá trị**
-— bảng màu/font/icon riêng theo từng hồ sơ người chơi (đổi theo Bit/Bool/bạn mới); (2) **kỹ thuật thể
-hiện** — hàm `glowShadow()`/`spaceGlowBg()` (gradient nền nhiều lớp + box-shadow glow), dùng chung y
-hệt bất kể vỏ chủ đề nào, chỉ đổi tham số màu. Xem checklist bắt buộc tương ứng ở skill
-`game-hoa-bai-hoc` bước 6.
+**Bộ giao diện dùng chung**: hiện có **2 kit riêng biệt, cùng tinh thần khác cách đóng gói** —
+`BitKit` ([production/bit-game-kit.js](../../production/bit-game-kit.js), hàm JS tham số hoá vì màu
+Bit đổi tổ hợp giữa các game) và `bool-game-kit.css`
+([production/bool-game-kit.css](../../production/bool-game-kit.css), CSS cố định vì màu Bool giữ
+nguyên hồng-tím qua mọi game). **2 tầng phải kế thừa cả hai, không chỉ 1** (chốt 30/9 sau khi phát
+hiện game Bit thiếu tầng 2 dù có tầng 1, và sau đó phát hiện tiếp Bool có tầng 2 "ẩn" — 2 game đẹp
+là do agent chép tay CSS từ Artifact cũ mỗi lần, chưa từng đúc thành file — mất tới lần thứ 2 mới
+được đúc): (1) **giá trị** — bảng màu/font/icon riêng theo từng hồ sơ người chơi (Bit:
+[[bit-ho-so-ca-nhan-hoa]]; Bool: mục "Bộ thiết kế game dùng chung" ở [hub Bool](../bool.md)); (2)
+**kỹ thuật thể hiện** — gradient nền nhiều lớp + box-shadow glow, đóng gói khác nhau tuỳ nhu cầu đổi
+màu (hàm JS cho Bit, CSS cố định cho Bool) nhưng đều phải là **file dùng chung thật**, không phải
+mô tả bằng lời hay "đọc lại Artifact cũ để chép tay". Kit dùng chung Chặng 2 (nhân rộng cho bạn bè/
+Minewise) nên tổng quát hoá theo hướng: hồ sơ mới → sinh ngay 1 file kit riêng (JS hoặc CSS tuỳ nhu
+cầu đổi màu) thay vì lặp lại quy trình "phát hiện thiếu rồi mới đúc" như cả 2 trường hợp trên. Xem
+checklist bắt buộc tương ứng ở skill `game-hoa-bai-hoc` bước 6.
 
 ## Tự nâng trình — 2 tầng
 
