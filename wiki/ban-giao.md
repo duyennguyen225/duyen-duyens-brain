@@ -17,6 +17,8 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 | Ngày | Việc chính | Commit |
 |---|---|---|
+| 1/10/2026 | **Tiếp nhận vai chiến lược DGS (Opus điều phối, Sonnet/Haiku làm).** Ingest "Tổng hợp viết luận_Bit" + "DGS_Tổng hợp review đề thi" → đánh giá Q1-Q5 + bảng 6 câu form 2026 ([[bit-dgs-tieu-chi-chon-loc-va-luan]] mục 10), trang mới [[bit-dgs-dgnl-phan-tich-de-3-nam-va-ren-viet]], lịch 2-18/10 ([[bit-thoi-gian-bieu-hien-tai]]) | *(xem git log 1/10)* |
+| 1/10/2026 | Game mới "Ngân Hàng Vũ Trụ" (Bit, Tỉ số % Chuyên đề 2, 8 đề/72 câu, engine v5 thêm `mkFill`/`mkEssay`) + 3 vòng sửa liên tiếp cùng ngày: (1) thiếu glow, (2) bố cục lưới phẳng → bản đồ cổng/huy hiệu (tham khảo Bool), (3) "đã dùng BitKit vẫn mờ" → phát hiện BitKit tự nó thiếu 3 kỹ thuật của Speed Rounds #1, thêm `BitKit.btnLedge()` | *(điền hash thật ở lần commit tiếp theo)* |
 | 30/9/2026 | Đúc skill mới `dung-bo-thiet-ke-game` (quy trình dựng bộ màu/phát sáng cho 1 người chơi), phản ánh vào `game-hoa-bai-hoc` + hồ sơ Bit/Bool + kiến trúc Game Tác Tạo + CLAUDE.md | `d820010` |
 | 30/9/2026 | Phát hiện Bool cũng thiếu "tầng 2" (2 game đẹp do chép tay CSS, không phải kit) — đúc `production/bool-game-kit.css`, đồng bộ với BitKit | `481d398` |
 | 30/9/2026 | Vá lỗ hổng "giá trị màu có, kỹ thuật phát sáng thiếu" ở game Bit (thêm `BitKit.glowShadow/spaceGlowBg`, checklist bước 6 skill `game-hoa-bai-hoc`); đúc cơ chế chung **"Đóng gói tri thức mới"** (3 tầng: giá trị/kỹ thuật/quy tắc bắt buộc) vào [CLAUDE.md](../CLAUDE.md) + câu tự hỏi ở đầu trang này | `3d0775e` |
@@ -45,6 +47,7 @@ không cần cài gì). Danh sách đầy đủ + lịch sử điểm số nằm
 | Trạm Kiểm Soát Anh Ngữ | [chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) | Up English Day 1-9 |
 | Trạm Chinh Phục Day 10-11 | [chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) | Up English Day 10-11 |
 | Trạm Vũ Trụ Toán | [chơi](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) | MathSpace (số thập phân/%, đề cương + 5 đề giữa kì I) |
+| Ngân Hàng Vũ Trụ | [chơi](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz) | MathSpace Chuyên đề 2 — Tỉ số % (có câu tự điền + tự luận) |
 | Speed Rounds #1 (thẻ lật) | [chơi](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) · bản in `production/bit-speed-rounds-ban-in.pdf` | Nhật ký chất liệu luận, nói về chủ đề luận |
 
 - Sheet Bit (để Bit tự mở, không cần vào vault): [Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1raXOOMHBiuqTt5PeXNEza8pQHugASpBQxNYOPnOHpnU/edit)
@@ -74,7 +77,7 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 
 - **Bit — chiến lược tổng thể**: 2 quyết định đang treo, nhắc lại mốc 5/10 và 10/10 — chi tiết ở
   [[bit-chien-luoc-tong-the]].
-- **Bit — DGS luận Q4**: outline Q4 đang chờ Duyên góp ý — [[bit-dgs-luan-tien-do-va-ho-tro]].
+- **Bit — luận DGS (1/10)**: Q4 đã đánh giá; hạn cứng bản chép tay tối T4 7/10, nộp T5 8/10. Còn chờ: giờ chính xác 2 buổi Present 30' (lịch đang giả định T2 18h-18h30, T6 19h-19h30), chốt bỏ TIMO 10/10, Piano 17/10, cô Cathy nhận xét kịp trước 7/10 — [[bit-thoi-gian-bieu-hien-tai]] mục câu hỏi.
 - **Bit — điểm số thật**: 3 kết quả kiểm tra còn thiếu điểm/đánh giá thật (KTTĐ1 Up English,
   Day 10-11 chơi thử, minitest MathSpace B5) — xem bảng "Lịch sử kết quả" ở [[bit-ket-qua-kiem-tra]].
 - **Game Tác tạo — lộ trình**: chờ Duyên gửi tài liệu giá trị Vietwise, giải thích Minewise là gì,
@@ -83,9 +86,11 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 - **Gen — 5 câu hỏi mở** phát sinh khi ingest (danh tính "Mỡ", nhầm lẫn tên giữa 2 nhánh gia đình,
   quan hệ thật giữa các nhánh, genotype sai lệch ở 1 báo cáo của Đan Anh, hồ sơ Thành gần trống) —
   xem mục "Ghi chú / câu hỏi mở" ở [[gen]].
-- **Bit — game "Trạm Vũ Trụ Toán" chưa được retrofit kỹ thuật glow mới**: đã vá cho lần dựng game
-  sau, nhưng game cũ vẫn đang tô phẳng — hỏi Duyên có muốn cập nhật lại luôn game này không, hay để
-  tự nhiên khi có đợt mở rộng tiếp theo.
+- **Bit — game "Trạm Vũ Trụ Toán" chưa được retrofit kỹ thuật glow mới** (cập nhật 1/10: lỗi này vừa
+  lặp lại 1 lần nữa — game "Ngân Hàng Vũ Trụ" mới dựng thừa hưởng CSS phẳng từ chính game này rồi bị
+  Duyên phát hiện, đã vá riêng cho game mới + skeleton v5): hỏi Duyên có muốn retrofit luôn "Trạm Vũ
+  Trụ Toán" (áp `BitKit.spaceGlowBg`/`glowShadow`, đã có công thức sẵn, khá nhanh) hay để tự nhiên
+  khi có đợt mở rộng tiếp theo.
 
 ## ⚠️ Lưu ý vận hành cho phiên mới (dễ vấp nếu không biết trước)
 

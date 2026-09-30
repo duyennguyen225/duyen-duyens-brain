@@ -17,7 +17,7 @@ Folder `Bit/Toán_MathSpace` — 38 PDF, chi tiết ở raw [2026-09-25-mathspac
 | Chuyên đề | Có tài liệu | Ghi chú |
 |---|---|---|
 | **CĐ1 (Quyển 1)** — phân số/hỗn số/toán có lời văn | Giáo trình B1&2, B3, B4, B5 (có đáp án) + "Chinh phục kỳ thi" B3-B6 (B6 chỉ có phần này) + BTVN B1-B7 | **Trọn bộ 7 buổi** — buổi 7 là ôn tập + minitest 45' |
-| **CĐ2 (Quyển 2)** — số thập phân, % | Giáo trình B1, B2, B3, B4&5 + "Chinh phục kỳ thi" B3 + BTVN B2-B4 + 2 phiếu tăng cường | Đã tới **buổi 5** (minitest 17/9/2026); **chưa có B6 trở đi** |
+| **CĐ2 (Quyển 2)** — số thập phân, % | Giáo trình B1, B2, B3, B4&5 + "Chinh phục kỳ thi" B3 + BTVN B2-B4 + 2 phiếu tăng cường + **sách bài tập riêng Chuyên đề 2 (46 trang, cập nhật 29/9/2026 — Bài 1-20 đã làm + "Chinh phục kỳ thi" 1.1-1.42 + "Nâng cao khó" 2.1-2.27, đa số chưa làm)** | Đã tới **buổi 5** (minitest 17/9/2026); phần % (Bài 1-20) đã khai thác hết vào game 30/9 — xem mục riêng bên dưới |
 | Toán lớp (SGK KNTT) | MathX: đề cương giữa HK1 + 5 đề | Chỉ đề, không đáp án |
 
 Phiếu riêng lớp cô Yến (H5.5G2 / 5G2): minitest Q1-B3 (hỗn số), ôn tập + minitest Q1-B7, minitest Q2-B5.
@@ -67,6 +67,80 @@ Snapshot ngân hàng câu hỏi mới nhất (đã sửa):
 [raw/bit/2026-09-26-toan-mathspace-ngan-hang-cau-hoi-giuaki1-v2.js](../../raw/bit/2026-09-26-toan-mathspace-ngan-hang-cau-hoi-giuaki1-v2.js)
 (bản 25/9 giữ nguyên làm lịch sử). Danh sách link: xem [[bit-ket-qua-kiem-tra]] mục "Danh sách game hiện có".
 
+### Game "Ngân Hàng Vũ Trụ" — Tỉ số phần trăm, Chuyên đề 2 (30/9/2026)
+
+Duyên cập nhật thêm sách bài tập riêng Chuyên đề 2 (46 trang, folder Drive `Bit/Toán_MathSpace/CHUYÊN
+ĐỀ 2_Tỉ số %_Sách bài tập`), yêu cầu ra bộ đề ôn tập kết hợp với phần % đã ingest trước đó, có cả câu
+tự điền kết quả và câu tự luận (viết từng bước), kèm đề xuất cách chấm. Theo yêu cầu của Duyên, dựng
+**game RIÊNG** (không gộp vào "Trạm Vũ Trụ Toán" ở trên) để khỏi phải đọc lại nguyên Artifact cũ —
+[chơi tại đây: Ngân Hàng Vũ Trụ](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz). Tài liệu nguồn:
+transcript trích xuất đầy đủ ở
+[raw/bit/2026-09-30-mathspace-chuyen-de-2-ti-so-phan-tram-sach-bai-tap-transcript.md](../../raw/bit/2026-09-30-mathspace-chuyen-de-2-ti-so-phan-tram-sach-bai-tap-transcript.md),
+ngân hàng câu hỏi ở
+[raw/bit/2026-09-30-toan-mathspace-ti-so-phan-tram-cd2-ngan-hang-cau-hoi.js](../../raw/bit/2026-09-30-toan-mathspace-ti-so-phan-tram-cd2-ngan-hang-cau-hoi.js).
+
+**Phát hiện quan trọng khi trích xuất**: 46 trang sách bài tập chia làm 3 phần — (1) Bài 1-20: Bit
+**đã làm và đúng 100%** (đối chiếu với đáp án chính thức giáo trình Buổi 4&5); (2) mục "Chinh phục kỳ
+thi" Bài 1.1-1.42 (đề thi thật các trường CLC): **~37/42 câu còn TRỐNG**, Bit chưa làm; (3) mục "Nâng
+cao khó" Bài 2.1-2.27: **TẤT CẢ đều trống**. Vậy phần (2)+(3) (gần 70 câu) là kho ôn tập giá trị nhất
+vì chưa được luyện qua — game hiện mới khai thác 10/42 câu ở mục (2) (chọn lọc câu đề rõ, tự giải
+được chắc chắn — 6 câu chữ mờ và 27 câu "Nâng cao khó" **chưa đưa vào**, để dành đợt sau).
+
+**8 đề, 72 câu**, dùng khung engine **v5** (raw/bit/2026-09-30-tram-vu-tru-engine-skeleton-v5.html —
+supersedes v4), thêm 2 loại câu hỏi mới ngoài trắc nghiệm:
+
+| Đề | Nội dung | Dạng câu | Nguồn đáp án |
+|---|---|---|---|
+| P0 | Khởi động — 3 dạng cơ bản (đã ôn 17/9) | Trắc nghiệm | Tái dùng nguyên văn đề A3+A4 game cũ |
+| P1 | Đổi phân số/thập phân sang % | Tự điền | Bài 1-3, đáp án chính thức |
+| P2 | Tính biểu thức % & tìm tỉ số % 2 số | Tự điền | Bài 7, Bài 4, đáp án chính thức |
+| P3 | Tìm % của 1 số & tìm số biết % | Tự điền | Bài 5, Bài 6, đáp án chính thức |
+| P4 | Bài toán ứng dụng | Tự luận | Bài 8-12, đáp án chính thức (AI viết lại các bước) |
+| P5 | Lãi suất — Dân số — Nâng cao | Tự luận | Bài 13-17, đáp án chính thức (AI viết lại các bước) |
+| P6 | Thử thách — Giảm giá liên tiếp | Tự luận | Bài 18-20, đáp án chính thức |
+| P7 | Đề thi thật CLC (Marie Curie, LTV, Archimedes...) | Trộn trắc nghiệm/điền/tự luận | **AI tự giải** — chưa có đáp án chính thức, chưa đối chiếu |
+
+**Cách chấm đề xuất cho câu tự luận** (P4-P7 phần essay): vì không có cách chấm tự động 1 bài trình
+bày tự do, Bit viết bài vào ô textarea (không bắt buộc, chỉ để tự nhìn lại) → bấm "Xem đáp án mẫu từng
+bước" → hiện đáp số + các bước giải mẫu + checklist 2-3 tiêu chí (mô phỏng đúng cách 1 gia sư chấm:
+xác định đúng đại lượng/phép tính → tính đúng phép toán → ra đúng đáp số kèm đơn vị) → Bit tự đối
+chiếu bài mình với checklist rồi tự bấm "Em làm đúng" hoặc "Em cần xem lại". Kỹ thuật này (hàm
+`mkFill`/`mkEssay`) đã được đúc vào khung engine dùng chung — xem
+[[game-hoa-bai-hoc]] mục bước 6, phần "Câu tự điền & tự luận".
+
+**Việc còn lại nếu muốn mở rộng thêm**: ~27 câu "Chinh phục kỳ thi" còn lại (đề tóm tắt có trong
+transcript) + 27 câu "Nâng cao khó" 2.1-2.27 (dung dịch muối, trộn dầu, biểu đồ tròn...) — đều là bài
+Bit chưa làm, đề đã đọc được nhưng chưa tự giải+kiểm trong phiên 30/9. 6 câu chữ viết tay mờ (1.6, 1.9,
+1.11, 1.14, 1.15, 1.33) cần ảnh chụp rõ hơn để đọc chính xác — **Duyên đã lưu ý lần sau gửi ảnh chụp
+trực tiếp thay vì PDF "Print to PDF"** (PDF nén ảnh 2 lần, mờ hơn ảnh gốc).
+
+**Sửa 1/10/2026 (lần 1 — màu sắc)**: version 1 vừa publish bị Duyên phát hiện **chưa áp kỹ thuật phát
+sáng** (chỉ tô phẳng CSS lấy nguyên từ "Trạm Vũ Trụ Toán" — mà game đó vốn dĩ cũng chưa từng được
+retrofit, xem mục "Đang chờ Duyên quyết" ở [[ban-giao]]) — nên game mới thừa hưởng luôn lỗi cũ. Đã vá
+ngay version 2: `BitKit.spaceGlowBg([blue,red,gold])` cho nền toàn trang, `BitKit.glowShadow()` cho
+thẻ đề/qcard/station-banner/mọi nút chính/màn kết quả — đã verify bằng cách đọc lại chính Artifact vừa
+publish, soi thấy đủ các lệnh gọi 2 hàm này trong code thật (không chỉ tin đã làm đúng).
+
+**Sửa 1/10/2026 (lần 2 — bố cục)**: Duyên tiếp tục góp ý màn hình chọn đề chỉ là "lưới thẻ phẳng,
+nhìn như list-up bài tập, chán", yêu cầu tham khảo đúng cấu trúc **bản đồ chinh phục** của 2 game Bool
+("Nữ Hoàng Unit 2", "Người Bạn Bí Ẩn" — cổng nối nhau bằng đường kẻ dọc, khoá/mở dần theo tiến độ, huy
+hiệu khi xong 1 khu). Đã đọc trực tiếp source 2 game đó để lấy đúng cơ chế (không tự đoán), rồi viết
+lại bằng kiến trúc riêng của engine v5 (không copy nguyên CSS/JS của Bool vì 2 bên kiến trúc render
+khác nhau — Bool render lại toàn bộ `innerHTML`, Bit dùng DOM show/hide từng phần tử). Version 3:
+mỗi đề giờ là 1 "cổng" (`de.icon` riêng, `de.boss` cho cổng khó nhất/cuối khu P3+P7), cổng sau khoá
+tới khi xong cổng trước (`isGateUnlocked`), 3 sao hiện ngay trên cổng, huy hiệu (`subj.badge`) +
+pháo sáng (`BitKit.makeBurst`) khi xong hết 1 khu. Áp dụng luôn vào khung engine v5 để game sau không
+lặp lại kiểu lưới phẳng nữa — chi tiết ở header file skeleton mục "SỬA LẦN 2". Snapshot ngân hàng câu
+hỏi cập nhật lên v2 (thêm field hiển thị, không đổi nội dung/đáp án):
+[raw/bit/2026-09-30-toan-mathspace-ti-so-phan-tram-cd2-ngan-hang-cau-hoi.js](../../raw/bit/2026-09-30-toan-mathspace-ti-so-phan-tram-cd2-ngan-hang-cau-hoi.js).
+
+**Sửa 1/10/2026 (lần 3 — độ sắc nét)**: Duyên tiếp tục chê màu/chữ "mờ, đau mắt" dù đã dùng BitKit.
+Grep thẳng vào `production/bit-speed-rounds-game.html` (chuẩn màu/font gốc) phát hiện game đó **không
+hề gọi BitKit** — bản thân BitKit từ đầu là 1 bản trích không đầy đủ, thiếu 3 kỹ thuật khiến Speed
+Rounds sắc nét (tiêu đề glow, thẻ màu rực, nút viền bóng đặc). Đã thêm `BitKit.btnLedge()` vào kit +
+đổi `spaceGlowBg` mặc định còn 2 màu, áp lại vào game (version 4-5, cùng URL) và skeleton v5. Chi
+tiết đầy đủ: `wiki/log.md` mục cùng ngày, và comment trong `production/bit-game-kit.js`.
+
 ## Việc còn thiếu (cần Duyên cho biết)
 
 1. Điểm + bài sai minitest 17/9 (Duyên sẽ gửi sau).
@@ -108,3 +182,15 @@ Snapshot ngân hàng câu hỏi mới nhất (đã sửa):
   hiệu ứng, giống Speed Rounds #1). Republish game **cùng URL** (version 3, giữ nguyên `STORAGE_KEY` nên
   không mất lịch sử chơi cũ), publish kèm `production/bit-game-kit.js` làm file phụ (`files`) — đã verify
   lại bằng `Artifact list` (2 file: `index.html` + `bit-game-kit.js`).
+- **2026-09-30** — Duyên cập nhật sách bài tập Chuyên đề 2 (46 trang, folder Drive riêng) + yêu cầu ra
+  bộ đề Tỉ số % có cả câu tự điền và tự luận, kèm đề xuất cách chấm. Đọc bằng agent nền (agent hoàn
+  thành và gửi báo cáo đầy đủ nhưng bị đánh dấu "failed" ở bước sau đó vì hết hạn mức phiên — báo cáo
+  vẫn dùng được, xem transcript raw). Duyên yêu cầu tách game riêng thay vì mở rộng "Trạm Vũ Trụ Toán"
+  cũ (tránh tốn token đọc lại nguyên Artifact cũ), đồng thời góp ý PDF "Print to PDF" từ ảnh chụp bị
+  nén 2 lần, mờ hơn ảnh gốc — lần sau ưu tiên nhận ảnh chụp trực tiếp. Dựng khung engine **v5**
+  (SUPERSEDES v4 — thêm `mkFill`/`mkEssay` cho câu tự điền/tự luận, xem
+  `raw/bit/2026-09-30-tram-vu-tru-engine-skeleton-v5.html`) và publish Artifact **mới, tách riêng**:
+  [Ngân Hàng Vũ Trụ](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz) (8 đề, 72 câu — chi tiết ở mục
+  trên). Đã verify lại bằng `Artifact list` (2 file: `index.html` + `bit-game-kit.js`). Cập nhật thêm
+  icon `coin` vào `production/bit-game-kit.js` (dùng cho chủ đề tiền/%) và checklist skill
+  `game-hoa-bai-hoc` (mục câu tự điền/tự luận).

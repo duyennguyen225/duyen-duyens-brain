@@ -64,10 +64,32 @@ Hai cách: rút về đơn vị (1 người/1 ngày/1 giờ) hoặc nhân tỉ s
 - **Tổng–hiệu với dời dấu phẩy**: dời dấu phẩy số bé sang phải 1 chữ số = ×10 ⇒ ra "11 lần số bé".
 - **"Bỏ quên dấu phẩy"**: biến thành bài tổng–tỉ (số đúng = số sai : 100 hay : 10…).
 
-### Tỉ số phần trăm (Quyển 2 B4&5)
-Ba dạng: tỉ số % của hai số · m% của một số · tìm số khi biết m% (dạng 3 SGK mới bỏ, trung tâm vẫn dạy).
-Bài toán: lãi suất gộp (nhân 101,2%… từng kỳ), giảm giá liên tiếp (lần 2 tính trên giá đã giảm), hoà trộn hai loại
-(tổng chất ÷ tổng khối lượng), lãi tính trên vốn.
+### Tỉ số phần trăm (Quyển 2 B4&5, mở rộng từ sách bài tập Chuyên đề 2 — 30/9/2026)
+Ba dạng: tỉ số % của hai số (a:b×100) · m% của một số (A×m:100) · tìm số khi biết m% (a×100:m — dạng 3
+SGK mới bỏ, trung tâm vẫn dạy). Game ôn đầy đủ: [Ngân Hàng Vũ Trụ](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz).
+
+Các dạng ứng dụng hay gặp (đúc từ Bài 8-20, đáp án chính thức):
+- **"X hơn Y là m% tổng"** ⇒ đổi m% ra số cụ thể, đó chính là HIỆU X−Y, rồi đưa về dạng toán tổng-hiệu quen thuộc
+  (không phải cộng/trừ trực tiếp % vào tổng).
+- **"còn lại ứng với (100%−đã mất)%"**: vải co/hao hụt, bán rồi còn lại — luôn xác định số đã cho ứng với BAO NHIÊU
+  %, dễ nhầm số đã cho là ứng với 100% thay vì phần còn lại/đã mất.
+- **Lãi suất gộp/lãi kép** (tiết kiệm, dân số tăng %/năm): mỗi kỳ nhân với (100%+lãi suất) TRÊN SỐ LIỆU KỲ TRƯỚC,
+  không phải nhân lặp lại từ số gốc ban đầu — 2 kỳ liên tiếp phải tính tuần tự.
+- **Giảm giá liên tiếp 2 lần**: lần 2 tính trên giá ĐÃ GIẢM lần 1, KHÔNG được cộng dồn % rồi giảm 1 lần (giảm 25%
+  rồi 12% ≠ giảm 37%; giảm 10% hai lần ≠ giảm 20%).
+- **Hoà trộn 2 loại có tỉ lệ % khác nhau**: tính khối lượng chất tan riêng từng loại rồi CỘNG LẠI, chia cho TỔNG
+  khối lượng hỗn hợp — không được lấy trung bình cộng 2 tỉ lệ % (sai nếu khối lượng 2 loại khác nhau).
+- **"Bán hết vốn rồi phần còn lại là lãi"** (bài cừu/gia súc): không cần biết đơn giá cụ thể, chỉ cần tính tỉ số
+  (số lượng bán thêm) : (số lượng đã lấy đủ vốn) để ra thẳng % lãi.
+- **Trung bình cộng + tỉ số %** ⇒ đổi "số bé bằng m% số lớn" thành tỉ số phân số (ví dụ 80%=4:5), rồi dùng sơ đồ
+  đoạn thẳng dạng tổng-tỉ như bài toán tỉ số bình thường.
+- **Nhiều nhóm % cộng lại đúng 100%** (ví dụ phòng học/chức năng/vận hành): phải đổi hết các phân số (1/4, 1/5…)
+  sang % rồi mới cộng/trừ được với các tỉ lệ % khác trong cùng bài.
+- **Mẹo hay nhầm (Marie Curie 2022-2023)**: giảm hai kích thước một hình chữ nhật theo 2 cách khác nhau (ví dụ
+  giảm rộng 15%+dài 25% so với giảm rộng 25%+dài 15%) cho ra CÙNG một kết quả diện tích, vì phép nhân đổi chỗ
+  được — dễ bị đánh lừa tưởng 2 cách khác nhau.
+
+Lãi tính trên vốn, hoà trộn — xem thêm ví dụ số trong game trên.
 
 ## Điểm dễ sai (tổng hợp — chưa có dữ liệu lỗi thật của Bit)
 - Nhầm "phần của tổng" với "phần của số còn lại" trong bài toán phân số kiểu "còn lại".

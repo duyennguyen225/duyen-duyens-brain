@@ -1,0 +1,885 @@
+<!--
+KHUNG ENGINE RỖNG — "Trạm Vũ Trụ" v5 (dùng chung cho mọi game ôn tập của Bit/Bool... — trắc nghiệm,
+TỰ ĐIỀN KẾT QUẢ, và TỰ LUẬN tự chấm)
+======================================================================
+Bản v5 — SUPERSEDES 2026-09-27-tram-vu-tru-engine-skeleton-v4.html (v4). File v4 (và v3,v2,v1) vẫn
+giữ nguyên làm lịch sử (không sửa, đúng luật raw/ bất biến ở CLAUDE.md gốc) — dùng file v5 này cho
+mọi game mới từ 30/9/2026 trở đi CẦN câu tự điền/tự luận; nếu chỉ cần trắc nghiệm thuần, v4 vẫn dùng
+được y hệt (v5 tương thích ngược 100%, chỉ CỘNG THÊM khả năng, không đổi gì ở phần mk()/trắc nghiệm).
+
+LÝ DO CÓ v5: Duyên yêu cầu (30/9/2026, bộ đề Chuyên đề 2 — Tỉ số % của Bit) "đề có cả phần tự điền
+kết quả, và phần tự luận (cần viết, diễn giải từng bước)" — v4 chỉ hỗ trợ trắc nghiệm 4 lựa chọn
+(hàm mk()). v5 thêm:
+- `mkFill(prompt, answer, accept, tip)` — câu tự điền: 1 ô input + nút "Kiểm tra", so khớp với mảng
+  `accept` (đã chuẩn hoá bỏ khoảng trắng/hoa-thường) thay vì chọn trắc nghiệm. Dùng cho câu có 1 đáp
+  số ngắn, rõ ràng (số, tỉ số %, kèm đơn vị).
+- `mkEssay(prompt, checklist, steps, answer, tip)` — câu tự luận: 1 ô textarea để viết bài (không ép
+  buộc, chỉ để tự nhìn lại), nút "Xem đáp án mẫu từng bước" hiện ra đáp số + các bước giải mẫu +
+  checklist 2-3 tiêu chí tự chấm (mô phỏng cách 1 gia sư thật sẽ chấm: đúng hướng đi → đúng phép tính
+  → đúng đáp số/đơn vị). Học sinh tự đối chiếu bài mình vừa viết với checklist rồi tự bấm "Em làm
+  đúng" hoặc "Em cần xem lại" — không có cách nào chấm tự động 1 bài tự luận trình bày tự do, nên đây
+  là cách chấm THỰC TẾ NHẤT: để chính học sinh tự soát theo đúng tiêu chí một gia sư sẽ dùng.
+- `correctAnswerText(q)` — hàm dùng chung để lấy "đáp án đúng" hiển thị trong màn tổng kết/báo cáo
+  sao chép, hoạt động đúng cho cả 3 loại câu (mc/fill/essay) — nếu thêm loại câu mới sau này, nhớ cập
+  nhật hàm này.
+- Điểm số vẫn dùng chung 1 mảng `answers[]` (true/false) như v4 — câu tự luận tự chấm cũng ghi
+  true/false vào đây y hệt câu trắc nghiệm, nên KHÔNG cần sửa gì ở phần lưu lịch sử/tổng kết/nút "Sao
+  chép kết quả" đã có sẵn.
+
+CÁCH DÙNG (đọc thêm hướng dẫn gốc trong v4, chỉ nêu phần khác biệt ở đây):
+1. Copy toàn bộ file này làm điểm bắt đầu cho game mới cần câu tự điền/tự luận.
+2. Ngoài `mk(...)` và `mkWord(...)` đã có ở v4, dùng thêm `mkFill(...)` và `mkEssay(...)` khi soạn
+   `SUBJECTS` — có thể trộn cả 3 loại tự do trong cùng 1 đề.
+3. Với `mkFill`: liệt kê trong `accept` mọi cách gõ hợp lệ (có/không khoảng trắng quanh dấu %, có/
+   không đơn vị) — so khớp là so chuỗi đã chuẩn hoá, không parse số học, nên phải liệt kê đủ biến thể
+   muốn chấp nhận.
+4. Với `mkEssay`: `checklist` nên có đúng 2-3 tiêu chí NGẮN GỌN (không phải chép lại cả lời giải),
+   `steps` là mảng các bước giải viết đầy đủ câu (hiển thị dạng danh sách đánh số).
+5. Các bước 5-9 còn lại (đổi tên game, STORAGE_KEY, icon, publish kèm `bit-game-kit.js`, lưu bền
+   snapshot SUBJECTS...) giống hệt hướng dẫn ở v4, không lặp lại ở đây.
+   - **Sau khi publish, verify lại bằng cách gõ thử 1 câu tự điền (cả đúng lẫn sai) và bấm thử 1 câu
+     tự luận (bấm "Xem đáp án mẫu" rồi cả 2 nút tự chấm) trên chính Artifact vừa tạo** — không chỉ tin
+     đã "thêm đúng 2 loại câu hỏi mới", vì đây là lần đầu 2 loại UI này tồn tại, dễ có lỗi hiển thị/
+     JS mà chỉ test tay mới bắt được (bài học từ nguyên tắc "verify lại trước khi báo xong" ở skill
+     `game-hoa-bai-hoc`, bước 6).
+
+SỬA 1/10/2026 (cùng ngày với lần đầu tạo v5): bản đầu của file này KHÔNG có kỹ thuật phát sáng
+(gradient nền + glow) — vì được dựng từ CSS của Artifact "Trạm Vũ Trụ Toán", mà chính game đó cũng
+chưa từng được retrofit kỹ thuật này (lỗi có từ 27/9, ghi ở "Quy tắc phối" #3
+wiki/khai-niem/bit-ho-so-ca-nhan-hoa.md). Game đầu tiên dựng từ v5 ("Ngân Hàng Vũ Trụ") vì vậy cũng bị
+thiếu, Duyên phát hiện ngay khi xem thử. Đã vá TRỰC TIẾP vào file này (không tách v6, vì file mới tạo
+cùng ngày, chưa ai khác dùng): `BitKit.spaceGlowBg()` cho nền toàn trang (dòng ngay trước `function
+mk(...)`) + `BitKit.glowShadow()` cho thẻ đề/qcard/station-banner/mọi nút chính — đều dùng biến
+`subj.accent`/`info.subject.accent` nên tự động đúng màu cho bất kỳ SUBJECTS nào điền vào sau này,
+không cần nhớ thêm tay mỗi lần. **Bài học quy trình**: khi dựng skeleton/game mới bằng cách copy CSS
+từ 1 Artifact cũ, đừng mặc định Artifact cũ đó đã tuân thủ đúng quy tắc hiện hành — kiểm tra lại
+(hoặc tốt hơn, luôn cộng thêm bước tự hỏi "code này có gọi `BitKit.glowShadow`/`spaceGlowBg` chưa"
+trước khi coi 1 khung CSS là "sạch" để tái dùng).
+
+SỬA LẦN 2, CÙNG NGÀY 1/10/2026: màn hình chủ (danh sách đề) ở bản trước chỉ là lưới thẻ phẳng —
+Duyên chê "nhìn như list-up bài tập, chán", yêu cầu tham khảo đúng cấu trúc 2 game Bool ("Nữ Hoàng
+Unit 2", "Người Bạn Bí Ẩn") có **bản đồ chinh phục**: các cổng nối nhau bằng đường kẻ dọc, cổng sau
+khoá tới khi xong cổng trước, mỗi khu có huy hiệu + pháo sáng khi hoàn thành hết. Đã port lại đúng
+cơ chế đó (không copy nguyên CSS của Bool — Bool dùng kiến trúc render-lại-toàn-bộ-innerHTML hoàn
+toàn khác v5, nên chỉ lấy Ý TƯỞNG bố cục rồi viết lại bằng đúng kiến trúc DOM-manipulation +
+BitKit của v5): thêm `isGateUnlocked()`, `unitStars()`, `starsRowHtml()`, `subjectDone()`, class CSS
+`.gate-path`/`.gate-connector`/`.gate-gem`/`.badge-banner`, viết lại `renderSubjects()`. SUBJECTS giờ
+có thêm field `de.icon` (icon riêng mỗi cổng), `de.boss` (cổng khó nhất/cuối khu), `subj.badge`
+(huy hiệu khi xong cả khu — kèm `BitKit.makeBurst()` pháo sáng, không tự chế confetti riêng như
+Bool). **Ghi nhớ cho lần sau**: khi tham khảo thiết kế 1 game khác kiến trúc code, chỉ mượn Ý TƯỞNG
+bố cục/UX, không copy nguyên CSS/JS nếu kiến trúc render khác nhau — dễ vỡ hoặc lẫn 2 kiểu code
+trong cùng 1 file.
+
+SỬA LẦN 3, CÙNG NGÀY: Duyên tiếp tục chê màu/chữ "mờ, đau mắt" dù đã dùng BitKit. Kiểm tra bằng grep
+phát hiện **Speed Rounds #1 (game chuẩn màu/font gốc) thực ra KHÔNG hề gọi BitKit** — BitKit chỉ trích
+đúng vài mã màu hex từ nó, còn 3 kỹ thuật khiến nó sắc nét (tiêu đề có text-shadow+glow vàng, thẻ là
+khối màu rực thay vì icon nhỏ trên nền tối, nút có viền bóng đặc "bệ 3D") chưa từng được đúc vào kit
+tới trước hôm nay. Đã vá cả 2 nơi: thêm `BitKit.btnLedge()` vào kit (viền bóng đặc + glow, dùng thay
+`glowShadow()` đơn thuần cho MỌI nút chính — glow một mình trông "nhoè"), đổi `spaceGlowBg` mặc định
+xuống còn 2 màu (3 màu bão hoà chồng nhau ra vùng lem nhem), và áp trực tiếp vào file này: h1 dùng
+`color:var(--gold);text-shadow:...` thay vì phẳng `var(--star)`, `.de-card` có gradient tint theo
+accent thay vì nền tối phẳng, `.gate-gem` to hơn + viền kép nổi bật kiểu "hero circle" của Speed
+Rounds. **Bài học lặp lại lần 3 trong cùng 1 ngày**: "đã dùng chung 1 bộ kit" không có nghĩa kit đó
+đã ĐẦY ĐỦ — phải chủ động đối chiếu với sản phẩm THẬT được công nhận đẹp nhất (ở đây là Speed Rounds
+#1) bằng cách đọc code thật của nó, không chỉ tin tên biến "BitKit" nghe có vẻ đã bao quát hết.
+======================================================================
+-->
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[TÊN GAME MỚI]</title>
+<script src="bit-game-kit.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Bảng màu/font = BitKit.PALETTE/FONTS (production/bit-game-kit.js) — không tự chế màu riêng. */
+:root{
+  --void-900:#12132b; --void-800:#1a1c3d; --void-700:#22254d; --void-650:#262a52; --line:#34386b;
+  --star:#f3f1ff; --muted:#a3a6d4; --flame:#ffc940; --flame-soft:#b3771a; --cyan:#41d99b;
+  --violet:#a58bff; --success:#41d99b; --danger:#ff5a5f; --gold:#ffc940; --accent:var(--flame);
+  --display:"Bungee","Arial Black",system-ui,sans-serif;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--void-900);color:var(--star);font-family:'Be Vietnam Pro',system-ui,sans-serif;min-height:100vh;position:relative;overflow-x:hidden;}
+.de-card,.qcard,.station-banner{transition:box-shadow .2s ease,transform .15s ease,border-color .15s ease;}
+canvas#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.wrap{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:20px 16px 64px;}
+h1,h2,h3,.display{font-family:var(--display);text-wrap:balance;}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums;}
+.hud{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;background:rgba(10,15,31,0.85);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 16px;margin:0 -16px 18px;}
+.hud .badge{display:flex;align-items:center;gap:6px;font-family:var(--display);font-weight:700;font-size:15px;color:var(--gold);}
+.fuel{flex:1;height:10px;border-radius:99px;background:var(--void-700);border:1px solid var(--line);overflow:hidden;}
+.fuel-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--flame),var(--gold));width:0%;transition:width .5s ease;}
+.hud .fuel-label{font-size:11px;color:var(--muted);white-space:nowrap;}
+.snd{display:inline-flex;gap:4px;flex-shrink:0;}
+.snd button{width:30px;height:30px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center;position:relative;}
+.snd button svg{width:16px;height:16px;}
+.snd button[aria-pressed="true"]{color:var(--void-900);background:var(--gold);border-color:var(--gold);box-shadow:0 0 12px color-mix(in srgb, var(--gold) 40%, transparent);}
+.snd button[aria-pressed="false"]::after{content:"";position:absolute;width:20px;height:1.5px;background:currentColor;transform:rotate(-45deg);}
+.mission-head{text-align:center;padding:8px 0 6px;}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);border:1px solid var(--line);background:var(--void-800);padding:5px 12px;border-radius:99px;margin-bottom:14px;}
+.mission-head h1{font-size:clamp(26px,5vw,38px);font-weight:800;margin:0 0 8px;color:var(--gold);text-shadow:0 3px 0 var(--flame-soft),0 0 24px rgba(255,201,64,.4);}
+.mission-head p.sub{color:var(--muted);font-size:15px;max-width:60ch;margin:0 auto;line-height:1.6;}
+.alert-strip{margin:18px 0;padding:12px 16px;border-radius:12px;background:linear-gradient(90deg,rgba(94,234,212,.14),rgba(94,234,212,.03));border:1px solid #2b6b60;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--star);}
+.alert-strip b{color:var(--cyan);}
+.subject-block{margin:30px 0;}
+.subject-title{display:flex;align-items:center;gap:10px;margin-bottom:4px;padding-bottom:8px;border-bottom:2px solid var(--sa);}
+.subject-title .icon{width:24px;height:24px;flex-shrink:0;color:var(--sa);}
+.subject-title .icon svg{width:100%;height:100%;}
+.subject-title h2{margin:0;font-size:19px;color:var(--sa);}
+.subject-title .desc{margin-left:auto;font-size:12px;color:var(--muted);text-align:right;}
+.subject-desc{font-size:12.5px;color:var(--muted);margin:6px 2px 16px;}
+.gate-path{display:flex;flex-direction:column;gap:0;position:relative;}
+.gate-connector{width:3px;height:20px;margin:0 auto;border-radius:3px;background:linear-gradient(var(--sa),var(--void-700));opacity:.55;}
+.de-card{position:relative;background:linear-gradient(160deg, var(--void-800), color-mix(in srgb, var(--sa) 16%, var(--void-800)));border:1px solid var(--line);border-radius:16px;padding:14px 15px 13px;cursor:pointer;transition:transform .15s ease,border-color .15s ease,box-shadow .2s ease;display:flex;align-items:center;gap:13px;}
+.de-card.even{margin-right:9%;}
+.de-card.odd{margin-left:9%;}
+.de-card:hover{transform:translateY(-2px);border-color:var(--sa);}
+.de-card:focus-visible{outline:2px solid var(--sa);outline-offset:2px;}
+.de-card.locked{cursor:default;opacity:.5;filter:saturate(.55);}
+.de-card.locked:hover{transform:none;border-color:var(--line);}
+.de-card.boss{border-color:color-mix(in srgb, var(--sa) 55%, var(--line));}
+.gate-gem{flex:none;width:52px;height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%, #fff, var(--sa) 55%, color-mix(in srgb, var(--sa) 65%, black));box-shadow:0 0 0 3px var(--void-900),0 0 0 5px var(--sa),0 8px 20px -6px var(--sa);}
+.gate-gem svg{width:22px;height:22px;color:rgba(10,10,20,.75);}
+.gate-gem.locked-gem{background:var(--void-700);box-shadow:none;}
+.gate-gem.locked-gem svg{width:18px;height:18px;color:var(--muted);}
+.de-card .body{flex:1;min-width:0;}
+.de-card h3{margin:0;font-size:15px;color:var(--star);}
+.de-card .n{font-size:11.5px;color:var(--muted);margin-top:1px;}
+.gate-stars{display:flex;gap:2px;margin-top:5px;}
+.gate-stars svg{width:13px;height:13px;color:var(--void-700);}
+.gate-stars svg.on{color:var(--gold);}
+.de-card .hist{font-size:10.5px;color:var(--muted);font-family:'JetBrains Mono';margin-top:3px;}
+.de-card .status{flex:none;font-family:var(--display);font-weight:700;font-size:11.5px;padding:7px 12px;border-radius:99px;background:var(--sa);color:var(--void-900);white-space:nowrap;}
+.de-card.locked .status{background:var(--void-700);color:var(--muted);display:flex;align-items:center;gap:4px;}
+.de-card.locked .status svg{width:12px;height:12px;}
+.de-card.cleared .status{background:color-mix(in srgb, var(--sa) 70%, var(--success) 30%);}
+.badge-banner{margin-top:14px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,color-mix(in srgb, var(--sa) 22%, var(--void-800)),var(--void-800));border:1px solid var(--sa);display:flex;align-items:center;gap:12px;box-shadow:0 0 26px -8px var(--sa);}
+.badge-banner .bicon{flex:none;width:34px;height:34px;color:var(--gold);}
+.badge-banner b{color:var(--star);display:block;font-family:var(--display);font-size:13.5px;}
+.badge-banner span{color:var(--muted);font-size:12px;}
+.station-view{display:none;}
+.station-view.active{display:block;}
+.home-view.hidden{display:none;}
+.back-btn{background:none;border:1px solid var(--line);color:var(--muted);font-family:'Be Vietnam Pro';font-size:13px;padding:7px 14px;border-radius:99px;cursor:pointer;margin-bottom:16px;}
+.back-btn:hover{color:var(--star);border-color:var(--muted);}
+.station-banner{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--void-800);border:1px solid var(--line);margin-bottom:16px;}
+.station-banner .icon{width:26px;height:26px;flex-shrink:0;color:var(--accent);}
+.station-banner .icon svg{width:100%;height:100%;}
+.station-banner .txt{display:flex;flex-direction:column;}
+.station-banner .txt small{color:var(--muted);font-size:11.5px;}
+.station-banner h2{margin:0;font-size:19px;color:var(--accent);}
+.station-banner .prog{margin-left:auto;font-size:13px;color:var(--muted);}
+.qdots{display:flex;gap:5px;margin-bottom:14px;flex-wrap:wrap;}
+.qdots span{width:9px;height:9px;border-radius:50%;background:var(--void-700);border:1px solid var(--line);}
+.qdots span.done-correct{background:var(--success);border-color:var(--success);}
+.qdots span.done-wrong{background:var(--danger);border-color:var(--danger);}
+.qdots span.current{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent);}
+.qcard{background:var(--void-800);border:1px solid var(--line);border-radius:18px;padding:24px 22px;}
+.qtag{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:color-mix(in srgb, var(--accent) 16%, transparent);padding:3px 10px;border-radius:99px;margin-bottom:12px;}
+.qtext{font-size:18px;line-height:1.55;color:var(--star);margin:0 0 20px;font-weight:500;}
+.options{display:grid;gap:10px;}
+.opt{text-align:left;font-family:'Be Vietnam Pro';font-size:15px;background:var(--void-700);border:1.5px solid var(--line);color:var(--star);padding:13px 16px;border-radius:12px;cursor:pointer;transition:.12s ease;display:flex;align-items:center;gap:10px;}
+.opt .letter{font-family:'JetBrains Mono';font-weight:700;font-size:12px;color:var(--muted);width:20px;height:20px;border-radius:6px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.opt:hover:not([disabled]){border-color:var(--accent);}
+.opt:focus-visible{outline:2px solid var(--accent);}
+.opt.correct{background:rgba(74,222,128,.15);border-color:var(--success);}
+.opt.correct .letter{background:var(--success);color:var(--void-900);border-color:var(--success);}
+.opt.wrong{background:rgba(251,113,133,.15);border-color:var(--danger);}
+.opt.wrong .letter{background:var(--danger);color:var(--void-900);border-color:var(--danger);}
+.opt[disabled]{cursor:default;}
+.tip{margin-top:16px;padding:12px 14px;border-radius:12px;font-size:14px;line-height:1.55;background:var(--void-650);border:1px solid var(--line);color:var(--muted);display:none;}
+.tip.show{display:block;}
+.tip b{color:var(--star);}
+.tip .ref{display:block;margin-top:6px;font-size:12.5px;color:var(--cyan);}
+.qfoot{display:flex;justify-content:flex-end;margin-top:18px;}
+.btn{font-family:var(--display);font-weight:700;font-size:15px;background:var(--accent,var(--flame));color:var(--void-900);border:none;padding:11px 22px;border-radius:99px;cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb, var(--accent, var(--flame)) 65%, black);transition:transform .1s ease;}
+.btn:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb, var(--accent, var(--flame)) 65%, black);}
+.btn:hover{filter:brightness(1.08);}
+.btn:disabled{opacity:.35;cursor:default;}
+.btn.ghost{background:none;border:1.5px solid var(--line);color:var(--star);box-shadow:none;}
+.btn.ghost:active:not(:disabled){transform:none;}
+.btn.ghost:hover{border-color:var(--star);}
+.result{text-align:center;padding:30px 10px 10px;}
+.result .stars{font-size:34px;letter-spacing:6px;margin:8px 0 4px;}
+.result .score{font-family:var(--display);font-size:15px;color:var(--muted);}
+.result .hist-list{margin:14px auto 0;max-width:320px;font-size:13px;color:var(--muted);font-family:'JetBrains Mono';text-align:left;background:var(--void-700);border:1px solid var(--line);border-radius:10px;padding:10px 14px;}
+.result .hist-list div{padding:2px 0;}
+.result .hist-list b{color:var(--star);}
+.result .actions{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap;}
+.copy-note{font-size:12px;color:var(--success);margin-top:8px;display:none;}
+.copy-note.show{display:block;}
+.final{display:none;}
+.final.show{display:block;}
+.final-hero{text-align:center;padding:26px 16px;border-radius:18px;background:linear-gradient(180deg,var(--void-800),var(--void-700));border:1px solid var(--line);margin:30px 0 22px;box-shadow:0 0 30px -8px rgba(255,201,64,.35);}
+.final-hero .big{font-family:var(--display);font-size:44px;font-weight:800;color:var(--gold);}
+.final-hero p{color:var(--muted);margin:6px 0 0;}
+.final-hero .actions{margin-top:16px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+.review-group{margin-bottom:18px;}
+.review-group h4{font-family:var(--display);font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:8px;}
+.review-item{background:var(--void-800);border:1px solid var(--line);border-left:3px solid var(--danger);border-radius:0 10px 10px 0;padding:11px 14px;margin-bottom:8px;font-size:14px;line-height:1.55;}
+.review-item .q{color:var(--star);margin-bottom:4px;}
+.review-item .a b{color:var(--success);}
+.review-item .t{color:var(--muted);margin-top:4px;font-size:13px;}
+.empty-good{text-align:center;color:var(--success);font-family:var(--display);font-weight:700;padding:18px;background:rgba(74,222,128,.08);border-radius:12px;border:1px solid rgba(74,222,128,.25);}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:34px;line-height:1.7;}
+.fill-row{display:flex;gap:10px;flex-wrap:wrap;}
+.fill-row input{flex:1;min-width:160px;font-family:'JetBrains Mono';font-size:16px;background:var(--void-700);border:1.5px solid var(--line);color:var(--star);padding:12px 14px;border-radius:12px;}
+.fill-row input:focus{outline:2px solid var(--accent);border-color:var(--accent);box-shadow:0 0 18px -6px color-mix(in srgb, var(--accent) 55%, transparent);}
+.fill-row input.correct{border-color:var(--success);background:rgba(74,222,128,.12);box-shadow:0 0 18px -6px rgba(65,217,155,.5);}
+.fill-row input.wrong{border-color:var(--danger);background:rgba(251,113,133,.12);box-shadow:0 0 18px -6px rgba(255,90,95,.5);}
+.essay-box textarea{width:100%;min-height:110px;font-family:'Be Vietnam Pro';font-size:14.5px;background:var(--void-700);border:1.5px solid var(--line);color:var(--star);padding:12px 14px;border-radius:12px;resize:vertical;}
+.essay-box textarea:focus{outline:2px solid var(--accent);border-color:var(--accent);}
+.essay-steps{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--void-650);border:1px solid var(--line);display:none;}
+.essay-steps.show{display:block;box-shadow:0 0 24px -9px color-mix(in srgb, var(--accent) 45%, transparent);}
+.essay-steps ol{margin:0 0 10px;padding-left:20px;color:var(--star);line-height:1.6;}
+.essay-steps .final-ans{font-weight:700;color:var(--gold);margin-bottom:10px;}
+.essay-checklist{font-size:13.5px;color:var(--muted);margin:10px 0 0;padding:10px 12px;background:var(--void-700);border-radius:10px;border:1px solid var(--line);}
+.essay-checklist div{padding:2px 0;}
+.essay-selfmark{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+</style>
+
+<canvas id="stars"></canvas>
+<canvas id="fx" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20;"></canvas>
+<div class="wrap">
+  <div class="hud">
+    <div class="badge"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg> <span id="hudScore" class="mono">0</span></div>
+    <div class="fuel"><div class="fuel-fill" id="fuelFill"></div></div>
+    <div class="fuel-label">Nhiên liệu tên lửa</div>
+    <div class="snd">
+      <button id="musicBtn" aria-pressed="false" aria-label="Nhạc nền" title="Nhạc nền"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
+      <button id="sfxBtn" aria-pressed="true" aria-label="Âm thanh hiệu ứng" title="Âm thanh hiệu ứng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
+    </div>
+  </div>
+
+  <div id="homeView" class="home-view">
+    <div class="mission-head">
+      <div class="eyebrow">🚀 [EYEBROW MỚI]</div>
+      <h1>[TÊN GAME MỚI]</h1>
+      <p class="sub">[MÔ TẢ NGẮN VỀ CÁCH CHƠI/PHẠM VI ÔN TẬP — nói rõ có câu tự điền/tự luận nếu dùng]</p>
+    </div>
+    <div class="alert-strip">🛰️ <span>[GHI CHÚ NGẮN, VD: NGUỒN ĐÁP ÁN NÀO CHÍNH THỨC, PHẦN NÀO AI TỰ GIẢI]</span></div>
+    <div id="subjectsHost"></div>
+    <div class="final" id="finalReport">
+      <div class="final-hero">
+        <div class="big"><span id="finalScore" class="mono">0</span>/<span id="finalTotal" class="mono">0</span></div>
+        <p>Tổng điểm các đề đã làm.</p>
+        <div class="actions">
+          <button class="btn ghost" id="copyFinalBtn">📋 Sao chép toàn bộ đánh giá</button>
+        </div>
+        <div class="copy-note" id="copyFinalNote">Đã sao chép! Dán vào chat để gửi cho người lớn nhé.</div>
+      </div>
+      <div id="reviewList"></div>
+    </div>
+  </div>
+
+  <div id="stationView" class="station-view">
+    <button class="back-btn" id="backBtn">← Về bản đồ đề</button>
+    <div class="station-banner">
+      <span class="icon" id="sIcon"></span>
+      <div class="txt"><small id="sSubject">Trạm</small><h2 id="sTitle">Đề 1</h2></div>
+      <span class="prog mono" id="sProg">1 / 10</span>
+    </div>
+    <div class="qdots" id="qdots"></div>
+    <div class="qcard" id="qcard">
+      <span class="qtag" id="qtag">CHỦ ĐỀ</span>
+      <p class="qtext" id="qtext">…</p>
+      <div class="options" id="options"></div>
+      <div class="tip" id="tip"></div>
+      <div class="qfoot"><button class="btn" id="nextBtn" disabled>Câu tiếp →</button></div>
+    </div>
+    <div class="result" id="resultView" style="display:none;">
+      <div class="display" style="font-size:20px;">Hoàn thành đề!</div>
+      <div class="stars" id="resultStars">⭐⭐⭐</div>
+      <div class="score mono" id="resultScore">8/10 câu đúng</div>
+      <div class="hist-list" id="unitHistList"></div>
+      <div class="actions">
+        <button class="btn ghost" id="retryStationBtn">Làm lại đề này</button>
+        <button class="btn ghost" id="copyUnitBtn">📋 Sao chép kết quả</button>
+        <button class="btn" id="mapBtn">Về bản đồ →</button>
+      </div>
+      <div class="copy-note" id="copyUnitNote">Đã sao chép! Dán vào chat để gửi cho người lớn nhé.</div>
+    </div>
+  </div>
+
+  <footer>[GHI CHÚ FOOTER — nguồn tài liệu, ghi chú độ tin cậy nếu có phần tự soạn/tự giải. Nhớ nói rõ:
+  điểm + lịch sử mọi lần chơi được lưu trên trình duyệt này, ai chơi máy nào thấy lịch sử máy đó.]</footer>
+</div>
+
+<script>
+(function(){
+  var c=document.getElementById('stars'), ctx=c.getContext('2d');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var stars=[], w,h;
+  function resize(){w=c.width=innerWidth;h=c.height=Math.max(document.body.scrollHeight,innerHeight);}
+  function init(){resize();stars=[];var n=Math.floor((w*h)/9000);for(var i=0;i<n;i++){stars.push({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.3+.3,a:Math.random(),s:Math.random()*.015+.003});}}
+  function draw(){ctx.clearRect(0,0,w,h);for(var i=0;i<stars.length;i++){var s=stars[i];if(!reduce){s.a+=s.s;if(s.a>1||s.a<0.15)s.s*=-1;}ctx.globalAlpha=Math.max(0.15,Math.min(1,s.a));ctx.fillStyle='#eef1fb';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,7);ctx.fill();}ctx.globalAlpha=1;if(!reduce)requestAnimationFrame(draw);}
+  window.addEventListener('resize',function(){init();});
+  init();
+  if(reduce){draw();}else{requestAnimationFrame(draw);}
+})();
+
+/* ====== ÂM THANH — dùng thẳng BitKit.Sound (production/bit-game-kit.js), không tự chế riêng ====== */
+var Sound = {
+  correct: function(){ BitKit.Sound.play('right'); },
+  wrong: function(){ BitKit.Sound.play('wrong'); },
+  complete: function(){ BitKit.Sound.play('done'); }
+};
+(function(){
+  var musicBtn = document.getElementById('musicBtn'), sfxBtn = document.getElementById('sfxBtn');
+  musicBtn.addEventListener('click', function(){
+    var on = BitKit.Sound.toggleMusic();
+    musicBtn.setAttribute('aria-pressed', String(on));
+  });
+  sfxBtn.setAttribute('aria-pressed', String(BitKit.Sound.sfxOn));
+  sfxBtn.addEventListener('click', function(){
+    var on = BitKit.Sound.toggleSfx();
+    sfxBtn.setAttribute('aria-pressed', String(on));
+    if(on) BitKit.Sound.play('pick');
+  });
+})();
+
+/* Nền phát sáng nhiều lớp — BitKit.spaceGlowBg(), KHÔNG tự chế gradient riêng (quy tắc phối #3,
+   bắt buộc từ 30/9/2026 — xem wiki/khai-niem/bit-ho-so-ca-nhan-hoa.md). Đổi 2-3 màu dưới đây theo
+   đúng 2-3 accent thật của game này (không giữ mặc định nếu SUBJECTS dùng màu khác). */
+document.body.style.background = BitKit.spaceGlowBg([BitKit.PALETTE.gold, BitKit.PALETTE.blue]);
+
+/* Pháo sáng mừng huy hiệu — dùng thẳng BitKit.makeBurst(), không tự chế canvas confetti riêng. */
+window._bitBurst = BitKit.makeBurst('fx');
+
+function mk(prompt, correct, wrongs, tip){
+  var opts=[{text:correct,correct:true}].concat(wrongs.map(function(w){return{text:w,correct:false};}));
+  return {prompt:prompt, options:opts, tip:tip};
+}
+function mkWord(words, answerIdx, tip, stress){
+  var opts=words.map(function(wd,i){return {text:wd, correct:(i===answerIdx)};});
+  return {prompt: stress ? "Từ nào có TRỌNG ÂM khác 3 từ còn lại?" : "Từ nào phát âm KHÁC 3 từ còn lại?", options:opts, tip:tip};
+}
+/* mkFill — câu tự điền kết quả (không chọn trắc nghiệm). accept = mảng các cách gõ được chấp nhận
+   (đã tự chuẩn hoá: bỏ khoảng trắng, không phân biệt hoa/thường); answer = chuỗi hiển thị đáp án mẫu. */
+function mkFill(prompt, answer, accept, tip){
+  return {type:'fill', prompt:prompt, answer:answer, accept:(accept&&accept.length?accept:[answer]), tip:tip};
+}
+/* mkEssay — câu tự luận cần viết/diễn giải từng bước. Không chấm tự động (không thể so khớp chuỗi
+   với 1 bài giải trình bày tự do) — hiện đáp án mẫu từng bước + checklist 2-3 tiêu chí để Bit tự đối
+   chiếu bài mình vừa viết, rồi tự bấm "đúng" hoặc "cần xem lại". checklist = mảng tiêu chí ngắn gọn,
+   steps = mảng các bước giải mẫu theo thứ tự, answer = đáp số cuối cùng. */
+function mkEssay(prompt, checklist, steps, answer, tip){
+  return {type:'essay', prompt:prompt, checklist:checklist, steps:steps, answer:answer, tip:tip};
+}
+function normFill(s){ return String(s==null?'':s).trim().toLowerCase().replace(/\s+/g,''); }
+function correctAnswerText(q){
+  if(q.type==='fill' || q.type==='essay') return q.answer;
+  var o = q.options.find(function(o){return o.correct;});
+  return o ? o.text : '';
+}
+
+/* ====== NỘI DUNG CÂU HỎI Ở ĐÂY ====== */
+// Bản đồ chinh phục (thêm 1/10/2026, tham khảo game Bool "Nữ Hoàng Unit 2"/"Người Bạn Bí Ẩn"):
+// mỗi subject = 1 "khu", mỗi de = 1 "cổng" đi theo đường path dọc, cổng sau khoá tới khi cổng
+// trước done. Field mới so với v4: de.icon (tên icon BitKit riêng cho cổng đó — nên khác icon của
+// subj để mỗi cổng có nét riêng), de.boss:true (cổng cuối/khó nhất của khu — đổi label "Đấu Boss"),
+// subj.badge:{name, desc} (huy hiệu hiện ra + pháo sáng khi xong HẾT cổng trong khu đó).
+var SUBJECTS = [
+  // { key:'...', title:'...', icon:'...' (tên icon BitKit), accent:'#......',
+  //   badge:{name:'Huy hiệu ...', desc:'...'},
+  //   des:[ { id:'...', icon:'...', boss:false, label:'Cổng N · ...', ref:"...",
+  //           questions:[ mk(...), mkFill(...), mkEssay(...) ] } ] }
+];
+var UNIT_INDEX = {};
+SUBJECTS.forEach(function(subj){ subj.des.forEach(function(de){ UNIT_INDEX[de.id] = {subject:subj, de:de}; }); });
+
+var STORAGE_KEY = "[doi_ten_key_rieng_cho_game_nay]";
+var state = null;
+
+function shuffle(arr){var a=arr.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function shuffleOptions(q){ if(q.type==='fill' || q.type==='essay') return q; return {prompt:q.prompt, tip:q.tip, options:shuffle(q.options)}; }
+function loadState(){try{ var raw = localStorage.getItem(STORAGE_KEY); if(raw) return JSON.parse(raw); }catch(e){} return null;}
+function saveState(){ try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }catch(e){} }
+function freshUnit(unitId, keepHistory){ var def = UNIT_INDEX[unitId].de; return {questions:def.questions.map(shuffleOptions), idx:0, answers:[], done:false, history: keepHistory||[]}; }
+function ensureUnit(unitId){ if(!state.units[unitId]) state.units[unitId] = freshUnit(unitId); if(!state.units[unitId].history) state.units[unitId].history = []; return state.units[unitId]; }
+
+state = loadState() || {units:{}};
+if(!state.units) state.units = {};
+if(!state.badgesSeen) state.badgesSeen = {};
+
+var $ = function(id){return document.getElementById(id);};
+
+function totalStars(){ var s=0; Object.keys(state.units).forEach(function(id){ (state.units[id].answers||[]).forEach(function(a){ if(a) s++; }); }); return s; }
+function totalAnswered(){ var t=0; Object.keys(state.units).forEach(function(id){ t+=(state.units[id].answers||[]).length; }); return t; }
+
+/* Cổng đầu tiên của 1 khu luôn mở; cổng sau chỉ mở khi cổng ngay trước đã xong (st.done). */
+function isGateUnlocked(subj, idx){
+  if(idx===0) return true;
+  var prevId = subj.des[idx-1].id;
+  var prevSt = state.units[prevId];
+  return !!(prevSt && prevSt.done);
+}
+function unitStars(st){
+  if(!st || !st.done) return 0;
+  var total = st.questions.length, correct = st.answers.filter(Boolean).length;
+  var pct = total>0 ? correct/total : 0;
+  return pct>=0.9 ? 3 : pct>=0.6 ? 2 : pct>=0.3 ? 1 : 0;
+}
+function starsRowHtml(n){
+  var out='';
+  for(var i=0;i<3;i++){ out += '<svg viewBox="0 0 24 24" fill="currentColor" class="'+(i<n?'on':'')+'"><path d="M12 2.5l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18.3 5.8 21.6 7 14.7l-5-4.9 6.9-1z"/></svg>'; }
+  return out;
+}
+function subjectDone(subj){ return subj.des.every(function(de){ var st=state.units[de.id]; return st && st.done; }); }
+
+function renderHud(){
+  $('hudScore').textContent = totalStars();
+  var ans = totalAnswered();
+  var pct = ans>0 ? Math.round(100*totalStars()/ans) : 0;
+  $('fuelFill').style.width = pct+'%';
+}
+
+function fmtHist(history){
+  return history.map(function(h,i){ return 'L'+(i+1)+':'+h.correct+'/'+h.total; }).join(' · ');
+}
+
+function renderSubjects(){
+  var host = $('subjectsHost');
+  host.innerHTML='';
+  SUBJECTS.forEach(function(subj){
+    var block = document.createElement('div');
+    block.className='subject-block';
+    block.style.setProperty('--sa', subj.accent);
+    var title = document.createElement('div');
+    title.className='subject-title';
+    var totalQ = subj.des.reduce(function(s,d){return s+d.questions.length;},0);
+    title.innerHTML = '<span class="icon">'+BitKit.icon(subj.icon)+'</span><h2>'+subj.title+'</h2><span class="desc">'+subj.des.length+' cổng · '+totalQ+' câu</span>';
+    block.appendChild(title);
+    var descEl = document.createElement('p');
+    descEl.className='subject-desc';
+    descEl.textContent = 'Đi lần lượt qua từng cổng để mở khoá cổng tiếp theo — hoặc quay lại ôn cổng đã qua bất kỳ lúc nào.';
+    block.appendChild(descEl);
+
+    var path = document.createElement('div');
+    path.className='gate-path';
+    subj.des.forEach(function(de, idx){
+      if(idx>0){
+        var conn = document.createElement('div');
+        conn.className='gate-connector';
+        conn.style.setProperty('--sa', subj.accent);
+        path.appendChild(conn);
+      }
+      var st = state.units[de.id];
+      var unlocked = isGateUnlocked(subj, idx);
+      var card = document.createElement('div');
+      card.className = 'de-card ' + (idx%2===0?'even':'odd') + (unlocked?'':' locked') + (de.boss?' boss':'');
+      card.tabIndex = unlocked?0:-1;
+      card.style.setProperty('--sa', subj.accent);
+      if(unlocked){
+        card.style.boxShadow = BitKit.glowShadow(subj.accent, .3, 24, -9);
+        card.addEventListener('mouseenter', function(){ card.style.boxShadow = BitKit.glowShadow(subj.accent, .55, 30, -6); });
+        card.addEventListener('mouseleave', function(){ card.style.boxShadow = BitKit.glowShadow(subj.accent, .3, 24, -9); });
+      }
+      var stars = unitStars(st);
+      var statusHtml, histLine='';
+      if(!unlocked){
+        statusHtml = BitKit.icon('lock') + ' Khoá';
+      } else if(st && st.done){
+        var attemptNo = (st.history||[]).length;
+        statusHtml = (de.boss?'Đã hạ boss':'Đã qua')+(attemptNo>1?' (lần '+attemptNo+')':'');
+        card.classList.add('cleared');
+        if(st.history && st.history.length>1) histLine = fmtHist(st.history);
+      } else if(st && st.answers && st.answers.length>0){
+        statusHtml = 'Đang làm '+st.answers.length+'/'+de.questions.length;
+      } else {
+        statusHtml = de.boss ? 'Đấu Boss' : 'Vào cổng';
+      }
+      var gemCls = 'gate-gem' + (unlocked?'':' locked-gem');
+      card.innerHTML =
+        '<div class="'+gemCls+'">'+BitKit.icon(unlocked?(de.icon||subj.icon):'lock')+'</div>'+
+        '<div class="body">'+
+          '<h3>'+de.label+'</h3>'+
+          '<div class="n">'+de.questions.length+' câu</div>'+
+          '<div class="gate-stars">'+starsRowHtml(stars)+'</div>'+
+          (histLine?'<div class="hist">'+histLine+'</div>':'')+
+        '</div>'+
+        '<span class="status">'+statusHtml+'</span>';
+      if(unlocked){
+        card.addEventListener('click', function(){ openUnit(de.id); });
+        card.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openUnit(de.id); } });
+      }
+      path.appendChild(card);
+    });
+    block.appendChild(path);
+
+    if(subjectDone(subj) && subj.badge){
+      var banner = document.createElement('div');
+      banner.className='badge-banner';
+      banner.style.setProperty('--sa', subj.accent);
+      banner.innerHTML = '<div class="bicon">'+BitKit.icon('trophy')+'</div><div><b>🏅 '+subj.badge.name+'</b><span>'+subj.badge.desc+'</span></div>';
+      block.appendChild(banner);
+      if(!state.badgesSeen[subj.key]){
+        state.badgesSeen[subj.key] = true;
+        saveState();
+        setTimeout(function(){
+          var rect = banner.getBoundingClientRect();
+          if(window._bitBurst) window._bitBurst(rect.left+rect.width/2, rect.top+window.scrollY+rect.height/2, [subj.accent, BitKit.PALETTE.gold, '#fff'], 70);
+        }, 80);
+      }
+    }
+    host.appendChild(block);
+  });
+  renderHud();
+  renderFinal();
+}
+
+function collectMissed(){
+  var out = [];
+  SUBJECTS.forEach(function(subj){
+    subj.des.forEach(function(de){
+      var st = state.units[de.id];
+      if(!st || !st.done) return;
+      var missed = [];
+      st.questions.forEach(function(q,i){ if(st.answers[i]===false) missed.push(q); });
+      out.push({subj:subj, de:de, st:st, missed:missed});
+    });
+  });
+  return out;
+}
+
+function renderFinal(){
+  var attempted = Object.keys(state.units).filter(function(id){return state.units[id].done;});
+  var finalBox = $('finalReport');
+  if(attempted.length===0){ finalBox.classList.remove('show'); return; }
+  finalBox.classList.add('show');
+  $('finalScore').textContent = totalStars();
+  var totalQAttempted = attempted.reduce(function(s,id){return s+state.units[id].questions.length;},0);
+  $('finalTotal').textContent = totalQAttempted;
+  var list = $('reviewList');
+  list.innerHTML = '';
+  var anyMissed = false;
+  collectMissed().forEach(function(row){
+    if(row.missed.length===0) return;
+    anyMissed = true;
+    var group = document.createElement('div');
+    group.className='review-group';
+    var h = document.createElement('h4');
+    h.style.color = row.subj.accent;
+    h.innerHTML = '<span style="width:18px;height:18px;display:inline-flex;flex-shrink:0;">'+BitKit.icon(row.subj.icon)+'</span> '+row.subj.title+' — '+row.de.label+' — '+row.missed.length+' câu cần ôn lại';
+    group.appendChild(h);
+    row.missed.forEach(function(q){
+      var div = document.createElement('div');
+      div.className='review-item';
+      div.style.borderLeftColor = row.subj.accent;
+      div.innerHTML = '<div class="q">'+q.prompt+'</div><div class="a">👉 <b>'+correctAnswerText(q)+'</b></div><div class="t">'+q.tip+' <span style="color:var(--cyan)">📄 '+row.de.ref+'</span></div>';
+      group.appendChild(div);
+    });
+    list.appendChild(group);
+  });
+  if(!anyMissed){
+    var ok = document.createElement('div');
+    ok.className='empty-good';
+    ok.textContent = '🎉 Không sai câu nào trong các đề đã làm!';
+    list.appendChild(ok);
+  }
+}
+
+function copyText(text, noteEl){
+  function shown(){ noteEl.classList.add('show'); setTimeout(function(){ noteEl.classList.remove('show'); }, 3000); }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(shown).catch(function(){ fallbackCopy(text); shown(); });
+  } else {
+    fallbackCopy(text); shown();
+  }
+}
+function fallbackCopy(text){
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.focus(); ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+}
+
+function buildFinalReportText(){
+  var lines = [];
+  lines.push('=== KẾT QUẢ ÔN TẬP — '+document.title+' ===');
+  lines.push('Tổng điểm: '+totalStars()+'/'+totalAnswered());
+  lines.push('');
+  var rows = collectMissed();
+  rows.forEach(function(row){
+    var correct = row.st.answers.filter(Boolean).length, total = row.st.questions.length;
+    lines.push('• '+row.subj.title+' — '+row.de.label+': '+correct+'/'+total+(row.st.history.length>1?' (lịch sử: '+fmtHist(row.st.history)+')':''));
+  });
+  lines.push('');
+  var anyMissed = rows.some(function(r){return r.missed.length>0;});
+  if(anyMissed){
+    lines.push('--- Câu sai cần ôn lại ---');
+    rows.forEach(function(row){
+      row.missed.forEach(function(q){
+        lines.push('['+row.subj.title+' / '+row.de.label+'] '+q.prompt);
+        lines.push('  Đáp án đúng: '+correctAnswerText(q));
+        lines.push('  Giải thích: '+q.tip+' (Xem lại: '+row.de.ref+')');
+      });
+    });
+  } else {
+    lines.push('Không sai câu nào trong các đề đã làm.');
+  }
+  return lines.join('\n');
+}
+
+function buildUnitReportText(unitId){
+  var info = UNIT_INDEX[unitId];
+  var st = state.units[unitId];
+  var correct = st.answers.filter(Boolean).length, total = st.questions.length;
+  var lines = [];
+  lines.push('=== '+info.subject.title+' — '+info.de.label+' ===');
+  lines.push('Điểm lần này: '+correct+'/'+total);
+  if(st.history.length>1) lines.push('Lịch sử: '+fmtHist(st.history));
+  var missed = [];
+  st.questions.forEach(function(q,i){ if(st.answers[i]===false) missed.push(q); });
+  if(missed.length>0){
+    lines.push('');
+    lines.push('--- Câu sai ---');
+    missed.forEach(function(q){
+      lines.push('- '+q.prompt);
+      lines.push('  Đáp án đúng: '+correctAnswerText(q));
+      lines.push('  Giải thích: '+q.tip+' (Xem lại: '+info.de.ref+')');
+    });
+  } else {
+    lines.push('Không sai câu nào!');
+  }
+  return lines.join('\n');
+}
+
+var currentUnitId = null;
+
+function openUnit(unitId){
+  currentUnitId = unitId;
+  var info = UNIT_INDEX[unitId];
+  var st = ensureUnit(unitId);
+  document.documentElement.style.setProperty('--accent', info.subject.accent);
+  $('sIcon').innerHTML = BitKit.icon(info.subject.icon);
+  $('sSubject').textContent = info.subject.title;
+  $('sTitle').textContent = info.de.label;
+  $('qtag').textContent = info.subject.title.toUpperCase();
+  $('qtag').style.background = 'color-mix(in srgb, '+info.subject.accent+' 16%, transparent)';
+  $('qcard').style.boxShadow = BitKit.glowShadow(info.subject.accent, .28, 32, -11);
+  document.querySelector('.station-banner').style.boxShadow = BitKit.glowShadow(info.subject.accent, .22, 26, -10);
+  $('homeView').classList.add('hidden');
+  document.getElementById('stationView').classList.add('active');
+  if(st.done){
+    $('qcard').style.display='none';
+    $('resultView').style.display='block';
+    renderDots();
+    showUnitResult();
+  } else {
+    $('resultView').style.display='none';
+    $('qcard').style.display='block';
+    renderQuestion();
+  }
+}
+
+function backToMap(){
+  document.getElementById('stationView').classList.remove('active');
+  $('homeView').classList.remove('hidden');
+  renderSubjects();
+}
+
+function renderQuestion(){
+  var info = UNIT_INDEX[currentUnitId];
+  var st = state.units[currentUnitId];
+  var i = st.idx;
+  var q = st.questions[i];
+  $('sProg').textContent = (i+1)+' / '+st.questions.length;
+  $('qtext').textContent = q.prompt;
+  $('nextBtn').disabled = true;
+  $('nextBtn').textContent = (i === st.questions.length-1) ? 'Xem kết quả →' : 'Câu tiếp →';
+  $('nextBtn').style.background = info.subject.accent;
+  $('nextBtn').style.boxShadow = BitKit.btnLedge(info.subject.accent);
+  var optsBox = $('options');
+  optsBox.innerHTML='';
+  var type = q.type || 'mc';
+  if(type==='fill'){
+    var row = document.createElement('div'); row.className='fill-row';
+    var inp = document.createElement('input'); inp.type='text'; inp.id='fillInput';
+    inp.placeholder='Điền đáp số vào đây...'; inp.autocomplete='off';
+    var btn = document.createElement('button'); btn.className='btn'; btn.textContent='Kiểm tra'; btn.style.background=info.subject.accent; btn.style.boxShadow=BitKit.btnLedge(info.subject.accent);
+    var submit = function(){ answerFill(inp.value); };
+    btn.addEventListener('click', submit);
+    inp.addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); submit(); } });
+    row.appendChild(inp); row.appendChild(btn);
+    optsBox.appendChild(row);
+    setTimeout(function(){ inp.focus(); }, 0);
+  } else if(type==='essay'){
+    var box = document.createElement('div'); box.className='essay-box';
+    var ta = document.createElement('textarea');
+    ta.placeholder='Viết cách làm của em ra đây (từng bước tính) — không bắt buộc, chỉ để em tự nhìn lại khi đối chiếu.';
+    box.appendChild(ta);
+    var revealBtn = document.createElement('button'); revealBtn.className='btn ghost'; revealBtn.textContent='📖 Xem đáp án mẫu từng bước'; revealBtn.style.marginTop='10px';
+    box.appendChild(revealBtn);
+    var stepsBox = document.createElement('div'); stepsBox.className='essay-steps';
+    var fa = document.createElement('div'); fa.className='final-ans'; fa.textContent='Đáp số: '+q.answer;
+    stepsBox.appendChild(fa);
+    var ol = document.createElement('ol');
+    q.steps.forEach(function(s){ var li=document.createElement('li'); li.textContent=s; ol.appendChild(li); });
+    stepsBox.appendChild(ol);
+    var cl = document.createElement('div'); cl.className='essay-checklist';
+    cl.innerHTML = '<b>Tự soát bài em vừa viết theo các ý sau:</b>' + q.checklist.map(function(c){return '<div>☐ '+c+'</div>';}).join('');
+    stepsBox.appendChild(cl);
+    var markRow = document.createElement('div'); markRow.className='essay-selfmark'; markRow.style.display='none';
+    var okBtn = document.createElement('button'); okBtn.className='btn'; okBtn.textContent='✅ Em làm đúng đủ các ý'; okBtn.style.background=info.subject.accent; okBtn.style.boxShadow=BitKit.btnLedge(info.subject.accent);
+    var noBtn = document.createElement('button'); noBtn.className='btn ghost'; noBtn.textContent='🔄 Em cần xem lại';
+    okBtn.addEventListener('click', function(){ answerEssay(true); });
+    noBtn.addEventListener('click', function(){ answerEssay(false); });
+    markRow.appendChild(okBtn); markRow.appendChild(noBtn);
+    stepsBox.appendChild(markRow);
+    revealBtn.addEventListener('click', function(){
+      stepsBox.classList.add('show');
+      markRow.style.display='flex';
+      revealBtn.disabled = true;
+    });
+    box.appendChild(stepsBox);
+    optsBox.appendChild(box);
+  } else {
+    var letters=['A','B','C','D'];
+    q.options.forEach(function(opt,idx){
+      var b = document.createElement('button');
+      b.className='opt';
+      b.innerHTML = '<span class="letter">'+letters[idx]+'</span><span>'+opt.text+'</span>';
+      b.addEventListener('click', function(){ answerMC(idx); });
+      optsBox.appendChild(b);
+    });
+  }
+  var tipBox = $('tip');
+  tipBox.className='tip';
+  tipBox.innerHTML='';
+  renderDots();
+}
+
+function renderDots(){
+  var st = state.units[currentUnitId];
+  var info = UNIT_INDEX[currentUnitId];
+  var box = $('qdots');
+  box.innerHTML='';
+  st.questions.forEach(function(q,i){
+    var d = document.createElement('span');
+    if(i < st.answers.length){
+      d.className = st.answers[i] ? 'done-correct' : 'done-wrong';
+    } else if(i === st.idx){
+      d.className='current';
+      d.style.background = info.subject.accent; d.style.borderColor = info.subject.accent;
+    }
+    box.appendChild(d);
+  });
+}
+
+function finishAnswer(isCorrect, tipExtraHtml){
+  var st = state.units[currentUnitId];
+  var i = st.idx;
+  st.answers[i] = isCorrect;
+  saveState();
+  if(isCorrect) Sound.correct(); else Sound.wrong();
+  var info = UNIT_INDEX[currentUnitId];
+  var tipBox = $('tip');
+  tipBox.className='tip show';
+  tipBox.innerHTML = (isCorrect ? '✅ Chuẩn không cần chỉnh! ' : '❌ Chưa đúng — ') + (tipExtraHtml||'') +
+                      '<span class="ref">📄 Xem lại: '+info.de.ref+'</span>';
+  $('nextBtn').disabled = false;
+  renderDots();
+  renderHud();
+}
+
+function answerMC(choiceIdx){
+  var st = state.units[currentUnitId];
+  var i = st.idx;
+  if(st.answers.length > i) return;
+  var q = st.questions[i];
+  var isCorrect = q.options[choiceIdx].correct;
+  var buttons = document.querySelectorAll('#options .opt');
+  buttons.forEach(function(b,idx){
+    b.setAttribute('disabled','true');
+    if(q.options[idx].correct) b.classList.add('correct');
+    else if(idx===choiceIdx) b.classList.add('wrong');
+  });
+  finishAnswer(isCorrect, '<b>'+q.tip+'</b> ');
+}
+
+function answerFill(val){
+  var st = state.units[currentUnitId];
+  var i = st.idx;
+  if(st.answers.length > i) return;
+  var q = st.questions[i];
+  var isCorrect = q.accept.map(normFill).indexOf(normFill(val)) !== -1;
+  var inp = $('fillInput');
+  inp.setAttribute('disabled','true');
+  inp.classList.add(isCorrect?'correct':'wrong');
+  var btn = document.querySelector('.fill-row .btn'); if(btn) btn.setAttribute('disabled','true');
+  finishAnswer(isCorrect, '<b>Đáp số đúng: '+q.answer+'.</b> '+q.tip+' ');
+}
+
+function answerEssay(selfCorrect){
+  var st = state.units[currentUnitId];
+  var i = st.idx;
+  if(st.answers.length > i) return;
+  var q = st.questions[i];
+  var markRow = document.querySelector('.essay-selfmark');
+  if(markRow) markRow.querySelectorAll('button').forEach(function(b){b.setAttribute('disabled','true');});
+  finishAnswer(selfCorrect, '<b>'+(selfCorrect?'Bạn tự đánh giá: làm đúng đủ các ý.':'Bạn tự đánh giá: cần xem lại.')+'</b> '+q.tip+' ');
+}
+
+$('nextBtn').addEventListener('click', function(){
+  var st = state.units[currentUnitId];
+  st.idx++;
+  if(st.idx >= st.questions.length){
+    var correct = st.answers.filter(Boolean).length;
+    st.history = st.history || [];
+    st.history.push({ts:Date.now(), correct:correct, total:st.questions.length});
+    st.done = true;
+    saveState();
+    Sound.complete();
+    showUnitResult();
+  } else {
+    saveState();
+    renderQuestion();
+  }
+});
+
+function showUnitResult(){
+  var info = UNIT_INDEX[currentUnitId];
+  var st = state.units[currentUnitId];
+  var correct = st.answers.filter(Boolean).length;
+  var total = st.questions.length;
+  var pct = correct/total;
+  var stars = pct>=0.9?'⭐⭐⭐':pct>=0.6?'⭐⭐':pct>=0.3?'⭐':'✨';
+  $('qcard').style.display='none';
+  $('resultView').style.display='block';
+  $('resultStars').textContent = stars;
+  $('resultScore').textContent = correct+'/'+total+' câu đúng';
+  $('mapBtn').style.background = info.subject.accent;
+  $('mapBtn').style.boxShadow = BitKit.btnLedge(info.subject.accent);
+  var histBox = $('unitHistList');
+  if(st.history && st.history.length>1){
+    histBox.style.display='block';
+    histBox.innerHTML = '<div><b>Lịch sử làm đề này:</b></div>'+st.history.map(function(h,i){
+      return '<div>Lần '+(i+1)+': '+h.correct+'/'+h.total+'</div>';
+    }).join('');
+  } else {
+    histBox.style.display='none';
+  }
+  renderHud();
+}
+
+$('retryStationBtn').addEventListener('click', function(){
+  var oldHistory = (state.units[currentUnitId]||{}).history || [];
+  state.units[currentUnitId] = freshUnit(currentUnitId, oldHistory);
+  saveState();
+  $('resultView').style.display='none';
+  $('qcard').style.display='block';
+  renderQuestion();
+});
+$('mapBtn').addEventListener('click', backToMap);
+$('backBtn').addEventListener('click', backToMap);
+$('copyUnitBtn').addEventListener('click', function(){
+  copyText(buildUnitReportText(currentUnitId), $('copyUnitNote'));
+});
+$('copyFinalBtn').addEventListener('click', function(){
+  copyText(buildFinalReportText(), $('copyFinalNote'));
+});
+
+renderSubjects();
+</script>
+
+</body></html>

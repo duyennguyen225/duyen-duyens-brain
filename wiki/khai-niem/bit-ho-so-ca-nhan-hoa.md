@@ -118,6 +118,24 @@ Quy tắc phối:
    mỗi lần.
 4. **Tránh**: hồng, pastel, nền trắng trên màn hình, quá nhiều màu cùng lúc (> 6).
 5. Game Speed Rounds #1 đã đổi nhóm "Gia đình" từ hồng sang đỏ lửa `#ff5a5f` (27/9, Duyên duyệt).
+6. **Màn hình chọn đề/chủ đề nên là "bản đồ chinh phục" (cổng nối nhau, khoá/mở dần, huy hiệu khi
+   xong 1 khu), không phải lưới thẻ phẳng liệt kê ngang hàng** — bắt buộc từ 1/10/2026 (phát hiện
+   game "Ngân Hàng Vũ Trụ" dựng dạng lưới thẻ bị Duyên chê "nhìn như list-up bài tập, chán", trong khi
+   2 game Bool ("Nữ Hoàng Unit 2", "Người Bạn Bí Ẩn") đã có bản đồ cổng từ trước). Kỹ thuật (khoá cổng
+   theo tiến độ, huy hiệu + pháo sáng khi xong khu) đã đúc vào khung engine v5
+   (`raw/bit/2026-09-30-tram-vu-tru-engine-skeleton-v5.html`) — dùng thẳng, không tự chế lại.
+7. **"Dùng BitKit" không tự động đảm bảo độ sắc nét/tương phản — phải chủ động thêm 3 kỹ thuật sau,
+   không chỉ tô mã màu phẳng** (phát hiện 1/10/2026, cùng ngày với #6: game "Ngân Hàng Vũ Trụ" bị chê
+   "mờ, đau mắt" dù đã nhúng BitKit; kiểm tra lại bằng grep phát hiện **Speed Rounds #1 — game làm
+   chuẩn màu/font ban đầu — thực ra KHÔNG hề gọi BitKit**, PALETTE chỉ trích đúng vài mã hex từ nó,
+   còn 3 kỹ thuật khiến nó sắc nét chưa từng được đúc vào kit):
+   - **Tiêu đề chính** (h1) tô màu `var(--gold)` + `text-shadow:0 3px 0 var(--flame-soft), 0 0 24px
+     rgba(255,201,64,.4)` — không để phẳng 1 màu trung tính.
+   - **Nút chính** dùng `BitKit.btnLedge(hex)` (viền bóng đặc "bệ 3D" + glow nhẹ) thay vì chỉ
+     `glowShadow()` đơn thuần — glow một mình trông "nhoè", phải có viền bóng đặc mới sắc nét, chắc tay.
+   - **`spaceGlowBg` chỉ truyền tối đa 2 màu** — 3 màu bão hoà chồng nhau (nhất là đỏ+xanh dương) tạo
+     vùng lem nhem tím/nâu đục giữa màn hình, gây rối mắt thay vì đẹp.
+   Chi tiết kỹ thuật + lý do đầy đủ: comment trong `production/bit-game-kit.js` mục "Phát sáng/gradient".
 
 Cách dùng lại: nhúng `bit-game-kit.js`, lấy `BitKit.PALETTE`/`FONTS` cho CSS, `BitKit.icon("robot")`
 cho icon, `BitKit.BELTS`/`beltIndex(xp)` cho lên cấp, `BitKit.Sound` cho âm thanh,

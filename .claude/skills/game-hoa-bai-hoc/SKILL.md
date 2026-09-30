@@ -137,6 +137,26 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
 - Cấu trúc data (mảng `SUBJECTS`, mỗi phần tử là 1 trạm/chủ đề, mỗi trạm có nhiều `des` là các đề)
   tách riêng khỏi phần khung trang/CSS/logic chơi — để lần sau chỉ cần chèn thêm subject/đề mới vào
   đúng mảng đó, không phải viết lại toàn bộ trang.
+- **Câu tự điền kết quả & câu tự luận** (bắt buộc từ 30/9/2026, sau khi Duyên yêu cầu đề Tỉ số % của
+  Bit "có cả phần tự điền kết quả, và phần tự luận cần viết, diễn giải từng bước" — engine trước đó
+  chỉ có trắc nghiệm 4 lựa chọn `mk()`, không đủ cho 2 dạng này): dùng khung engine **v5 trở lên**
+  (`raw/bit/2026-09-30-tram-vu-tru-engine-skeleton-v5.html`, SUPERSEDES v4 — vẫn tương thích ngược,
+  chỉ cộng thêm khả năng), có sẵn 2 helper mới bên cạnh `mk()`:
+  - `mkFill(prompt, answer, accept, tip)` — 1 ô nhập + nút "Kiểm tra", so khớp với mảng `accept` (đã
+    chuẩn hoá bỏ khoảng trắng/hoa-thường). Liệt kê đủ biến thể cách gõ hợp lệ trong `accept` (có/
+    không đơn vị, có/không khoảng trắng quanh dấu %) — đây là so chuỗi, không parse số học.
+  - `mkEssay(prompt, checklist, steps, answer, tip)` — không có cách chấm tự động cho bài trình bày
+    tự do, nên hiện: ô textarea để viết (không ép buộc) → nút "Xem đáp án mẫu từng bước" → đáp số +
+    các bước giải mẫu + checklist 2-3 tiêu chí (mô phỏng đúng cách 1 gia sư chấm: đúng đại lượng/
+    phương pháp → đúng phép tính → đúng đáp số/đơn vị) → học sinh tự đối chiếu rồi tự bấm "Em làm
+    đúng"/"Em cần xem lại". Đây là cách chấm thực tế nhất có thể làm được trong 1 trang tĩnh.
+  - **Verify sau khi publish**: không chỉ tin đã "thêm đúng 2 loại câu hỏi" — mở thử game, gõ 1 câu
+    tự điền cả đúng lẫn sai (kiểm tra viền input đổi màu xanh/đỏ đúng), và bấm thử 1 câu tự luận
+    (bấm "Xem đáp án mẫu" rồi cả 2 nút tự chấm) để chắc chắn UI hiển thị và điểm số ghi nhận đúng —
+    đây là lần đầu 2 loại UI này tồn tại nên dễ có lỗi hiển thị/JS mà chỉ đọc code không bắt được.
+  - Nếu 1 subject/chủ đề có nguồn không kèm lời giải chi tiết từng bước (chỉ có đáp số, như sách bài
+    tập MathSpace) — được phép **tự viết lại các bước** miễn đáp số cuối khớp đáp án chính thức, nêu
+    rõ đây là "AI viết lại các bước" trong `ref`/ghi chú, không phải bịa thêm cả đáp số.
 - **Âm thanh nền + hiệu ứng** (bắt buộc từ 27/9, theo yêu cầu Duyên — kích thích thính giác, xem
   `wiki/log.md` mục [2026-09-27]): nhạc nền lặp nhẹ nhàng (bắt đầu khi Bit tự bấm nút nhạc — trình
   duyệt chặn autoplay), hiệu ứng âm thanh khi trả lời đúng/sai và khi hoàn thành 1 đề, kèm 2 nút
@@ -169,6 +189,12 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
     chỉ tin đã "dùng đúng bảng màu"): soi CSS xem nền có gradient, nút/thẻ có box-shadow glow chưa —
     cùng tinh thần với việc verify link tồn tại ở mục dưới. Tự khai "đã áp dụng hồ sơ cá nhân hoá"
     không đủ, phải nhìn thấy trong code thật.
+  - **Khi dựng game/skeleton mới bằng cách copy CSS từ 1 Artifact/file cũ, đừng mặc định file cũ đó
+    đã tuân thủ đúng quy tắc glow hiện hành** (bài học 1/10/2026: skeleton v5 và game "Ngân Hàng Vũ
+    Trụ" ban đầu đều thừa hưởng CSS phẳng từ "Trạm Vũ Trụ Toán" — chính game đó cũng chưa từng được
+    retrofit glow, nên lỗi bị nhân bản sang thay vì chỉ ở 1 chỗ). Trước khi coi 1 khung CSS là "sạch"
+    để tái dùng, grep thử file nguồn xem có `glowShadow`/`spaceGlowBg` chưa — không có thì phải tự vá
+    trước khi copy tiếp, đừng copy nguyên trạng rồi tính sau.
 - **Nếu chủ đề đã có một Artifact game từ lần kiểm tra trước** (kiểm tra trang công việc tương ứng,
   ví dụ `bit-up-english-tien-do.md`, có link cũ không): đọc lại Artifact đó (action "read"), lấy
   toàn bộ khung trang + mảng `SUBJECTS` hiện có, CHÈN THÊM subject/đề mới vào (không xoá đề cũ —

@@ -47,7 +47,9 @@
     heart: '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
     clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
-    flame: '<path d="M12 2c1 3 4 5 4 9a4 4 0 0 1-8 0c0-1.5.6-2.6 1.4-3.6C9.6 9 10 10 11 10.5 10.5 7 11 4.5 12 2z"/>'
+    flame: '<path d="M12 2c1 3 4 5 4 9a4 4 0 0 1-8 0c0-1.5.6-2.6 1.4-3.6C9.6 9 10 10 11 10.5 10.5 7 11 4.5 12 2z"/>',
+    coin: '<circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M9.5 9.3a2.6 2.2 0 0 1 2.5-1.3c1.5 0 2.7.8 2.7 2s-1.2 1.6-2.7 2-2.7.8-2.7 2 1.2 2 2.7 2a2.6 2.2 0 0 0 2.5-1.3"/>',
+    lock: '<rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1.3" fill="currentColor" stroke="none"/>'
   };
   const icon = (name, sw = 2.2) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ""}</svg>`;
 
@@ -139,19 +141,34 @@
     };
   })();
 
-  // ---------- Phát sáng/gradient (kỹ thuật thể hiện màu — chốt 30/9/2026) ----------
+  // ---------- Phát sáng/gradient (kỹ thuật thể hiện màu — chốt 30/9/2026, mở rộng 1/10/2026) ----------
   // Trước 30/9, các game chỉ lấy MÃ MÀU từ PALETTE ra tô phẳng (viền/chữ), bỏ qua kỹ thuật
   // gradient+glow ("Quy tắc phối" #3 ở wiki/khai-niem/bit-ho-so-ca-nhan-hoa.md) — kết quả là game
   // Bit trông đơn điệu hơn hẳn game Bool (nền/thẻ/nút của Bool luôn dùng gradient nhiều lớp + glow
-  // theo màu). 3 hàm dưới đây đóng gói đúng kỹ thuật đó để không phải tự chế lại mỗi lần.
+  // theo màu). Các hàm dưới đây đóng gói đúng kỹ thuật đó để không phải tự chế lại mỗi lần.
+  //
+  // LƯU Ý (1/10/2026, sau khi game "Ngân Hàng Vũ Trụ" bị chê "mờ, đau mắt" dù đã dùng bộ này):
+  // - `spaceGlowBg` chỉ nên truyền TỐI ĐA 2 màu — 3 màu bão hoà chồng lên nhau (đặc biệt đỏ+xanh
+  //   dương) tạo vùng lem nhem tím/nâu đục giữa màn hình, gây rối mắt thay vì đẹp.
+  // - Bản thân bộ này KHÔNG tự đảm bảo độ "sắc nét" như game Speed Rounds #1 — Speed Rounds thực ra
+  //   KHÔNG dùng bộ này (kiểm chứng bằng grep, 0 kết quả `BitKit`); PALETTE chỉ trích lại đúng vài mã
+  //   màu hex từ Speed Rounds, còn 3 kỹ thuật khiến nó sắc nét (tiêu đề có glow, thẻ là khối màu rực
+  //   thay vì icon nhỏ trên nền tối, nút có viền bóng đặc "bệ 3D") chưa từng được đúc vào đây tới nay
+  //   — `btnLedge` dưới đây bắt đầu vá lỗ hổng đó cho phần nút; tiêu đề dùng thẳng CSS
+  //   `color:var(--gold);text-shadow:0 3px 0 var(--flame-soft),0 0 24px rgba(255,201,64,.4)` (không
+  //   cần hàm riêng vì vàng luôn là màu nhấn chung, không đổi theo game).
   const hexA = (hex, a) => {
     const n = parseInt(hex.slice(1), 16);
     return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
   };
   // box-shadow phát sáng quanh 1 thẻ/nút theo đúng màu accent của nhóm/chủ đề đó.
   const glowShadow = (hex, a = .45, blur = 26, spread = -6) => `0 0 ${blur}px ${spread}px ${hexA(hex, a)}`;
-  // nền trang nhiều lớp radial-gradient mờ (tối đa 3 màu) phủ lên PALETTE.ground — dùng ở body{background:...}.
-  const spaceGlowBg = (colors = [PALETTE.gold, PALETTE.green, PALETTE.blue]) => {
+  // box-shadow "bệ 3D" cho nút chính (viền bóng đặc bên dưới + glow mờ nhẹ bên ngoài) — glow mờ một
+  // mình trông "nhòe", phải có viền bóng đặc (kiểu Speed Rounds #1) thì nút mới sắc nét, chắc tay.
+  const btnLedge = (hex, glowA = .35) => `0 4px 0 color-mix(in srgb, ${hex} 65%, black), ${glowShadow(hex, glowA, 18, -2)}`;
+  // nền trang nhiều lớp radial-gradient mờ (khuyến nghị tối đa 2 màu, xem lưu ý ở trên) phủ lên
+  // PALETTE.ground — dùng ở body{background:...}.
+  const spaceGlowBg = (colors = [PALETTE.gold, PALETTE.blue]) => {
     const spots = [[85, -10], [-10, 15], [50, 110]];
     return colors.slice(0, 3)
       .map((c, i) => `radial-gradient(60vw 60vw at ${spots[i][0]}% ${spots[i][1]}%, ${hexA(c, .16)}, transparent 60%)`)
@@ -187,5 +204,5 @@
     };
   }
 
-  window.BitKit = { PALETTE, FONTS, ICONS, icon, BELTS, beltIndex, Sound, makeBurst, hexA, glowShadow, spaceGlowBg };
+  window.BitKit = { PALETTE, FONTS, ICONS, icon, BELTS, beltIndex, Sound, makeBurst, hexA, glowShadow, btnLedge, spaceGlowBg };
 })();

@@ -1549,3 +1549,100 @@ lại mô tả kỹ thuật); [[bit-ho-so-ca-nhan-hoa]] + [hub Bool](../wiki/boo
 trỏ ngược lại skill); [[game-tac-tao-kien-truc]] (kit Chặng 2 nên dùng thẳng skill này); CLAUDE.md
 mục "Đóng gói tri thức mới" (thêm nguyên tắc: 1 kỹ thuật lặp lại ≥2 lần cho nhiều đối tượng khác
 nhau thì đáng đúc thành skill riêng, không phải mọi tri thức tầng 2/3 đều cần).
+
+## [2026-09-30] production | Game "Ngân Hàng Vũ Trụ" — Tỉ số % Chuyên đề 2 (Bit), thêm câu tự điền/tự luận
+
+Duyên cập nhật sách bài tập riêng Chuyên đề 2 (46 trang, folder Drive mới), yêu cầu ra bộ đề ôn tập
+kết hợp phần % đã ingest trước đó, có cả câu tự điền kết quả và câu tự luận (viết từng bước) kèm đề
+xuất cách chấm. Trích xuất PDF bằng agent nền (agent thực ra hoàn thành và gửi báo cáo đầy đủ, dù bị
+gắn nhãn "failed" ở bước sau vì hết hạn mức phiên) — phát hiện: 46 trang chia 3 phần, Bài 1-20 Bit đã
+làm đúng 100% (đối chiếu đáp án chính thức), "Chinh phục kỳ thi" 1.1-1.42 gần như trống (~37/42 câu),
+"Nâng cao khó" 2.1-2.27 trống hoàn toàn — 2 phần sau là kho ôn tập giá trị nhất, chưa từng luyện qua.
+
+Theo yêu cầu Duyên, dựng **game RIÊNG** ("Ngân Hàng Vũ Trụ") thay vì mở rộng "Trạm Vũ Trụ Toán" cũ
+(tránh tốn token đọc lại nguyên Artifact cũ ~30-60K token chỉ để merge) — kế thừa tri thức % đã ingest
+(đúc lại đề cũ thành đề khởi động P0) + toàn bộ nội dung mới (P1-P7, 8 đề/72 câu). Đúc khung engine
+**v5** (SUPERSEDES v4, `raw/bit/2026-09-30-tram-vu-tru-engine-skeleton-v5.html`): thêm 2 helper
+`mkFill()` (tự điền, so khớp chuỗi đã chuẩn hoá) và `mkEssay()` (tự luận — textarea viết bài + nút
+"Xem đáp án mẫu từng bước" hiện steps + checklist 2-3 tiêu chí tự chấm + 2 nút tự đánh giá đúng/cần
+xem lại). Đây là lần đầu engine hỗ trợ ngoài trắc nghiệm — đã phản ánh vào checklist skill
+`game-hoa-bai-hoc` bước 6 (kèm lý do + bước verify: gõ thử câu tự điền đúng/sai, bấm thử luồng tự
+luận trên chính Artifact vừa publish). Cập nhật thêm icon `coin` vào `production/bit-game-kit.js`
+(chủ đề tiền/%) và các kỹ thuật % mới (lãi kép, giảm giá liên tiếp, hoà trộn, tổng-hiệu %...) vào
+[[bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap]]. Duyên góp ý thêm: PDF dạng "Print to PDF" từ
+ảnh chụp bị nén 2 lần, mờ hơn ảnh gốc — lần sau ưu tiên gửi thẳng ảnh chụp.
+
+Link: [Ngân Hàng Vũ Trụ](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz). Chi tiết đầy đủ:
+[[bit-mathspace-tien-do]] mục "Game Ngân Hàng Vũ Trụ".
+
+## [2026-10-01] production | Vá thiếu kỹ thuật phát sáng ở game "Ngân Hàng Vũ Trụ" + skeleton v5
+
+Duyên phát hiện ngay khi mở thử: game mới publish tối qua chưa có gradient nền/box-shadow glow theo
+"Quy tắc phối" #3 ([[bit-ho-so-ca-nhan-hoa]], bắt buộc từ 30/9). Nguyên nhân: cả game này lẫn skeleton
+`raw/bit/2026-09-30-tram-vu-tru-engine-skeleton-v5.html` đều dựng từ CSS của Artifact "Trạm Vũ Trụ
+Toán" — mà chính game đó **cũng chưa từng được retrofit** kỹ thuật này (biết từ 30/9, ghi ở
+`wiki/ban-giao.md` mục "Đang chờ Duyên quyết" nhưng chưa xử lý) — nên lỗi bị chép sang thay vì chỉ
+nằm ở 1 chỗ. Đã vá cả 2 file: `BitKit.spaceGlowBg()` cho nền toàn trang + `BitKit.glowShadow()` cho
+thẻ đề/qcard/station-banner/nút chính/màn kết quả (dùng biến accent nên tự áp đúng màu, không hard-
+code). Republish game cùng URL (version 2) — đã verify bằng cách đọc lại đúng bản vừa publish, grep
+thấy đủ các lệnh gọi 2 hàm này trong code thật.
+
+Thêm 1 quy tắc quy trình vào `game-hoa-bai-hoc` SKILL.md: khi copy CSS từ 1 Artifact/file cũ để dựng
+game/skeleton mới, phải kiểm tra (grep) file nguồn đã có `glowShadow`/`spaceGlowBg` chưa trước khi
+coi là "sạch" để tái dùng — đừng mặc định file cũ tuân thủ đúng quy tắc hiện hành.
+
+**Việc còn treo**: "Trạm Vũ Trụ Toán" (game gốc gây lỗi) vẫn CHƯA được retrofit — xem
+`wiki/ban-giao.md` mục "Đang chờ Duyên quyết".
+
+## [2026-10-01] production | Bố cục lại "Ngân Hàng Vũ Trụ" thành bản đồ chinh phục (tham khảo Bool)
+
+Ngay sau khi vá màu, Duyên tiếp tục góp ý: màn hình chọn đề chỉ là lưới thẻ phẳng, "nhìn như list-up
+bài tập, chán" — yêu cầu tham khảo đúng cấu trúc 2 game Bool ("Nữ Hoàng Unit 2", "Người Bạn Bí Ẩn")
+có bản đồ chinh phục (cổng nối nhau, khoá/mở dần theo tiến độ, huy hiệu khi xong 1 khu). Đọc trực
+tiếp source 2 game Bool (không đoán) để lấy đúng cơ chế `isUnlocked`/level-card/group-head/confetti,
+rồi viết lại bằng kiến trúc riêng của engine v5 — Bool dùng render-lại-toàn-bộ-innerHTML, Bit dùng
+DOM show/hide từng phần tử, nên chỉ mượn Ý TƯỞNG bố cục chứ không copy nguyên CSS/JS.
+
+Kết quả (version 3, cùng URL): mỗi đề là 1 cổng với icon riêng (`de.icon`), cổng khó nhất/cuối mỗi
+khu đánh dấu Boss (`de.boss`, P3 và P7), cổng sau khoá tới khi xong cổng trước
+(`isGateUnlocked`), 3 sao hiện ngay trên cổng (`unitStars`), và huy hiệu + pháo sáng
+(`BitKit.makeBurst`, không tự chế confetti riêng) khi xong hết 1 khu (`subj.badge`). Thêm icon `lock`
+vào `production/bit-game-kit.js`. Áp dụng song song vào khung engine v5
+(`raw/bit/2026-09-30-tram-vu-tru-engine-skeleton-v5.html`, mục "SỬA LẦN 2") để game Bit sau không lặp
+lại kiểu lưới phẳng, và vào [[bit-ho-so-ca-nhan-hoa]] "Quy tắc phối" #6 (bản đồ chinh phục bắt buộc,
+không phải lưới thẻ). Cập nhật snapshot ngân hàng câu hỏi lên v2 (thêm field hiển thị, không đổi nội
+dung/đáp án). Đã verify bằng cách đọc lại code Artifact vừa publish, grep thấy đủ
+`isGateUnlocked`/`gate-path`/`badge-banner`/`_bitBurst` trong code thật.
+
+Link không đổi: [Ngân Hàng Vũ Trụ](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz).
+
+## [2026-10-01] production | "Đã dùng BitKit" không có nghĩa đã sắc nét — vá lần 3 cùng ngày
+
+Ngay sau khi vá bản đồ cổng, Duyên tiếp tục chê màu/chữ "mờ, khó nhìn, đau mắt" dù game đã dùng
+BitKit — hỏi thẳng "rốt cuộc chuyện gì với việc kế thừa và xử lý màu". Grep thẳng vào
+`production/bit-speed-rounds-game.html` (game làm chuẩn màu/font ban đầu) mới phát hiện sự thật: **0
+kết quả `BitKit`** — Speed Rounds không hề gọi BitKit, BitKit chỉ trích lại vài mã màu hex từ nó, còn
+3 kỹ thuật khiến nó sắc nét (tiêu đề có text-shadow+glow vàng, thẻ là khối màu rực thay vì icon nhỏ
+trên nền tối, nút có viền bóng đặc "bệ 3D") chưa từng được đúc vào kit. Nói cách khác: bản thân
+BitKit từ đầu đã là 1 bản trích KHÔNG ĐẦY ĐỦ.
+
+Vá cả 2 tầng: (1) thêm `BitKit.btnLedge()` vào `production/bit-game-kit.js` (viền bóng đặc + glow,
+thay `glowShadow()` đơn thuần cho MỌI nút chính), đổi `spaceGlowBg` mặc định xuống 2 màu (3 màu bão
+hoà chồng nhau ra vùng lem nhem tím/nâu — đúng nguyên nhân "đau mắt"); (2) áp trực tiếp vào game
+"Ngân Hàng Vũ Trụ" (version 4-5) và skeleton v5: h1 dùng gold+shadow thay vì phẳng, `.de-card` có
+gradient tint theo accent, `.gate-gem` to hơn + viền kép kiểu "hero circle" của Speed Rounds. Verify
+bằng đọc lại code Artifact thật, grep thấy đủ `btnLedge`/text-shadow/gradient trong cả game lẫn kit.
+
+**Bài học lặp lại lần 2 trong 1 ngày** (ghi vào memory phiên, không chỉ wiki): "đã dùng chung 1 bộ kit
+nghe tên bao quát" không có nghĩa kit đã đủ — phải đọc thẳng code sản phẩm THẬT được công nhận đẹp
+nhất để đối chiếu từng kỹ thuật cụ thể, không chỉ tin gọi đúng tên hàm trong kit là xong.
+
+## [2026-10-01] ingest | Bàn giao chiến lược DGS: đánh giá luận Q1-Q5, đề ĐGNL 3 năm, lịch 2-18/10 (Bit)
+
+Nguồn mới (Drive, Duyên cập nhật 30/9): "Tổng hợp viết luận_Bit" (Q1-Q5 các vòng + nhận xét cô Cathy + cột QA của mẹ: chuyện Karate, Thử Thách Đọc Sách/The Face of NSS, giá trị gia đình) → `raw/bit/2026-10-01-dgs-tong-hop-viet-luan-bit-q1-q5-drive-snapshot.md`; "DGS_Tổng hợp review đề thi" (đề 3 lứa + bài mẫu Sam) → `raw/bit/2026-10-01-dgs-tong-hop-review-de-thi-3-nam-drive-snapshot.md`.
+
+Phân vai model (Duyên nhắc 1/10): Haiku tra số liệu vault; Sonnet đánh giá Q1/Q2/Q3/Q5, soạn mảng kiến thức + bài rèn viết, dựng lịch; Opus điều phối, đánh giá Q4, phán đoán (Q2 "2 amazing skills" đổi hướng; giải thích 3C ẩn trong đề), rà lỗi agent (sửa: Q3 lỗi còn sót thật là "let takes Goku").
+
+Cập nhật: `bit-dgs-tieu-chi-chon-loc-va-luan` mục 10 mới (chân dung + 4 giá trị, đánh giá Q1-Q5, số liệu câu 1: từ 4 tuổi ~6 năm, 16/40 tiết ≈ 40% học bằng tiếng Anh theo TKB 5CI8, bảng phân bổ 6 câu form 2026); trang mới `bit-dgs-dgnl-phan-tich-de-3-nam-va-ren-viet` (đề 3 năm, 4 dạng, 7 mảng kiến thức, 6 bài rèn, 20 đề luyện soạn mới); `bit-chien-luoc-tong-the` P2 (thi thử #1 CN 11/10 sáng); `bit-thoi-gian-bieu-hien-tai` viết lại lịch 2/10-18/10; `bit-tkb-tuan-chuan` (bóng rổ tháng 10 tại trường T3 thay sân nhà + T6 từ 9/10; Present 30'/buổi; TKB 5CI8).
+
+Quyết định Duyên 1/10: nộp luận viết tay T5 8/10 · câu 2/4/6 Bit tự làm, xin cô nhận xét gấp trước 7/10 · tranh A3 nộp 5/10 · CN 4/10 sáng cả nhà dự hội thảo DGS (câu 3 chốt sau hội thảo) · thi thử 11/10 buổi sáng, GMA chuyển 13-15h · cân nhắc bỏ TIMO 10/10 · 16-17/10 ôn nhẹ (xin nghỉ Toán BG, cân nhắc nghỉ Piano) · CN 18/10 chiều vẫn đi Văn · ảnh 4x6 Duyên lo.
