@@ -68,6 +68,8 @@ AI toàn quyền tạo, sửa, hợp nhất, tái cấu trúc các trang trong `
 
 Mỗi thư mục có `index.md` (mục lục: link + tóm tắt 1 dòng, cập nhật mỗi lần ingest/tạo trang). Cấp gốc và mỗi sub-brain có `wiki/log.md` **riêng** — nhật ký append-only, mỗi mục dạng `## [YYYY-MM-DD] loại | mô tả ngắn` (loại: `ingest`, `query`, `production`, `lint`).
 
+**`wiki/ban-giao.md`** (chỉ ở cấp gốc, không lặp lại ở sub-brain) — bảng điều khiển bàn giao giữa các phiên: việc vừa làm gần đây (tóm tắt, không phải log đầy đủ), mọi link game/Sheet/production đang dùng gom theo chủ đề, và danh sách quyết định đang chờ Duyên. AI đọc trang này đầu phiên thay vì lục cả `log.md`; cập nhật 3 mục đó cuối mỗi phiên có thay đổi đáng kể (không cần cho việc vặt).
+
 Quy tắc bảo trì: nguồn mới mâu thuẫn với trang cũ → không xoá âm thầm, ghi rõ cái gì bị thay thế và vì sao; một nguồn có thể chạm 10-15 trang wiki khác nhau, cập nhật hết; liên kết chéo bằng relative link, tránh trang mồ côi.
 
 ### 3. `production/` — Sản phẩm hoàn thiện, chia sẻ ra ngoài

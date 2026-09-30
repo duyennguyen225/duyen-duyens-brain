@@ -1,0 +1,95 @@
+# Bàn giao — trạm xuất phát cho phiên mới
+
+Đọc trang này **đầu tiên** khi mở một phiên làm việc mới trong vault (dù là Duyên hỏi tiếp, hay
+một phiên/agent AI khác tiếp quản). Mục đích: khỏi phải lục lại `wiki/log.md` (dài, theo thời gian)
+hay đi tìm link game rải rác trong Drive/production/ mỗi lần. Trang này **không** thay thế log.md
+hay các hub — chỉ là bảng điều khiển tổng hợp, luôn trỏ tới nguồn chi tiết.
+
+**Quy ước cập nhật**: cuối mỗi phiên có thay đổi đáng kể (ingest lớn, sản phẩm mới, quyết định của
+Duyên), cập nhật 3 mục: Cập nhật gần nhất, Sản phẩm đang dùng ngay (nếu có game/sheet mới), Đang chờ
+Duyên quyết. Không cần cập nhật cho việc vặt/nhỏ.
+
+## 🕒 Cập nhật gần nhất (mới nhất trên cùng)
+
+| Ngày | Việc chính | Commit |
+|---|---|---|
+| 30/9/2026 | Đóng phiên bàn giao chiến lược DGS cho Bit: đồng bộ 5 trang Bit (chiến lược, luận DGS, roadmap, TKB) | `cf410c1` |
+| 28/9/2026 | Khởi động dòng game mới **"Game Tác tạo"**: kiến trúc, lộ trình, tài liệu chiến lược v1, đặc tả 2 game mẫu (chờ Duyên chốt) | `22ef768` |
+| 28/9/2026 | Đúc kết skill `game-hoa-bai-hoc` từ phiên dựng game Tuần 3 Bool (PDF >100MB, ngoại lệ artifact riêng, lỗi mất dấu khi ghi Drive) | `5276041` |
+| 28/9/2026 | Gốc rễ trường DGS: người sáng lập, ý nghĩa "Delta", mô hình Riverdale, học bổng | `267d5c0` |
+| 28/9/2026 | Sửa link chết game Toán Bit + áp bộ thiết kế chung (BitKit); **ingest Gen** — hồ sơ giải mã gen 11 thành viên gia đình; ingest Bool tuần 3 Tiếng Anh | `6c0ed0a` |
+| 27/9/2026 | Lịch tuần Bit 28/9-4/10; game thẻ Speed Rounds #1 + bản in; đề thi thử ĐGNL; bộ thiết kế game chung đầu tiên | `1c1b91c` |
+| 27/9/2026 | Chiến lược tổng thể Bit 2026-2027 (bản 2.1): 5 giai đoạn + 5 cổng quyết định | `a2df834` |
+| 27/9/2026 | Thiết lập Composio (ghi Google Sheet khi connector MCP lỗi) | `37c4c53` |
+| 27/9/2026 | Ingest Toán MathSpace Bit + dựng game "Trạm Vũ Trụ Toán" | `614f0c4` |
+
+Trạng thái Git: mọi commit trên **đã push lên `origin/master`**, working tree sạch — không có gì
+tồn đọng chưa commit tính đến lần kiểm tra gần nhất (30/9/2026).
+
+## 🎮 Sản phẩm đang dùng ngay (game / sheet / production)
+
+Mọi game tương tác đều publish dạng Claude Artifact (link mở trực tiếp trên trình duyệt/điện thoại,
+không cần cài gì). Danh sách đầy đủ + lịch sử điểm số nằm ở trang "kết quả kiểm tra" của từng con —
+đây chỉ là bản tóm tắt để bấm nhanh.
+
+### Bit — xem đầy đủ ở [[bit-ket-qua-kiem-tra]]
+| Game | Link | Dùng cho |
+|---|---|---|
+| Trạm Kiểm Soát Anh Ngữ | [chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) | Up English Day 1-9 |
+| Trạm Chinh Phục Day 10-11 | [chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) | Up English Day 10-11 |
+| Trạm Vũ Trụ Toán | [chơi](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) | MathSpace (số thập phân/%, đề cương + 5 đề giữa kì I) |
+| Speed Rounds #1 (thẻ lật) | [chơi](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) · bản in `production/bit-speed-rounds-ban-in.pdf` | Nhật ký chất liệu luận, nói về chủ đề luận |
+
+- Sheet Bit (để Bit tự mở, không cần vào vault): [Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1raXOOMHBiuqTt5PeXNEza8pQHugASpBQxNYOPnOHpnU/edit)
+- [Bit - Master Schedule](https://docs.google.com/spreadsheets/d/1t5tWUC8j7j8cEy5NEBs1KoYMAgoi9FN-4ZNtiQ0weUg/edit) (Sheet) ↔ bản md `production/bit-master-schedule.md`
+- Đề thi thử ĐGNL #1: `production/bit-dgnl-thi-thu-1-de.md` + `production/bit-dgnl-thi-thu-1-dap-an.md`
+- ⚠️ Link cũ `https://claude.ai/artifact/9jHLEJoPb8oC6Hsd8iYnJT` (Trạm Vũ Trụ Toán bản đầu) **đã chết/không dùng nữa** — mọi nơi phải trỏ về `NDPeeJqpsyJK1ktbJEsAy4` ở trên.
+
+### Bool — xem đầy đủ ở [[bool-ket-qua-kiem-tra]]
+| Game | Link | Dùng cho |
+|---|---|---|
+| Nữ Hoàng Unit 2 | [chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) | Tiếng Anh Unit 2 (Cambridge) |
+| Người Bạn Bí Ẩn — Tuần 3 | [chơi](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) | Tiếng Anh tuần 3 (từ vựng nơi chốn, đọc hiểu, viết thư) |
+
+- Sheet Bool (để Bool tự mở): tên **"Game Ôn Tập - Bool"**, folder gốc "Bool" trên Drive — ⚠️ ID
+  file **đổi mỗi lần cập nhật** (giới hạn Drive API: chỉ tạo mới + trash file cũ, xem
+  `.claude/skills/game-hoa-bai-hoc/SKILL.md`), nên **không cache ID cố định ở đây** — mở trực tiếp
+  từ Drive hoặc xem ID mới nhất trong [[bool-ket-qua-kiem-tra]] khi cần.
+
+### Gen (giải mã gen)
+Chưa có sản phẩm tương tác (game/sheet) — 11 trang hồ sơ tĩnh, xem hub [[gen]].
+
+### Game Tác tạo
+Chưa có game mẫu hoàn thiện (2 đặc tả đang chờ Duyên chốt, xem mục dưới). Tài liệu chiến lược v1
+cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
+
+## ❓ Đang chờ Duyên quyết (gộp từ mọi chủ đề)
+
+- **Bit — chiến lược tổng thể**: 2 quyết định đang treo, nhắc lại mốc 5/10 và 10/10 — chi tiết ở
+  [[bit-chien-luoc-tong-the]].
+- **Bit — DGS luận Q4**: outline Q4 đang chờ Duyên góp ý — [[bit-dgs-luan-tien-do-va-ho-tro]].
+- **Bit — điểm số thật**: 3 kết quả kiểm tra còn thiếu điểm/đánh giá thật (KTTĐ1 Up English,
+  Day 10-11 chơi thử, minitest MathSpace B5) — xem bảng "Lịch sử kết quả" ở [[bit-ket-qua-kiem-tra]].
+- **Game Tác tạo — lộ trình**: chờ Duyên gửi tài liệu giá trị Vietwise, giải thích Minewise là gì,
+  sở thích thêm của Bool, và chốt 4 điểm trong 2 đặc tả game mẫu — [[game-tac-tao-lo-trinh]],
+  [[game-tac-tao-dac-ta-game-mau]].
+- **Gen — 5 câu hỏi mở** phát sinh khi ingest (danh tính "Mỡ", nhầm lẫn tên giữa 2 nhánh gia đình,
+  quan hệ thật giữa các nhánh, genotype sai lệch ở 1 báo cáo của Đan Anh, hồ sơ Thành gần trống) —
+  xem mục "Ghi chú / câu hỏi mở" ở [[gen]].
+
+## ⚠️ Lưu ý vận hành cho phiên mới (dễ vấp nếu không biết trước)
+
+- `config/`, `.env`, `requirements.txt` ở gốc vault **không phải rác** — phục vụ Composio (ghi
+  Google Sheet khi connector MCP lỗi). Đừng xoá khi dọn dẹp.
+- Drive của Bit/Bool có **3 cách đọc/ghi** (connector MCP / mount `G:\My Drive` cục bộ / Composio) —
+  chi tiết + khi nào dùng cách nào ở [[bit]] mục "Nguồn Drive".
+- Drive của **Gen** nằm trên tài khoản Google khác (`ngohoangthanhp2@gmail.com`, không phải Drive
+  công ty), qua Composio entity riêng `duyen-personal-drive` — **không** cài thêm Composio/`.env`
+  riêng trong vault này cho việc này, dùng lại script của repo "AI agent"/Vietwise — xem [[gen]].
+- Sheet "Game Ôn Tập - Bool" đổi ID mỗi lần ghi (Drive API giới hạn) — xem ghi chú ở mục sản phẩm
+  Bool phía trên, đừng hard-code ID cũ.
+
+## 🗂️ Điều hướng nhanh
+
+- [Mục lục wiki gốc](index.md) · [Nhật ký đầy đủ](log.md) (chronological, chi tiết)
+- Hub theo chủ đề: [Bit](bit.md) · [Bool](bool.md) · [Gen](gen.md) · [Game Tác tạo](game-tac-tao.md)

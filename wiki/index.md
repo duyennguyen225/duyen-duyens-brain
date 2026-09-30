@@ -1,5 +1,8 @@
 # Mục lục Wiki (gốc)
 
+👉 **[Bàn giao — trạm xuất phát cho phiên mới](ban-giao.md)**: đọc trang này đầu tiên — việc vừa làm
+3 ngày qua, mọi link game/sheet đang dùng, và các quyết định đang chờ Duyên, gộp một chỗ.
+
 - [Khái niệm](khai-niem/index.md) — định nghĩa, ý tưởng, nguyên lý, mô hình tư duy.
 - [Quy trình](quy-trinh/index.md) — các bước, SOP, cách làm lặp lại được.
 - [Công việc](cong-viec/index.md) — dự án, task, tiến độ, quyết định đang chạy.
