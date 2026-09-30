@@ -17,7 +17,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 | Ngày | Việc chính | Commit |
 |---|---|---|
-| 30/9/2026 | Vá lỗ hổng "giá trị màu có, kỹ thuật phát sáng thiếu" ở game Bit (thêm `BitKit.glowShadow/spaceGlowBg`, checklist bước 6 skill `game-hoa-bai-hoc`); đúc cơ chế chung **"Đóng gói tri thức mới"** (3 tầng: giá trị/kỹ thuật/quy tắc bắt buộc) vào [CLAUDE.md](../CLAUDE.md) + câu tự hỏi ở đầu trang này | *(chưa commit)* |
+| 30/9/2026 | Vá lỗ hổng "giá trị màu có, kỹ thuật phát sáng thiếu" ở game Bit (thêm `BitKit.glowShadow/spaceGlowBg`, checklist bước 6 skill `game-hoa-bai-hoc`); đúc cơ chế chung **"Đóng gói tri thức mới"** (3 tầng: giá trị/kỹ thuật/quy tắc bắt buộc) vào [CLAUDE.md](../CLAUDE.md) + câu tự hỏi ở đầu trang này | `3d0775e` |
 | 30/9/2026 | Đóng phiên bàn giao chiến lược DGS cho Bit: đồng bộ 5 trang Bit (chiến lược, luận DGS, roadmap, TKB) | `cf410c1` |
 | 28/9/2026 | Khởi động dòng game mới **"Game Tác tạo"**: kiến trúc, lộ trình, tài liệu chiến lược v1, đặc tả 2 game mẫu (chờ Duyên chốt) | `22ef768` |
 | 28/9/2026 | Đúc kết skill `game-hoa-bai-hoc` từ phiên dựng game Tuần 3 Bool (PDF >100MB, ngoại lệ artifact riêng, lỗi mất dấu khi ghi Drive) | `5276041` |
