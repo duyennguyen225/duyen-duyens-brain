@@ -139,6 +139,25 @@
     };
   })();
 
+  // ---------- Phát sáng/gradient (kỹ thuật thể hiện màu — chốt 30/9/2026) ----------
+  // Trước 30/9, các game chỉ lấy MÃ MÀU từ PALETTE ra tô phẳng (viền/chữ), bỏ qua kỹ thuật
+  // gradient+glow ("Quy tắc phối" #3 ở wiki/khai-niem/bit-ho-so-ca-nhan-hoa.md) — kết quả là game
+  // Bit trông đơn điệu hơn hẳn game Bool (nền/thẻ/nút của Bool luôn dùng gradient nhiều lớp + glow
+  // theo màu). 3 hàm dưới đây đóng gói đúng kỹ thuật đó để không phải tự chế lại mỗi lần.
+  const hexA = (hex, a) => {
+    const n = parseInt(hex.slice(1), 16);
+    return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
+  };
+  // box-shadow phát sáng quanh 1 thẻ/nút theo đúng màu accent của nhóm/chủ đề đó.
+  const glowShadow = (hex, a = .45, blur = 26, spread = -6) => `0 0 ${blur}px ${spread}px ${hexA(hex, a)}`;
+  // nền trang nhiều lớp radial-gradient mờ (tối đa 3 màu) phủ lên PALETTE.ground — dùng ở body{background:...}.
+  const spaceGlowBg = (colors = [PALETTE.gold, PALETTE.green, PALETTE.blue]) => {
+    const spots = [[85, -10], [-10, 15], [50, 110]];
+    return colors.slice(0, 3)
+      .map((c, i) => `radial-gradient(60vw 60vw at ${spots[i][0]}% ${spots[i][1]}%, ${hexA(c, .16)}, transparent 60%)`)
+      .concat([PALETTE.ground]).join(",\n      ");
+  };
+
   // ---------- Pháo sáng (canvas) ----------
   // Cần 1 <canvas id="fx"> cố định phủ màn hình (pointer-events:none). BitKit.burst(x, y, [màu...], n)
   function makeBurst(canvasId = "fx") {
@@ -168,5 +187,5 @@
     };
   }
 
-  window.BitKit = { PALETTE, FONTS, ICONS, icon, BELTS, beltIndex, Sound, makeBurst };
+  window.BitKit = { PALETTE, FONTS, ICONS, icon, BELTS, beltIndex, Sound, makeBurst, hexA, glowShadow, spaceGlowBg };
 })();

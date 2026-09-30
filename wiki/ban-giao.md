@@ -6,13 +6,18 @@ hay đi tìm link game rải rác trong Drive/production/ mỗi lần. Trang nà
 hay các hub — chỉ là bảng điều khiển tổng hợp, luôn trỏ tới nguồn chi tiết.
 
 **Quy ước cập nhật**: cuối mỗi phiên có thay đổi đáng kể (ingest lớn, sản phẩm mới, quyết định của
-Duyên), cập nhật 3 mục: Cập nhật gần nhất, Sản phẩm đang dùng ngay (nếu có game/sheet mới), Đang chờ
-Duyên quyết. Không cần cập nhật cho việc vặt/nhỏ.
+Duyên), **trước tiên tự hỏi** (chốt 30/9, xem [CLAUDE.md](../CLAUDE.md) mục "Đóng gói tri thức
+mới"): phiên này có kỹ thuật/quy tắc mới nào mới chỉ nằm trong mô tả wiki, chưa được đúc vào code
+dùng chung hoặc checklist của skill chưa? Nếu có — xử lý luôn (thêm vào kit/skill tương ứng), hoặc
+nếu chưa kịp thì ghi rõ vào mục "Đang chờ Duyên quyết" bên dưới để không bị quên. Sau đó mới cập
+nhật 3 mục: Cập nhật gần nhất, Sản phẩm đang dùng ngay (nếu có game/sheet mới), Đang chờ Duyên
+quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 ## 🕒 Cập nhật gần nhất (mới nhất trên cùng)
 
 | Ngày | Việc chính | Commit |
 |---|---|---|
+| 30/9/2026 | Vá lỗ hổng "giá trị màu có, kỹ thuật phát sáng thiếu" ở game Bit (thêm `BitKit.glowShadow/spaceGlowBg`, checklist bước 6 skill `game-hoa-bai-hoc`); đúc cơ chế chung **"Đóng gói tri thức mới"** (3 tầng: giá trị/kỹ thuật/quy tắc bắt buộc) vào [CLAUDE.md](../CLAUDE.md) + câu tự hỏi ở đầu trang này | *(chưa commit)* |
 | 30/9/2026 | Đóng phiên bàn giao chiến lược DGS cho Bit: đồng bộ 5 trang Bit (chiến lược, luận DGS, roadmap, TKB) | `cf410c1` |
 | 28/9/2026 | Khởi động dòng game mới **"Game Tác tạo"**: kiến trúc, lộ trình, tài liệu chiến lược v1, đặc tả 2 game mẫu (chờ Duyên chốt) | `22ef768` |
 | 28/9/2026 | Đúc kết skill `game-hoa-bai-hoc` từ phiên dựng game Tuần 3 Bool (PDF >100MB, ngoại lệ artifact riêng, lỗi mất dấu khi ghi Drive) | `5276041` |
@@ -76,6 +81,9 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 - **Gen — 5 câu hỏi mở** phát sinh khi ingest (danh tính "Mỡ", nhầm lẫn tên giữa 2 nhánh gia đình,
   quan hệ thật giữa các nhánh, genotype sai lệch ở 1 báo cáo của Đan Anh, hồ sơ Thành gần trống) —
   xem mục "Ghi chú / câu hỏi mở" ở [[gen]].
+- **Bit — game "Trạm Vũ Trụ Toán" chưa được retrofit kỹ thuật glow mới**: đã vá cho lần dựng game
+  sau, nhưng game cũ vẫn đang tô phẳng — hỏi Duyên có muốn cập nhật lại luôn game này không, hay để
+  tự nhiên khi có đợt mở rộng tiếp theo.
 
 ## ⚠️ Lưu ý vận hành cho phiên mới (dễ vấp nếu không biết trước)
 

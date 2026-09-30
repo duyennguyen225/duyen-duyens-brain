@@ -81,7 +81,41 @@ Bài viết, blog, sách, tài liệu chia sẻ ra ngoài, trang bán hàng, qu�
 - **Ingest**: nạp nguồn vào `raw/` → đọc, thảo luận → cập nhật trang wiki liên quan → cập nhật `index.md` → ghi `log.md`.
 - **Query**: đọc `index.md` để định vị → đọc sâu trang liên quan → trả lời có trích dẫn → câu trả lời có giá trị lâu dài thì lưu thành trang wiki mới.
 - **Production**: xác định trang wiki là nguyên liệu → soạn thành phẩm trong `production/` → ghi log → cân nhắc phản hồi insight mới về wiki.
-- **Lint**: định kỳ rà soát — mâu thuẫn giữa các trang, claim cũ chưa cập nhật, trang mồ côi, khái niệm thiếu trang riêng, thiếu liên kết chéo, khoảng trống dữ liệu.
+- **Lint**: định kỳ rà soát — mâu thuẫn giữa các trang, claim cũ chưa cập nhật, trang mồ côi, khái niệm thiếu trang riêng, thiếu liên kết chéo, khoảng trống dữ liệu. **Bổ sung 1 câu hỏi chuẩn mỗi đợt rà soát** (chốt 30/9, xem "Đóng gói tri thức mới" ngay dưới): quy tắc/kỹ thuật đã ghi trong wiki có đang thực sự nằm trong code/skill không, hay chỉ là mô tả nằm im? — kiểm bằng cách đọc lại **sản phẩm thật** (Artifact, file production), không chỉ đọc lại trang wiki mô tả nó.
+
+## Đóng gói tri thức mới — tránh "rơi rớt"
+
+Chốt 30/9/2026, sau khi phát hiện 1 quy tắc kỹ thuật (bảng màu Bit) đã ghi đúng trong wiki từ 3 ngày
+trước nhưng chưa từng được áp dụng, vì nó chỉ nằm ở dạng mô tả — không có gì buộc lần dựng sản phẩm
+sau phải đọc lại và làm theo.
+
+Một tri thức mới, sau khi được xác nhận (Duyên duyệt, hoặc phát hiện qua đối chiếu thực tế), có thể
+thuộc 1 trong 3 tầng — mỗi tầng có "nhà" riêng, thiếu tầng nào thì tri thức dễ rơi rớt ở tầng đó dù
+2 tầng kia đã lưu đúng:
+
+1. **Giá trị/dữ liệu** (một sự thật cụ thể — màu yêu thích, đáp án đúng, mốc thi) → trang wiki
+   hồ sơ/tham chiếu như bình thường (mục 2 ở trên).
+2. **Kỹ thuật tái dùng được** (một cách làm áp dụng lặp lại cho nhiều sản phẩm — công thức CSS,
+   module âm thanh, thuật toán Leitner) → phải đúc thành **code dùng chung** (hàm/kit trong
+   `production/`) nếu có thể, không chỉ mô tả bằng lời — code không bị "quên đọc" như văn bản.
+3. **Quy tắc bắt buộc** (một ràng buộc mọi lần thực hiện phải tuân theo) → phải vào **checklist của
+   skill tương ứng** (`.claude/skills/*/SKILL.md`), kèm lý do phát sinh (để agent sau hiểu vì sao,
+   không chỉ tuân lệnh mù quáng) và một **bước verify cụ thể** (đọc lại sản phẩm thật để xác nhận,
+   không chỉ tin đã làm đúng).
+
+Phân loại này chạy **ngay khi phát sinh** — không đợi tới đợt Lint định kỳ — mỗi lần một kỹ thuật/
+quy tắc mới được xác nhận qua sản phẩm thực tế hoặc qua phát hiện lỗ hổng. Ví dụ áp dụng: bảng màu
+Bit (tầng 1: `wiki/khai-niem/bit-ho-so-ca-nhan-hoa.md`; tầng 2: `BitKit.glowShadow()`/
+`spaceGlowBg()` ở `production/bit-game-kit.js`; tầng 3: checklist bước 6 skill
+`game-hoa-bai-hoc`).
+
+**Trạng thái thử nghiệm (chốt 30/9)**: cơ chế này dựa hoàn toàn vào việc agent tự giác đọc mục này +
+câu tự hỏi ở `wiki/ban-giao.md` — Duyên cân nhắc thêm 1 git pre-commit hook để chặn cơ học nhưng
+quyết định **chưa làm**, vì hook chỉ đoán được bằng heuristic đường dẫn file (không phán đoán ngữ
+nghĩa được) và dễ báo động giả với phần lớn commit thuần wiki. **Cần đánh giá lại sau vài phiên có
+ingest/production đáng kể**: có lặp lại tình huống "kỹ thuật/quy tắc mới chỉ nằm trong mô tả wiki,
+chưa vào code/skill" (như vụ màu Bit) hay không — nếu gặp lại ≥1 lần, chủ động báo Duyên kèm đề xuất
+xem lại quyết định bỏ hook, đừng đợi Duyên tự hỏi.
 
 ## Cập nhật file này
 

@@ -22,7 +22,10 @@ kiến trúc: [game-tac-tao-kien-truc](../khai-niem/game-tac-tao-kien-truc.md) �
   nâng trình giữa các game.
 - **Lưu trữ**: localStorage, key riêng mỗi game, lịch sử không ghi đè. Bộ sưu tập tác phẩm lưu kèm.
 - **Kỹ thuật**: 1 file HTML, publish Artifact mới (1 link/game, mở rộng dần); game Bit dùng BitKit
-  (`production/bit-game-kit.js`); game Bool dùng style riêng hồng-tím (bộ kit chung để Chặng 2).
+  (`production/bit-game-kit.js`); game Bool tham chiếu bộ màu đã kiểm chứng của Nhật Linh — nền tím
+  than sâu + hồng neon + tím lilac phát sáng kiểu đá quý (xem [hub Bool](../bool.md) mục "Hồ sơ cá
+  nhân hoá", đã dùng cho "Nữ Hoàng Unit 2", Bool phản hồi thích) — chưa tách thành kit code riêng,
+  để Chặng 2.
 
 ## Game 1 — Bit: "Xưởng Đề Vũ Trụ" (Toán MathSpace, vỏ Vũ trụ)
 
@@ -95,3 +98,5 @@ planet a better place?" (câu hỏi gốc của bài 2.6).
 ## Lịch sử
 
 - 28/9/2026: tạo bản nháp đặc tả từ nguyên liệu vault (ngân hàng MathSpace v2, wiki Bool tuần 3).
+- 30/9/2026: chốt game Bool tham chiếu bộ màu đã kiểm chứng của Nhật Linh (hub Bool) thay vì mô tả
+  chung chung "hồng-tím".

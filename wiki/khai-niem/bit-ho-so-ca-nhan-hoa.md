@@ -110,7 +110,12 @@ Quy tắc phối:
    Ninjago → xanh lá + vàng; game vũ trụ → xanh dương + vàng). Vàng năng lượng giữ làm nhấn chung
    để các game vẫn "cùng một nhà".
 3. Màu chủ đề dùng dạng **phát sáng**: gradient từ màu đó pha trắng ở tâm → màu gốc → tối dần ra
-   nền, kèm `box-shadow` cùng màu (glow). Không dùng màu phẳng nhạt.
+   nền, kèm `box-shadow` cùng màu (glow). Không dùng màu phẳng nhạt. **Bắt buộc từ 30/9/2026** (phát
+   hiện game "Trạm Vũ Trụ Toán" chỉ tô phẳng viền/chữ, bỏ qua kỹ thuật này, nên trông đơn điệu hơn
+   hẳn game Bool dù bảng màu Bit không nghèo hơn) — dùng thẳng `BitKit.glowShadow(hex)` cho
+   box-shadow và `BitKit.spaceGlowBg([...màu])` cho nền nhiều lớp (code +
+   [production/bit-game-kit.js](../../production/bit-game-kit.js)), không tự chế CSS gradient riêng
+   mỗi lần.
 4. **Tránh**: hồng, pastel, nền trắng trên màn hình, quá nhiều màu cùng lúc (> 6).
 5. Game Speed Rounds #1 đã đổi nhóm "Gia đình" từ hồng sang đỏ lửa `#ff5a5f` (27/9, Duyên duyệt).
 

@@ -143,6 +143,20 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   [[bit-ho-so-ca-nhan-hoa]] mục "Bộ thiết kế game dùng chung"). Với game của Bool hoặc chủ đề khác
   chưa có kit riêng: có thể tự viết Web Audio API thuần (oscillator, không cần file âm thanh ngoài)
   theo đúng tinh thần trên, hoặc hỏi Duyên có muốn dựng 1 kit dùng chung tương tự không.
+- **Màu/hình ảnh phải "phát sáng" theo đúng hồ sơ cá nhân hoá, không chỉ đúng mã màu** (bắt buộc từ
+  30/9/2026, sau khi phát hiện game "Trạm Vũ Trụ Toán" của Bit lấy đúng bảng màu nhưng chỉ tô phẳng
+  viền/chữ, trông đơn điệu hẳn so với game Bool cùng thời điểm dù bảng màu 2 bên phong phú ngang
+  nhau — xem [[bit-ho-so-ca-nhan-hoa]] mục "Quy tắc phối" #3): nền dùng gradient nhiều lớp (không
+  phẳng 1 màu), thẻ/nút chính có `box-shadow` glow theo màu accent, có tối thiểu 2-3 màu accent khác
+  nhau nếu game có nhiều nhóm/mục/cổng. Với game của Bit: dùng thẳng `BitKit.glowShadow()` /
+  `BitKit.spaceGlowBg()` (`production/bit-game-kit.js`) — KHÔNG tự chế CSS gradient riêng mỗi lần,
+  cùng nguyên tắc với `BitKit.Sound` ở trên. Với Bool/chủ đề khác chưa có kit riêng: tự viết CSS theo
+  đúng kỹ thuật (gradient nền nhiều lớp + box-shadow glow + chữ tiêu đề dùng `background-clip:text`
+  gradient) — tham khảo game "Nữ Hoàng Unit 2" làm mẫu đã kiểm chứng đẹp.
+  - **Sau khi publish, verify lại bằng cách đọc lại chính Artifact vừa tạo** (Artifact `read`, không
+    chỉ tin đã "dùng đúng bảng màu"): soi CSS xem nền có gradient, nút/thẻ có box-shadow glow chưa —
+    cùng tinh thần với việc verify link tồn tại ở mục dưới. Tự khai "đã áp dụng hồ sơ cá nhân hoá"
+    không đủ, phải nhìn thấy trong code thật.
 - **Nếu chủ đề đã có một Artifact game từ lần kiểm tra trước** (kiểm tra trang công việc tương ứng,
   ví dụ `bit-up-english-tien-do.md`, có link cũ không): đọc lại Artifact đó (action "read"), lấy
   toàn bộ khung trang + mảng `SUBJECTS` hiện có, CHÈN THÊM subject/đề mới vào (không xoá đề cũ —

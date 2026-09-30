@@ -19,7 +19,12 @@ phần này lại, không viết lại từ đầu mỗi lần.
 
 **Bộ giao diện dùng chung**: tổng quát hoá `BitKit` (hiện ở
 [production/bit-game-kit.js](../../production/bit-game-kit.js), riêng cho Bit) thành một bộ dùng
-chung được cho nhiều vỏ chủ đề khác nhau, thay vì mỗi vỏ một bộ code riêng.
+chung được cho nhiều vỏ chủ đề khác nhau, thay vì mỗi vỏ một bộ code riêng. **2 tầng phải kế thừa cả
+hai, không chỉ 1** (chốt 30/9 sau khi phát hiện game Bit thiếu tầng 2 dù có tầng 1): (1) **giá trị**
+— bảng màu/font/icon riêng theo từng hồ sơ người chơi (đổi theo Bit/Bool/bạn mới); (2) **kỹ thuật thể
+hiện** — hàm `glowShadow()`/`spaceGlowBg()` (gradient nền nhiều lớp + box-shadow glow), dùng chung y
+hệt bất kể vỏ chủ đề nào, chỉ đổi tham số màu. Xem checklist bắt buộc tương ứng ở skill
+`game-hoa-bai-hoc` bước 6.
 
 ## Tự nâng trình — 2 tầng
 
@@ -51,7 +56,7 @@ Chỉ ở mức khung — không phải schema code, để lúc dựng game cụ
 | Tên/biệt danh hiển thị | "Bit", "Bool" |
 | Tuổi/lớp | Lớp 5 / Lớp 2 |
 | Cá tính & động lực học | "cool boy", trầm tính, thích suy ngẫm |
-| Màu/gu thẩm mỹ | Xanh lá, vàng, đỏ, xanh dương (Bit); hồng, tím (Bool) |
+| Màu/gu thẩm mỹ | Xanh lá, vàng, đỏ, xanh dương (Bit); [hồng-tím đá quý của Bool](../bool.md#hồ-sơ-cá-nhân-hoá-dùng-cho-game-ôn-tập---bền-vững-không-đổi-theo-môn-học) — nền tím than sâu + hồng neon + tím lilac phát sáng, đã kiểm chứng ở game "Nữ Hoàng Unit 2" |
 | Chủ đề/nhân vật yêu thích (kho vỏ) | Dragon Ball, Ninjago, Pokémon, vũ trụ, Robotic, Karate |
 | Kiểu ghi nhận ưa thích | *(mục mới cho người chơi mới — hỏi khi thu thập hồ sơ)* |
 | Trình độ từng kỹ năng | Theo hộp Leitner hiện tại của từng dạng bài |

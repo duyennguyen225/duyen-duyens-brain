@@ -1502,3 +1502,20 @@ phải Scratch, P1-P5 thay 8 chặng/"Check #" khi mâu thuẫn); TKB chuẩn (s
 biểu (link game + đề); tiến độ luận (trạng thái Q2-Q4 + 3 câu form tuần này, link gốc rễ DGS); mục
 lục khái niệm (trang gốc rễ DGS, bộ thiết kế game). Việc treo chuyển sang phiên sau: Q4 đã gửi cô
 chưa; 4 câu hỏi lịch tuần; ngày thi thử; khung Vietwise; lịch tuần 5-11/10 (tối CN 4/10).
+
+## [2026-09-30] lint | Phát hiện + vá lỗ hổng "giá trị màu có, kỹ thuật thể hiện thiếu" (game Bit)
+
+Duyên phản hồi game của Bit trông đơn điệu hơn hẳn game Bool dù cả hai đều đã cung cấp màu yêu
+thích. Đối chiếu code thật (Artifact `read`) của "Trạm Vũ Trụ Toán" (Bit) và "Nữ Hoàng Unit 2"
+(Bool): `BitKit.PALETTE` có đủ 8 màu (ngang Bool), nhưng game Bit chỉ tô phẳng viền/chữ — bỏ qua kỹ
+thuật "phát sáng" (gradient nền nhiều lớp + box-shadow glow) mà [[bit-ho-so-ca-nhan-hoa]] đã ghi từ
+27/9 (quy tắc phối #3) nhưng chưa từng được đúc thành code/checklist bắt buộc, nên bị bỏ qua khi
+dựng game. Đã vá: thêm `BitKit.hexA/glowShadow/spaceGlowBg` vào
+[production/bit-game-kit.js](../production/bit-game-kit.js); thêm mục bắt buộc + cách verify vào
+bước 6 skill [`game-hoa-bai-hoc`](../.claude/skills/game-hoa-bai-hoc/SKILL.md); ghi rõ trong
+[[game-tac-tao-kien-truc]] rằng bộ giao diện dùng chung Chặng 2 phải kế thừa cả tầng giá trị (màu)
+lẫn tầng kỹ thuật (glow), không chỉ tầng giá trị. **Bài học chung** (đưa vào CLAUDE.md gốc mục
+"Đóng gói tri thức mới" cùng ngày): tri thức kiểu "cách làm/kỹ thuật" nằm im trong 1 trang wiki mô
+tả dễ bị bỏ qua — phải đúc thành code dùng chung + checklist bắt buộc trong skill kèm bước verify
+bằng cách đọc lại sản phẩm thật, không chỉ tin đã áp dụng. Game "Trạm Vũ Trụ Toán" hiện tại **chưa
+được retrofit** lại với kỹ thuật glow (ngoài phạm vi lần này, để hỏi Duyên riêng).
