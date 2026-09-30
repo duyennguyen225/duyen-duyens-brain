@@ -37,11 +37,11 @@ sheet "Master Kì Thi" cùng lần cập nhật. Xem mục 3 cho các điểm c�
 
 | Thứ | Hoạt động cố định |
 |---|---|
-| T2 | 18h-19h: **Present — ôn viết luận DGS** (cô Cathy) |
-| T3 | 17h30-19h: Bóng rổ · 20h-21h: Toán Bà Giáo 1 (ôn Toán thi CLC) |
+| T2 | 18h-18h30: **Present — ôn viết luận DGS** (cô Cathy; **30'/buổi**, cập nhật 2026-10-01) |
+| T3 | **Tháng 10: 16h-17h15 Bóng rổ tại trường** (thay buổi 17h30-19h ở sân nhà, cập nhật 2026-10-01) · 20h-21h: Toán Bà Giáo 1 (ôn Toán thi CLC) |
 | T4 | 17h15-19h15: Võ (Karate) |
 | T5 | ~17h30-20h45: MathSpace (block dài, tự học Toán thi CLC) |
-| T6 | 18h-19h: **Present — ôn viết luận DGS** (cô Cathy) · 20h-21h30: Toán Bà Giáo 2 (ôn Toán thi CLC) |
+| T6 | 19h-19h30: **Present — ôn viết luận DGS** (cô Cathy; 30'/buổi, giờ bắt đầu Duyên chốt 19h) · **Tháng 10 (từ 9/10): 16h-17h15 Bóng rổ tại trường** · 20h-21h30: Toán Bà Giáo 2 (ôn Toán thi CLC) |
 | T7 | 7h45-9h45: UP-ENG (lớp; đính chính 2026-09-24, trước ghi 7h-10h) · 15h45-17h: Piano · 17h-18h30: Võ (Karate) |
 | CN | 10h-11h30: GMA/Luyện Não (lớp) · 16h45-19h15: Văn (Next Nobel) |
 
@@ -119,6 +119,16 @@ kế hoạch ôn riêng cho 10/04 trừ khi có kết quả 14/11 cho thấy c�
    Ngữ: 8~10/6" — có phải đây là **ngày thi/mốc tuyển sinh dự kiến 2027-2028** không? Nếu đúng, đây
    là mảnh dữ liệu đầu tiên lấp khoảng trống lớn nhất ở [[bit-roadmap-on-luyen]] (chưa có ngày thi
    thật NTT/Cầu Giấy/Giảng Võ 2) — rất quan trọng, cần xác nhận sớm.
+
+## 4. TKB lớp 5CI8 trên trường (bổ sung 2026-10-01, Duyên cung cấp)
+
+Khung 7h30-16h00 T2-T6 ở mục 1 là lịch lớp **5CI8** (Nguyễn Siêu). Tổng hợp theo tuần:
+
+- **40 tiết/tuần**, trong đó **16 tiết học bằng tiếng Anh ≈ 40%**: **English 6, Maths 5, Science 5**.
+- Giáo viên gồm **GV bản ngữ ("NN")** và **GV Việt dạy bằng tiếng Anh ("VN")**.
+- **DLC = Digital Computer** (môn Tin/máy tính).
+- Dùng làm số liệu cho câu 1 luận DGS (hành trình tiếng Anh: "% ngày học ở trường bằng tiếng Anh") — Duyên xác nhận con số chính xác trước khi Bit viết.
+- Chưa có bảng từng tiết theo thứ trong vault (mới có tổng hợp trên); khi Duyên gửi bản chi tiết sẽ bổ sung.
 
 ## Bước tiếp theo
 

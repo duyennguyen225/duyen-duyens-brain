@@ -1,6 +1,7 @@
 # Hồ sơ DGS: định hướng trường, tiêu chí chọn lọc & tiêu chí làm nổi bật trong luận của Bit
 
 > **Đọc trước (28/9):** gốc rễ trường — người sáng lập, chữ "Delta" = sự chuyển hoá của mỗi đứa trẻ, mô hình Riverdale — ở [[bit-dgs-goc-re-truong]]. DGS = Delta Global School (không phải "Dewey Global School").
+> **Mới nhất (1/10):** mục 10 — chân dung định hướng, đánh giá Q1-Q5, bảng phân bổ 6 câu form 2026.
 
 Trang tham chiếu cho phần **viết luận** của chiến dịch DGS ([[bit-roadmap-on-luyen]], mục tiêu học bổng
 80% — xem [[bit-master-info-truong-clc]] mục 1). Tổng hợp từ toàn bộ folder Drive "1.DGS" (form luận
@@ -216,6 +217,8 @@ Nguồn: [raw 2026-09-24](../../raw/bit/2026-09-24-dgs-bai-luan-nhat-minh-nhan-x
 3 bài + nhận xét). Q1-Q3 là **đề luyện của lớp cô Cathy**, không phải 6 câu form thật. Đánh giá theo tiêu chí mục 5
 (của mình, [SL]) + điểm cô chấm [CS].
 
+> **Bản mới hơn (1/10):** đánh giá bộ Q1-Q5 trước khi chép form 2026 nằm ở **mục 10**; mục 7 giữ làm lịch sử (đánh giá theo bản 24/9, một số nhận định đã được mục 10 sửa).
+
 ### 7a. Cô Cathy đã nói gì
 
 | Bài | CEFR | Điểm | Nhận xét chính của cô |
@@ -315,6 +318,70 @@ ai hỗ trợ ai · C. con học được gì) → **Conclusion** (tóm tắt + 
 4. **Bit kể lại được bằng lời** trong ~1-2 phút không nhìn giấy, và nội dung khớp với bài viết.
 5. Không câu nào chép từ mẫu; đọc lên nghe như 1 bé 10 tuổi (cô Cathy/Duyên chữa ngữ pháp, không nâng văn).
 6. Không lặp chất liệu với câu khác; 3C được phủ khi xét cả 6 câu.
+
+## 10. Đánh giá bộ Q1-Q5 trước khi chép form 2026 (2026-10-01)
+
+Nguồn: [raw 2026-10-01](../../raw/bit/2026-10-01-dgs-tong-hop-viet-luan-bit-q1-q5-drive-snapshot.md) (Q1 lần 3, Q2 lần 3-4, Q4 lần 1-2, Q5 lần 1, nhận xét cô, cột ghi chú của mẹ) + [raw 24/9](../../raw/bit/2026-09-24-dgs-bai-luan-nhat-minh-nhan-xet-co-cathy-va-q4-outline.md). Đánh giá độc lập [SL], đối chiếu [[bit-dgs-goc-re-truong]]. Luật giữ nguyên: không viết hộ, không thay từ của Bit bằng từ "hay hơn", không nhồi từ khoá trường, giữ giọng 10 tuổi; gợi ý dưới đây là **câu hỏi mẹ hỏi Bit**.
+
+### 10a. Chân dung định hướng + 4 giá trị
+
+Chân dung đề xuất cho cả bộ: **"Một cậu bé lớn lên bằng cách không bỏ cuộc trước điểm yếu của mình, và mang cái mình học được đi giúp người khác."**
+
+| Giá trị | Gốc ở DGS | Bằng chứng Bit đang có |
+|---|---|---|
+| Bền chí / delta | "the 'delta' in young people from different backgrounds" [CT]; Riverdale/Randolph: grit, thử việc có thể thất bại thật [BC] | Karate (từ chậm chạp, hờn dỗi, áp lực thi đấu → lên đai, theo lời mẹ [CS-nhà]); Thử Thách Đọc Sách/The Face of NSS (dự án không bắt buộc, vẫn làm); "weak at English" + tập tiếng Anh |
+| Tự khởi xướng (agency) | "agency over their own lives" [CT]; tinh thần entrepreneurial của trường | Thử Thách Đọc Sách tự đặt mục tiêu; ý lập CLB đọc truyện tranh (cần Bit xác nhận); Scratch/Robotics (cần chi tiết thật) |
+| Trao đi (Community) | Sáng lập "regardless of economic background" [CT]; 3C – Community | Chăm Bool lúc covid; cho bạn mượn truyện Dragon Ball; **điểm yếu đo được: Q2 Community 4,5/10** |
+| Trung thực làm gốc | "thoughtfully and candidly" [CT form]; phỏng vấn đối chiếu luận [CS] | Tự nhận "strong Maths / weak English", "absent-minded"; giảm đọc Dragon Ball 45'→10-15' để ôn thi |
+
+Nguyên tắc: các giá trị **thể hiện bằng hành vi**, không viết thành tuyên bố. Phần mẹ ghi ở cột M-O (Châu Ngọc Bền Chí, "trước khi làm người tài cần làm người tốt", "phụng sự", "tác tạo") là **giá trị của mẹ**, chỉ dùng làm câu gợi mở, không đưa vào bài của Bit.
+
+### 10b. Q4 (khó khăn covid → câu 5) — nền đúng, chưa sắc
+
+Kết luận: giữ hướng, sửa vừa. Covid là lựa chọn **an toàn** cho câu 5 (vừa phải, thật, không thổi phồng, khớp hồ sơ tài chính). 5 điểm:
+1. Bỏ câu mở "everybody knows… right?" (kiểu này còn lặp ở Q5).
+2. Khó khăn nói chung chung ("far away from family, cried") → cần **1 cảnh cụ thể**: cách ly tầng 3 nhà ông bà, zoom với ba mẹ đang bị covid, Bit dỗ Bool — Bit *nói/làm gì*.
+3. Bài học lệch sang phòng dịch ("be ready for a new one") → xoay về delta: "con nhỏ nhưng giúp được ba mẹ" + bây giờ con vẫn làm gì cho Bool.
+4. Gợi ý Cognition của cô ("protect vulnerable people") đúng hướng nhưng là giọng người lớn → tìm bản thật của Bit (Bit có nhắc bà rửa tay vì sợ bà ốm không?), nối với "bà giúp con" = biết ơn + bảo vệ người yếu hơn.
+5. Rút 5 đoạn/~230 từ → 2 đoạn ~120-150 từ.
+Lỗi còn: did things · our hands · went through COVID-19 (viết hoa nhất quán) · it can happen again at any time.
+
+### 10c. Q1, Q2, Q3, Q5 — đánh giá gọn
+
+**Q1 (Why DGS) → câu 3 — kết luận: sửa lớn.** Bản mới nhất là **lần 3**, trước nhận xét vòng 3 nên 7 lỗi cô chỉ vẫn chưa sửa (are taught, and become, developing, more attention to, there was, helps, THAT). Nội dung: 3 lý do/~5 đoạn (form: one or two), còn "DGS giúp con", cô nhận xét "too much of Student In general". Giữ 1 lý do chính = "không bỏ cuộc/học từ sai lầm" (nối Karate) + 1 phần Bit mang đến. Cắt: câu mở "Choosing the right school…", đoạn "good environment", cụm "solid academic foundation/full potential/best version of myself". Hỏi Bit: lần nào thấy yếu tiếng Anh nhất, lúc đó làm gì? · chuyện "câu hỏi khó không ai trả lời" nghe/thấy ở đâu (không kể lại được thì bỏ)? · ở Karate có lúc muốn bỏ không, điều gì làm con tiếp tục? · nếu vào DGS con làm gì cho bạn/lớp? · nhớ gì nhất ở hội thảo/buổi gặp anh chị K6, K8 (chỉ dùng nếu chính Bit có mặt).
+
+**Q2 (2 amazing skills) → nguyên liệu cho câu 2, đổi hướng.** Hợp với đề lớp ("a skill you discovered", cô 41/50) nhưng **không hợp tổng thể**: hai "kỹ năng" là khoảnh khắc may (ghi bàn khi lơ đễnh, Science "đúng hết trong hơn 1 phút"), không có nỗ lực/chuyển hoá; bài học "luôn tập trung" nghịch với sự kiện; chuyện Science nghe như khoe và phỏng vấn sẽ hỏi lại; Community ≈ 0. Dùng được cho câu 2 **nếu đổi thành "điều con học được bằng cách tập"**, giữ chất hài (bóng sượt mặt, absent-minded). Hỏi Bit: sau cú ghi bàn con có tập lại không, tập thế nào? · trong đội bóng rổ con là kiểu bạn nào, có chỉ ai cách chơi chưa? · bài Science là bài gì, trong đầu nghĩ gì, có chỉ ai cách làm không? · lần nào lơ đễnh mà sai, lúc đó làm gì? Cắt: đoạn kết "awakening my true potential", bớt 1 trong 2 kỹ năng. Lỗi còn: "I've thought these skills was magical because it…" (→ I thought… were… they) · "if I can control" (→ could) · "just more than 1 minute" · "scored… and the ball hit my face, luckily, it only…" (dấu phẩy nối câu).
+
+**Q3 (Passion Dragon Ball) → 1 trong 3 điều của câu 2 (không chiếm câu 6).** Kết luận: giữ, sửa vừa. Bản lần 2 **đã sửa** used to read / prepare well / DGS has / maintains; lỗi còn sót thực tế: **"let takes Goku" → "let's take Goku"**. Vấn đề là chuỗi lý lẽ đứt, "DGS have a reading club" chưa kiểm chứng, "It's about fighting + 57 characters" nhạt, "when they trick/tease me" mơ hồ. Hỏi Bit: cảnh Goku nào con thích nhất, kể cụ thể? · lần nào con làm giống Goku ngoài đời? · "they tease me" là chuyện gì, ai, con làm gì? · cho ai mượn truyện chưa, bạn nói gì? · nếu được lập CLB đọc truyện tranh, ai sẽ vào? Cắt: "fighting/57 characters", đoạn kết lặp "positive mindset", rút chuyện 45'→10-15' còn 1 câu (giữ vì trung thực, biết ưu tiên).
+
+**Q5 (English journey) → câu 1 — kết luận: đổi hướng (viết lại).** Cô chưa nhận xét. Bài hiện trả lời "vì sao tiếng Anh quan trọng" (lặp 3 lần, "everybody knows… right?"), trong khi form hỏi **số liệu**; hai con số (50% bài học, 35-40% mỗi ngày) mơ hồ, và "won't make any grammar mistakes" là thổi phồng. Giữ 2 đoạn: số liệu thật + 1 câu chỗ khó/tiến bộ. Lỗi: I'm learning about 50% of my lessons · it would useful · I'm using about 35%-40% in English · talk easily to the other people · know what to speak (→ say).
+
+### 10d. Số liệu câu 1 (Duyên xác nhận 1/10) [CS-nhà]
+
+- Học tiếng Anh từ **4 tuổi** ở mầm non (30'/ngày, về nhà ôn); từ lớp 1 thời lượng như hiện nay → khoảng **6 năm**.
+- TKB lớp 5CI8: **16/40 tiết/tuần** bằng tiếng Anh ≈ **40%** (English 6, Maths 5, Science 5; giáo viên bản ngữ + giáo viên Việt dạy bằng tiếng Anh).
+- Trung tâm: 2h/tuần từ lớp 4. Speaking với cô Cathy: 2 buổi × 30'.
+- Bit phải **tự nói ra con số** (Duyên gợi mở: hôm qua học môn nào bằng tiếng Anh, mấy tiết?), kèm 1 câu chỗ khó/tiến bộ. Không dùng "50%" và "35-40%" của bản cũ. Lưu ý số 40% ở trường ≠ 70% của DGS (Q1) — không lẫn hai con số.
+
+### 10e. Bảng phân bổ 6 câu form 2026
+
+| Câu form | Nguồn | Giá trị chính | Việc còn thiếu |
+|---|---|---|---|
+| 1 English | Q5 viết lại | Trung thực | Bit nói số thật (10d) + 1 câu tiến bộ; cô chưa xem |
+| 2 Three things | (i) Q2 đổi hướng "điều con học được bằng cách tập" · (ii) Q3 Dragon Ball · (iii) 1 điều về quan hệ với người khác | Tự khởi xướng, Trao đi | Bài chưa có; chọn điều (iii) từ chuyện thật; 3 điều khác loại |
+| 3 Why DGS | Q1 rút gọn | Bền chí + con mang gì đến | Chốt **sau hội thảo DGS CN 4/10** (dùng điều Bit thấy ở hội thảo); 1 lý do chính "không bỏ cuộc" |
+| 4 Family | Chưa có bài | Trung thực (gốc rễ) | Lời mẹ dạy / nhịp chia sẻ tối; không dùng lại Bool; cột O của mẹ chỉ là câu gợi mở |
+| 5 Difficulties | Q4 covid | Bền chí, Trao đi | Sửa theo 10b, rút 2 đoạn |
+| 6 Anything else | Karate (chưa viết) | Bền chí/delta | Bit tự kể; không dùng "thủ khoa", "Châu Ngọc Bền Chí"; không nhắc Goku |
+
+**Quy tắc chống trùng chất liệu:** "không bỏ cuộc" được lặp (là mạch) nhưng **mỗi câu một chuyện khác** · Bool chỉ ở câu 5 · Karate chỉ ở câu 6 (câu 3 nói "không bỏ cuộc" bằng chuyện tiếng Anh/học, không kể lại Karate) · Goku chỉ ở câu 2 · con số tiếng Anh chỉ ở câu 1 (Q1 chỉ nói "yếu tiếng Anh", không số) · 3C phủ đủ: Character (4, 5, 6), Cognition (2, 3), Community (2-iii, 3, 5). Chưa dùng: Robotics/Scratch — dành cho câu 2 nếu Bit có chuyện tự khởi xướng thật.
+
+### 10f. Mốc
+
+- **Nộp viết tay T5 8/10** (Duyên chốt); bản chép tay xong tối **T4 7/10**.
+- Duyên xin cô Cathy nhận xét gấp (Q5, Q1 mới, Q4 bản sửa) **trước 7/10**.
+- Câu 2, 4, 6 Bit **tự làm**, không đợi cô giao.
+- Hội thảo DGS CN 4/10 → chốt câu 3.
 
 ## 9. Điểm chưa chắc & việc cần xác minh với trường (hotline 024.7302.2288)
 
