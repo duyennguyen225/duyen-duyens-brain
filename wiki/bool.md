@@ -67,6 +67,10 @@ Bit — bộ màu hồng-tím giữ nguyên qua mọi game).
 Icon: bộ `<svg><symbol id="i-...">` nhúng ẩn đầu trang (gem, star, crown, lock, check, x, arrow,
 sparkle, copy, mail...) — chưa đóng gói riêng, copy nguyên khối từ 1 trong 2 game trên khi cần icon
 mới, bổ sung dần vào đây khi có bộ đủ ổn định.
+
+Quy trình đúc/vá kit này đã đóng gói thành skill
+[`dung-bo-thiet-ke-game`](../.claude/skills/dung-bo-thiet-ke-game/SKILL.md) — dùng skill đó nếu cần
+đúc kit tương tự cho người chơi khác, hoặc khi bộ icon ở trên đủ ổn định để tách thành file riêng.
 - **Bối cảnh chơi**: chưa hỏi (chơi một mình hay chia sẻ bạn bè) — hiện chưa gắn thông tin định
   danh nhạy cảm nào vào game ngoài tên hiển thị.
 

@@ -1534,3 +1534,18 @@ lại khi cần chép nội dung câu hỏi/icon); thêm nguyên tắc "đúc ki
 đầu, không đợi tới lần 2" vào cả SKILL.md và [[game-tac-tao-kien-truc]] — vì Bool mất từ 28/9 tới
 30/9 (2 game, 1 lần khen) mới được đúc, đúng kiểu "rơi rớt" mà cơ chế "Đóng gói tri thức mới" (thêm
 cùng ngày, xem [CLAUDE.md](../CLAUDE.md)) muốn tránh.
+
+## [2026-09-30] production | Đúc skill `dung-bo-thiet-ke-game` — kế thừa quy trình dựng bộ màu
+
+Duyên yêu cầu đúc thành skill quy trình vừa làm 2 lần liên tiếp (BitKit, bool-game-kit.css) để tái
+dùng cho người chơi mới sau này thay vì lặp lại "phát hiện thiếu rồi mới vá". Tạo
+`.claude/skills/dung-bo-thiet-ke-game/SKILL.md`: 8 bước (thu thập hồ sơ → chọn JS tham số hoá hay
+CSS cố định → viết đúng 4 kỹ thuật phát sáng đã kiểm chứng → lưu file `production/` → ghi vào trang
+hồ sơ người chơi → trỏ vào checklist `game-hoa-bai-hoc` bước 6 → verify bằng sản phẩm thật → ghi
+log), trigger khi có người chơi mới đủ hồ sơ, hoặc người chơi đã có sản phẩm đẹp nhưng chưa có kit
+(dấu hiệu rơi rớt), hoặc Duyên yêu cầu trực tiếp. **Phản ánh vào mọi nơi liên quan** để không nằm im
+một mình: `game-hoa-bai-hoc` SKILL.md bước 2 (trỏ tới khi thiếu kit) + bước 6 (trỏ tới thay vì lặp
+lại mô tả kỹ thuật); [[bit-ho-so-ca-nhan-hoa]] + [hub Bool](../wiki/bool.md) (mỗi trang thêm 1 câu
+trỏ ngược lại skill); [[game-tac-tao-kien-truc]] (kit Chặng 2 nên dùng thẳng skill này); CLAUDE.md
+mục "Đóng gói tri thức mới" (thêm nguyên tắc: 1 kỹ thuật lặp lại ≥2 lần cho nhiều đối tượng khác
+nhau thì đáng đúc thành skill riêng, không phải mọi tri thức tầng 2/3 đều cần).

@@ -28,10 +28,12 @@ là do agent chép tay CSS từ Artifact cũ mỗi lần, chưa từng đúc th�
 [[bit-ho-so-ca-nhan-hoa]]; Bool: mục "Bộ thiết kế game dùng chung" ở [hub Bool](../bool.md)); (2)
 **kỹ thuật thể hiện** — gradient nền nhiều lớp + box-shadow glow, đóng gói khác nhau tuỳ nhu cầu đổi
 màu (hàm JS cho Bit, CSS cố định cho Bool) nhưng đều phải là **file dùng chung thật**, không phải
-mô tả bằng lời hay "đọc lại Artifact cũ để chép tay". Kit dùng chung Chặng 2 (nhân rộng cho bạn bè/
-Minewise) nên tổng quát hoá theo hướng: hồ sơ mới → sinh ngay 1 file kit riêng (JS hoặc CSS tuỳ nhu
-cầu đổi màu) thay vì lặp lại quy trình "phát hiện thiếu rồi mới đúc" như cả 2 trường hợp trên. Xem
-checklist bắt buộc tương ứng ở skill `game-hoa-bai-hoc` bước 6.
+mô tả bằng lời hay "đọc lại Artifact cũ để chép tay". Quy trình "hồ sơ mới → sinh ngay 1 file kit
+riêng" đã đóng gói thành skill
+[`dung-bo-thiet-ke-game`](../../.claude/skills/dung-bo-thiet-ke-game/SKILL.md) (30/9) — kit dùng
+chung Chặng 2 (nhân rộng cho bạn bè/Minewise) nên dùng thẳng skill này cho mỗi hồ sơ mới, thay vì
+lặp lại quy trình "phát hiện thiếu rồi mới đúc" như cả 2 trường hợp Bit/Bool. Xem checklist bắt buộc
+tương ứng ở skill `game-hoa-bai-hoc` bước 6.
 
 ## Tự nâng trình — 2 tầng
 

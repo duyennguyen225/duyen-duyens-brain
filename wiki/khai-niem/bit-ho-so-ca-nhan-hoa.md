@@ -121,8 +121,12 @@ Quy tắc phối:
 
 Cách dùng lại: nhúng `bit-game-kit.js`, lấy `BitKit.PALETTE`/`FONTS` cho CSS, `BitKit.icon("robot")`
 cho icon, `BitKit.BELTS`/`beltIndex(xp)` cho lên cấp, `BitKit.Sound` cho âm thanh,
-`BitKit.makeBurst()` cho pháo sáng. Vẫn **đổi theme giữa các game** theo nguyên tắc đầu trang (VD game
-sau lấy Ninjago/xanh lá làm chủ đạo) — kit là nền kỹ thuật + nguyên liệu, không phải khuôn bắt buộc.
+`BitKit.makeBurst()` cho pháo sáng, `BitKit.glowShadow()`/`BitKit.spaceGlowBg()` cho kỹ thuật phát
+sáng (gradient nền + glow — bắt buộc từ 30/9, xem "Quy tắc phối" #3 dưới). Vẫn **đổi theme giữa các
+game** theo nguyên tắc đầu trang (VD game sau lấy Ninjago/xanh lá làm chủ đạo) — kit là nền kỹ thuật
++ nguyên liệu, không phải khuôn bắt buộc. Quy trình đúc/vá kit này đã đóng gói thành skill
+[`dung-bo-thiet-ke-game`](../../.claude/skills/dung-bo-thiet-ke-game/SKILL.md) — dùng skill đó nếu
+cần đúc kit tương tự cho người chơi khác.
 
 ## Liên kết
 

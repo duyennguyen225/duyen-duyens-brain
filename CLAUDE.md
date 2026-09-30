@@ -107,7 +107,12 @@ Phân loại này chạy **ngay khi phát sinh** — không đợi tới đợt 
 quy tắc mới được xác nhận qua sản phẩm thực tế hoặc qua phát hiện lỗ hổng. Ví dụ áp dụng: bảng màu
 Bit (tầng 1: `wiki/khai-niem/bit-ho-so-ca-nhan-hoa.md`; tầng 2: `BitKit.glowShadow()`/
 `spaceGlowBg()` ở `production/bit-game-kit.js`; tầng 3: checklist bước 6 skill
-`game-hoa-bai-hoc`).
+`game-hoa-bai-hoc`) và tương tự cho Bool (`production/bool-game-kit.css`). Khi 1 tầng 2/3 lặp lại
+đủ nhiều lần (ở đây là 2 lần: Bit rồi Bool, cùng ngày 30/9) đáng để tự nó thành **1 skill riêng**
+đóng gói cả quy trình — xem [`dung-bo-thiet-ke-game`](.claude/skills/dung-bo-thiet-ke-game/SKILL.md)
+làm ví dụ: không phải mọi tri thức tầng 2/3 cần thành skill riêng, chỉ khi quy trình tạo ra nó đủ
+lặp lại được cho nhiều đối tượng khác nhau (ở đây là "nhiều người chơi khác nhau", sau này còn thêm
+người mới/Minewise).
 
 **Trạng thái thử nghiệm (chốt 30/9)**: cơ chế này dựa hoàn toàn vào việc agent tự giác đọc mục này +
 câu tự hỏi ở `wiki/ban-giao.md` — Duyên cân nhắc thêm 1 git pre-commit hook để chặn cơ học nhưng

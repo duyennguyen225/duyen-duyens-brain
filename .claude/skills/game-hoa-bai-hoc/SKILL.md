@@ -52,6 +52,11 @@ Ninjago/Lloyd, Pokémon, vũ trụ, Robotic — **dùng linh động, đổi the
 mãi 1 theme); bổ sung thêm bối cảnh chung ở mục 1 [[bit-ke-hoach-thi-lop-6-clc]] (tính cách/sở
 thích/sức khoẻ nền).
 
+**Nếu người chơi có màu/gu thẩm mỹ nhưng chưa có file kit thiết kế riêng trong `production/`**
+(người mới lần đầu, hoặc đã có sản phẩm đẹp nhưng chưa đúc — xem bài học 30/9 ở mục "phát sáng" bước
+6 dưới đây): chạy skill [`dung-bo-thiet-ke-game`](../dung-bo-thiet-ke-game/SKILL.md) để đúc ngay,
+đừng đợi tới khi phát hiện thiếu.
+
 1. **Đối tượng & lứa tuổi** — tên/biệt danh muốn hiện trong game, tuổi/lớp, đã quen "chơi để học"
    kiểu nào chưa (Blooket/Kahoot ở trường, game điện tử tại nhà...). Ảnh hưởng: độ phức tạp giao
    diện, cỡ chữ, độ dài mỗi lượt chơi.
@@ -155,11 +160,11 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   `files` khi publish Artifact) — đúc từ 2 game đã kiểm chứng đẹp (Nữ Hoàng Unit 2, Người Bạn Bí Ẩn
   Tuần 3). **KHÔNG đọc lại Artifact cũ để chép tay CSS nữa** (cách làm cũ, bỏ từ 30/9 vì không phải
   nguồn chân lý duy nhất, dễ lệch dần qua từng lần chép) — chỉ đọc lại Artifact cũ khi cần chép phần
-  **nội dung** (mảng `LEVELS`, bộ icon `<svg><symbol>`), không phải để chép CSS. Với chủ đề mới chưa
-  có kit riêng (chưa phải Bit/Bool): tự viết CSS theo đúng kỹ thuật (gradient nền nhiều lớp +
-  box-shadow glow + chữ tiêu đề dùng `background-clip:text` gradient), rồi **đúc ngay thành file kit
-  riêng cho người đó ngay khi Duyên xác nhận đẹp** — không đợi tới lần thứ 2 mới đúc (bài học từ
-  Bool: mất tới 30/9 mới đúc dù đã có 2 game đẹp từ 28/9).
+  **nội dung** (mảng `LEVELS`, bộ icon `<svg><symbol>`), không phải để chép CSS. **Với chủ đề mới
+  chưa có kit riêng** (chưa phải Bit/Bool): chạy skill
+  [`dung-bo-thiet-ke-game`](../dung-bo-thiet-ke-game/SKILL.md) — đúc ngay thành file kit riêng cho
+  người đó **ngay khi Duyên xác nhận đẹp lần đầu**, không đợi tới lần thứ 2 mới đúc (bài học từ Bool:
+  mất tới 30/9 mới đúc dù đã có 2 game đẹp từ 28/9).
   - **Sau khi publish, verify lại bằng cách đọc lại chính Artifact vừa tạo** (Artifact `read`, không
     chỉ tin đã "dùng đúng bảng màu"): soi CSS xem nền có gradient, nút/thẻ có box-shadow glow chưa —
     cùng tinh thần với việc verify link tồn tại ở mục dưới. Tự khai "đã áp dụng hồ sơ cá nhân hoá"
