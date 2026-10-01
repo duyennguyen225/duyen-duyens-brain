@@ -78,6 +78,7 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 - **Bit — chiến lược tổng thể**: 2 quyết định đang treo, nhắc lại mốc 5/10 và 10/10 — chi tiết ở
   [[bit-chien-luoc-tong-the]].
 - **Bit — luận DGS (1/10)**: Q4 đã đánh giá; hạn cứng bản chép tay tối T4 7/10, nộp T5 8/10. Còn chờ: giờ chính xác 2 buổi Present 30' (lịch đang giả định T2 18h-18h30, T6 19h-19h30), chốt bỏ TIMO 10/10, Piano 17/10, cô Cathy nhận xét kịp trước 7/10 — [[bit-thoi-gian-bieu-hien-tai]] mục câu hỏi.
+- **Bit — đối chiếu giá trị cho luận/phỏng vấn DGS**: chờ Duyên gửi khung giá trị Vietwise / "châu ngọc" để đặt cạnh "delta" của DGS (sự chuyển hoá của mỗi đứa trẻ) và con người thật của Bit — [[bit-dgs-goc-re-truong]] mục 5. Cùng chờ: ngày Bit làm đề thi thử ĐGNL (gợi ý CN 11/10).
 - **Bit — điểm số thật**: 3 kết quả kiểm tra còn thiếu điểm/đánh giá thật (KTTĐ1 Up English,
   Day 10-11 chơi thử, minitest MathSpace B5) — xem bảng "Lịch sử kết quả" ở [[bit-ket-qua-kiem-tra]].
 - **Game Tác tạo — lộ trình**: chờ Duyên gửi tài liệu giá trị Vietwise, giải thích Minewise là gì,
@@ -93,6 +94,8 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
   khi có đợt mở rộng tiếp theo.
 
 ## ⚠️ Lưu ý vận hành cho phiên mới (dễ vấp nếu không biết trước)
+
+- **DGS = Delta Global School** (dgs.org.vn), không phải "Dewey Global School"; "DGS Adventure" là chương trình của DGS đặt tại cơ sở The Dewey Schools. Các phiên cũ từng loại dgs.org.vn khỏi nguồn — sai. Nghiên cứu trường: đào người sáng lập + mô hình gốc trước, xem [[bit-dgs-goc-re-truong]].
 
 - `config/`, `.env`, `requirements.txt` ở gốc vault **không phải rác** — phục vụ Composio (ghi
   Google Sheet khi connector MCP lỗi). Đừng xoá khi dọn dẹp.
