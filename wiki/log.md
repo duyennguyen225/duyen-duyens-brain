@@ -1646,3 +1646,12 @@ Phân vai model (Duyên nhắc 1/10): Haiku tra số liệu vault; Sonnet đánh
 Cập nhật: `bit-dgs-tieu-chi-chon-loc-va-luan` mục 10 mới (chân dung + 4 giá trị, đánh giá Q1-Q5, số liệu câu 1: từ 4 tuổi ~6 năm, 16/40 tiết ≈ 40% học bằng tiếng Anh theo TKB 5CI8, bảng phân bổ 6 câu form 2026); trang mới `bit-dgs-dgnl-phan-tich-de-3-nam-va-ren-viet` (đề 3 năm, 4 dạng, 7 mảng kiến thức, 6 bài rèn, 20 đề luyện soạn mới); `bit-chien-luoc-tong-the` P2 (thi thử #1 CN 11/10 sáng); `bit-thoi-gian-bieu-hien-tai` viết lại lịch 2/10-18/10; `bit-tkb-tuan-chuan` (bóng rổ tháng 10 tại trường T3 thay sân nhà + T6 từ 9/10; Present 30'/buổi; TKB 5CI8).
 
 Quyết định Duyên 1/10: nộp luận viết tay T5 8/10 · câu 2/4/6 Bit tự làm, xin cô nhận xét gấp trước 7/10 · tranh A3 nộp 5/10 · CN 4/10 sáng cả nhà dự hội thảo DGS (câu 3 chốt sau hội thảo) · thi thử 11/10 buổi sáng, GMA chuyển 13-15h · cân nhắc bỏ TIMO 10/10 · 16-17/10 ôn nhẹ (xin nghỉ Toán BG, cân nhắc nghỉ Piano) · CN 18/10 chiều vẫn đi Văn · ảnh 4x6 Duyên lo.
+
+## [2026-10-01] lint | Lịch mới không đè lịch cũ: lập trang lưu trữ lịch tuần + quy tắc bắt buộc trong skill
+
+Duyên phát hiện thời gian biểu hiện tại đè mất lịch tuần cũ (thực tế xảy ra 2 lần: lần 9 ngày 27/9
+đè tuần 21-27/9; lần 10 ngày 1/10 đè tuần 28/9-4/10 và bỏ luôn hàng hôm nay T5 1/10). Lập
+[bit-lich-tuan-luu-tru](cong-viec/bit-lich-tuan-luu-tru.md), khôi phục nguyên văn từ git (`9a4266e`,
+`a2df834`, `cf410c1`) — 14 hàng ngày, kèm dòng "thực tế đã biết". Đưa lại hàng T5 1/10 vào trang lịch
+hiện tại. Đóng gói theo CLAUDE.md "3 tầng": quy tắc bắt buộc → skill `bit-lich-trinh` bước 4a (lý do
++ verify đếm hàng). Link trang mới ở hub Bit + mục lục công việc.

@@ -60,6 +60,17 @@ khung cố định), **dừng lại, nêu rõ xung đột và hỏi Duyên cách
 
 ### 4. Dựng bản cập nhật `bit-thoi-gian-bieu-hien-tai.md`
 
+**4a. BẮT BUỘC trước khi viết lại — lưu trữ lịch cũ, không xoá** (chốt 1/10/2026): mọi hàng ngày
+trong bảng lịch hiện tại mà **đã qua hoặc sắp bị thay** → chép **nguyên văn** (kèm header bảng, dòng
+nguồn "bản lần N, ngày dựng", và dòng "Thực tế" nếu Duyên đã báo khác kế hoạch) lên **đầu**
+[wiki/cong-viec/bit-lich-tuan-luu-tru.md](../../wiki/cong-viec/bit-lich-tuan-luu-tru.md), gom theo
+tuần, mới nhất trên cùng. Hàng của **hôm nay giữ lại** ở trang hiện tại. *Lý do*: 2 lần liên tiếp
+(27/9 và 1/10) lịch mới đè mất lịch tuần cũ, Duyên phải hỏi lại "hôm đó con được xếp làm gì" — chỉ
+còn trong git. *Verify*: sau khi ghi, mở trang lưu trữ đếm đủ số hàng ngày đã chuyển, và trang hiện
+tại vẫn còn hàng của hôm nay.
+
+**4b. Viết lại trang:**
+
 Viết lại toàn bộ trang theo đúng cấu trúc đã có (giữ nguyên các heading: "Đang ở đâu", "Lịch
 tuần", "Mục tiêu tuần này", "Câu hỏi cần Duyên trả lời", "Việc phát sinh (inbox)", "Lịch sử cập
 nhật"):

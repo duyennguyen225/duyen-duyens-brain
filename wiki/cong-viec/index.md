@@ -6,6 +6,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-ke-hoach-thi-lop-6-clc.md](bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC cho Bit, hồ sơ + 5 trường mục tiêu đã có từ Drive, đang chờ xác nhận phạm vi trước khi dựng roadmap. Xem thêm: [hub Bit](../bit.md).
 - [bit-tkb-tuan-chuan.md](bit-tkb-tuan-chuan.md) — TKB tuần của Bit đã dọn gọn (khung cố định + lịch mốc thi tổng hợp trường + kỳ thi ngoài), bản nháp chờ verify. Xem thêm: [hub Bit](../bit.md).
 - [bit-roadmap-on-luyen.md](bit-roadmap-on-luyen.md) — Roadmap ôn luyện 8 chặng thi + lộ trình chi tiết DGS theo bước (nay → hết T12) + thứ tự ưu tiên trường, nguồn cho lịch tự động. Xem thêm: [hub Bit](../bit.md).
+- [bit-lich-tuan-luu-tru.md](bit-lich-tuan-luu-tru.md) — Lưu trữ lịch tuần đã qua của Bit (mới nhất trên cùng; lập 1/10, khôi phục tuần 21-27/9 và 28/9-4/10 từ git). Xem thêm: [hub Bit](../bit.md).
 - [bit-thoi-gian-bieu-hien-tai.md](bit-thoi-gian-bieu-hien-tai.md) — Thời gian biểu tuần hiện tại của Bit, trang sống do skill `bit-lich-trinh` tự cập nhật. Xem thêm: [hub Bit](../bit.md).
 - [bit-dgs-luan-tien-do-va-ho-tro.md](bit-dgs-luan-tien-do-va-ho-tro.md) — Luận DGS: tiến độ Q2/Q3/Q4, quy trình gửi cô Cathy, mốc hết CN 27/9, hướng gợi mở Q4 (covid), việc chờ phiên sau
 - [bit-mathspace-tien-do.md](bit-mathspace-tien-do.md) — Toán MathSpace của Bit: bộ tài liệu Drive (38 PDF), tiến độ tới Q2 B5, điểm minitest đã biết, việc còn thiếu. Xem thêm: [hub Bit](../bit.md).

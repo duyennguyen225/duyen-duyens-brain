@@ -81,10 +81,15 @@ mục Trục lõi) · **22h00 lên giường · 22h30 ngủ** · Chia sẻ gia �
 
 Cần thêm: **1 buổi "đọc liền 6 câu"** kiểm mạch + Bit kể lại từng câu 1-2' không nhìn giấy (T3 6/10 17h30-18h30) · **chép tay 3 buổi** (T2 5/10, T4 7/10 chiều và tối — tính dư) · **xong bản chép cuối trước tối T4 7/10** · dự phòng 6h15 sáng T5 8/10.
 
-### Tuần 28/9–4/10 (phần còn lại): 2/10 – 4/10 · 🔴🔴
+### Tuần 28/9–4/10: T5 1/10 – CN 4/10 · 🔴🔴
+
+Các ngày đã qua của tuần (T2 28/9 – T4 30/9) và bản lịch tuần gốc (lần 9) nằm ở
+[[bit-lich-tuan-luu-tru]] — **không xoá lịch cũ nữa**: mỗi lần dựng lịch mới đều chuyển ngày đã qua
+sang trang lưu trữ.
 
 | Ngày | Sáng – trưa | Chiều (sau 16h) | Lớp / năng khiếu cố định | Tối (sau lớp) | Chia sẻ gia đình |
 |---|---|---|---|---|---|
+| **T5 1/10** (hôm nay) | 7h30-16h00 trường | 16h00-16h40 BTVN · 16h40-17h15 **✍️ Luận** (35 phút): đọc lại câu 5 (Q4 covid) + câu 1 (Q5), đánh dấu chỗ cần làm sắc/rút gọn — chuẩn bị sửa T6 2/10 | **17h30-20h45 MathSpace** | **Không thêm bài** (tối dài) · ghi nhớ MathSpace 5 phút | 20h50-21h15: **10 phút Bit chọn ý tranh** ("nói không + tìm người giúp", Bit tự nghĩ — để T6 phác) + câu Chia sẻ T5 "nói thật/nhận sai điều gì khó nói?" |
 | **T6 2/10** | 7h30-16h00 trường | 16h00-16h30 BTVN/phiếu bài · **16h30-17h10 🎨 Tranh buổi 1**: phác A3 (~40', ý chọn tối T5) · **17h10-17h45 ✍️ Luận**: sửa câu 5 (sắc + rút gọn) → **gửi cô Cathy** (câu 3 chờ sau hội thảo) · 17h45-18h55 nghỉ, ăn nhẹ | **19h00-19h30 Present** (30'): hỏi cô về câu 5; xin cô nhận xét nhanh các lô sắp gửi · **20h00-21h30 Toán Bà Giáo 2** · *Bóng rổ trường: chưa tập tuần này* | Sau Toán: không thêm bài · BT Toán BG2 dời T7 | 21h30-21h50 (rút gọn; "tò mò vì sao?") |
 | **T7 3/10** | **7h45-9h45 UP-ENG** · 10h15-10h40 bài tập UP + ghi chú · **10h45-11h35 ✍️ Luận**: Duyên gợi mở câu 1 (15-20', có số liệu) → Bit sửa/nháp → **gửi cô** · nghỉ trưa | 13h30-14h10 🎮 Ôn tuần Math + Science · 14h10-14h40 BT Toán BG2 · **14h40-15h25 🎨 Tranh buổi 2**: tô màu (45') | **15h45-17h00 Piano** → **17h00-18h30 Võ (Karate)** | **19h15-19h35 ✍️ Duyên gợi mở câu 6 (Karate "delta")** ngay sau Karate — chỉ hỏi + ghi, chưa viết · 19h40-20h00 🎮 game UP-ENG · **20h05-20h50 🎨 Tranh buổi 3**: tô màu tiếp (**cố tô xong phần lớn hôm nay**) | 21h00-21h25 ("ai giúp con, cảm ơn chưa?") |
 | **CN 4/10** | 6h00-7h00 luyện não · **~8h00-11h30 (giờ chưa rõ) cả nhà dự HỘI THẢO DGS** · GMA sáng nghỉ · 11h45-12h45 ăn trưa · 12h45-13h40 nghỉ | **13h40-14h00 Duyên gợi mở câu 2** (3 điều về con) · **14h00-15h15 ✍️ Bit nháp câu 6 + câu 2 → gửi cô** · **15h30-16h30 🎨 Tranh buổi 4** (tô nốt) · 16h30-16h55 nghỉ · *Scratch chiều 4/10: tạm nghỉ* | **17h00-19h00 Văn (Next Nobel)** | 19h30-19h55 ôn nhẹ Văn + bài tập Văn tồn (nếu còn) · **19h55-20h25 🎨 Tranh: hoàn thiện ngắn** (khẩu hiệu, kiểm tra, cất phẳng, không ghi tên trên mặt tranh) | 20h40-21h15: **10' Bit's Take + chọn chuyện hay nhất tuần (kho chuyện chữ ký, kể 60s)** + câu **"Hôm nay ở hội thảo DGS con thấy/nghe điều gì nhớ nhất?"** (ghi đúng lời — chất liệu câu 3) |
@@ -157,6 +162,7 @@ Ghi chú xếp lịch:
 
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
 
+- **2026-10-01 (lần 11)** — Duyên phát hiện lịch mới đè mất lịch cũ → lập [[bit-lich-tuan-luu-tru]] (khôi phục từ git tuần 21-27/9 và tuần 28/9-4/10 bản lần 9); đưa lại hàng **T5 1/10** vào bảng tuần (luận đọc lại câu 5 + 1, MathSpace, tối chọn ý tranh 10 phút). Skill `bit-lich-trinh` thêm bước bắt buộc 4a: chuyển ngày đã qua sang trang lưu trữ trước khi viết lại.
 - **2026-10-01 (lần 10 — lịch 2/10–18/10)** — Thay hẳn lịch tuần 28/9–4/10 bằng lịch 2/10–18/10 (đã qua: bỏ). Đưa vào: luận nộp tay T5 8/10 (6 câu theo form, chép tay 3 buổi, đọc liền 6 câu T3 6/10); tranh (phác T6, tô T7–CN, nộp T2 5/10); luyện hằng ngày trong slot sẵn (việc trao đi, ĐGNL nói, câu Chia sẻ theo thứ, Bit's Take CN); ĐGNL (thi thử sáng 11/10, 4 bài viết + đời sống 12-15/10, taper nhẹ 16-17/10, thi 18/10). Bóng rổ tháng 10 tập ở trường T3 + T6 (từ 9/10); Present 30'/buổi; hội thảo DGS CN 4/10 (GMA sáng nghỉ, Scratch chiều 4/10 nghỉ); câu 3 chốt sau hội thảo; đề xuất bỏ TIMO 10/10; Duyên xin nghỉ nhẹ Toán BG2 16/10; Piano nghỉ 17/10; Văn vẫn đi 18/10.
 - **2026-09-27 (lần 9, tối CN — tuần mới 28/9-4/10)** — Dựng tuần P1 🔴🔴 theo [[bit-chien-luoc-tong-the]]. 6 slot luận cho sửa Q4 + 3 câu còn lại; tranh 3 buổi; Speed Rounds + nhật ký chất liệu vào slot sẵn có; ôn tuần Cambridge dời hẳn T7-CN. Nhắc Duyên: ảnh 4x6 + chọn ngày nộp luận viết tay.
 - **2026-09-27 (lần 8)** — Duyên báo: Q2, Q3 đã gửi cô; tối T7 26/9 có sự cố gia đình nên Bit nghỉ MathSpace, học bù sáng CN 8h30-11h; GMA sáng CN nghỉ; chiều CN nghỉ bóng rổ, giữ Scratch, dời bài tập Văn vào chỗ trống.
