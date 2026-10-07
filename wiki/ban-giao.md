@@ -94,7 +94,7 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
   Trụ Toán" (áp `BitKit.spaceGlowBg`/`glowShadow`, đã có công thức sẵn, khá nhanh) hay để tự nhiên
   khi có đợt mở rộng tiếp theo.
 
-- **Lịch Bit — chờ Duyên (chốt 7/10, chi tiết ở phiên sau)**: nộp luận sáng T5 hay chiều T5/T6 (quyết phương án A hay B); T6 9/10 có tập bóng rổ không; chốt thi TIMO; slot "tương tác tạo giá trị thật" từ 8/10 (game cho bố mẹ + game Bit tự chơi); địa điểm/ai đưa Bit đi ĐGNL 18/10; cô Cathy đã nhận xét đủ chưa. Danh sách đầy đủ ở [[bit-thoi-gian-bieu-hien-tai]] mục câu hỏi.
+- **Lịch Bit — chờ Duyên (chốt 7/10, chi tiết ở phiên sau)**: T6 9/10 có tập bóng rổ không; chốt thi TIMO 90' tối T7 10/10; slot "tương tác tạo giá trị thật" từ 8/10 (game cho bố mẹ + game Bit tự chơi); địa điểm/ai đưa Bit đi ĐGNL 18/10 (8h-11h30). **Luận DGS: hạn nộp thật 12/10, mục tiêu nộp muộn nhất T6 9/10** (lịch xếp phương án A: 4 câu chép tối 7/10, 2 câu T5 8/10). **Nhận xét + tổng hợp bài cô Cathy: để phiên sau.** Danh sách đầy đủ ở [[bit-thoi-gian-bieu-hien-tai]] mục câu hỏi.
 - **Việc dọn của phiên sau**: `wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md` đang là trang tổng quan, các bảng lịch từng tuần đã tách ra trang riêng; skill `bit-lich-trinh` **chưa sửa** để tạo trang tuần mới + version khung chuẩn (hiện vẫn ghi "viết lại trang hiện tại") — cần sửa SKILL.md bước 4 theo quy tắc mới (đây là quy tắc tầng 3 theo CLAUDE.md, đừng để rơi rớt).
 
 ## ⚠️ Lưu ý vận hành cho phiên mới (dễ vấp nếu không biết trước)

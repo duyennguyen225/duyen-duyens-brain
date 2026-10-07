@@ -10,7 +10,7 @@
 - **Present/Speaking 45'**: T2 18h00-18h45, T6 19h00-19h45. **Piano nghỉ đến 12/2026.** Tranh đã bỏ.
 - **TIMO online 90' tối T7 10/10, 20h00-21h30** (nghiêng về thi).
 - **Từ T5 8/10**: bắt đầu giai đoạn ưu tiên *tương tác tạo giá trị thật* (game cho bố mẹ + game Bit tự chơi) — **chưa xếp slot**, chờ Duyên chốt số buổi/giờ.
-- **Luận chép tay**: tối 7/10 Bit **chưa chép câu nào**. Lịch dưới dùng **phương án A** (tối nay 4 câu, 2 câu còn lại sáng/chiều T5, Duyên nộp T5 chiều hoặc T6 9/10). *Giả định* — nếu Duyên phải nộp **sáng T5** thì chuyển **phương án B**: cố chép đủ 6 câu tối nay (xong ~21h40, bỏ Chia sẻ, sáng T5 chỉ dự phòng).
+- **Luận — timeline đã chốt (Duyên 7/10)**: **hạn nộp thật 12/10**; **mục tiêu muộn nhất nộp T6 9/10** để Bit có thời gian sang các chặng sau (ĐGNL, tương tác tạo giá trị). Tối 7/10 Bit **chưa chép câu nào** → lịch dùng **phương án A**: tối nay chép 4 câu (5, 1, 3, 2), T5 8/10 chép câu 4 (sáng) + câu 6 (chiều) + soát, **nộp T5 chiều hoặc muộn nhất T6 9/10**. Không cần phương án B (cố chép đủ 6 câu tối nay) vì không còn ép nộp sáng T5. T2 12/10 chỉ là biên an toàn cuối, không lên kế hoạch dựa vào đó.
 
 ## Lịch
 
@@ -23,7 +23,7 @@
 | **CN 11/10** | 6h00-7h00 luyện não · 7h15-7h50 ăn sáng, chuẩn bị · **🧪 THI THỬ ĐGNL #1 (sáng, giống giờ thi thật, giấy, bấm giờ)**: **8h00-9h30 Anh** · nghỉ 10' · **9h40-10h20 Toán** · nghỉ 5' · **10h25-10h55 Văn TV** · 11h00-12h45 nghỉ, ăn trưa (đề: [production/bit-dgnl-thi-thu-1-de.md](../../production/bit-dgnl-thi-thu-1-de.md)) | **13h00-15h00 GMA/Luyện Não** · 15h30-16h15 Scratch cả nhà (tuỳ chọn) hoặc nghỉ · 16h15-16h55 nghỉ | **17h00-19h00 Văn (Next Nobel)** | 19h30-20h00 **chữa ngắn** thi thử (ghi lỗi + 2-3 bài học, KHÔNG làm thêm đề) · ôn nhẹ Văn · chill | 20h45-21h15 **10' Bit's Take + chọn chuyện hay nhất tuần (kể 60s)** + rà tuần |
 
 ## Việc còn mở của tuần
-- Chờ Duyên: giờ nộp luận thật (quyết A hay B), T6 9/10 có tập bóng rổ không, TIMO thi hẳn chưa, giờ thi thử ĐGNL CN 11/10 (đang giả định 8h00).
+- Chờ Duyên: T6 9/10 có tập bóng rổ không, TIMO thi hẳn chưa, giờ thi thử ĐGNL CN 11/10 (đang giả định 8h00). *(Nhận xét/tổng hợp bài của cô Cathy: làm ở phiên khác.)*
 - Việc "tương tác tạo giá trị thật" từ 8/10: chưa có slot — ứng viên: tối T6 9/10 sau Present (hoặc chiều T6 nếu nghỉ bóng rổ), chiều CN 11/10 thay Scratch.
 
 ## Lịch sử bản này

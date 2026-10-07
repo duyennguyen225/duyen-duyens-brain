@@ -26,7 +26,7 @@ Duyên báo thay đổi. Tầng trên cùng: [[bit-chien-luoc-tong-the]] (mâu t
 ## ⏰ Nhắc Duyên
 
 - **Tối nay (T4 7/10)**: Bit chép tay xong bản cuối 6 câu luận (hạn cứng) · Duyên kiểm ảnh 4x6 đã sẵn sàng.
-- **Trước T5 8/10**: Duyên chuẩn bị **ảnh 4x6** · **T5 8/10**: Duyên đi nộp luận viết tay giờ hành chính (T6 9/10 là ngày dự phòng duy nhất còn lại của cửa sổ 5-9/10).
+- **Trước T5 8/10**: Duyên chuẩn bị **ảnh 4x6** · **T5 8/10 chiều (hoặc muộn nhất T6 9/10)**: Duyên đi nộp luận viết tay giờ hành chính. **Hạn nộp thật 12/10**, mục tiêu muộn nhất T6 9/10 (Duyên chốt 7/10).
 - **T7 10/10**: **TIMO thi online 90', 20h00-21h30 tối** (Duyên báo 7/10) — Duyên nghiêng về cho thi (đã đóng phí); nhắc Duyên chốt thi hẳn hay không, kiểm tra máy/đường truyền trước 20h. Ngày hội đọc sách 5-10/10 diễn ra trong giờ học ở trường (lịch năm học).
 - **12/10 (G1)**: Duyên xác nhận luận + ảnh + hồ sơ đã nộp đủ. English Championship 12-17/10 — chỉ nhắc Bit lịch, không ôn.
 - **T6 16/10**: Duyên **xin nghỉ nhẹ Toán Bà Giáo 2** (tuần taper) — nhắn trước cho thầy/cô.
@@ -103,7 +103,7 @@ Ghi chú xếp lịch:
 
 ## Mục tiêu giai đoạn này (7/10 – 18/10)
 
-1. **Luận DGS nộp đúng hạn T5 8/10**: 6/6 câu có bản chép tay cuối xong tối T4 7/10 · đúng form (1-2 đoạn/câu) · ≥3/6 câu có chi tiết Community. Luật giữ giọng: không ai viết hộ.
+1. **Luận DGS nộp muộn nhất T6 9/10** (hạn thật 12/10): 6/6 câu có bản chép tay cuối (4 câu tối T4 7/10, 2 câu T5 8/10) · đúng form (1-2 đoạn/câu) · ≥3/6 câu có chi tiết Community. Luật giữ giọng: không ai viết hộ.
 2. **Tương tác tạo giá trị thật (từ 8/10)**: có ít nhất 1 trải nghiệm tương tác bố mẹ–Bit và 1 game cho Bit tự chơi trước 18/10 — mức độ chờ Duyên chốt.
 3. **ĐGNL 18/10**: thi thử #1 bấm giờ CN 11/10 làm hết bài · 3 bài viết Anh + 1 bài Văn TV + 2 lần "mảng đời sống" (12-15/10) · taper 16-17/10.
 4. **Trục lõi**: nói/Speed Rounds ≥4 buổi/tuần · nhật ký chất liệu ≥5/7 tối · 1 "Bit's Take" mỗi CN.
@@ -115,7 +115,7 @@ Ghi chú xếp lịch:
 
 1. **Giai đoạn "tương tác tạo giá trị thật" từ 8/10**: mỗi tuần mấy buổi tương tác với bố mẹ (game cho bố mẹ), vào tối/chiều nào, mỗi buổi bao lâu? Game cho Bit tự chơi: dùng đặc tả Game Tác tạo có sẵn ([[game-tac-tao-dac-ta-game-mau]]) hay hướng khác?
 2. **TIMO 10/10 (online 90', 20h-21h30)**: chốt thi hẳn chưa? Lịch đã xếp sẵn; tối đó Chia sẻ dời 21h30-21h50.
-3. **Cô Cathy**: cô đã nhận xét đủ các câu luận chưa (bản chép tay tối nay)? Có cần hỏi thêm gì trước khi nộp T5 8/10?
+3. **Nhận xét/tổng hợp bài của cô Cathy**: làm ở phiên khác (Duyên 7/10).
 4. **Bóng rổ đội tuyển (T3/T4/T6)**: T6 9/10 nghỉ hay tập? Có tập T6 16/10 (tuần taper) không? Từ 19/10 tiếp tục T3+T6 tại trường hay quay lại sân nhà?
 5. **Thi ĐGNL 18/10**: địa điểm, giờ có mặt, ai đưa? Thứ tự môn thi thật (tớ giả định Anh → Toán → Văn)?
 6. **Present 45' sau khi nộp luận (9/10, 12/10, 16/10)**: dùng để (a) Bit nói lại tự nhiên 1-2 câu luận, (b) nhờ cô góp ý bài Anh ĐGNL — đồng ý đề xuất chưa?

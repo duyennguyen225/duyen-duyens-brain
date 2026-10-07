@@ -1661,3 +1661,6 @@ Duyên báo: Present/Speaking chính thức 45'/buổi (T2 18h00-18h45, T6 19h00
 
 ## [2026-10-07] production | Tách lịch Bit theo tuần + khung chuẩn v2
 Theo quy tắc mới của Duyên (mỗi tuần 1 bản lịch riêng; lịch chuẩn đổi → version mới): tạo [bit-lich-tuan-2026-10-05](cong-viec/bit-lich-tuan-2026-10-05.md) (chốt), [bit-lich-tuan-2026-10-12](cong-viec/bit-lich-tuan-2026-10-12.md) (nháp), [bit-tkb-tuan-chuan-v2](cong-viec/bit-tkb-tuan-chuan-v2.md); hoàn nguyên bản v1 đã lỡ sửa tại chỗ. Thêm bóng rổ đội tuyển T4 (T3/T4/T6 16h-17h15 đến hết T10), TIMO 90' tối T7 10/10, ĐGNL CN 18/10 8h-11h30. Luận: Bit chưa chép câu nào tối 7/10 → phương án A (4 câu tối nay, 2 câu T5) — chờ Duyên xác nhận hạn nộp. Còn nợ: sửa skill bit-lich-trinh theo quy tắc mới (ghi ở ban-giao).
+
+## [2026-10-07] production | Chốt timeline luận DGS (đối chiếu lịch tuần)
+Duyên chốt: hạn nộp luận thật **12/10**; mục tiêu muộn nhất **T6 9/10** để Bit sang chặng sau. Lịch tuần 5/10 giữ phương án A (4 câu chép tối 7/10, 2 câu T5 8/10, nộp T5 chiều hoặc T6 9/10), bỏ phương án B. Nhận xét/tổng hợp bài cô Cathy dời sang phiên khác. Cập nhật bit-lich-tuan-2026-10-05, bit-thoi-gian-bieu-hien-tai, ban-giao.
