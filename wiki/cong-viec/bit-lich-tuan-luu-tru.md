@@ -9,6 +9,23 @@ Lập ngày 1/10/2026 sau khi Duyên phát hiện 2 lần lịch mới đè mấ
 **Lưu ý**: đây là **kế hoạch đã lên** cho ngày đó, không phải nhật ký thực tế — chỗ nào thực tế khác
 (nghỉ, đổi giờ) ghi ở dòng "Thực tế" nếu Duyên có báo.
 
+## T5 1/10 – T3 6/10/2026 (bản lần 10-11, dựng 1/10, chuyển sang đây 7/10)
+
+Nguồn: [[bit-thoi-gian-bieu-hien-tai]] bản lần 11 (1/10). Thay đổi giữa chừng đã biết đến 7/10:
+**tranh phòng chống ma tuý đã bỏ** (Duyên báo 7/10: "5/10 đã bỏ qua vẽ") → các buổi 🎨 tranh T6 2/10,
+T7 3/10, CN 4/10 và việc nộp tranh T2 5/10 không còn áp dụng. Present thật là **45'/buổi** (T2
+18h00-18h45, T6 19h00-19h45), không phải 30' như bản lịch này giả định. Các khung khác: chưa có báo
+thực tế khác kế hoạch.
+
+| Ngày | Sáng – trưa | Chiều (sau 16h) | Lớp / năng khiếu cố định | Tối (sau lớp) | Chia sẻ gia đình |
+|---|---|---|---|---|---|
+| **T5 1/10** | 7h30-16h00 trường | 16h00-16h40 BTVN · 16h40-17h15 **✍️ Luận** (35 phút): đọc lại câu 5 (Q4 covid) + câu 1 (Q5), đánh dấu chỗ cần làm sắc/rút gọn — chuẩn bị sửa T6 2/10 | **17h30-20h45 MathSpace** | **Không thêm bài** (tối dài) · ghi nhớ MathSpace 5 phút | 20h50-21h15: **10 phút Bit chọn ý tranh** ("nói không + tìm người giúp", Bit tự nghĩ — để T6 phác) + câu Chia sẻ T5 "nói thật/nhận sai điều gì khó nói?" |
+| **T6 2/10** | 7h30-16h00 trường | 16h00-16h30 BTVN/phiếu bài · **16h30-17h10 🎨 Tranh buổi 1**: phác A3 (~40', ý chọn tối T5) · **17h10-17h45 ✍️ Luận**: sửa câu 5 (sắc + rút gọn) → **gửi cô Cathy** (câu 3 chờ sau hội thảo) · 17h45-18h55 nghỉ, ăn nhẹ | **19h00-19h30 Present** (30'): hỏi cô về câu 5; xin cô nhận xét nhanh các lô sắp gửi · **20h00-21h30 Toán Bà Giáo 2** · *Bóng rổ trường: chưa tập tuần này* | Sau Toán: không thêm bài · BT Toán BG2 dời T7 | 21h30-21h50 (rút gọn; "tò mò vì sao?") |
+| **T7 3/10** | **7h45-9h45 UP-ENG** · 10h15-10h40 bài tập UP + ghi chú · **10h45-11h35 ✍️ Luận**: Duyên gợi mở câu 1 (15-20', có số liệu) → Bit sửa/nháp → **gửi cô** · nghỉ trưa | 13h30-14h10 🎮 Ôn tuần Math + Science · 14h10-14h40 BT Toán BG2 · **14h40-15h25 🎨 Tranh buổi 2**: tô màu (45') | **15h45-17h00 Piano** → **17h00-18h30 Võ (Karate)** | **19h15-19h35 ✍️ Duyên gợi mở câu 6 (Karate "delta")** ngay sau Karate — chỉ hỏi + ghi, chưa viết · 19h40-20h00 🎮 game UP-ENG · **20h05-20h50 🎨 Tranh buổi 3**: tô màu tiếp (**cố tô xong phần lớn hôm nay**) | 21h00-21h25 ("ai giúp con, cảm ơn chưa?") |
+| **CN 4/10** | 6h00-7h00 luyện não · **~8h00-11h30 (giờ chưa rõ) cả nhà dự HỘI THẢO DGS** · GMA sáng nghỉ · 11h45-12h45 ăn trưa · 12h45-13h40 nghỉ | **13h40-14h00 Duyên gợi mở câu 2** (3 điều về con) · **14h00-15h15 ✍️ Bit nháp câu 6 + câu 2 → gửi cô** · **15h30-16h30 🎨 Tranh buổi 4** (tô nốt) · 16h30-16h55 nghỉ · *Scratch chiều 4/10: tạm nghỉ* | **17h00-19h00 Văn (Next Nobel)** | 19h30-19h55 ôn nhẹ Văn + bài tập Văn tồn (nếu còn) · **19h55-20h25 🎨 Tranh: hoàn thiện ngắn** (khẩu hiệu, kiểm tra, cất phẳng, không ghi tên trên mặt tranh) | 20h40-21h15: **10' Bit's Take + chọn chuyện hay nhất tuần (kho chuyện chữ ký, kể 60s)** + câu **"Hôm nay ở hội thảo DGS con thấy/nghe điều gì nhớ nhất?"** (ghi đúng lời — chất liệu câu 3) |
+| **T2 5/10** | **Nộp tranh A3 cho GV Mĩ thuật** (trước giờ học) · 7h30-16h00 trường · mở cửa nộp luận 5-9/10 | 16h00-16h40 BTVN · **16h40-17h00 Duyên gợi mở câu 4** (gia đình) · **17h00-17h30 ✍️ Bit nháp câu 4** · **17h30-17h55 ✍️ sửa câu 3** (sau hội thảo) → **gửi cô câu 3 + 4** | **18h00-18h30 Present** (30'): hỏi cô câu 3, 4, nhận xét các lô trước | 18h30-19h10 ăn tối · **19h10-19h40 ✍️ sửa câu 5, 1** theo nhận xét · **19h40-20h15 ✍️ Chép tay #1** (câu 5, 1) · từ 20h15 chill | 21h00-21h25 ("lúc nào muốn bỏ mà không bỏ?") |
+| **T3 6/10** | 7h30-16h00 trường | **16h00-17h15 🏀 Bóng rổ (tại trường)** · 17h15-17h30 đón, ăn nhẹ · **17h30-18h30 ✍️ Luận**: sửa câu 2, 3, 4, 6 theo nhận xét (~25') + **đọc liền 6 câu** kiểm mạch + **Bit kể lại từng câu 1-2' không nhìn giấy** (Duyên ghi chỗ vấp, chỉ hỏi "vì sao", không sửa giọng) | **20h00-21h00 Toán Bà Giáo 1** | 18h30-19h10 BTVN tối thiểu · 19h10-20h00 ăn, nghỉ · sau Toán: ghi nhớ 5' · BT Toán BG1 dời T4 | 21h10-21h30 (rút gọn: "con trao đi được gì?") |
+
 ## Tuần 28/9 – 4/10/2026 (bản lần 9, dựng tối CN 27/9)
 
 Nguồn: commit `cf410c1`. **T6 2/10 – CN 4/10 của bản này đã bị thay** bởi lịch lần 10 (1/10) — bản

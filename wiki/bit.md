@@ -47,6 +47,9 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-ke-hoach-thi-lop-6-clc.md](cong-viec/bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC, hồ sơ Bit + 5 trường mục tiêu đã có, đang chờ xác nhận phạm vi trước khi dựng roadmap.
 - [bit-tkb-tuan-chuan.md](cong-viec/bit-tkb-tuan-chuan.md) — TKB tuần đã dọn gọn (khung cố định + lịch mốc thi tổng hợp), bản nháp chờ Duyên verify.
 - [bit-roadmap-on-luyen.md](cong-viec/bit-roadmap-on-luyen.md) — Roadmap ôn luyện chia theo 8 chặng thi (neo vào mốc thi thật, mức dồn sức 1-5/chặng), dùng làm nguồn cho lịch tự động.
+- [bit-lich-tuan-2026-10-05.md](cong-viec/bit-lich-tuan-2026-10-05.md) — Lịch tuần 5-11/10 (chốt 7/10). Mỗi tuần một trang riêng.
+- [bit-lich-tuan-2026-10-12.md](cong-viec/bit-lich-tuan-2026-10-12.md) — Lịch tuần 12-18/10 (nháp v1).
+- [bit-tkb-tuan-chuan-v2.md](cong-viec/bit-tkb-tuan-chuan-v2.md) — Khung cố định v2 (7/10: Present 45', Piano nghỉ, bóng rổ T3/T4/T6). v1 giữ nguyên.
 - [bit-lich-tuan-luu-tru.md](cong-viec/bit-lich-tuan-luu-tru.md) — Lưu trữ lịch tuần đã qua (không xoá lịch cũ — skill lập lịch chuyển ngày đã qua vào đây).
 - [bit-thoi-gian-bieu-hien-tai.md](cong-viec/bit-thoi-gian-bieu-hien-tai.md) — Trang sống: thời gian biểu tuần hiện tại, do skill `bit-lich-trinh` tự sinh/cập nhật mỗi tối Chủ nhật + khi có việc phát sinh.
 - [bit-mathspace-tien-do.md](cong-viec/bit-mathspace-tien-do.md) — Toán MathSpace (ôn Toán CLC): bộ tài liệu 38+ PDF trong Drive, tiến độ tới Q2 buổi 5 (17/9), điểm minitest đang chờ. 2 game: "Trạm Vũ Trụ Toán" (3 trạm/13 đề, giữa kì I) và "Ngân Hàng Vũ Trụ" (8 đề/72 câu, Tỉ số % Chuyên đề 2, mới 30/9 — có câu tự điền + tự luận tự chấm).

@@ -17,6 +17,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 | Ngày | Việc chính | Commit |
 |---|---|---|
+| 7/10/2026 | **Chốt lịch Bit theo tuần (lần 12).** Present 45' (T2 18h-18h45, T6 19h-19h45), Piano nghỉ đến 12/2026, tranh bỏ, bóng rổ đội tuyển T3/T4/T6 đến hết T10, TIMO 90' tối T7 10/10, ĐGNL CN 18/10 8h-11h30. **Quy tắc mới: mỗi tuần 1 trang lịch riêng, lịch chuẩn đổi → ra version mới** → [[bit-lich-tuan-2026-10-05]], [[bit-lich-tuan-2026-10-12]], [[bit-tkb-tuan-chuan-v2]]. Luận chép tay: tối 7/10 Bit chưa chép câu nào → xếp phương án A (4 câu tối nay, 2 câu T5) | *(xem git log 7/10)* |
 | 1/10/2026 | **Tiếp nhận vai chiến lược DGS (Opus điều phối, Sonnet/Haiku làm).** Ingest "Tổng hợp viết luận_Bit" + "DGS_Tổng hợp review đề thi" → đánh giá Q1-Q5 + bảng 6 câu form 2026 ([[bit-dgs-tieu-chi-chon-loc-va-luan]] mục 10), trang mới [[bit-dgs-dgnl-phan-tich-de-3-nam-va-ren-viet]], lịch 2-18/10 ([[bit-thoi-gian-bieu-hien-tai]]) | *(xem git log 1/10)* |
 | 1/10/2026 | Game mới "Ngân Hàng Vũ Trụ" (Bit, Tỉ số % Chuyên đề 2, 8 đề/72 câu, engine v5 thêm `mkFill`/`mkEssay`) + 3 vòng sửa liên tiếp cùng ngày: (1) thiếu glow, (2) bố cục lưới phẳng → bản đồ cổng/huy hiệu (tham khảo Bool), (3) "đã dùng BitKit vẫn mờ" → phát hiện BitKit tự nó thiếu 3 kỹ thuật của Speed Rounds #1, thêm `BitKit.btnLedge()` | `dccc65c` |
 | 30/9/2026 | Đúc skill mới `dung-bo-thiet-ke-game` (quy trình dựng bộ màu/phát sáng cho 1 người chơi), phản ánh vào `game-hoa-bai-hoc` + hồ sơ Bit/Bool + kiến trúc Game Tác Tạo + CLAUDE.md | `d820010` |
@@ -92,6 +93,9 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
   Duyên phát hiện, đã vá riêng cho game mới + skeleton v5): hỏi Duyên có muốn retrofit luôn "Trạm Vũ
   Trụ Toán" (áp `BitKit.spaceGlowBg`/`glowShadow`, đã có công thức sẵn, khá nhanh) hay để tự nhiên
   khi có đợt mở rộng tiếp theo.
+
+- **Lịch Bit — chờ Duyên (chốt 7/10, chi tiết ở phiên sau)**: nộp luận sáng T5 hay chiều T5/T6 (quyết phương án A hay B); T6 9/10 có tập bóng rổ không; chốt thi TIMO; slot "tương tác tạo giá trị thật" từ 8/10 (game cho bố mẹ + game Bit tự chơi); địa điểm/ai đưa Bit đi ĐGNL 18/10; cô Cathy đã nhận xét đủ chưa. Danh sách đầy đủ ở [[bit-thoi-gian-bieu-hien-tai]] mục câu hỏi.
+- **Việc dọn của phiên sau**: `wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md` đang là trang tổng quan, các bảng lịch từng tuần đã tách ra trang riêng; skill `bit-lich-trinh` **chưa sửa** để tạo trang tuần mới + version khung chuẩn (hiện vẫn ghi "viết lại trang hiện tại") — cần sửa SKILL.md bước 4 theo quy tắc mới (đây là quy tắc tầng 3 theo CLAUDE.md, đừng để rơi rớt).
 
 ## ⚠️ Lưu ý vận hành cho phiên mới (dễ vấp nếu không biết trước)
 

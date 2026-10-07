@@ -1655,3 +1655,9 @@ Duyên phát hiện thời gian biểu hiện tại đè mất lịch tuần cũ
 `a2df834`, `cf410c1`) — 14 hàng ngày, kèm dòng "thực tế đã biết". Đưa lại hàng T5 1/10 vào trang lịch
 hiện tại. Đóng gói theo CLAUDE.md "3 tầng": quy tắc bắt buộc → skill `bit-lich-trinh` bước 4a (lý do
 + verify đếm hàng). Link trang mới ở hub Bit + mục lục công việc.
+
+## [2026-10-07] production | Lịch Bit lần 12 (7/10–18/10)
+Duyên báo: Present/Speaking chính thức 45'/buổi (T2 18h00-18h45, T6 19h00-19h45; trước giả định 30'), Piano nghỉ đến 12/2026, tranh đã bỏ (5/10), luận chép tay xong tối 7/10 → nộp T5 8/10, TIMO 10/10 online 90' lúc 20h-21h30 (nghiêng về thi), từ 8/10 chuyển sang giai đoạn "tương tác tạo giá trị thật" (game cho bố mẹ + game Bit tự chơi — chưa xếp slot, chờ Duyên). Chuyển lịch 1/10–6/10 (6 hàng ngày) sang [bit-lich-tuan-luu-tru](cong-viec/bit-lich-tuan-luu-tru.md); xoá mục dự án tranh; cập nhật bit-tkb-tuan-chuan (Present 45', Piano nghỉ). Chặng: P1 Hồ sơ DGS → P2 ĐGNL, còn 11 ngày tới ĐGNL 18/10. Câu hỏi chờ Duyên: số buổi/giờ tương tác bố mẹ từ 8/10, chốt thi TIMO, cô Cathy nhận xét, bóng rổ 16/10, địa điểm ĐGNL.
+
+## [2026-10-07] production | Tách lịch Bit theo tuần + khung chuẩn v2
+Theo quy tắc mới của Duyên (mỗi tuần 1 bản lịch riêng; lịch chuẩn đổi → version mới): tạo [bit-lich-tuan-2026-10-05](cong-viec/bit-lich-tuan-2026-10-05.md) (chốt), [bit-lich-tuan-2026-10-12](cong-viec/bit-lich-tuan-2026-10-12.md) (nháp), [bit-tkb-tuan-chuan-v2](cong-viec/bit-tkb-tuan-chuan-v2.md); hoàn nguyên bản v1 đã lỡ sửa tại chỗ. Thêm bóng rổ đội tuyển T4 (T3/T4/T6 16h-17h15 đến hết T10), TIMO 90' tối T7 10/10, ĐGNL CN 18/10 8h-11h30. Luận: Bit chưa chép câu nào tối 7/10 → phương án A (4 câu tối nay, 2 câu T5) — chờ Duyên xác nhận hạn nộp. Còn nợ: sửa skill bit-lich-trinh theo quy tắc mới (ghi ở ban-giao).
