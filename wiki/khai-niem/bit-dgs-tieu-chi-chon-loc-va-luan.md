@@ -358,9 +358,11 @@ Lỗi còn: did things · our hands · went through COVID-19 (viết hoa nhất 
 
 ### 10d. Số liệu câu 1 (Duyên xác nhận 1/10) [CS-nhà]
 
-- Học tiếng Anh từ **4 tuổi** ở mầm non (30'/ngày, về nhà ôn); từ lớp 1 thời lượng như hiện nay → khoảng **6 năm**.
+- Học tiếng Anh từ **4 tuổi** ở mầm non: **~1h/ngày trên lớp, không học thêm** (Duyên sửa 7/10; bản 1/10 ghi nhầm 30'/ngày). Mẹ đồng hành: biến bài cô gửi về thành thẻ bài/trò chơi để ôn cùng con + cùng học Oxford Phonics mỗi ngày. Từ lớp 1 thời lượng như hiện nay → khoảng **6 năm**.
+- **Kids A-Z (tự học ở nhà, Duyên kể 7/10)**: Bit dùng ~4 năm, 15-30'/ngày, tăng dần theo độ dài bài đọc/Level của app. Bit tự nghe-đọc lại, ghi âm rồi nghe lại, làm quiz; mẹ chỉ nhắc giờ vào học, không chỉnh bài (mẹ không phân biệt được nghe-nói đúng sai). Chuỗi ngày liên tục, ba năm đầu: năm 1 (4 tuổi) 2 lần 7 ngày, còn lại cứ 2-3 ngày bỏ 1 ngày; năm 2 (5 tuổi) 3 lần 10 ngày + 1 lần 30 ngày; năm 3 (6 tuổi) 100 ngày và 180 ngày. Các mốc 7/10/30/100/180 ngày là **thử thách mẹ và Bit tự đặt để giữ mục tiêu** (không phải huy hiệu của app, không cần chứng cứ từ app).
+- Thi vào lớp 1 Nguyễn Siêu: có kỳ kiểm tra; Bit ôn với cô giáo hỗ trợ dạng bài ~2 tháng → không viết "tự học để đỗ" hay "không học thêm".
 - TKB lớp 5CI8: **16/40 tiết/tuần** bằng tiếng Anh ≈ **40%** (English 6, Maths 5, Science 5; giáo viên bản ngữ + giáo viên Việt dạy bằng tiếng Anh).
-- Trung tâm: 2h/tuần từ lớp 4. Speaking với cô Cathy: 2 buổi × 30'.
+- Speaking = lớp cô Cathy, học từ **giữa lớp 2**, ~1-1,5h/tuần (hiện 2 buổi × 30'). Trung tâm ôn ngữ pháp: 2h/tuần từ lớp 4.
 - Bit phải **tự nói ra con số** (Duyên gợi mở: hôm qua học môn nào bằng tiếng Anh, mấy tiết?), kèm 1 câu chỗ khó/tiến bộ. Không dùng "50%" và "35-40%" của bản cũ. Lưu ý số 40% ở trường ≠ 70% của DGS (Q1) — không lẫn hai con số.
 
 ### 10e. Bảng phân bổ 6 câu form 2026
@@ -382,6 +384,55 @@ Lỗi còn: did things · our hands · went through COVID-19 (viết hoa nhất 
 - Duyên xin cô Cathy nhận xét gấp (Q5, Q1 mới, Q4 bản sửa) **trước 7/10**.
 - Câu 2, 4, 6 Bit **tự làm**, không đợi cô giao.
 - Hội thảo DGS CN 4/10 → chốt câu 3.
+
+## 11. Chấm bộ 6 bài mới + thang chấm + phân bổ lại (7-8/10/2026)
+
+Nguồn: Sheet "Tổng hợp viết luận_Bit", tab *NEW_Bài luận UPDATE theo đề chuẩn* (6 câu theo đúng đề form). Đánh giá [SL] của AI, đối chiếu 3C + 7 phẩm chất Riverdale–KIPP ([[bit-dgs-goc-re-truong]] mục 4: kiên trì, tự chủ, nhiệt huyết, trí tuệ xã hội, biết ơn, lạc quan, tò mò). **Ngưỡng "đạt" tự đặt: ≥7/10 mỗi câu.**
+
+### 11a. Thang chấm mỗi câu (/10) = 5 tiêu chí × 0-2
+
+| # | Tiêu chí | 2 | 1 | 0 |
+|---|---|---|---|---|
+| 1 | Đúng đề, hình thức | Trả lời đúng điều được hỏi, 1-2 đoạn, số nhất quán | Đúng chủ đề nhưng lệch/dài/thiếu | Không trả lời điều được hỏi, hoặc tự mâu thuẫn |
+| 2 | Chân thật, cụ thể | Có cảnh/chi tiết chỉ Bit mới có | Giọng thật nhưng chung chung | Khuôn mẫu, sáo |
+| 3 | Tư duy, chuyển hoá | Chuỗi nghĩ gì → làm gì → học được gì/khác đi | Có bài học nhưng đứt mắt xích | Chỉ có kết luận |
+| 4 | Phủ giá trị | ≥1 giá trị (3C hoặc phẩm chất) thể hiện bằng hành vi cụ thể | Chỉ tuyên bố/thoáng | Không thấy |
+| 5 | Sẵn sàng phỏng vấn | Kể lại được, không lặp, không sáo | 1-2 điểm rủi ro | Nhiều rủi ro (lặp, sáo, khoe, mâu thuẫn) |
+
+3C và 7 phẩm chất **không chấm số**: đếm bằng chứng ● (có cảnh/hành vi cụ thể) · ◐ (tuyên bố/thoáng) · ○ (không thấy) trên 6 câu. (Các số 6,5/5,5/3,5 nói miệng trước đó là cảm tính — bỏ.)
+
+### 11b. Kết quả bộ 6 bài (trước khi sửa)
+
+Q1 **2** · Q2 **4** · Q3 **7** · Q4 **4** · Q5 **4** · Q6 **8** → trung bình ~4,8/10.
+- **Mảnh vàng, giữ:** Q3 "chỉ so sánh với chính mình trong quá khứ" (= delta bằng lời Bit); Q6 chuyện ba trên tháp (nhìn quanh tìm cái mới); Q4 "from hating to like" (muốn bỏ võ → thích); Q5 "I needed to take care of my sister".
+- **Yếu:** Community (cả bộ chỉ 1 câu "cho" thật), tự chủ, Q5 gần như y bản cũ (đã mất 5 điểm sửa ở 10b), Q2 rơi mất bóng rổ/Goku, giữ đoạn Science "1 phút" dễ nghe như khoe; "full potential" lặp, "help" lặp.
+- **Góc học bổng:** founder muốn "delta lớn, regardless of economic background" → thông điệp mạnh nhất là *"sẽ chuyển hoá nhiều và biết trao lại"*; hiện bài nghiêng "DGS/gia đình giúp con". Luận không điều khiển được mức % hỗ trợ.
+
+### 11c. Q1 sau 3 vòng sửa: 2 → 6 → 8/10
+
+Chất liệu mới: **Kids A-Z** (mục 10d). Còn nên sửa: bỏ "8 years" (Bit sinh 28/11/2016; từ 3 tuổi ≈ 7 năm — hoặc chỉ viết "since I was 3"); năm 1 là 2 lần **7** ngày (bài ghi 10); bỏ chữ "first" ở mốc 30 ngày (năm 2 làm 3×10 ngày rồi mới 30); cắt 4 đoạn → 2 (~200 từ); bỏ "1-2 hours" (trùng 40%) và "with my self-study and grit", câu cuối "…has been progress"; **bỏ đoạn "vì sao English quan trọng"** (đề không hỏi). Giữ: thì động từ khó nhất → "tìm manh mối" → dạy em; câu "trước con nghe rồi mới đọc, giờ không nghe nữa". Ngữ pháp để cô Cathy chữa.
+
+### 11d. Phân bổ 6 câu — ĐỀ XUẤT 7/10 (Duyên chưa chốt rõ; thay phần phân bổ ở 10e)
+
+Mạch: *"tự đi dần dần, nhìn quanh tìm cái mới như ba, biết trao lại"*.
+
+| Câu | Chuyện chính |
+|---|---|
+| Q1 | 16/40 tiết (40%) + mốc học tiếng Anh + Kids A-Z (đường cong 7 → 10/30 → 100/180) + thì động từ/dạy em |
+| Q2 | 3 điều khác loại: (i) Karate muốn bỏ → thích · (ii) Dragon Ball 45'→10-15' · (iii) bóng rổ + đồng đội. Bỏ Science "1 phút" |
+| Q3 | 1 lý do chính: được so với chính mình hôm qua + 1 điều Bit mang đến (CLB). Không kể lại Kids A-Z |
+| Q4 | **Mẹ đồng hành** (biến bài lớp mầm non thành thẻ bài/trò chơi, phonics, chỉ nhắc giờ, không sửa bài vì không phân biệt được đúng sai nghe-nói) — Bit kể bằng điều Bit quan sát ở mẹ với em hiện nay và **ghi rõ là đoán** hồi nhỏ mẹ cũng vậy |
+| Q5 | Covid, 1 cảnh với em Bool (Bit nói/làm gì) |
+| Q6 | Giấc mơ + chuyện ba trên tháp + 1 việc Bit đã làm (Scratch/Robotics); gọt đoạn robot chiến đấu |
+
+**Quy tắc chống trùng cập nhật:** Covid chỉ ở Q5 · Kids A-Z chỉ ở Q1 (Q4 chỉ 1 cụm "mẹ chỉ nhắc giờ", không lặp số) · Bool ở Q1 (dạy tiếng Anh) và Q5 (cách ly) = hai chuyện khác nhau, được · Karate chỉ ở Q2(i) (bỏ khỏi Q4; thay quy tắc "Karate chỉ ở câu 6" của 10e, vì Q6 nay là giấc mơ) · Goku chỉ ở Q2.
+
+### 11e. Luật rút ra (tầng 3 — đang chỉ nằm ở wiki, chưa vào skill)
+
+1. **Giá trị của mẹ** (cột M-O: "trung thực", "phụng sự", "tác tạo"…) chỉ dùng làm câu gợi mở cho Bit; **sự việc** Bit nhớ/quan sát được thì viết được. Lời đoán phải ghi rõ là đoán, không biến thành ký ức.
+2. Không nhồi nhãn "Cognition/Community/siêu nhận thức/grit" — để hành vi nói thay (siêu nhận thức thật của Bit = ghi âm nghe lại, tìm manh mối thì động từ).
+3. Q1 chỉ có việc **trung thực + số liệu**; không ép Community vào Q1.
+4. Các mốc Kids A-Z là **thử thách mẹ và Bit tự đặt** — không đòi chứng cứ từ app.
 
 ## 9. Điểm chưa chắc & việc cần xác minh với trường (hotline 024.7302.2288)
 

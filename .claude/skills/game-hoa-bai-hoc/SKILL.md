@@ -154,6 +154,15 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
     tự điền cả đúng lẫn sai (kiểm tra viền input đổi màu xanh/đỏ đúng), và bấm thử 1 câu tự luận
     (bấm "Xem đáp án mẫu" rồi cả 2 nút tự chấm) để chắc chắn UI hiển thị và điểm số ghi nhận đúng —
     đây là lần đầu 2 loại UI này tồn tại nên dễ có lỗi hiển thị/JS mà chỉ đọc code không bắt được.
+  - **Quy tắc bắt buộc — không bao giờ để nút "Câu tiếp" kẹt khoá (chốt 8/10/2026, sau vụ "Ngân Hàng
+    Vũ Trụ" Duyên báo "không có Next")**: (a) với `mkEssay`, nút Next phải sáng ngay khi học sinh bấm
+    "Xem đáp án mẫu" (bước tự chấm là tuỳ chọn; bỏ qua = tính "cần xem lại"), vì bước tự chấm nằm
+    cuối đáp án dài nên dễ bị bỏ sót; (b) trong `renderQuestion`, câu đã có kết quả (`st.answers.length
+    > idx`, do thoát giữa chừng rồi mở lại) phải mở khoá Next + khoá ô trả lời — nếu không các hàm
+    `answerMC/Fill/Essay` thoát sớm ở guard và học sinh kẹt vĩnh viễn. Cả hai đã vá ở
+    `production/bit-ngan-hang-vu-tru-ti-so-phan-tram.html`; skeleton v5 (raw, chỉ đọc) vẫn còn lỗi nên
+    game mới dựng từ nó phải áp lại. **Verify**: chạy headless Chrome, thử (1) essay → xem đáp án → Next
+    sáng, (2) set `state.units[id].answers=[true]` rồi `renderQuestion()` → Next sáng.
   - Nếu 1 subject/chủ đề có nguồn không kèm lời giải chi tiết từng bước (chỉ có đáp số, như sách bài
     tập MathSpace) — được phép **tự viết lại các bước** miễn đáp số cuối khớp đáp án chính thức, nêu
     rõ đây là "AI viết lại các bước" trong `ref`/ghi chú, không phải bịa thêm cả đáp số.

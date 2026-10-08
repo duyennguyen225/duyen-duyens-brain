@@ -113,7 +113,7 @@ Ghi chú xếp lịch:
 
 ## Câu hỏi cần Duyên trả lời
 
-1. **Giai đoạn "tương tác tạo giá trị thật" từ 8/10**: mỗi tuần mấy buổi tương tác với bố mẹ (game cho bố mẹ), vào tối/chiều nào, mỗi buổi bao lâu? Game cho Bit tự chơi: dùng đặc tả Game Tác tạo có sẵn ([[game-tac-tao-dac-ta-game-mau]]) hay hướng khác?
+1. **Giai đoạn "tương tác tạo giá trị thật" từ 8/10** *(7/10: phần trò chuyện bố mẹ–Bit đã có đề xuất lồng vào slot Chia sẻ sẵn có — [[bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me]]; phần game cho bố mẹ/Bit tự chơi còn mở)*: mỗi tuần mấy buổi tương tác với bố mẹ (game cho bố mẹ), vào tối/chiều nào, mỗi buổi bao lâu? Game cho Bit tự chơi: dùng đặc tả Game Tác tạo có sẵn ([[game-tac-tao-dac-ta-game-mau]]) hay hướng khác?
 2. **TIMO 10/10 (online 90', 20h-21h30)**: chốt thi hẳn chưa? Lịch đã xếp sẵn; tối đó Chia sẻ dời 21h30-21h50.
 3. **Nhận xét/tổng hợp bài của cô Cathy**: làm ở phiên khác (Duyên 7/10).
 4. **Bóng rổ đội tuyển (T3/T4/T6)**: T6 9/10 nghỉ hay tập? Có tập T6 16/10 (tuần taper) không? Từ 19/10 tiếp tục T3+T6 tại trường hay quay lại sân nhà?
