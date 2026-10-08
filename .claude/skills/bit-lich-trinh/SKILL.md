@@ -7,9 +7,12 @@ description: Tự sinh/cập nhật thời gian biểu hiện tại của Bit (c
 
 Skill này vận hành phần "Sống theo lịch" + "Verify lịch trình" của vòng lặp đã thiết kế ở
 [wiki/quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md](../../wiki/quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md).
-Đầu ra luôn là bản cập nhật của
-[wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md](../../wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md)
-— trang "sống" duy nhất Duyên cần mở để biết tuần này thế nào.
+Đầu ra gồm **2 phần** (quy tắc Duyên chốt 7/10/2026 — *mỗi tuần một trang lịch riêng*):
+1. **Trang lịch của tuần** `wiki/cong-viec/bit-lich-tuan-<ngày T2>.md` (vd `bit-lich-tuan-2026-10-12.md`)
+   — bảng ngày-theo-ngày của đúng tuần đó. Tuần đã qua thì **giữ nguyên, không sửa**.
+2. [wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md](../../wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md)
+   — trang tổng quan "sống": đang ở đâu, nhắc Duyên, mục tiêu, câu hỏi, inbox, và link tới các trang
+   tuần. **Không** chứa bảng lịch từng ngày của tuần nào.
 
 Chạy skill này khi:
 - Đến tối Chủ nhật hàng tuần (tác vụ định kỳ, xem mục "Tác vụ định kỳ" cuối file).
@@ -24,13 +27,14 @@ Chạy skill này khi:
    "Tư duy & Giọng riêng", quy tắc ngân sách tải. Mâu thuẫn với trang khác thì trang này thắng.
    **Mỗi lần chạy, đọc mục "Lịch nhắc Duyên"**: mọi dòng có mốc rơi vào tuần sắp tới (hoặc đã quá
    mà chưa đánh dấu xong) → chép vào mục "⏰ Nhắc Duyên" của thời gian biểu.
-1. [wiki/cong-viec/bit-tkb-tuan-chuan.md](../../wiki/cong-viec/bit-tkb-tuan-chuan.md) — khung cố
-   định hàng tuần + lịch mốc thi gốc (nguồn sự thật cho phần "cố định").
+1. **Khung cố định bản mới nhất** — hiện là [bit-tkb-tuan-chuan-v2](../../wiki/cong-viec/bit-tkb-tuan-chuan-v2.md)
+   (v1 [bit-tkb-tuan-chuan](../../wiki/cong-viec/bit-tkb-tuan-chuan.md) giữ nguyên làm lịch sử; mục 2 mốc
+   thi gốc vẫn ở v1). Hub tổng quan luôn ghi phiên bản đang dùng — kiểm tra ở đó trước.
 2. [wiki/cong-viec/bit-roadmap-on-luyen.md](../../wiki/cong-viec/bit-roadmap-on-luyen.md) — 8 chặng
    thi, mức dồn sức từng chặng (nguồn sự thật cho phần "chặng hiện tại đang ở đâu").
 3. [wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md](../../wiki/cong-viec/bit-thoi-gian-bieu-hien-tai.md)
-   — bản hiện tại, sẽ bị ghi đè bởi lần chạy này (đọc trước để biết mục tiêu tuần trước, việc phát
-   sinh chưa xử lý, lịch sử cập nhật).
+   — trang tổng quan, sẽ được cập nhật bởi lần chạy này (đọc trước để biết mục tiêu tuần trước, việc
+   phát sinh chưa xử lý, lịch sử cập nhật, và **danh sách trang tuần đã có**).
 4. [wiki/quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md](../../wiki/quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md)
    — quy trình 4 bước, nguyên tắc "không đặt mục tiêu trước khi verify".
 
@@ -58,42 +62,57 @@ nếu chưa verify xong 3 nguồn**: khung cố định, lịch mốc thi tuần
 phát hiện xung đột (2 việc cùng giờ, mốc thi trùng buổi năng khiếu cố định, việc phát sinh đè lên
 khung cố định), **dừng lại, nêu rõ xung đột và hỏi Duyên cách xử lý** — không tự ý quyết định thay.
 
-### 4. Dựng bản cập nhật `bit-thoi-gian-bieu-hien-tai.md`
+### 4. Dựng trang tuần + cập nhật trang tổng quan
 
-**4a. BẮT BUỘC trước khi viết lại — lưu trữ lịch cũ, không xoá** (chốt 1/10/2026): mọi hàng ngày
-trong bảng lịch hiện tại mà **đã qua hoặc sắp bị thay** → chép **nguyên văn** (kèm header bảng, dòng
-nguồn "bản lần N, ngày dựng", và dòng "Thực tế" nếu Duyên đã báo khác kế hoạch) lên **đầu**
-[wiki/cong-viec/bit-lich-tuan-luu-tru.md](../../wiki/cong-viec/bit-lich-tuan-luu-tru.md), gom theo
-tuần, mới nhất trên cùng. Hàng của **hôm nay giữ lại** ở trang hiện tại. *Lý do*: 2 lần liên tiếp
-(27/9 và 1/10) lịch mới đè mất lịch tuần cũ, Duyên phải hỏi lại "hôm đó con được xếp làm gì" — chỉ
-còn trong git. *Verify*: sau khi ghi, mở trang lưu trữ đếm đủ số hàng ngày đã chuyển, và trang hiện
-tại vẫn còn hàng của hôm nay.
+**Nguyên tắc bất biến** (Duyên chốt 7/10/2026 — *lý do*: lịch mới đã 3 lần đè mất lịch cũ — 27/9,
+1/10, 7/10 — và Duyên phải hỏi lại "hôm đó con được xếp làm gì"; riêng 7/10 một phiên còn edit thẳng
+khung chuẩn): **không bao giờ ghi đè lịch của tuần đã qua, và không edit đè khung chuẩn đã dùng.**
+Thay đổi nào cũng ra **bản mới**, bản cũ còn nguyên để tra lại.
 
-**4b. Viết lại trang:**
+**4a. Trang lịch tuần** — xác định T2 của tuần cần dựng (vd 12/10/2026):
+- Chưa có `bit-lich-tuan-<T2>.md` → **tạo mới** theo cấu trúc của [bit-lich-tuan-2026-10-12](../../wiki/cong-viec/bit-lich-tuan-2026-10-12.md):
+  tiêu đề + dòng "bản mới theo tuần" kèm link khung chuẩn / tuần trước / tổng quan, "Mọi ngày", "Khung
+  tuần này", bảng 7 ngày (Sáng-trưa · Chiều · Lớp/năng khiếu · Tối · Chia sẻ), "Việc còn mở", "Lịch
+  sử bản này".
+- Đã có trang của tuần đó (nháp hoặc chốt) mà Duyên báo đổi → **tạo `bit-lich-tuan-<T2>-v2.md`** (v3...
+  nếu tiếp), ghi ở đầu trang mới "thay v1 vì <lý do>", và cập nhật link ở trang tổng quan sang bản mới
+  nhất (giữ link bản cũ trong dòng lịch sử). **Không sửa trang v1.**
+- Duyên báo "hôm đó thực tế khác kế hoạch" cho tuần đã qua → ghi vào **trang tuần của tuần đó** dưới
+  dạng dòng "Thực tế:" thêm vào (chỉ thêm, không sửa kế hoạch gốc) — đây là ngoại lệ duy nhất được
+  chạm vào trang tuần đã qua.
+- Nếu khung cố định (giờ lớp, năng khiếu, tiết thể thao) đổi: tạo **`bit-tkb-tuan-chuan-v<N+1>.md`**
+  mới từ bản mới nhất, không edit bản cũ; trang tuần mới trỏ về version mới; cập nhật hub
+  `wiki/cong-viec/index.md` và `wiki/bit.md`.
+- Nội dung bảng tuần: khung cố định + nếu chặng hiện tại có mức dồn sức ≥ 3, thêm trọng tâm ôn thi vào
+  các khung trống (tối sau 19h ngày không có năng khiếu, cuối tuần) — **không bao giờ đè lên
+  Karate/bóng rổ**, có thể đề xuất giãn Piano/MathSpace nếu chặng đang dồn sức 5. Việc phát sinh đã
+  xử lý thì chèn thẳng vào đúng ô, xoá khỏi inbox ở tổng quan.
 
-Viết lại toàn bộ trang theo đúng cấu trúc đã có (giữ nguyên các heading: "Đang ở đâu", "Lịch
-tuần", "Mục tiêu tuần này", "Câu hỏi cần Duyên trả lời", "Việc phát sinh (inbox)", "Lịch sử cập
-nhật"):
+*Verify*: (1) `git diff --stat` — **không có dòng nào** của trang tuần cũ hay `bit-tkb-tuan-chuan*.md`
+cũ bị sửa/xoá (trừ dòng "Thực tế:" thêm vào); (2) mở trang tuần mới, đếm đủ 7 hàng ngày; (3) trang
+tổng quan có link tới trang tuần mới.
 
-- **Đang ở đâu**: tuần hiện tại, chặng hiện tại (link tới đúng mục trong roadmap), mức dồn sức,
-  đếm ngược mốc thi gần nhất, việc phát sinh chưa xử lý (nếu còn).
-- **Lịch tuần**: khung cố định (bất biến trừ khi có việc phát sinh áp dụng đúng tuần này) + nếu
-  chặng hiện tại có mức dồn sức ≥ 3, thêm cột/dòng "trọng tâm ôn thi tuần này" xếp vào các khung
-  giờ trống còn lại (tối sau 19h các ngày không có năng khiếu cố định, cuối tuần) — **không bao
-  giờ đè lên Karate/bóng rổ**, có thể đề xuất giãn Piano/MathSpace nếu chặng đang dồn sức 5.
-  Việc phát sinh đã xử lý thì chèn thẳng vào đúng ô, xoá khỏi mục inbox.
-- **Mục tiêu tuần này**: 2-3 trọng tâm bám sát chặng hiện tại + môn đang yếu (Văn, thì động từ
-  tiếng Anh — xem [[bit-ke-hoach-thi-lop-6-clc]] mục 2) hoặc mốc thi sắp tới. Nếu chưa đủ thông
-  tin để tự đặt (VD: chưa biết Bit muốn ôn gì tuần này), để trống và chuyển câu hỏi sang mục dưới
-  thay vì tự bịa mục tiêu.
-- **Câu hỏi cần Duyên trả lời**: tối đa 3-4 câu, cụ thể, chỉ hỏi cái thật sự cần để chốt tuần này
-  hoặc cái đang là khoảng trống dữ liệu quan trọng (đặc biệt: lịch thi thật NTT/Cầu Giấy/Giảng Võ
-  2 — xem cảnh báo trong `bit-roadmap-on-luyen.md`, hỏi định kỳ cho đến khi có tin).
-- **Việc phát sinh (inbox)**: chỉ giữ lại việc mới phát sinh sau lần cập nhật này, chưa kịp xếp
-  vào lịch (nếu có).
-- **Lịch sử cập nhật**: thêm 1 dòng mới lên đầu (ngày + tóm tắt 1 câu thay đổi gì), giữ tối đa 8
-  dòng gần nhất, xoá dòng cũ nhất nếu vượt quá.
-- Cập nhật dòng "Cập nhật lần cuối" ở đầu trang.
+**4b. Trang tổng quan `bit-thoi-gian-bieu-hien-tai.md`** — giữ các heading hiện có (xem trang), chỉ
+cập nhật nội dung:
+
+- **Dòng "Cập nhật lần cuối"** ở đầu trang + **Đang ở đâu**: tuần hiện tại, chặng hiện tại (link đúng
+  mục trong roadmap), mức dồn sức, đếm ngược mốc thi gần nhất, việc phát sinh chưa xử lý.
+- **⏰ Nhắc Duyên**: chép các dòng "Lịch nhắc Duyên" của chiến lược tổng thể có mốc trong tuần sắp
+  tới; xoá nhắc đã qua.
+- **Lịch từng tuần**: mục link tới các trang tuần (thêm tuần mới, ghi rõ bản nào đang dùng). Không
+  dán bảng ngày vào đây.
+- **Mục tiêu giai đoạn/tuần**: 2-3 trọng tâm bám sát chặng hiện tại + môn đang yếu (Văn, thì động từ
+  tiếng Anh — xem [[bit-ke-hoach-thi-lop-6-clc]] mục 2) hoặc mốc thi sắp tới. Chưa đủ thông tin thì
+  để trống và chuyển thành câu hỏi, đừng bịa.
+- **Câu hỏi cần Duyên trả lời**: tối đa 3-4 câu mới, cụ thể (trang có thể đang dài hơn — dọn câu đã
+  được trả lời). Giữ câu về lịch thi thật NTT/Cầu Giấy/Giảng Võ 2 cho đến khi có tin.
+- **Việc phát sinh (inbox)**: chỉ giữ việc chưa kịp xếp vào lịch tuần nào.
+- **Lịch sử cập nhật**: thêm 1 dòng lên đầu (ngày + 1 câu thay đổi gì, có link trang tuần mới), giữ
+  tối đa 8 dòng gần nhất.
+
+*Legacy*: [bit-lich-tuan-luu-tru](../../wiki/cong-viec/bit-lich-tuan-luu-tru.md) chỉ chứa lịch trước
+7/10/2026 (từ thời lịch còn nằm chung một trang). Từ nay không thêm vào đó; nếu thấy trang tổng quan
+còn sót bảng ngày kiểu cũ thì chuyển nguyên văn sang trang tuần tương ứng.
 
 ### 5. Ghi log
 
@@ -130,9 +149,9 @@ trang đã cập nhật.
   (bỏ nhãn "tạm gác"), rồi dựng lại phần lịch/roadmap liên quan.
 - **Reflection không phải chấm điểm** — nếu mục "Mục tiêu tuần này" của tuần trước chưa đạt, ghi
   nhận trung tính trong log, không diễn giải thành thất bại.
-- Nếu 1 nguồn (TKB chuẩn, roadmap) tự nó có thay đổi lớn (VD: trường công bố lịch thi mới), cập
-  nhật thẳng vào trang nguồn đó (`bit-tkb-tuan-chuan.md` hoặc `bit-roadmap-on-luyen.md`) trước,
-  rồi mới chạy tiếp bước 4 — không chỉ vá vào bản thời gian biểu hiện tại.
+- Nếu 1 nguồn tự nó có thay đổi lớn (VD: trường công bố lịch thi mới): với `bit-roadmap-on-luyen.md`
+  thì cập nhật thẳng trước rồi chạy tiếp bước 4; với khung chuẩn thì **ra version mới** (4a), không
+  edit bản cũ. Đừng chỉ vá vào trang tổng quan.
 
 ## Tác vụ định kỳ
 
