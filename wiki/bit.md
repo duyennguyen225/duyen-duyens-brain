@@ -59,6 +59,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 ## Khái niệm
 
 - [bit-dgs-luan-tien-do-va-ho-tro.md](cong-viec/bit-dgs-luan-tien-do-va-ho-tro.md) — **Luận DGS: tiến độ & hỗ trợ** (chốt 24/9): mốc Q2-Q3-Q4, quy trình gửi cô Cathy, gợi mở Q4, việc chờ phiên sau
+- [bit-dgs-tim-gi-o-mot-dua-tre.md](khai-niem/bit-dgs-tim-gi-o-mot-dua-tre.md) — **Tóm tắt 1 trang**: DGS tìm gì ở một đứa trẻ (đọc trước khi chấm/làm rõ luận).
 - [bit-dgs-tieu-chi-chon-loc-va-luan.md](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md) — **Hồ sơ DGS**: định hướng 3C của trường, tiêu chí chọn lọc theo từng vòng, 10 tiêu chí làm nổi bật trong luận của Bit + ma trận 6 câu + đánh giá 3 bài Q1-Q3 của Bit + nhận xét cô Cathy + outline Q4 (cập nhật 2026-09-24); mục 10 (2026-10-01): chân dung + 4 giá trị, đánh giá Q1-Q5, bảng phân bổ 6 câu form 2026.
 - [bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md](khai-niem/bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md) — **Toán MathSpace lớp 5**: bản đồ 2 chuyên đề (phân số/hỗn số/lời văn; số thập phân/%), chìa khoá từng dạng (khử liên tiếp, 3 dạng hai tỉ số, công việc chung, tỉ lệ), nguồn đề thi thật.
 - [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động + cấu trúc viết lại câu (sentence transformation), tổng hợp từ giáo trình Up English.
@@ -71,6 +72,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 
 - [bit-quy-trinh-len-lich-va-muc-tieu.md](quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md) — Vòng lặp cung cấp thông tin → verify lịch → đặt mục tiêu tuần/ngày → reflection ngày/tuần/tháng.
 - [bit-quy-trinh-dieu-phoi-chien-luoc.md](quy-trinh/bit-quy-trinh-dieu-phoi-chien-luoc.md) — 5 lớp pipeline chiến lược → hành động + phân việc 3 bên (Duyên quyết / tớ làm trực tiếp / agent nền) + nguyên tắc escalate.
+- [bit-luan-q2-buoi-hoi-chan-dung.md](quy-trinh/bit-luan-q2-buoi-hoi-chan-dung.md) — Kịch bản buổi hỏi chân dung cho câu 2 luận DGS (8/10): hỏi Bit trước, soát giá trị sau.
 - [bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md](quy-trinh/bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md) — Giai đoạn "tương tác tạo giá trị thật" từ 8/10 (phần trò chuyện bố mẹ–Bit): 8 cổng chủ đề từ giá trị DGS, xếp vào các tối 8-18/10, bản đề xuất chờ Duyên.
 - [gia-dinh-giao-tiep-cam-xuc.md](quy-trinh/gia-dinh-giao-tiep-cam-xuc.md) — Bản nháp quy tắc giao tiếp/cảm xúc giữa Bit-Bool-ba mẹ, chờ Duyên góp ý. Xem thêm: [hub Bool](bool.md).
 

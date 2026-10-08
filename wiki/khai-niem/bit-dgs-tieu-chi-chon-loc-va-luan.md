@@ -419,7 +419,7 @@ Mạch: *"tự đi dần dần, nhìn quanh tìm cái mới như ba, biết trao
 | Câu | Chuyện chính |
 |---|---|
 | Q1 | 16/40 tiết (40%) + mốc học tiếng Anh + Kids A-Z (đường cong 7 → 10/30 → 100/180) + thì động từ/dạy em |
-| Q2 | 3 điều khác loại: (i) Karate muốn bỏ → thích · (ii) Dragon Ball 45'→10-15' · (iii) bóng rổ + đồng đội. Bỏ Science "1 phút" |
+| Q2 | ~~3 điều khác loại: (i) Karate muốn bỏ → thích · (ii) Dragon Ball 45'→10-15' · (iii) bóng rổ + đồng đội. Bỏ Science "1 phút"~~ **ĐÃ THAY 8/10 — xem 11f** (đi từ chân dung Bit, không từ chất liệu có sẵn) |
 | Q3 | 1 lý do chính: được so với chính mình hôm qua + 1 điều Bit mang đến (CLB). Không kể lại Kids A-Z |
 | Q4 | **Mẹ đồng hành** (biến bài lớp mầm non thành thẻ bài/trò chơi, phonics, chỉ nhắc giờ, không sửa bài vì không phân biệt được đúng sai nghe-nói) — Bit kể bằng điều Bit quan sát ở mẹ với em hiện nay và **ghi rõ là đoán** hồi nhỏ mẹ cũng vậy |
 | Q5 | Covid, 1 cảnh với em Bool (Bit nói/làm gì) |
@@ -427,12 +427,69 @@ Mạch: *"tự đi dần dần, nhìn quanh tìm cái mới như ba, biết trao
 
 **Quy tắc chống trùng cập nhật:** Covid chỉ ở Q5 · Kids A-Z chỉ ở Q1 (Q4 chỉ 1 cụm "mẹ chỉ nhắc giờ", không lặp số) · Bool ở Q1 (dạy tiếng Anh) và Q5 (cách ly) = hai chuyện khác nhau, được · Karate chỉ ở Q2(i) (bỏ khỏi Q4; thay quy tắc "Karate chỉ ở câu 6" của 10e, vì Q6 nay là giấc mơ) · Goku chỉ ở Q2.
 
-### 11e. Luật rút ra (tầng 3 — đang chỉ nằm ở wiki, chưa vào skill)
+### 11e. Luật rút ra (tầng 3 — đã đúc vào skill `bit-luan-dgs` 8/10)
 
 1. **Giá trị của mẹ** (cột M-O: "trung thực", "phụng sự", "tác tạo"…) chỉ dùng làm câu gợi mở cho Bit; **sự việc** Bit nhớ/quan sát được thì viết được. Lời đoán phải ghi rõ là đoán, không biến thành ký ức.
 2. Không nhồi nhãn "Cognition/Community/siêu nhận thức/grit" — để hành vi nói thay (siêu nhận thức thật của Bit = ghi âm nghe lại, tìm manh mối thì động từ).
 3. Q1 chỉ có việc **trung thực + số liệu**; không ép Community vào Q1.
 4. Các mốc Kids A-Z là **thử thách mẹ và Bit tự đặt** — không đòi chứng cứ từ app.
+5. *(thêm 8/10)* **Cổng "đúng đề"**: tiêu chí 1 = 0 thì tổng tối đa 5/10. Chấm theo **đề form**, không theo đề của lớp cô Cathy (số Q của cô ≠ số câu form, xem 7f).
+6. *(thêm 8/10)* **Với câu hỏi về con người (Q2, Q6): chân dung trước, giá trị sau.** Không chọn chuyện để lấp slot 3C/giá trị DGS; hỏi Bit để có chân dung, rồi mới soát 3C và 7 phẩm chất như bước kiểm tra. Lý do: bản Q2 8/10 thành bản gói lại, mơ hồ, trùng chất liệu.
+7. *(thêm 8/10)* Điều mẹ/người lớn quan sát về Bit là **giả thuyết**; chỉ vào bài khi Bit tự xác nhận bằng lời và chuyện của mình. Điều Bit chưa muốn kể thì bỏ.
+
+*(Tầng 3: luật 1-7 đã đúc vào skill [bit-luan-dgs](../../.claude/skills/bit-luan-dgs/SKILL.md) ngày 8/10, kèm bước verify bắt buộc.)*
+
+### 11f. Q2: chấm lại + đổi cách tiếp cận "chân dung trước, giá trị sau" (8/10/2026)
+
+**Phát hiện.** Bản Q2 trong Sheet (sửa 8/10 lúc 11h20) là bản gói lại 3 mảnh từ câu khác: Science "1 phút" (bài "Amazing Afternoon" của lớp cô), tiếng Anh (Q1), võ (Q4); một câu lặp nguyên văn hai lần. Hai nguyên nhân gốc, do Duyên chỉ ra: (1) Bit gói nội dung đã nêu ở các mục khác để kịp sắp xếp nên mơ hồ, cả ba ý cùng một loại ("môn con học/luyện"); (2) Bit đã làm theo đề "Tell us a story" của cô, khi sửa theo đề form thì bám ý câu cũ. Bảng 11b/11d của AI mắc cùng lỗi: chấm và phân bổ xuất phát từ **chất liệu có sẵn**, chưa đối chiếu đề form; phương án "3 điều = Cognition/Character/Community" lại đi từ giá trị DGS rồi tìm chuyện cho vừa — đã rút.
+
+**Chấm lại** (đọc nguyên văn Sheet 8/10; Q1 giữ 8 vì bản viết lại chưa nằm trong Sheet):
+
+| Câu | Cũ | Mới | Lý do |
+|---|---|---|---|
+| Q1 | 8 | 8 | — |
+| Q2 | 4 | **3** | Lạc đề, ba ý cùng loại, lặp câu, trùng Q1/Q4/Q6, đoạn Science dễ bị hỏi vặn |
+| Q3 | 7 | **6** | Vẫn có mảnh vàng "so với chính mình trong quá khứ"; nhưng "leadership and project management mindset", "individuality", "full potential" là giọng người lớn/từ khoá trường (luật 11e-2) |
+| Q4 | 4 | 4 | Đề hỏi gia đình, bài kể chuyện võ; "game sense" mơ hồ |
+| Q5 | 4 | 4 | Gần như y bản cũ |
+| Q6 | 8 | **7** | Chuyện ba trên tháp vẫn hay; bài ~280 từ, hai ước mơ chồng, câu "Vietnam is fighting…" cần hỏi lại Bit |
+
+Trung bình ≈ 5,3/10. Cổng "đúng đề" mới ở luật 11e-5.
+
+**Cách tiếp cận Q2 mới.** Trong chuỗi 6 câu: Q1 nền thật thà → **Q2 "con là người thế nào"** → Q3 "hợp DGS ở đâu". Q2 chỉ nên chứa tính cách, cách nghĩ, cách làm của Bit — không chứa môn học hay hoạt động. Quy trình: hỏi Bit hai câu ("Con muốn người chưa biết con biết 3 điều gì?" và "Bạn thân tả con cho người lạ thì nói gì?") → ghi đúng lời → Bit chọn 3 điều khác loại, kể lại được 2 phút → **sau cùng** mới soát 3C/7 phẩm chất. Rào chắn: ba điều không cùng loại tài năng (ít nhất một điều về con người, không phải năng lực); không cho Bit xem bài cũ; điều lấy từ "lời bạn" vẫn cần chuyện Bit tự nhớ. Kịch bản buổi hỏi: [bit-luan-q2-buoi-hoi-chan-dung](../quy-trinh/bit-luan-q2-buoi-hoi-chan-dung.md).
+
+**Chân dung theo mẹ (Duyên, 8/10) — giả thuyết chờ Bit xác nhận:**
+1. **Bền chí, rèn đều mỗi ngày, không phải năng khiếu bẩm sinh** (tiếng Anh, Karate, bóng rổ, Science, Scratch — "từ chưa biết gì thành người ưu tú"). Không trùng Q1 nếu Q2 chỉ nói *cách Bit làm mọi thứ* và kể **một lĩnh vực chưa dùng** (bóng rổ là ứng viên; xem "Bổ sung bóng rổ" ngay dưới), không nêu tiếng Anh hay Karate, không liệt kê năm lĩnh vực (thành danh sách thành tích), không dùng chữ "châu ngọc" (ẩn dụ của mẹ). Q1, Q4, Q2 là ba bối cảnh của cùng một hành vi — đúng nguyên tắc mạch 6b: cùng hành vi được lặp, cùng chuyện thì không.
+2. **Tò mò, ham học, thích quan sát cái có logic** (Toán, Science, Robotics/Scratch); nhớ và giải thích được cả quy trình tuần hoàn máu. Chất liệu tốt vì phỏng vấn thử được ngay (giám khảo bảo "giải thích thử"). Không trùng Q6 nếu Q2 là *tò mò vận hành thế nào* (quan sát, nhớ, giải thích), Q6 là *tò mò để làm gì* (ước mơ, ba trên tháp).
+3. **Tư duy nhanh, khó chấp nhận cái chưa lý giải được → dễ bực, khó gọi tên cảm xúc, xung đột với mẹ và em; đang học nói ra cảm xúc, kết nối với mẹ và em.** Điều riêng nhất, không câu nào khác có, người ngoài chỉ thấy "trầm tính". Hợp chữ *candidly* và "delta". Rào: phần *nguyên nhân* (tư duy nhanh) là cách đọc của người lớn — Bit chỉ viết phần cảm nhận và việc đã làm; chỉ viết cách xử lý **Bit đang làm thật** (phỏng vấn sẽ hỏi "bây giờ con làm gì khi bực?"); giữ nhẹ, không drama, không đổ lỗi; Bool đã ở Q1 và Q5 nên điều này nghiêng về mẹ; Bit đồng ý mới đưa vào.
+
+**Sợi chỉ chung:** điều 2 và 3 là hai mặt của một gốc — "cần hiểu cho ra lẽ" (hiểu được thì mê, chưa hiểu thì bực); bền chí là cách Bit xử lý cả hai. Thứ tự gợi ý (Bit quyết): tò mò → khi chưa hiểu thì bực và tập gọi tên cảm xúc → tập đều từng chút (kể bằng bóng rổ), có thể khép bằng "tập cả cảm xúc giống tập bóng" nếu chính Bit thấy đúng.
+
+**Cách chia chốt (Duyên, 8/10):** Q1 nhấn **bền chí** (tiếng Anh) · Q2 điều bóng rổ nhấn **đồng đội** (bền chí chỉ một cụm) · Q2 điều 3 nhấn **hiểu mình, gọi tên cảm xúc, kết nối với "đội" gia đình** · Q2 còn điều **tò mò**. Lợi: bóng rổ không phải gánh hai việc; bền chí không lặp ba lần (Q1, Q2, Q4); Karate (cá nhân, Q4) và bóng rổ (tập thể, Q2) kể hai điều khác nhau nên không trùng. Rào: hai điều "đội" (sân bóng và nhà) không được cùng kết bằng "hiểu người khác" (lặp ý); mối nối "gia đình cũng là một đội" là khung của mẹ — chỉ viết nếu Bit tự nói; điều 3 chỉ viết cách xử lý Bit đang làm thật. Thứ tự gợi ý: tò mò → bóng rổ → chuyện bực ở nhà (nếu Bit thấy mối nối), hoặc tò mò → bực → bóng rổ (nếu Bit muốn tách); Bit chọn.
+
+**Bổ sung bóng rổ (Duyên, 8/10) [CS-nhà]:** Bit tập bóng rổ **từ 3 tuổi** (~7 năm), đều đặn đến nay, **vừa chính thức vào đội tuyển trường**. Góc mẹ vẫn chia sẻ với Bit: bóng rổ khác Karate vì là **môn tập thể** — học *hiểu mình* (kỹ năng cá nhân) và *hiểu đồng đội* (phối hợp trên sân); giỏi cá nhân chưa đủ, cả đội cùng tốt mới có kết quả. Đánh giá của AI:
+- Đây là chất liệu **Community thật, không phải lấp slot**: bằng chứng hành vi (đội, phối hợp) đến từ chính đời Bit — lấp đúng chỗ yếu nhất của cả bộ. Karate (cá nhân) ở Q4 và bóng rổ (tập thể) ở Q2 **khác nhau theo thiết kế**, nên hết lo trùng hai môn võ/thể thao.
+- Cũng là bằng chứng bền chí không cần liệt kê: ~7 năm đều đặn + một mốc mới (đội tuyển), kể kèm bài học (luật mục 5-#10: thành tích chỉ nhắc khi có "con học được…").
+- **Rủi ro 1**: "hiểu mình và hiểu đồng đội" là **lời của mẹ**. Bit có thể lặp lại nguyên văn → phải hỏi nối "kể một lần cho thấy điều đó"; bài chỉ nhận cảnh và cách nói của Bit (luật 11e-1, 11e-7).
+- **Rủi ro 2**: nếu bóng rổ gánh cả "bền chí" lẫn "đồng đội" trong ~55-65 từ sẽ quá tải → chọn **một** điểm nhấn do Bit tự nêu (hoặc hiểu đồng đội, hoặc tập đều), điểm còn lại chỉ một cụm.
+- **Mối nối đáng thử**: "hiểu mình, hiểu người" trên sân rất gần điều 3 (chưa hiểu ra thì bực, tập gọi tên cảm xúc, kết nối mẹ và em). Có thể là sợi chỉ chung của cả Q2 — **chỉ nếu Bit tự thấy** (hỏi: "đồng đội làm khác điều con nghĩ thì con thấy gì, làm gì?"). Không áp từ mẹ.
+- Hỏi phỏng vấn dễ gặp: vị trí chơi, một trận nhớ nhất, đội thua hoặc bạn mắc lỗi thì Bit làm gì, vào đội tuyển thế nào → Bit phải kể được từng cảnh.
+- Số: từ 3 tuổi ≈ 7 năm (Bit sinh 28/11/2016), không viết "8 years".
+
+**Độ phủ cập nhật (kế hoạch; Sheet hiện tại thấp hơn):**
+
+| Nhóm | Phủ (kế hoạch) |
+|---|---|
+| Character | ● Q1, Q2, Q4, Q5 |
+| Cognition | ● Q1, Q2, Q3, Q6 |
+| Community | **yếu nhất**: ◐ Q1 (dạy em), Q3, Q6; ● chỉ nếu có chuyện thật ở Q5 (một cảnh với Bool) và/hoặc câu trao-đi mới. Sheet hiện tại chưa câu nào ● |
+| Kiên trì | ● Q1, Q2, Q4 (ba chuyện khác nhau, không lặp khẩu hiệu) |
+| Tự chủ | ● Q1, Q2 (kiểm soát cảm xúc) — **đã cải thiện** từ "yếu nhất" |
+| Tò mò | ● Q2, Q6 |
+| Tự nhận thức, trí tuệ xã hội | ● Q2 (điều 3) |
+| Nhiệt huyết, lạc quan, biết ơn | yếu: Q6 (nhiệt huyết), Q5 ◐, Q4 cần một cảnh biết ơn. Dragon Ball (nhiệt huyết, lạc quan, cho bạn mượn truyện) không còn ở Q2 — chỉ vào lại nếu chính Bit nêu |
+
+**Chỗ trùng chất liệu cần dọn (giữa kế hoạch và Sheet 8/10):** Q4 trong Sheet nhắc "ba làm game lúc Covid" và Scratch — kế hoạch để "ba làm game" cho Q5 và Scratch/Robotics cho "một việc đã làm" ở Q6 → gỡ khỏi Q4. Q1 có cụm "dạy em" nên Q1 có Community ◐ (không còn là "bỏ khỏi câu này"); Bool dạy tiếng Anh (Q1) và Bool cách ly (Q5) là hai chuyện khác nhau, được. Q3 bỏ từ khoá; Q6 cắt còn một ước mơ chính và gọt đoạn "fight".
 
 ## 9. Điểm chưa chắc & việc cần xác minh với trường (hotline 024.7302.2288)
 

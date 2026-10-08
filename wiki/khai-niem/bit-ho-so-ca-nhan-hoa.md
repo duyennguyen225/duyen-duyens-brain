@@ -55,7 +55,7 @@ Dùng làm icon, tên màn chơi, ví dụ trong câu hỏi. Đây là thế gi�
 nhân vật hư cấu ở trên:
 
 - **Karate** — đai nâu 1, đang chuẩn bị lên **đai đen** → hệ lên cấp theo màu đai (xem bên dưới).
-- **Bóng rổ, bóng đá**, chạy nhảy; **cờ vua**; **đọc sách**; **Piano**.
+- **Bóng rổ, bóng đá**, chạy nhảy; **cờ vua**; **đọc sách**; **Piano**. *(Cập nhật 8/10 từ Duyên: Bit tập **bóng rổ từ 3 tuổi**, đều đặn đến nay, vừa **chính thức vào đội tuyển bóng rổ của trường**. Mẹ hay chia sẻ với Bit: bóng rổ khác Karate ở chỗ là môn tập thể — học hiểu mình và hiểu đồng đội, cả đội cùng tốt mới có kết quả.)*
 - **Siêu thích**: Science, **vũ trụ – không gian**, **Robotics**; **Scratch/Tin học** (buổi Scratch
   cả nhà chiều CN); **game điện tử**.
 - **Tinh thần "Goku"** (Dragon Ball): bền bỉ, lạc quan, không bỏ cuộc — Bit tự dùng hình ảnh này
