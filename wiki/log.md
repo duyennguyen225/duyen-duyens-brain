@@ -1682,3 +1682,66 @@ Duyên yêu cầu làm chi tiết câu 2. Đọc nguyên văn Sheet "Tổng hợ
 
 ## [2026-10-08] lint | Rà các phiên 27/9–8/10, đúc 2 skill mới
 Rà git log + ban-giao + log. Đã có 4 skill (bit-lich-trinh, bit-luan-dgs, dung-bo-thiet-ke-game, game-hoa-bai-hoc). Phát hiện 2 mẫu lặp chưa có nhà: (1) mẹo đọc/ghi Drive rải ở 3 nơi, và từng chấm bài từ bản `read_file_content` bị cắt → skill `drive-doc-ghi-nguon`; (2) bàn giao lệch thực tế (≥5 commit chỉ điền hash; ban-giao ghi sai trạng thái git) → skill `dong-phien-ban-giao`. Sửa dòng Trạng thái Git ở ban-giao. Không đúc skill cho trò chuyện bố mẹ–Bit (đã có trang quy trình, mới dùng 1 lần). Nợ còn lại: skeleton v6 (v5 còn lỗi Next), retrofit Trạm Vũ Trụ Toán — chờ Duyên.
+
+## [2026-10-08] ingest | Bit trả lời buổi hỏi chân dung câu 2 luận DGS (Bền chí · Hiếu kỳ · EQ)
+Duyên chuyển lại kết quả buổi hỏi Bit chiều 8/10, lưu nguyên văn ở [raw/bit/2026-10-08-bit-tra-loi-buoi-hoi-chan-dung-cau-2-luan-dgs.md](../raw/bit/2026-10-08-bit-tra-loi-buoi-hoi-chan-dung-cau-2-luan-dgs.md). Bit chọn 3 điều: Bền chí (bóng rổ: ghen tị với bạn giỏi hơn thành động lực tập, vào đội tuyển, ăn ý đồng đội), Hiếu kỳ (Robotics: lập trình, điều khiển robot làm nhiệm vụ, ước mơ nhà khoa học), EQ (do mẹ gợi ý nhãn; cảnh em dậy muộn → nghĩ lại mình ngày xưa cũng vậy → bớt khó chịu; mẹ đồng hành bằng câu hỏi). Đánh giá ở [mục 11g](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md): EQ có chuỗi tốt nhất bộ; vấn đề cần xử lý: câu kết "ăn ý đồng đội" lặp, bóng rổ gánh hai việc, Robotics trùng Q6, nhãn không đưa vào bài, Bool xuất hiện ở 3 câu, nhất quán với Q3 (so với chính mình), câu "mẹ đồng hành" có thể là lời mẹ. Chưa viết bài; chờ cảnh cụ thể từ Bit. Chưa commit.
+
+## [2026-10-08] ingest | Bit viết nháp tiếng Anh câu 2 (lần 1) + chấm 7/10
+Duyên dán bản nháp Q2 tiếng Anh của Bit (3 điều: bóng rổ/đồng đội, Robotics, em dậy muộn/cảm xúc), lưu nguyên văn ở [raw/bit/2026-10-08-bit-q2-ban-nhap-tieng-anh-lan-1.md](../raw/bit/2026-10-08-bit-q2-ban-nhap-tieng-anh-lan-1.md). Chấm theo đề form: 7/10 nội dung (so với 3/10 bản Sheet cũ); hình thức chưa đạt (3 đoạn, ~440 từ). Chi tiết ở [mục 11h](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md): mảnh vàng, phần chuyển sang Q6 (ước mơ Robotics), câu cần hỏi Bit (ghen tị → tập, cảnh chỉ bạn, vai trò Robotics, khoảnh khắc nhận ra), mâu thuẫn số năm bóng rổ (Bit 4 tuổi/6 năm vs Duyên 3 tuổi/~7 năm). Chưa commit.
+
+## [2026-10-08] lint | Đính chính chấm Q2 lần 1: hình thức và độ dài
+Entry ngay trên ghi nhầm "3 đoạn, ~440 từ, hình thức chưa đạt". Đúng: bản nháp có **2 đoạn** (đúng giới hạn form); form **không quy định số từ hay số câu**, chỉ "no more than one or two paragraphs for each answer"; các con số từ trong wiki là ước tính chưa kiểm. Lý do trừ ở tiêu chí 1 là số năm bóng rổ chưa khớp dữ kiện Duyên (4 tuổi/6 năm vs 3 tuổi/~7 năm); chốt xong thì Q2 = 8/10. Đã sửa mục 11h, ban-giao, luật 11 của skill bit-luan-dgs.
+
+## [2026-10-08] lint | Chốt: số năm bóng rổ theo Bit nhớ; độ dài không ràng buộc
+Duyên chốt: số năm bóng rổ lấy theo Bit nhớ (không quan trọng); bản giấy in thêm được nên không cần đếm dòng form. Q2 lần 1 nâng 7 → 8/10 (bỏ điểm trừ số năm). Đã cập nhật mục 11h, ban-giao, luật 11 skill bit-luan-dgs.
+
+## [2026-10-08] ingest | Bit sửa nháp tiếng Anh câu 2 (lần 2), giữ 8/10
+Duyên dán bản lần 2, lưu ở [raw/bit/2026-10-08-bit-q2-ban-nhap-tieng-anh-lan-2.md](../raw/bit/2026-10-08-bit-q2-ban-nhap-tieng-anh-lan-2.md). Thêm: ghen tị với bạn giỏi hơn thành động lực tập; lần đầu vào đội lớp. Mất: câu mẹ hỏi, nên khoảnh khắc nhận ra của EQ thành "another feeling" (Bit đã nói trong buổi hỏi: ngày xưa con cũng dậy muộn). Còn nguyên: Robotics chưa vai trò/cảnh, ước mơ ô tô bay trùng Q6. Chi tiết ở [mục 11h](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md). Chưa commit.
+
+## [2026-10-08] lint | Chốt: ước mơ Robotics thoáng qua ở Q2, ô tô bay chuyển Q6
+Duyên chốt: Q2 chỉ giữ ước mơ nhà khoa học Robotics thoáng qua (một câu nối); ví dụ ô tô bay và bánh xe biến hình chuyển xuống Q6 (không lặp nguyên câu ước mơ). Đã ghi ở mục 11h và ban-giao. Chưa commit.
+
+## [2026-10-09] ingest | Duyên làm rõ Robotics và EQ của câu 2
+Bit mới vào giải Robotics năm nay, mới họp phổ biến luật và lịch ôn, chưa đấu; năm đầu tiên vào vòng thi trường → không ép cảnh robot lỗi, chi tiết lấy từ buổi phổ biến luật hoặc thứ Bit đã làm. EQ: Bit viết lại ý "ngày xưa cũng dậy muộn" bằng chữ của mình; câu "emotional companionship" bỏ vì Bit không muốn mô tả. Ghi ở mục 11h. Chưa commit.
+
+## [2026-10-09] lint | Đính chính Robotics: đã có trải nghiệm ở tiết ngoại khóa
+Duyên bổ sung: Bit đã học Robotics ở tiết ngoại khóa của trường trước đó (có trải nghiệm thật); năm nay là lần đầu lọt vào nhóm đi thi đấu của lớp, chưa đấu. Sửa mục 11h: cảnh có thể lấy từ tiết ngoại khóa (không bắt buộc cảnh gặp khó); bỏ ghi chú trước đó coi Bit chưa có trải nghiệm. Chưa commit.
+
+## [2026-10-09] lint | Chi tiết Robotics (code điều khiển rẽ trái/phải/lùi) + điểm Q2 hiện tại
+Duyên bổ sung chi tiết Bit lập trình code điều khiển robot rẽ trái, rẽ phải, lùi. Điểm Q2 bản lần 2 vẫn 8/10 (chi tiết chưa nằm trong bài); dự kiến ~9/10 sau khi Bit viết thêm chi tiết Robotics, khoảnh khắc nhận ra ở chuyện em dậy muộn, và bỏ câu "emotional companionship". Ghi ở mục 11h. Chưa commit.
+
+## [2026-10-09] production | Triển khai câu 5 luận DGS: kịch bản buổi hỏi khó khăn/Covid + chấm bản Sheet
+Duyên yêu cầu triển khai câu 5. Đọc nguyên văn Sheet "Tổng hợp viết luận_Bit" (download CSV): bản Q5 trong Sheet vẫn là bài Covid cũ (mở "everybody knows… right?", ~5 đoạn, chưa có cảnh nào Bit nói/làm gì). Chấm lại theo đề form: 4/10 (đúng đề 1 · chân thật 0 · chuyển hoá 1 · giá trị 1 · phỏng vấn 1), mảnh vàng "I needed to take care of my sister, not only me". Chất liệu đã có nên buổi hỏi khác Q2: đào cảnh thật thay vì tìm chân dung. Trang mới [bit-luan-q5-buoi-hoi-kho-khan](quy-trinh/bit-luan-q5-buoi-hoi-kho-khan.md): luật người hỏi, khung ~30', kho câu đào cảnh, 3 ứng viên chuyện (cách ly+Bool / ba nằm viện / không ra ngoài), cấu trúc nháp 2 đoạn, dọn trùng "ba làm game" với Q4. Câu hỏi mở cho Duyên ở mục 6 trang đó. Chưa chạy buổi hỏi, chưa có lời Bit.
+
+## [2026-10-09] ingest | Duyên: khó khăn tài chính + quy trình khai tài chính DGS, bổ sung kịch bản Q5
+Duyên cho biết: khó khăn tài chính từ khi mẹ chuyển làm tự do (thu nhập chưa ổn định), học phí cấp 2 dự kiến chi trả được ~7-8 triệu/tháng; DGS **không có form phụ huynh**, khai tài chính chỉ sau khi qua phỏng vấn và thi tuyển; ba là kỹ sư cấp cao IT, mẹ là kỹ sư cầu nối IT Nhật (mô tả ở Q4, bằng điều Bit thấy). Bit có nắm bối cảnh nhưng chưa biết mức hiểu. Thêm vào [bit-luan-q5-buoi-hoi-kho-khan](quy-trinh/bit-luan-q5-buoi-hoi-kho-khan.md): luật 7 (không làm Bit lo, không dùng đòn bẩy), mục 3.3 khối câu hỏi "nhà mình hiện giờ" đi từ rộng đến hẹp + cách đọc kết quả, mục 6 giải thích "đoạn ngắn về hiện tại" (không bắt buộc vì khai tài chính chính thức đến sau). Chưa chạy buổi hỏi.
+
+## [2026-10-09] ingest | Bit nộp ver cuối nháp tiếng Anh câu 2 (lần 3), chấm 9/10
+Duyên dán bản cuối, lưu ở [raw/bit/2026-10-09-bit-q2-ban-nhap-tieng-anh-lan-3-ban-cuoi.md](../raw/bit/2026-10-09-bit-q2-ban-nhap-tieng-anh-lan-3-ban-cuoi.md). Thêm cảnh đối thoại với em dậy muộn, bỏ "emotional companionship", sửa ngữ pháp rải rác. Chưa áp dụng: chi tiết Robotics (code rẽ trái/phải/lùi), chuyển ô tô bay sang Q6, viết ý nhận ra ("ngày xưa cũng dậy muộn"). Chấm 9/10 nội dung (mục 11h), làm xong 3 việc thì 10/10. Chưa commit.
+
+## [2026-10-09] production | Chốt bản nháp tiếng Anh câu 2 (lần 4), 9/10
+Duyên dán bản lần 4, lưu ở [raw/bit/2026-10-09-bit-q2-ban-nhap-tieng-anh-lan-4.md](../raw/bit/2026-10-09-bit-q2-ban-nhap-tieng-anh-lan-4.md). Đã áp dụng đủ 3 việc (chi tiết Robotics, bỏ ước mơ/ô tô bay khỏi Q2, thêm ý nhận ra ở chuyện em dậy muộn). Chấm 9/10 nội dung, đủ để chốt; 3 điểm nhỏ không bắt buộc (ngoặc kép chưa đóng, câu "another feeling" trùng ý, câu robot chưa rõ chủ thể). **Q6 phải kể ước mơ Robotics và ô tô bay đầy đủ** (Q2 không còn câu ước mơ nào). Ngữ pháp để cô Cathy. Chưa commit.
+
+## [2026-10-09] production | Chốt nội dung câu 2 (lần 5), 9/10
+Duyên dán bản lần 5, lưu ở [raw/bit/2026-10-09-bit-q2-ban-chot-tieng-anh-lan-5.md](../raw/bit/2026-10-09-bit-q2-ban-chot-tieng-anh-lan-5.md). Khác lần 4: thêm lại câu ước mơ nhà khoa học Robotics thoáng qua ở cuối đoạn Robotics (đúng quyết định). Điểm giữ 9/10; Q2 chốt nội dung, ngữ pháp chờ cô Cathy. Việc kế: Q6 kể ước mơ đầy đủ + ô tô bay, không lặp nguyên câu ước mơ ở Q2. Chưa commit.
+
+## [2026-10-09] production | Triển khai câu 4 luận DGS: chấm 4→6/10, hướng Karate đồng hành, Covid chuyển Q5
+Duyên yêu cầu triển khai câu 4. Bản Sheet 8/10 chấm 4/10; bản Duyên dán 9/10 chấm 6/10 (khung "học từ mỗi người" là mảnh vàng). Duyên chốt: Q4 giữ mạch Karate, tả sâu gia đình đồng hành (luyện tập, thi đấu, thua, lên bục), làm rõ lý do muốn bỏ (áp lực) thay vì "khó"; chuyện cả nhà cùng làm lúc Covid và cảnh mẹ cắt từ chuyển sang Q5 (một việc có cảnh, giữ mặt xa nhà). Trang mới [bit-luan-q4-buoi-hoi-gia-dinh](quy-trinh/bit-luan-q4-buoi-hoi-gia-dinh.md); mục 11i trang luận; ghi chú thêm vào trang Q5 mục 6. Chưa chạy buổi hỏi, chưa có lời Bit. Chưa commit.
+
+## [2026-10-09] production | Nối kịch bản Q5 với bàn giao từ phiên Q4
+Đọc [bit-luan-q4-buoi-hoi-gia-dinh](quy-trinh/bit-luan-q4-buoi-hoi-gia-dinh.md) và mục "Triển khai câu 4" ở ban-giao/log. Q5 nhận từ Q4: mặt "cả nhà ở bên nhau" lúc Covid + cảnh mẹ cắt từ (chọn một cảnh, vẫn giữ mặt xa nhà/chăm em); Karate ở lại Q4, không đào ở buổi Q5. Thêm mục 3.0 trang Q5 (bàn giao, câu hỏi, thứ tự Q4 trước Q5), sửa luật 2.5, cấu trúc nháp 2 đoạn (đoạn 1 khó khăn, đoạn 2 cái giúp vượt qua), đề xuất "ba làm game" về Q5 nếu Bit nêu như việc cả nhà làm cùng. Chưa chạy buổi hỏi, chưa commit.
+
+## [2026-10-09] production | Triển khai câu 6 luận DGS: chấm ~6/10, nhận bàn giao từ Q2 và Q4
+Tải nguyên văn Q6 từ Sheet (lưu [raw](../raw/bit/2026-10-09-bit-q6-ban-sheet-tieng-anh.md)). Chấm ~6/10: mảnh vàng là chuyện ba trên tháp; hai ước mơ chồng, chưa có việc đã làm, câu "Viet Nam is fighting… use the robot to fight" cần Bit tự giải thích hoặc bỏ, ô tô bay chưa có. Nhận từ Q4: tháp/curiosity từ ba + Scratch chỉ ở Q6; từ Q2: ước mơ đầy đủ + ô tô bay. Trang mới [bit-luan-q6-buoi-hoi-uoc-mo](quy-trinh/bit-luan-q6-buoi-hoi-uoc-mo.md); mục 11j trang luận. Chưa chạy buổi hỏi, chưa có lời Bit. Chưa commit.
+
+## [2026-10-09] lint | Chốt: Q5 chỉ Covid, tạm bỏ khó khăn tài chính
+Duyên chốt vì gấp: không hỏi Bit khối tài chính (3.3), không viết đoạn "hiện tại" ở Q5. Lý do thuận: khai tài chính chính thức đến sau khi qua phỏng vấn + thi tuyển; Covid đã là khó khăn thật trả lời đúng đề. Đã đánh dấu trên trang Q5 và ban-giao. Chưa commit.
+
+## [2026-10-09] lint | Chuyển khó khăn tài chính sang đợt luyện cảm xúc sau
+Duyên: phần khó khăn tài chính hiện tại sẽ vào đợt luyện tập làm sâu cảm xúc của Bit ở giai đoạn sau (không dùng cho luận Q5). Khối 3.3 trang Q5 giữ làm nguyên liệu. Chưa commit.
+
+## [2026-10-09] production | Rút gọn kịch bản Q5 còn ~15 phút
+Thêm mục 0 "Bản gọn dùng ngay" vào [bit-luan-q5-buoi-hoi-kho-khan](quy-trinh/bit-luan-q5-buoi-hoi-kho-khan.md): chỉ Covid, 4 thứ cần lấy (cảnh xa nhà, cảm xúc bằng chữ của Bit, tự nhớ vs nghe kể, người giúp), mặt cả nhà bên nhau hỏi nếu còn sức, bảng ghi gọn. Chưa chạy buổi hỏi, chưa commit.
+
+## [2026-10-09] production | Chốt Q1 luận DGS (3 vòng chấm lại)
+Bản Q1 Bit dán 9/10 chấm 8/10; chốt các sửa: "Since I was 7", bỏ "8 years", giữ "for example" đổi 7→10 ngày (Bit nhớ 10), động từ về dạng gốc. Duyên quyết giữ vài lỗi ngữ pháp nhỏ cho đúng giọng Bit; chỉ chỉnh số liệu. Lưu ở mục 11c trang luận. Q1 xong.

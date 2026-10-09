@@ -80,7 +80,7 @@ Quy tắc xương sống: **chân dung trước, giá trị sau** (luật 11e-6)
 
 1. Lập bảng 6 câu × (Character · Cognition · Community) × ●/◐/○, và 7 phẩm chất (kiên trì, tự chủ, nhiệt huyết, trí tuệ xã hội, biết ơn, lạc quan, tò mò).
 2. Lập **bảng chất liệu đã dùng** (mỗi chuyện chỉ ở một câu): Kids A-Z + số tiết → Q1; Karate (cá nhân) → Q4; bóng rổ (môn đồng đội, tập từ 3 tuổi, vừa vào đội tuyển trường; Duyên 8/10) → ứng viên Q2; Covid + Bool cách ly → Q5; ba trên tháp + ước mơ → Q6; "so với chính mình", CLB → Q3; Goku/Dragon Ball → chỉ vào lại nếu chính Bit nêu.
-3. Quy tắc trùng: **cùng kiểu hành vi được lặp ở nhiều câu, cùng một chuyện thì không** (mục 6b). Bool tối đa ở 2 câu.
+3. Quy tắc trùng: **cùng kiểu hành vi được lặp ở nhiều câu, cùng một chuyện thì không** (mục 6b). Một nhân vật (Bool, mẹ…) được xuất hiện ở nhiều câu nếu mỗi lần là một khía cạnh khác của quan hệ; không đặt giới hạn số câu.
 4. Chỗ yếu thường gặp của bộ này: **Community** (cả bộ ít câu "cho" thật), nhiệt huyết/lạc quan/biết ơn. Chỗ trống → hỏi thêm một câu riêng cho câu phù hợp (Q3/Q5/Q6), **không nhét vào Q2**.
 5. Độ phủ là bước **kiểm tra sau cùng**, không dùng để chọn chuyện trước.
 
@@ -94,9 +94,9 @@ Quy tắc xương sống: **chân dung trước, giá trị sau** (luật 11e-6)
 6. Điều chưa kiểm chứng (vd "DGS có CLB đọc truyện") phải gắn nhãn, không viết như sự thật.
 7. Dữ kiện gia đình do Duyên cung cấp là nguồn sự thật — chỉ nêu mâu thuẫn nội tại hoặc lỗi tính toán, không đòi chứng cứ.
 8. Mọi câu trả lời cho Duyên bằng tiếng Việt, xưng "tớ/cậu".
-9. **Lời của mẹ ≠ cảnh của Bit.** Khung và câu mẹ hay nói với Bit ("hiểu mình, hiểu đồng đội", "châu ngọc") có thể bị Bit lặp nguyên văn; bài chỉ nhận cảnh và cách nói của chính Bit.
+9. **Câu khẩu hiệu cần một cảnh đi kèm.** Câu nghe như tuyên bố ("hiểu mình, hiểu đồng đội") dù từ mẹ hay từ Bit đều nên có một cảnh cụ thể để người đọc thấy Bit. Đây là yêu cầu viết cho sống động, **không phải nghi ngờ nguồn lời** — Duyên là nguồn sự thật về Bit và về những gì Duyên ghi lại; không hỏi "ai nói câu này", chỉ hỏi "kể một lần cho thấy điều đó".
 10. **Không chọn chuyện để lấp slot 3C hoặc slot giá trị.** Phát hiện chỗ trống ở bước rà độ phủ → hỏi thêm Bit, không bịa, không nhét vào câu chưa hợp.
-11. **Một điều chỉ gánh một điểm nhấn** (bóng rổ = đồng đội, không kiêm bền chí); điểm kia chỉ một cụm. Mỗi điều Q2 khoảng 55-65 từ, cả câu 170-200 từ.
+11. **Một điều chỉ gánh một điểm nhấn** (bóng rổ = đồng đội, không kiêm bền chí); điểm kia chỉ một cụm. **Độ dài**: form chỉ quy định ≤ 1-2 đoạn mỗi câu, tiếng Anh, *thoughtfully and candidly* — **không giới hạn từ hay câu**. Mọi con số từ trong wiki (55-65/điều, 70-100 hoặc ~200/câu) chỉ là ước tính, chưa kiểm. **Duyên (8/10): bản giấy in thêm được nên chỗ viết tay không phải ràng buộc** — không đề nghị rút vì độ dài. Chỉ đề nghị bỏ/chuyển vì trùng câu khác hoặc chung chung. Số liệu phụ (vd số năm tập bóng rổ) lấy theo Bit nhớ, không đòi khớp từng năm; chỉ cần nhất quán giữa các câu.
 12. Ý kiến người khác về Bit (bạn, mẹ, thầy cô) chỉ để sinh ứng viên; vào bài khi có chuyện Bit tự nhớ và kể được trong 2 phút.
 
 ## Bước verify bắt buộc trước khi báo xong
@@ -106,15 +106,15 @@ Quy tắc xương sống: **chân dung trước, giá trị sau** (luật 11e-6)
 - [ ] Cổng "đúng đề" đã áp dụng cho từng câu.
 - [ ] Bảng độ phủ có cột **chất liệu trùng** đã dọn hoặc đã nêu.
 - [ ] Không có chữ nào trong gợi ý đọc như viết hộ Bit.
-- [ ] Chỗ nào bài lặp lời mẹ, đã hỏi nối "kể một lần cho thấy điều đó" (không nhận câu khẩu hiệu).
+- [ ] Chỗ nào bài có câu nghe như khẩu hiệu, đã có một cảnh cụ thể đi kèm ("kể một lần cho thấy điều đó").
 - [ ] Mỗi điều chỉ một điểm nhấn; hai điều "đội" không cùng kết một ý.
 - [ ] Nếu có dữ kiện số tuổi/năm: đối chiếu Bit sinh 28/11/2016 (từ 3 tuổi ≈ 7 năm) và giữa các câu không mâu thuẫn.
 - [ ] Nếu có phát hiện mới: ghi vào `bit-dgs-tieu-chi-chon-loc-va-luan.md` mục 11, thêm dòng `wiki/log.md` và `wiki/ban-giao.md`.
 
 ## Trạng thái dở dang tại 8/10/2026 (xoá khi xong)
 
-- Buổi hỏi Bit chiều 8/10 theo mục 0 của trang kịch bản — **chờ Duyên dán bảng ghi** (3 điều Bit chọn, phản ứng với 4 quan sát, chỗ lệch, điều "chưa muốn kể").
-- Khi nhận: dựng chân dung 1 câu bằng từ của Bit → giúp Bit chọn 3 điều khác loại → soát độ phủ (chế độ C) → dọn chỗ trùng ở Q4 (ba làm game, Scratch), Q3 (từ khoá trường), Q6 (độ dài, câu "fight").
+- Buổi hỏi Bit chiều 8/10 **đã có kết quả**: Bit chọn Bền chí (bóng rổ) · Hiếu kỳ (Robotics) · EQ (em dậy muộn) — raw `raw/bit/2026-10-08-bit-tra-loi-buoi-hoi-chan-dung-cau-2-luan-dgs.md`, đánh giá ở mục 11g của trang luận. **Việc kế**: lấy cảnh cụ thể từng điều từ Bit → Bit viết nháp tiếng Anh → chấm (chế độ A, đề form).
+- Dọn chỗ trùng: Q4 (ba làm game, Scratch), Q3 (từ khoá trường), Q6 (độ dài, câu "fight", ước mơ Robotics không lặp ở Q2). **Q1 đã chốt (Duyên 8/10), không sửa nữa.**
 - Cần Duyên dán bản **Q1 viết lại** (chưa có trong Sheet) trước khi chấm lại.
 
 ## Cập nhật wiki sau mỗi lần chạy

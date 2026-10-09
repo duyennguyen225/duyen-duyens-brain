@@ -408,7 +408,11 @@ Q1 **2** · Q2 **4** · Q3 **7** · Q4 **4** · Q5 **4** · Q6 **8** → trung b
 - **Yếu:** Community (cả bộ chỉ 1 câu "cho" thật), tự chủ, Q5 gần như y bản cũ (đã mất 5 điểm sửa ở 10b), Q2 rơi mất bóng rổ/Goku, giữ đoạn Science "1 phút" dễ nghe như khoe; "full potential" lặp, "help" lặp.
 - **Góc học bổng:** founder muốn "delta lớn, regardless of economic background" → thông điệp mạnh nhất là *"sẽ chuyển hoá nhiều và biết trao lại"*; hiện bài nghiêng "DGS/gia đình giúp con". Luận không điều khiển được mức % hỗ trợ.
 
-### 11c. Q1 sau 3 vòng sửa: 2 → 6 → 8/10
+### 11c. Q1 sau 3 vòng sửa: 2 → 6 → 8/10 → **chốt 9/10** (đạt 10/10 theo thang nếu sửa đủ)
+
+**Chốt 9/10 (Duyên):** bản dán 9/10 chấm 8/10 (2 đoạn, đủ how much/long/where; còn lệch số). Sửa còn lại: "Until I was 7" → **"Since I was 7"** · bỏ số năm ("since I was 3", không "8 years"; từ 3 tuổi ≈ 7 năm) · **giữ cụm "for example"** nhưng đổi **7 → 10 ngày** (Bit nhớ năm 1 là 10 ngày liên tục; số phụ theo trí nhớ Bit, chỉ cần nhất quán) · động từ sau "to/did/can" về dạng gốc ("to learn", "didn't listen", "can speak… make", "I gave"). **Duyên quyết giữ vài lỗi ngữ pháp nhỏ** để bài đúng là của Bit (khớp luật không nâng văn); chỉ sửa số liệu. Q1 xong, không sửa nữa. Điểm sáng: "trước nghe rồi mới đọc, năm thứ tư không nghe nữa" + đường cong 10 → 30 → 100/180 ngày.
+
+*Lịch sử vòng trước:*
 
 Chất liệu mới: **Kids A-Z** (mục 10d). Còn nên sửa: bỏ "8 years" (Bit sinh 28/11/2016; từ 3 tuổi ≈ 7 năm — hoặc chỉ viết "since I was 3"); năm 1 là 2 lần **7** ngày (bài ghi 10); bỏ chữ "first" ở mốc 30 ngày (năm 2 làm 3×10 ngày rồi mới 30); cắt 4 đoạn → 2 (~200 từ); bỏ "1-2 hours" (trùng 40%) và "with my self-study and grit", câu cuối "…has been progress"; **bỏ đoạn "vì sao English quan trọng"** (đề không hỏi). Giữ: thì động từ khó nhất → "tìm manh mối" → dạy em; câu "trước con nghe rồi mới đọc, giờ không nghe nữa". Ngữ pháp để cô Cathy chữa.
 
@@ -470,7 +474,7 @@ Trung bình ≈ 5,3/10. Cổng "đúng đề" mới ở luật 11e-5.
 **Bổ sung bóng rổ (Duyên, 8/10) [CS-nhà]:** Bit tập bóng rổ **từ 3 tuổi** (~7 năm), đều đặn đến nay, **vừa chính thức vào đội tuyển trường**. Góc mẹ vẫn chia sẻ với Bit: bóng rổ khác Karate vì là **môn tập thể** — học *hiểu mình* (kỹ năng cá nhân) và *hiểu đồng đội* (phối hợp trên sân); giỏi cá nhân chưa đủ, cả đội cùng tốt mới có kết quả. Đánh giá của AI:
 - Đây là chất liệu **Community thật, không phải lấp slot**: bằng chứng hành vi (đội, phối hợp) đến từ chính đời Bit — lấp đúng chỗ yếu nhất của cả bộ. Karate (cá nhân) ở Q4 và bóng rổ (tập thể) ở Q2 **khác nhau theo thiết kế**, nên hết lo trùng hai môn võ/thể thao.
 - Cũng là bằng chứng bền chí không cần liệt kê: ~7 năm đều đặn + một mốc mới (đội tuyển), kể kèm bài học (luật mục 5-#10: thành tích chỉ nhắc khi có "con học được…").
-- **Rủi ro 1**: "hiểu mình và hiểu đồng đội" là **lời của mẹ**. Bit có thể lặp lại nguyên văn → phải hỏi nối "kể một lần cho thấy điều đó"; bài chỉ nhận cảnh và cách nói của Bit (luật 11e-1, 11e-7).
+- **Lưu ý 1**: "hiểu mình và hiểu đồng đội" là câu mẹ hay chia sẻ với Bit — hoàn toàn bình thường. Chỉ cần hỏi nối "kể một lần cho thấy điều đó" để câu có một cảnh cụ thể, người đọc thấy Bit.
 - **Rủi ro 2**: nếu bóng rổ gánh cả "bền chí" lẫn "đồng đội" trong ~55-65 từ sẽ quá tải → chọn **một** điểm nhấn do Bit tự nêu (hoặc hiểu đồng đội, hoặc tập đều), điểm còn lại chỉ một cụm.
 - **Mối nối đáng thử**: "hiểu mình, hiểu người" trên sân rất gần điều 3 (chưa hiểu ra thì bực, tập gọi tên cảm xúc, kết nối mẹ và em). Có thể là sợi chỉ chung của cả Q2 — **chỉ nếu Bit tự thấy** (hỏi: "đồng đội làm khác điều con nghĩ thì con thấy gì, làm gì?"). Không áp từ mẹ.
 - Hỏi phỏng vấn dễ gặp: vị trí chơi, một trận nhớ nhất, đội thua hoặc bạn mắc lỗi thì Bit làm gì, vào đội tuyển thế nào → Bit phải kể được từng cảnh.
@@ -490,6 +494,101 @@ Trung bình ≈ 5,3/10. Cổng "đúng đề" mới ở luật 11e-5.
 | Nhiệt huyết, lạc quan, biết ơn | yếu: Q6 (nhiệt huyết), Q5 ◐, Q4 cần một cảnh biết ơn. Dragon Ball (nhiệt huyết, lạc quan, cho bạn mượn truyện) không còn ở Q2 — chỉ vào lại nếu chính Bit nêu |
 
 **Chỗ trùng chất liệu cần dọn (giữa kế hoạch và Sheet 8/10):** Q4 trong Sheet nhắc "ba làm game lúc Covid" và Scratch — kế hoạch để "ba làm game" cho Q5 và Scratch/Robotics cho "một việc đã làm" ở Q6 → gỡ khỏi Q4. Q1 có cụm "dạy em" nên Q1 có Community ◐ (không còn là "bỏ khỏi câu này"); Bool dạy tiếng Anh (Q1) và Bool cách ly (Q5) là hai chuyện khác nhau, được. Q3 bỏ từ khoá; Q6 cắt còn một ước mơ chính và gọt đoạn "fight".
+
+### 11g. Kết quả buổi hỏi chân dung chiều 8/10: Bit chọn 3 điều (Bền chí · Hiếu kỳ · EQ)
+
+Nguồn: [raw 8/10](../../raw/bit/2026-10-08-bit-tra-loi-buoi-hoi-chan-dung-cau-2-luan-dgs.md) (Duyên ghi lại; chưa phân biệt được lời Bit nói trực tiếp với lời Duyên diễn đạt). Duyên nhận định chân dung "khá sát". **Lưu ý:** "EQ" là **mẹ gợi ý** vì Bit chưa biết mô tả mình; Bền chí và Hiếu kỳ là phần Bit chọn.
+
+| Điều | Chất liệu Bit đưa ra | Đánh giá |
+|---|---|---|
+| **Bền chí — bóng rổ** | Tập từ 3 tuổi, vừa vào đội tuyển trường. **Ghen tị với bạn giỏi hơn → thành động lực tập.** Vào đội tuyển, trưởng thành hơn, hiểu và ăn ý với đồng đội hơn; môn này khó vì cần đồng đội yểm trợ, hiểu nhau | Mạnh: thật thà ("ghen tị"), có chuyển hoá (ghen tị → tập → ăn ý). Cần cảnh: bạn nào, giỏi gì, con làm gì, mất bao lâu |
+| **Hiếu kỳ — Robotics** | Say mê lập trình, điều khiển robot di chuyển và làm nhiệm vụ; "chưa có nhiều trải nghiệm để thấy khó khăn"; thấy có thể sáng tạo rất nhiều; gắn với ước mơ nhà khoa học Robotics, robot ô tô bay/biến hình bánh xe/hỗ trợ công trường | Thật thà (nhận chưa gặp khó) nhưng **đang là "say mê", chưa thấy "tò mò"** (chưa có cảnh hỏi/thử). **Trùng Q6** ở phần ước mơ |
+| **EQ — em dậy muộn** | Rất dễ khó chịu khi điều không như ý. Sáng em không dậy sớm → thấy em "vô lý" ("con làm được, sao em không") → nghĩ lại **ngày xưa con bằng tuổi em cũng dậy muộn** → thấy em hợp lý hơn, bớt khó chịu. Mẹ đồng hành bằng câu hỏi để con chậm lại, nghe cảm xúc và suy nghĩ bên trong | **Chuỗi tốt nhất của cả bộ**: tình huống → nghĩ → nhìn lại mình ngày xưa → đổi cách nhìn. Là cảnh của chính Bit; chỉ **nhãn "EQ" là của mẹ** |
+
+**Chân dung 1 câu (bản nháp AI, từ các chữ Bit dùng; Bit sửa):** *"Mình hay ghen tị và dễ khó chịu, nhưng mình biến ghen tị thành tập luyện, mê làm cho robot chạy theo ý mình, và đang học cách chậm lại, nhìn lại mình ngày xưa để hiểu mình và người khác hơn."*
+
+**Sợi chỉ có thể có (chỉ dùng nếu Bit tự thấy):** "nhìn lại để hiểu" — ghen tị với bạn → ăn ý; thấy em vô lý → nhớ mình ngày xưa; cũng là "delta" trong chính đầu Bit.
+
+**Vấn đề cần xử lý trước khi viết:**
+1. **Câu kết "ăn ý với đồng đội"** xuất hiện ở cả điều bóng rổ và điều EQ → chỉ nói **một lần** (nên là câu nối cuối), kèm **một cảnh** trên sân để người đọc thấy Bit ăn ý thế nào.
+2. **Bóng rổ gánh hai việc** (bền chí + đồng đội) → điểm nhấn của điều này là **động lực từ ghen tị → tập**; "đồng đội" gom vào câu nối.
+3. **Robotics trùng Q6** (ước mơ nhà khoa học, robot phục vụ người) → Q2 chỉ nói **hiện tại** (lập trình, robot làm nhiệm vụ, một cảnh cụ thể và một lần robot không chạy như ý — cầu nối với EQ); ước mơ dành Q6. Cũng thay cho chuyện vòng tuần hoàn máu đã bàn trước đó.
+4. **Chữ "Bền chí/Hiếu kỳ/EQ" là nhãn**, không đưa vào bài (luật 11e-2). Bit dùng từ của Bit: keep going, curious, calm down…
+5. **Em (Bool) ở Q1, Q5, Q2** → **giữ**: là ba khía cạnh khác nhau của quan hệ anh–em (dạy, chăm lúc cách ly, học kiên nhẫn qua chuyện dậy muộn) — chân thật và có giá trị. **Q1 đã chốt (Duyên 8/10), không sửa.** Quy tắc "Bool tối đa 2 câu" của AI (11d) bị rút.
+6. **Nhất quán với Q3**: Q3 nói DGS "chỉ so sánh với chính mình trong quá khứ", còn Q2 có "ghen tị với bạn giỏi hơn". Không mâu thuẫn nếu kể thành chuyển hoá (trước đây ghen tị → nay ăn ý); cần Bit giải thích được nếu bị hỏi.
+7. **Câu "mẹ đồng hành bằng câu hỏi…"**: cho Bit kể lại bằng lời mình ("Mẹ hỏi con câu gì thì con chậm lại?") để bài có một ví dụ cụ thể.
+
+**Độ phủ sau buổi hỏi (kế hoạch):** Character ● (Q2-1, Q2-3), Cognition ● (Q2-3; Q2-2 chờ cảnh), Community ● trí tuệ xã hội (Q2-3 với em; Q2-1 ăn ý — chờ cảnh). **Community "trao đi"**: đã có ở dạng **hướng tới** — Robotics để phục vụ con người (ô tô bay khi tắc đường, robot hỗ trợ công trường), nên đặt ở Q6; đây là bằng chứng mục đích đóng góp, tính ◐ mạnh. Còn thiếu dạng **đã làm** và **ngoài gia đình** (cô Cathy ở bài Q4: nên nói thêm việc giúp người ngoài gia đình) → hỏi riêng cho Q3/Q5/Q6. Kiên trì ở Q1, Q2, Q4 (ba chuyện khác nhau: Kids A-Z, ghen tị → tập, Karate — Q4 cần giữ góc "gia đình kéo lại" để không giống "động lực" của bóng rổ). Nhiệt huyết ◐ (Robotics), lạc quan/biết ơn vẫn yếu.
+
+**Cập nhật tối 8/10 (Duyên bổ sung) [CS-nhà]:**
+- **Robotics**: Bit đã tham gia **giải của lớp**, cùng các bạn sáng tạo robot → hành vi **đã làm**, Community ● (hợp tác trong nhóm ngoài gia đình); "trao đi" rõ khi nêu **Bit góp gì cho nhóm**. Gợi ý đặt: hiện tại một cụm "cùng nhóm" ở Q2, ước mơ ở Q6, "con mang đến robot/làm việc nhóm" có thể ở Q3. Cần cảnh: giải gì, nhóm mấy bạn, vai trò của Bit, một lần cả nhóm bí và Bit làm gì.
+- **Bóng rổ**: Bit **hỗ trợ đồng đội phối hợp, chỉ kỹ năng cho bạn khi bạn nhầm** → Community ● ("trao đi" cụ thể). Hợp vòng delta: ghen tị với bạn giỏi hơn → tập → nay chính Bit chỉ cho bạn (từ nhận sang cho); cảnh này có thể thay câu kết "ăn ý đồng đội". Cần cảnh: bạn nào, nhầm gì, Bit nói gì, bạn đón nhận ra sao.
+- **EQ**: Bit chưa cảm nhận rõ ý nghĩa các câu hỏi đồng hành của mẹ → **không mô tả quá trình chuyển hoá do mẹ dẫn dắt**. Giữ chuỗi Bit đã kể (em dậy muộn → thấy vô lý → nhớ mình ngày xưa → bớt khó chịu) và **thêm cuối**: (a) bài học về **không khí gia đình sau khi khó chịu**, (b) **điều Bit hướng tới**. Cần Bit: sau khi khó chịu buổi sáng cả nhà thế nào, Bit thấy gì; Bit muốn buổi sáng nhà mình thế nào; một việc đang thử (nếu có).
+- **Độ phủ**: Community giờ có ● ở cả 3 điều Q2, kể cả **ngoài gia đình** (đội bóng, nhóm Robotics) — lấp khoảng trống cô Cathy chỉ ra, còn chờ cảnh. Lưu ý Q2 đang nghiêng Community: điều Robotics vẫn cần một cảnh "hỏi hoặc thử" để giữ tò mò.
+
+**Câu hỏi nối cho Bit (cảnh còn thiếu):** bóng rổ — bạn nào, giỏi gì, lúc nào ghen tị nhất, con làm gì, một lần ăn ý trên sân; Robotics — một nhiệm vụ robot đã làm, một lần robot không chạy theo ý và con thấy/làm gì; EQ — sáng đó con nói/làm gì, từ lúc nào con nghĩ lại, câu mẹ hỏi làm con chậm lại.
+
+### 11h. Chấm bản nháp tiếng Anh Q2 của Bit (tối 8/10, lần 1)
+
+Nguồn: [raw](../../raw/bit/2026-10-08-bit-q2-ban-nhap-tieng-anh-lan-1.md). Chấm theo **đề form** (3 điều về con). **8/10** (cập nhật 8/10 sau khi Duyên chốt số năm bóng rổ theo Bit nhớ; chấm đầu 7/10), so với bản Sheet cũ 3/10. Hình thức: **2 đoạn** (đúng giới hạn ≤ 1-2 đoạn của form), khoảng 440 từ; form **không quy định số từ hay số câu**. *(Bản chấm đầu ghi nhầm "3 đoạn, quá dài" — đã sửa.)*
+
+| Tiêu chí | Điểm | Ghi chú |
+|---|---|---|
+| 1 Đúng đề, hình thức | 2 | Đúng đề (3 mặt khác loại) và 2 đoạn (đúng giới hạn). Số năm bóng rổ: Duyên chốt 8/10 **theo Bit nhớ** (Bit viết 4 tuổi/6 năm), không quan trọng → không trừ điểm. *(Chấm đầu trừ 1 điểm vì chưa khớp 3 tuổi/~7 năm — đã bỏ.)* |
+| 2 Chân thật, cụ thể | 2 | Có chi tiết chỉ Bit mới có: câu chỉ bạn trên sân ("You need to spin this way, run to that position!"), em dậy muộn, câu mẹ hỏi |
+| 3 Tư duy, chuyển hoá | 1 | Điều EQ có chuỗi; bóng rổ và Robotics đứt mắt xích (thiếu ghen tị → tập; chưa có cảnh tò mò) |
+| 4 Phủ giá trị | 2 | Community ● (chỉ bạn trên sân), tự nhận thức ●, trí tuệ xã hội ● (đặt mình vào chỗ em) |
+| 5 Sẵn sàng phỏng vấn | 1 | Rủi ro: số năm bóng rổ, "logical thinking" cần ví dụ, vai trò trong nhóm Robotics chưa rõ |
+
+**Mảnh vàng, giữ:** câu chỉ đồng đội trên sân · "put myself in my sister's case" · câu mẹ hỏi ("what time did you go to school when you were your sister's age?") · "those things go against my logical thinking" · "I want the family to be cheerful".
+
+**Chuyển hoặc cắt:** ước mơ nhà khoa học + ô tô bay/bánh xe → **Q6** (trùng) · "creativity", "excited, interested" (nhãn) · "learned basketball a lot" (chung chung) · "I also want emotional companionship from my mother" (cần Bit giải thích hoặc bỏ; sau đó là "After all…" lặp ý).
+
+**Cần hỏi Bit (không viết hộ):** ghen tị với bạn giỏi hơn → tập (Bit đã nói trong buổi hỏi nhưng bản nháp bỏ mất) · một lần chỉ bạn: bạn nào, nhầm gì, bạn phản ứng ra sao · Robotics: giải gì, vai trò của Bit, một lần hỏi hoặc thử, một lần robot không chạy như ý · EQ: Bit trả lời câu mẹ hỏi thế nào (khoảnh khắc nhận ra) · "mother usually went by me with emotions" nghĩa là gì (mẹ làm gì).
+
+**Số năm bóng rổ (đã chốt 8/10):** Bit viết từ 4 tuổi, 6 năm; Duyên từng nói từ 3 tuổi (~7 năm) → **dùng theo Bit nhớ**, chỗ này không quan trọng. Khi Bit viết/nói thì giữ một số nhất quán giữa các câu.
+
+**Hình thức:** form chỉ quy định tiếng Anh, *thoughtfully and candidly*, **không quá 1-2 đoạn mỗi câu** ([raw 23/9](../../raw/bit/2026-09-23-dgs-drive-quet-lai-chia-se-k6-k8-va-ban-nhap-cau-3.md)); **không có giới hạn từ hay câu**. Các con số 70-100 / ~200 từ trong wiki chỉ là ước tính từ ~50 dòng kẻ cho cả 6 câu, **chưa kiểm** → **không cần đếm dòng**: Duyên 8/10 cho biết bản giấy in thêm được khi cần, nên chỗ viết không phải ràng buộc. Chỉ chuyển/bỏ vì **trùng Q6 hoặc chung chung**, không vì "dài". Ngữ pháp để cô Cathy chữa; chỉ làm rõ hai chỗ đổi nghĩa ("status" → bầu không khí/không khí gia đình; "went by me with emotions").
+
+**Lần 2 (tối 8/10)** — [raw](../../raw/bit/2026-10-08-bit-q2-ban-nhap-tieng-anh-lan-2.md). **Giữ 8/10, nhưng đổi chỗ mạnh–yếu:**
+- **Được thêm:** câu *ghen tị với bạn giỏi hơn → là động lực tập* (bóng rổ giờ có chuỗi đủ: ghen tị → tập → chỉ bạn → hiểu đồng đội hơn); "đây là lần đầu tiên con vào đội lớp" (Robotics).
+- **Mất:** câu mẹ hỏi (theo hướng Duyên chọn: Bit chưa cảm nhận rõ ý nghĩa câu hỏi đồng hành). Hậu quả: **khoảnh khắc nhận ra của EQ thành "another feeling"** — người đọc không biết cảm giác mới là gì. Trong buổi hỏi Bit đã nói: *ngày xưa con bằng tuổi em cũng từng dậy muộn nên con thấy em hợp lý hơn* ([raw buổi hỏi](../../raw/bit/2026-10-08-bit-tra-loi-buoi-hoi-chan-dung-cau-2-luan-dgs.md)) → đây là lời Bit, đúng chỗ cần. Câu "I also want emotional companionship from my mother" giờ đứng trơ trọi (không còn ngữ cảnh mẹ hỏi).
+- **Còn nguyên:** Robotics vẫn chưa có vai trò/cảnh (tò mò mới ở dạng nhãn); ước mơ + ô tô bay vẫn nằm ở Q2 và sẽ trùng Q6.
+- **Việc kế (hỏi Bit):** "another feeling" là cảm giác gì · Robotics: giải gì, Bit làm phần nào, một lần thử/hỏi · "emotional companionship" Bit muốn nói gì · bạn nào, nhầm gì khi Bit chỉ ("spin this way…") — nếu muốn thêm cảnh. **Đã chốt (Duyên 8/10):** ước mơ nhà khoa học Robotics **chỉ thoáng qua ở Q2** (một câu nối); **ô tô bay / bánh xe biến hình chuyển xuống Q6**. Khi viết Q6, không lặp lại nguyên câu ước mơ đã có ở Q2. *Giải thích "nhãn / cảnh / vai trò" cho Robotics:* nhãn = chữ mô tả cảm giác/tính cách (curiosity, excited, creativity); cảnh = khoảnh khắc cụ thể người đọc thấy Bit làm gì (như câu ghen tị → tập, câu chỉ đồng đội trong điều bóng rổ); vai trò = phần việc của Bit trong nhóm (viết code, lắp ráp hay điều khiển).
+
+**Cập nhật 9/10 (Duyên):**
+- **Robotics**: Bit mới vào giải thi đấu năm nay, **mới họp phổ biến luật và lịch ôn luyện, chưa đấu**; đây là **năm đầu tiên Bit lọt vào vòng thi trường** của giải Robotics. → **Bổ sung 9/10 (Duyên):** trước đó Bit **đã học Robotics ở tiết ngoại khóa của trường** (lắp ráp, lập trình, điều khiển) → đây là trải nghiệm thật; năm nay là **lần đầu Bit lọt vào nhóm đi thi đấu của lớp**, chưa đấu. Cảnh có thể lấy từ tiết ngoại khóa ("robot không chạy như ý" dùng lại được, nhưng **không bắt buộc** — Bit tự nói chưa thấy khó với Robotics). Chi tiết có thể thêm (chọn thứ thật): thứ Bit đã lắp/lập trình được ở tiết ngoại khóa / nhiệm vụ của giải / điều trong luật làm Bit thấy thú vị. Kể trung thực: ngoại khóa → năm đầu vào nhóm thi, chưa đấu; không viết như đã thi hay thắng. Phỏng vấn có thể hỏi "nhiệm vụ của giải là gì" và "lớp chọn nhóm thi thế nào, con được chọn vì sao".
+- **EQ**: ý "ngày xưa con bằng tuổi em cũng từng dậy muộn nên thấy em hợp lý hơn" là của Bit — Bit viết lại **bằng ý và chữ tiếng Anh của mình** (không cần nguyên văn từng chữ), một hai câu ngắn, thay cho "another feeling".
+- **EQ**: câu "I also want emotional companionship from my mother" — **Bit không muốn mô tả → bỏ** (quyền "con chưa muốn kể"). Đoạn vẫn mạch lạc: "need to be calmer" → "understand my family more".
+
+**Cập nhật 9/10 (Duyên) — chi tiết Robotics + điểm hiện tại:** Bit mô tả được **lập trình code để điều khiển robot rẽ trái, rẽ phải, lùi…** (chi tiết cụ thể, dùng cho điều Robotics; chưa nằm trong bài nên chưa tính điểm). Điểm hiện tại của bản lần 2 vẫn **8/10**; dự kiến **~9/10** nếu Bit viết thêm (1) chi tiết Robotics này, (2) khoảnh khắc nhận ra ở chuyện em dậy muộn bằng chữ của mình, (3) bỏ câu "emotional companionship" (tiêu chí 3: 1→2, tiêu chí 5: 1→2). Gợi ý nhỏ: thêm một nhiệm vụ cho robot (đi qua một đường…) thì thành cảnh trọn vẹn; có thể bỏ cụm "I had my curiosity".
+
+**Lần 3 — "ver cuối" (9/10)** — [raw](../../raw/bit/2026-10-09-bit-q2-ban-nhap-tieng-anh-lan-3-ban-cuoi.md). **9/10 (nội dung)**, còn 3 việc chưa áp dụng.
+- **Đã có:** sửa ngữ pháp rải rác ("jealous of", "unique sport"…); **cảnh đối thoại ở chuyện em dậy muộn** — Bit nói "I need to go now, can you get ready to go with me?" và em đáp "Ok, ok, I am getting ready now" (cho thấy Bit đã *làm gì*, không chỉ cáu); bỏ câu "emotional companionship". Vẫn 2 đoạn.
+- **Chưa áp dụng (đã bàn):** (1) **chi tiết Robotics** (code điều khiển robot rẽ trái/phải/lùi) chưa vào bài — vẫn là "assembly, programming, controlling" + "I had my curiosity… excited, interested…"; (2) **ô tô bay/bánh xe biến hình vẫn ở Q2** (đã chốt chuyển Q6) và câu ước mơ còn đầy đủ thay vì thoáng qua; (3) **"I have another feeling" vẫn mơ hồ** — chưa viết ý "ngày xưa con bằng tuổi em cũng từng dậy muộn nên thấy em hợp lý hơn".
+- **Chấm:** tiêu chí 1 = 2 · 2 = 2 · 3 = 2 (bóng rổ chuỗi đủ; EQ có thêm hành động, chỉ thiếu mắt xích "cảm giác mới là gì"; Robotics chưa có chuỗi) · 4 = 2 · 5 = 1 (Robotics chưa cụ thể, phần ước mơ trùng Q6, "another feeling" mơ hồ) → **9/10**. Làm xong 3 việc trên thì tiêu chí 5 lên 2 → 10/10 nội dung (ngữ pháp để cô Cathy).
+- Lưu ý nhỏ cho cô Cathy/ngữ pháp: "Sometime feel angry" thiếu chủ ngữ; "status in my family" nghĩa là bầu không khí (đã nêu); "combination" (động từ).
+
+**Lần 4 (9/10)** — [raw](../../raw/bit/2026-10-09-bit-q2-ban-nhap-tieng-anh-lan-4.md). **9/10 nội dung — đủ để chốt** (còn 3 điểm nhỏ không bắt buộc; ngữ pháp để cô Cathy).
+- **Đã áp dụng 3 việc:** (1) Robotics có chi tiết ("the robot can go left right", robot dùng công cụ nâng lên hạ xuống); (2) **ước mơ và ô tô bay đã ra khỏi Q2** → Q6 phải kể ước mơ đầy đủ (Q2 hiện không còn câu ước mơ nào, kể cả "thoáng qua"); (3) **có ý nhận ra** ở chuyện em dậy muộn ("When I'm small I also went to school late but I didn't feel angry"). Đối thoại với em và "bầu không khí gia đình" vẫn còn.
+- **Điểm nhỏ (không bắt buộc):** (a) dấu ngoặc kép mở "When I'm small…" chưa đóng (cô Cathy chữa); (b) câu "But when I put myself in my sister case, I have another feeling" **trùng ý** với câu mới "And I think of myself if I am her…" và "another feeling" vẫn mơ hồ → Bit có thể gộp hoặc bỏ; (c) câu robot "some robot doing major tasks can using their tools lifting up down" đang nói robot nói chung — chưa rõ **Bit** đã lập trình/lắp cái nào (phỏng vấn dễ hỏi) → Bit nói rõ robot của mình.
+- **Chấm:** 2 · 2 · 2 · 2 · 1 = 9/10. Tiêu chí 5 = 1 vì còn nhãn chung chung ("excited, interested", "creativity") và câu robot chưa rõ chủ thể. **Làm (b) và (c) thì 10/10.** Không chặn việc chép.
+
+**Lần 5 — bản chốt nội dung (9/10)** — [raw](../../raw/bit/2026-10-09-bit-q2-ban-chot-tieng-anh-lan-5.md). Khác lần 4 đúng một chỗ: **thêm lại câu ước mơ thoáng qua** ở cuối đoạn Robotics ("Robotic will help me in my trip to my big dream which is becoming a robotic scientist") và gọn "It helps to develop my creativity" — **đúng quyết định** (ước mơ thoáng qua ở Q2, ô tô bay/bánh xe → Q6). Điểm **9/10**, giữ nguyên; hai điểm nhỏ không bắt buộc (gộp/bỏ câu "another feeling" trùng ý; nói rõ robot nào của Bit) Bit chưa áp dụng — không chặn việc chép. **Q2 chốt nội dung**; ngữ pháp chờ cô Cathy. **Việc kéo theo Q6:** kể ước mơ Robotics đầy đủ + ô tô bay/bánh xe biến hình; **không lặp nguyên câu** "my big dream which is becoming a robotic scientist" đã có ở Q2.
+
+### 11i. Q4 (gia đình): chấm 4 → 6/10, chốt hướng Karate đồng hành (9/10/2026)
+
+Bản Sheet 8/10: **4/10**. Bản Duyên dán 9/10 (4 người, học từ mỗi người, cô hỏi "why", việc nhà, mẹ cắt từ): **6/10** = đúng đề 2 · chân thật 1 · chuyển hoá 1 · giá trị 1 · phỏng vấn 1. Mảnh vàng: khung "curiosity từ ba, perseverance từ em, patience từ mẹ"; cảnh cô hỏi "why". Rủi ro: (1) "curiosity from dad" trùng Q6 (Q6 có cảnh tháp); (2) Karate chỉ có cô, chưa có gia đình nói gì; (3) "perseverance from sister" cần cảnh — Q2 có cảnh em dậy muộn nên Bit phải kể được cả hai; (4) "house chores without anyone asking" chưa nói việc gì; (5) game sense / ba làm game / Scratch / Covid trùng Q5-Q6; (6) cảnh mẹ cắt từ gắn Covid.
+
+**Quyết định (Duyên 9/10):** Q4 giữ mạch Karate, tả sâu việc gia đình đồng hành qua luyện tập, thi đấu, thua, lên bục; lý do muốn bỏ làm rõ (áp lực tập luyện/thi đấu) thay vì "khó". Chuyện cả nhà làm cùng nhau lúc Covid (học, chơi, thí nghiệm, làm bánh) và cảnh mẹ cắt từ chuyển sang **Q5**, một việc có cảnh, giữ cả mặt xa nhà/chăm em. Nghề ba mẹ ở Q4 bằng điều Bit thấy. Đã thay một phần "mẹ đồng hành" ở 11d (Q4 từ "mẹ đồng hành bằng thẻ bài/phonics" sang "gia đình đồng hành Karate"). Kịch bản buổi hỏi: [bit-luan-q4-buoi-hoi-gia-dinh](../quy-trinh/bit-luan-q4-buoi-hoi-gia-dinh.md). **Chưa có lời Bit** — việc kế: chạy buổi hỏi (cảnh thua Karate, lý do muốn bỏ, một việc cả nhà làm lúc Covid cho Q5).
+
+### 11j. Q6 (điều khác muốn nói): chấm ~6/10, nhận bàn giao Q2 + Q4 (9/10/2026)
+
+Nguồn: [raw Sheet 9/10](../../raw/bit/2026-10-09-bit-q6-ban-sheet-tieng-anh.md). Kịch bản buổi hỏi: [bit-luan-q6-buoi-hoi-uoc-mo](../quy-trinh/bit-luan-q6-buoi-hoi-uoc-mo.md).
+- **Chấm ~6/10** (đúng đề 2 · chân thật 1 · chuyển hoá 1 · giá trị 1 · phỏng vấn 1); lần 8/10 là 7. Mảnh vàng: chuyện ba trên tháp, "help the people", lằn ranh "không đưa robot cho người làm điều xấu".
+- **Vấn đề:** hai ước mơ chồng (Robotics, vũ trụ) đều dạng "đọc sách → muốn làm", chưa có việc đã làm; câu "Viet Nam is fighting, I will use the robot to fight" cần Bit tự giải thích được (ai là người xấu) hoặc bỏ; câu "more intelligent", "thanks my family… value" là tuyên bố, lặp Q4; ô tô bay/bánh xe chưa có ở Q6 dù đã chốt chuyển từ Q2.
+- **Bàn giao nhận:** Q2 → ước mơ Robotics đầy đủ + ô tô bay (không lặp câu ước mơ Q2); Q4 → tháp/"curiosity from dad" chỉ kể ở Q6, Scratch về Q6; ba làm game thuộc Q5. Tò mò Q2 = vận hành thế nào, Q6 = để làm gì.
+- **Chưa có lời Bit.** Chờ Duyên chạy buổi hỏi và chốt: ước mơ chính, ô tô bay có phải của Bit, tháp.
 
 ## 9. Điểm chưa chắc & việc cần xác minh với trường (hotline 024.7302.2288)
 

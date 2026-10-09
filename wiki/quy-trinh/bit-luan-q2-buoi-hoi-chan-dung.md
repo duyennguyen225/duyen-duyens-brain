@@ -83,7 +83,7 @@ Cách chia (Duyên chốt 8/10): **Q1 = bền chí** (tiếng Anh) · **Q2 đi�
 - "Có điều nào con tập mà ít ai biết?"
 
 **3D. Bóng rổ — môn đồng đội** *(dữ kiện Duyên 8/10: Bit tập từ 3 tuổi, đều đặn đến nay, vừa chính thức vào đội tuyển trường; mẹ hay chia sẻ với Bit "vì sao bóng rổ khác Karate": môn tập thể, học hiểu mình và hiểu đồng đội, cả đội cùng tốt mới có kết quả rực rỡ)*
-- **Lưu ý**: Bit có thể nhắc lại **đúng lời mẹ hay nói**. Đó là lời của mẹ, không phải cảnh của Bit — luôn hỏi nối "kể một lần cho thấy điều đó".
+- **Lưu ý**: Bit có thể dùng lại câu mẹ hay chia sẻ — hoàn toàn bình thường. Chỉ cần hỏi nối "kể một lần cho thấy điều đó" để bài có cảnh cụ thể.
 - Để Bit nêu bóng rổ trước nếu được (3C.1, bước 1); nếu chưa nêu thì hỏi:
 - ★ "Con khác gì khi tập bóng rổ và khi tập Karate?" (cho Bit tự nói, rồi: "kể mẹ nghe một lần cho thấy điều đó")
 - ★ "Kể một trận hoặc một buổi tập con nhớ nhất. Chuyện gì xảy ra?"
