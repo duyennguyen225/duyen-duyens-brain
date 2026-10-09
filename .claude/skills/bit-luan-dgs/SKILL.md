@@ -98,6 +98,10 @@ Quy tắc xương sống: **chân dung trước, giá trị sau** (luật 11e-6)
 10. **Không chọn chuyện để lấp slot 3C hoặc slot giá trị.** Phát hiện chỗ trống ở bước rà độ phủ → hỏi thêm Bit, không bịa, không nhét vào câu chưa hợp.
 11. **Một điều chỉ gánh một điểm nhấn** (bóng rổ = đồng đội, không kiêm bền chí); điểm kia chỉ một cụm. **Độ dài**: form chỉ quy định ≤ 1-2 đoạn mỗi câu, tiếng Anh, *thoughtfully and candidly* — **không giới hạn từ hay câu**. Mọi con số từ trong wiki (55-65/điều, 70-100 hoặc ~200/câu) chỉ là ước tính, chưa kiểm. **Duyên (8/10): bản giấy in thêm được nên chỗ viết tay không phải ràng buộc** — không đề nghị rút vì độ dài. Chỉ đề nghị bỏ/chuyển vì trùng câu khác hoặc chung chung. Số liệu phụ (vd số năm tập bóng rổ) lấy theo Bit nhớ, không đòi khớp từng năm; chỉ cần nhất quán giữa các câu.
 12. Ý kiến người khác về Bit (bạn, mẹ, thầy cô) chỉ để sinh ứng viên; vào bài khi có chuyện Bit tự nhớ và kể được trong 2 phút.
+13. **Câu hỏi "hợp ở đâu" (Q3): mỗi lý do đủ 3 mảnh** — A DGS có gì (điều Bit nghe/ghi ấn tượng) · B Bit có gì khớp (chuyện thật, lời Bit) · C Bit sẽ làm gì; hai lý do khác loại (mang đến vs lớn lên). Cảnh ở B/C phải khép (kết quả hoặc điều rút ra). *Lý do*: bản Q3 đầu chỉ tả trường (~20% là phần Bit), 5 → 9/10 sau khi đủ 3 mảnh (phiên 9/10).
+14. **Câu chủ đề và câu kết bài là khẳng định hợp lệ**, không gắn nhãn "chung chung/tuyên bố" khi ví dụ đã nằm ở trên; chỉ nêu câu thiếu cảnh mà phỏng vấn sẽ hỏi vặn. *Lý do*: Duyên phản biện đúng, AI đã chấm khắt khe.
+15. **Độ dài không là lý do trừ điểm** (viết tay không giới hạn từ, chỉ ≤ 1-2 đoạn); gọt bài chỉ vì câu lặp hoặc tuyên bố chưa có cảnh. Đếm lặp từ bằng cách đếm thật trên bản mới nhất.
+16. **Cộng tổng điểm bằng phép tính trước khi báo** (phiên Q3 từng ghi 7 cho 1+2+2+2+1 = 8).
 
 ## Bước verify bắt buộc trước khi báo xong
 
@@ -110,6 +114,7 @@ Quy tắc xương sống: **chân dung trước, giá trị sau** (luật 11e-6)
 - [ ] Mỗi điều chỉ một điểm nhấn; hai điều "đội" không cùng kết một ý.
 - [ ] Nếu có dữ kiện số tuổi/năm: đối chiếu Bit sinh 28/11/2016 (từ 3 tuổi ≈ 7 năm) và giữa các câu không mâu thuẫn.
 - [ ] Mọi **giới hạn của form** nêu với Duyên (số từ, số đoạn, số câu) đã đối chiếu nguyên văn form ([raw 23/9](../../../raw/bit/2026-09-23-dgs-drive-quet-lai-chia-se-k6-k8-va-ban-nhap-cau-3.md): chỉ "no more than one or two paragraphs for each answer") — không nêu số ước tính như quy định. *Lý do: 8/10 AI báo nhầm "3 đoạn, 440 từ, quá dài" khi bài chỉ có 2 đoạn và form không giới hạn từ.*
+- [ ] Tổng điểm đã cộng lại bằng phép tính; không dùng độ dài làm lý do trừ điểm; câu chủ đề/kết không bị gắn nhãn "chung chung" (luật 13-16).
 - [ ] Nếu có phát hiện mới: ghi vào `bit-dgs-tieu-chi-chon-loc-va-luan.md` mục 11, thêm dòng `wiki/log.md` và `wiki/ban-giao.md`.
 
 ## Trạng thái dở dang tại 9/10/2026 (xoá khi xong)
