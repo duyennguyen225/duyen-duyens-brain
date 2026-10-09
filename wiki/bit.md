@@ -73,6 +73,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-quy-trinh-len-lich-va-muc-tieu.md](quy-trinh/bit-quy-trinh-len-lich-va-muc-tieu.md) — Vòng lặp cung cấp thông tin → verify lịch → đặt mục tiêu tuần/ngày → reflection ngày/tuần/tháng.
 - [bit-quy-trinh-dieu-phoi-chien-luoc.md](quy-trinh/bit-quy-trinh-dieu-phoi-chien-luoc.md) — 5 lớp pipeline chiến lược → hành động + phân việc 3 bên (Duyên quyết / tớ làm trực tiếp / agent nền) + nguyên tắc escalate.
 - [bit-luan-q2-buoi-hoi-chan-dung.md](quy-trinh/bit-luan-q2-buoi-hoi-chan-dung.md) — Kịch bản buổi hỏi chân dung cho câu 2 luận DGS (8/10): hỏi Bit trước, soát giá trị sau.
+- [bit-luan-q4-buoi-hoi-gia-dinh.md](quy-trinh/bit-luan-q4-buoi-hoi-gia-dinh.md) — Kịch bản buổi hỏi Bit cho câu 4 luận DGS (gia đình): Karate + gia đình đồng hành, chuyển chuyện Covid/mẹ cắt từ sang Q5 (9/10).
 - [bit-luan-q6-buoi-hoi-uoc-mo.md](quy-trinh/bit-luan-q6-buoi-hoi-uoc-mo.md) — Kịch bản buổi hỏi Bit cho câu 6 luận DGS (ước mơ, tháp, việc đã làm): chấm ~6/10, nhận bàn giao Q2 + Q4, câu "fight" cần Bit tự giải thích
 - [bit-luan-q5-buoi-hoi-kho-khan.md](quy-trinh/bit-luan-q5-buoi-hoi-kho-khan.md) — Kịch bản buổi hỏi Bit cho câu 5 luận DGS (khó khăn/Covid, 9/10): đào cảnh thật, chọn 1 chuyện, dọn trùng với Q4
 - [bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md](quy-trinh/bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md) — Giai đoạn "tương tác tạo giá trị thật" từ 8/10 (phần trò chuyện bố mẹ–Bit): 8 cổng chủ đề từ giá trị DGS, xếp vào các tối 8-18/10, bản đề xuất chờ Duyên.

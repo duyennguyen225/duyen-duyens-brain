@@ -109,9 +109,14 @@ Quy tắc xương sống: **chân dung trước, giá trị sau** (luật 11e-6)
 - [ ] Chỗ nào bài có câu nghe như khẩu hiệu, đã có một cảnh cụ thể đi kèm ("kể một lần cho thấy điều đó").
 - [ ] Mỗi điều chỉ một điểm nhấn; hai điều "đội" không cùng kết một ý.
 - [ ] Nếu có dữ kiện số tuổi/năm: đối chiếu Bit sinh 28/11/2016 (từ 3 tuổi ≈ 7 năm) và giữa các câu không mâu thuẫn.
+- [ ] Mọi **giới hạn của form** nêu với Duyên (số từ, số đoạn, số câu) đã đối chiếu nguyên văn form ([raw 23/9](../../../raw/bit/2026-09-23-dgs-drive-quet-lai-chia-se-k6-k8-va-ban-nhap-cau-3.md): chỉ "no more than one or two paragraphs for each answer") — không nêu số ước tính như quy định. *Lý do: 8/10 AI báo nhầm "3 đoạn, 440 từ, quá dài" khi bài chỉ có 2 đoạn và form không giới hạn từ.*
 - [ ] Nếu có phát hiện mới: ghi vào `bit-dgs-tieu-chi-chon-loc-va-luan.md` mục 11, thêm dòng `wiki/log.md` và `wiki/ban-giao.md`.
 
-## Trạng thái dở dang tại 8/10/2026 (xoá khi xong)
+## Trạng thái dở dang tại 9/10/2026 (xoá khi xong)
+
+- **Q1 và Q2 đã chốt nội dung** (Q2: bản lần 5 chấm 9/10, `raw/bit/2026-10-09-bit-q2-ban-chot-tieng-anh-lan-5.md`, mục 11h). Q4, Q5, Q6 có kịch bản buổi hỏi, chờ Duyên chạy với Bit; Q3 chưa có kịch bản hay bản chốt. Hạn thật 12/10.
+- **Chờ Duyên gật đầu tách skill này thành 2 skill ngắn** (`bit-luan-dgs-lam-ro` và `bit-luan-dgs-cham`, bỏ skill lớn) vì skill đang gộp ba việc và chứa cả dữ kiện về Bit; chưa làm.
+- Các mục dưới đây là trạng thái cũ 8/10, giữ để tham khảo:
 
 - Buổi hỏi Bit chiều 8/10 **đã có kết quả**: Bit chọn Bền chí (bóng rổ) · Hiếu kỳ (Robotics) · EQ (em dậy muộn) — raw `raw/bit/2026-10-08-bit-tra-loi-buoi-hoi-chan-dung-cau-2-luan-dgs.md`, đánh giá ở mục 11g của trang luận. **Việc kế**: lấy cảnh cụ thể từng điều từ Bit → Bit viết nháp tiếng Anh → chấm (chế độ A, đề form).
 - Dọn chỗ trùng: Q4 (ba làm game, Scratch), Q3 (từ khoá trường), Q6 (độ dài, câu "fight", ước mơ Robotics không lặp ở Q2). **Q1 đã chốt (Duyên 8/10), không sửa nữa.**

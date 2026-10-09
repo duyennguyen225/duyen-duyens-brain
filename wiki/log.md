@@ -1745,3 +1745,6 @@ Thêm mục 0 "Bản gọn dùng ngay" vào [bit-luan-q5-buoi-hoi-kho-khan](quy-
 
 ## [2026-10-09] production | Chốt Q1 luận DGS (3 vòng chấm lại)
 Bản Q1 Bit dán 9/10 chấm 8/10; chốt các sửa: "Since I was 7", bỏ "8 years", giữ "for example" đổi 7→10 ngày (Bit nhớ 10), động từ về dạng gốc. Duyên quyết giữ vài lỗi ngữ pháp nhỏ cho đúng giọng Bit; chỉ chỉnh số liệu. Lưu ở mục 11c trang luận. Q1 xong.
+
+## [2026-10-09] lint | Dong phien: Q2 chot, phan loai tri thuc 3 tang, don ban-giao
+Phan loai tri thuc phien 8-9/10: **tang 1 (du lieu)** — chan dung Bit, bong ro/Robotics/em day muon, cach chia chot Q2, 5 ban nhap + diem cham: da vao wiki muc 11f-11h + raw; trang moi bit-dgs-tim-gi-o-mot-dua-tre. **Tang 2 (ky thuat)** — khong co. **Tang 3 (quy tac bat buoc)** — da dua vao skill bit-luan-dgs: chan dung truoc gia tri sau, cong "dung de", cau khau hieu can mot canh, mot dieu mot diem nhan, khong dat gioi han tu/cau khi chua kiem form (buoc verify moi), khong nghi ngo nguon loi cua Duyen (memory feedback-dont-verify-family-facts cap nhat). **Cho Duyen**: gat dau tach skill thanh 2 (lam-ro / cham). Don ban-giao: gop dong Q2 bi noi chap, danh dau moc cu 7-8/10 loi thoi, them hang Q2 chot. Chua push.
