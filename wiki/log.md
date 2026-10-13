@@ -1775,3 +1775,6 @@ Phan loai 3 tang: **Tang 1 (du lieu)** — diem Q4 (8/10, ban cuoi) va Q5 (5→6
 
 ## [2026-10-13] query | Duyen xac nhan Bit da nop luan DGS
 Duyen cho biet Bit da chep tay va nop luan vao T6 9/10. Dong muc "han that 12/10 da qua" o ban-giao (canh bao truoc do do vault khong co ghi nhan nop). Chua ro ban nop cuoi cua Q4-Q6 la ban nao.
+
+## [2026-10-13] production | Tong hop viec con mo va cau hoi lam sau 6 cau luan DGS; ban giao dung lich v2 tuan 12/10
+Tao trang quy-trinh/bit-luan-6-cau-cau-hoi-lam-sau-tuan-12-10.md (bang viec con mo theo Q1-Q6, cau hoi noi cho phong van, cau hoi cheo; Q1 la de xuat cua AI vi vault chua co cau hoi noi cho Q1). Them vao quy-trinh/index.md va bit.md. Ban-giao: them muc 'Ban giao sang 14/10' de dung lich tuan 12/10 ban v2 (lich v1 van la nhap tu 7/10; luan da nop nen phai go slot lien quan, them slot luyen ke mieng). Duyen se cap nhat cac ban final toi 13/10. Phan loai 3 tang: tang 1 (du lieu) da vao trang moi; tang 2/3 khong co.

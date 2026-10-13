@@ -76,6 +76,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-luan-q3-buoi-hoi-va-luyen-ke.md](quy-trinh/bit-luan-q3-buoi-hoi-va-luyen-ke.md) — Câu 3 luận DGS (lý do hợp DGS): khung 3 mảnh A-B-C, câu hỏi nối, bảng luyện kể phỏng vấn 3 cảnh; chốt nội dung 9/10 (9/10).
 - [bit-luan-q4-buoi-hoi-gia-dinh.md](quy-trinh/bit-luan-q4-buoi-hoi-gia-dinh.md) — Kịch bản buổi hỏi Bit cho câu 4 luận DGS (gia đình): Karate + gia đình đồng hành, chuyển chuyện Covid/mẹ cắt từ sang Q5 (9/10).
 - [bit-luan-q6-buoi-hoi-uoc-mo.md](quy-trinh/bit-luan-q6-buoi-hoi-uoc-mo.md) — Kịch bản buổi hỏi Bit cho câu 6 luận DGS (ước mơ, tháp, việc đã làm): chấm ~6/10, nhận bàn giao Q2 + Q4, câu "fight" cần Bit tự giải thích
+- [bit-luan-6-cau-cau-hoi-lam-sau-tuan-12-10.md](quy-trinh/bit-luan-6-cau-cau-hoi-lam-sau-tuan-12-10.md) — Tổng hợp cả 6 câu luận DGS: việc còn mở trong bài + câu hỏi làm sâu cho phỏng vấn tuần 12/10 (13/10)
 - [bit-luan-q5-buoi-hoi-kho-khan.md](quy-trinh/bit-luan-q5-buoi-hoi-kho-khan.md) — Kịch bản buổi hỏi Bit cho câu 5 luận DGS (khó khăn/Covid, 9/10): đào cảnh thật, chọn 1 chuyện, dọn trùng với Q4
 - [bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md](quy-trinh/bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md) — Giai đoạn "tương tác tạo giá trị thật" từ 8/10 (phần trò chuyện bố mẹ–Bit): 8 cổng chủ đề từ giá trị DGS, xếp vào các tối 8-18/10, bản đề xuất chờ Duyên.
 - [gia-dinh-giao-tiep-cam-xuc.md](quy-trinh/gia-dinh-giao-tiep-cam-xuc.md) — Bản nháp quy tắc giao tiếp/cảm xúc giữa Bit-Bool-ba mẹ, chờ Duyên góp ý. Xem thêm: [hub Bool](bool.md).
