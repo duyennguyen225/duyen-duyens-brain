@@ -1772,3 +1772,6 @@ Lưu ở [raw/bit/2026-10-09-bit-q5-ban-covid-lan-4.md](../raw/bit/2026-10-09-bi
 
 ## [2026-10-13] lint | Dong phien: Q4/Q5 ban nhap, phat hien han 12/10 da qua
 Phan loai 3 tang: **Tang 1 (du lieu)** — diem Q4 (8/10, ban cuoi) va Q5 (5→6→6/10, lan 4) da vao ban-giao + raw; **chua** vao muc 11i trang luan (con ghi diem Sheet) — de phien sau neu Duyen chot Q4/Q5. **Tang 2** — khong co. **Tang 3** — khong co quy tac moi. Phat hien: ban-giao ghi "han that 12/10" ma hom nay la 13/10, vault khong co ghi nhan da nop form → dua vao muc cho Duyen. Sua dong trang thai git (origin = HEAD = 0956a31, ban-giao cu ghi 00eac0f).
+
+## [2026-10-13] query | Duyen xac nhan Bit da nop luan DGS
+Duyen cho biet Bit da chep tay va nop luan vao T6 9/10. Dong muc "han that 12/10 da qua" o ban-giao (canh bao truoc do do vault khong co ghi nhan nop). Chua ro ban nop cuoi cua Q4-Q6 la ban nao.
