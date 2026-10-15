@@ -16,6 +16,7 @@ giá kết quả cùng một chỗ, không phải nhảy qua lại giữa Drive 
 | Tiếng Anh — Up English (Day 1-9) | Trạm Kiểm Soát Anh Ngữ | [Bấm vào đây để chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) |
 | Tiếng Anh — Up English (Day 10-11) | Trạm Chinh Phục Day 10-11 | [Bấm vào đây để chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) |
 | Toán — MathSpace (Số thập phân/%, đề cương + 5 đề giữa kì I) | Trạm Vũ Trụ Toán | [Bấm vào đây để chơi](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) |
+| ĐGNL DGS 18/10 — Anh, Toán, Văn + thẻ memo | Phòng Thi DGS | [Bấm vào đây để chơi](https://claude.ai/artifact/8fQWEFvgotzHyGE5ZBKZ96) |
 
 Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bit" (folder gốc "Bit") — để Bit tự mở
 mà không cần vào vault. Cập nhật cả 2 nơi mỗi khi có game mới.
@@ -26,6 +27,7 @@ mà không cần vào vault. Cập nhật cả 2 nơi mỗi khi có game mới.
 |---|---|---|---|---|---|
 | 12/09/2026 | Tiếng Anh — Up English | Kiểm Tra Tiến Độ Số 1 (Day 1-9) | [Trạm Kiểm Soát Anh Ngữ](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) | *(chưa có — hỏi Duyên)* | Dự đoán trước thi (chưa phải lỗi thực tế): động từ trạng thái không chia tiếp diễn (be/want/believe/seem...); gone to vs been to; hiện tại hoàn thành thường vs tiếp diễn; used to/would không dùng cho trạng thái; stop+to-V vs stop+V-ing; by vs with trong câu bị động; have/get something done. |
 | *(chưa có)* | Tiếng Anh — Up English | Bit chơi thử bộ Day 10-11 (chưa phải kiểm tra chính thức) | [Trạm Chinh Phục Day 10-11](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) | *(chưa có — hỏi Duyên Bit chơi thử ra sao)* | Chưa có dữ liệu — xem mục "Việc còn thiếu" ở [[bit-up-english-tien-do]]. |
+| 15-17/10/2026 | ĐGNL DGS (Anh · Toán · Văn) | Thi thử trong game: đề Full + đề Vắn tắt mỗi môn | [Phòng Thi DGS](https://claude.ai/artifact/8fQWEFvgotzHyGE5ZBKZ96) | *(chưa có — Duyên bấm "Sao chép kết quả" gửi tớ)* | Dự đoán trước (chưa phải lỗi thật): Anh — thì quá khứ khi kể, chia giờ 90', câu "why did the character"; Văn — hết giờ trước đoạn viết, thiếu hình ảnh/cảm xúc; Toán — % trên sai gốc, quên đơn vị, câu tư duy. Thi thử giấy #1 Toán+Văn chiều 15/10: *(chưa có điểm)*. |
 | 17/09/2026 | Toán — MathSpace | Minitest Quyển 2 Buổi 5 (Số thập phân + 3 dạng % cơ bản) | [Trạm Vũ Trụ Toán](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) — đề "A4 Tổng hợp" | *(chưa có — Duyên sẽ chụp gửi sau)* | Chưa có dữ liệu thật. Game A4 dựng lại đúng nội dung minitest này (vẫn là AI tự giải — phiếu gốc chưa có đáp án chính thức tính đến 26/9) để Bit ôn lại; đối chiếu khi có điểm thật hoặc đáp án chính thức. |
 
 ## Cách Bit/bạn của Bit tự xem điểm — đã xong (22/9), áp dụng cho MỌI game

@@ -91,7 +91,8 @@ Các dạng ứng dụng hay gặp (đúc từ Bài 8-20, đáp án chính thứ
 
 Lãi tính trên vốn, hoà trộn — xem thêm ví dụ số trong game trên.
 
-## Điểm dễ sai (tổng hợp — chưa có dữ liệu lỗi thật của Bit)
+## Điểm dễ sai (tổng hợp — dữ liệu lỗi thật của Bit còn rất ít)
+- **Dữ liệu thật đầu tiên (Duyên quan sát, 15/10/2026): Bit dễ sai VỊ TRÍ DẤU PHẨY số thập phân** — ở cả phép tính đơn giản lẫn bài tự luận viết lời giải. Đã dựng đề luyện riêng "Bẫy dấu phẩy" trong game [Phòng Thi DGS](https://claude.ai/artifact/8fQWEFvgotzHyGE5ZBKZ96) (trạm Toán) + thẻ memo M13-M16 ([[bit-dgnl-toan-tieu-chi-va-kho-cau-hoi]]). Chưa rõ sai ở phép nào nhiều nhất (nhân 2 số thập phân? chia cho số thập phân? × : 0,1?) — đọc kết quả "Sao chép kết quả" của đề này để biết.
 - Nhầm "phần của tổng" với "phần của số còn lại" trong bài toán phân số kiểu "còn lại".
 - Chọn sai đại lượng không đổi ở bài hai tỉ số (dễ nhầm giữa "thay 1 bạn bằng 1 bạn" = tổng không đổi và
   "cùng bớt/thêm" = hiệu không đổi).

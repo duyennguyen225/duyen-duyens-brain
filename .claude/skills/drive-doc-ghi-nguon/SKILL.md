@@ -23,6 +23,11 @@ Chi tiết 3 đường: [wiki/bit.md](../../../wiki/bit.md) mục "Nguồn Drive
 - Bài mới nhất Duyên/Bit viết trong chat mà **chưa lên Sheet** thì không lấy được từ Sheet → hỏi Duyên dán, và ghi rõ khi chấm "bản Sheet X giờ Y" vs "bản dán".
 - Sau ingest: cập nhật trang wiki liên quan → `index.md` → `log.md` (CLAUDE.md gốc).
 
+### Quét folder & giao agent đọc (bổ sung 15/10/2026)
+- **Quét folder phải đệ quy vào mọi folder con** và so `modifiedTime` với lần ingest trước. Lý do: 15/10 agent liệt kê folder "1.DGS" nhưng bỏ qua folder con "Tổng hợp Note đề năm 2025" (6 ảnh Duyên tải lên 13/10, chưa từng ingest). Query đúng: `parentId = '<id folder con>'`, có phân trang `pageToken`.
+- **Ảnh/file nằm trong `G:\My Drive` thì đọc bản cục bộ** (copy vào `raw/<chủ-đề>/assets/` rồi Read ảnh) — không tải qua connector, vì base64 của ảnh vài trăm KB làm nổ context.
+- **Agent tải nguyên văn thì được, nhưng trích dẫn đưa vào wiki phải do phiên chính tự đọc từ file nguyên văn** (vd `sed -n` đúng các dòng). Lý do: 15/10 bản trích của agent Haiku có chỗ diễn giải thành "nguyên văn" và suy luận quá đà ("không khó nhưng không làm được" → "yêu cầu tư duy cao"). **Verify**: mỗi trích dẫn trong wiki có số dòng trong file `raw/` và khớp chữ khi grep.
+
 ## B. Ghi lên Drive (chỉ khi thật sự cần)
 
 - Không có tool sửa nội dung Sheet đã tồn tại → "cập nhật" = tạo mới + trash cũ (ID đổi, mất chỉnh tay của Duyên). Vì vậy Sheet chỉ cho dữ liệu ít đổi (danh sách link); dữ liệu hay thêm dòng đặt trong vault.

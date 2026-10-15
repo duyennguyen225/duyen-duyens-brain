@@ -166,6 +166,22 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   - Nếu 1 subject/chủ đề có nguồn không kèm lời giải chi tiết từng bước (chỉ có đáp số, như sách bài
     tập MathSpace) — được phép **tự viết lại các bước** miễn đáp số cuối khớp đáp án chính thức, nêu
     rõ đây là "AI viết lại các bước" trong `ref`/ghi chú, không phải bịa thêm cả đáp số.
+- **Bài thi có phần viết tay (luận, tự luận, đọc hiểu viết) → dùng khung "Phòng Thi"** (từ 15/10/2026,
+  `production/bit-dgs-phong-thi/`): đồng hồ theo phút thật, Bit viết giấy (nút In đề tải file có ô dòng
+  kẻ), câu viết chấm bằng `keyPoints` + `checklist` bắt buộc tick đủ → ba mẹ duyệt. Quy ước dữ liệu:
+  `tools/SCHEMA.md`; thêm đề cho môn có sẵn bằng file riêng `D.<môn>_extra` (không sửa data cũ); verify
+  bằng `tools/real-test.js` (headless, chạy trọn luồng mọi đề). **Thêm phần mới vào game đang dùng thì
+  làm module/file riêng, không sửa logic cũ** (Duyên chốt 15/10: phần mới là "cửa level cao hơn").
+- **Nút in / tải file trong Artifact — KHÔNG dùng `window.print()`** (bắt buộc từ 15/10/2026, sau khi
+  Duyên báo nút "In đề" của game "Phòng Thi DGS" bấm không ăn): trang Artifact chạy trong iframe chặn
+  hộp thoại in **mà không ném lỗi** (nên `try/catch` không bắt được, nút "chết" im lặng). Cách đúng:
+  dựng 1 file `.html` độc lập đã dàn trang (CSS in + tự gọi `print()` khi mở) và giao bằng capability
+  `downloads` (`publish` kèm `capabilities: {downloads: true}`; `claude.use("downloads")` →
+  `save({filename, data})`, `declined` thì báo nhẹ, không thử lại); khi `use()` trả `null` thì mở bản
+  in ngay trong trang (overlay nền trắng) để ba mẹ chụp màn hình. Mẫu code: hàm `doPrint`/`printDoc`/
+  `showPrintView` trong `production/bit-dgs-phong-thi/index.html`. **Verify**: headless Chrome với
+  `window.claude` giả lập — (1) không có `claude` → overlay hiện, đủ dòng kẻ; (2) mock `downloads.save`
+  → bắt được file, đếm đúng số dòng kẻ trong file.
 - **Âm thanh nền + hiệu ứng** (bắt buộc từ 27/9, theo yêu cầu Duyên — kích thích thính giác, xem
   `wiki/log.md` mục [2026-09-27]): nhạc nền lặp nhẹ nhàng (bắt đầu khi Bit tự bấm nút nhạc — trình
   duyệt chặn autoplay), hiệu ứng âm thanh khi trả lời đúng/sai và khi hoàn thành 1 đề, kèm 2 nút

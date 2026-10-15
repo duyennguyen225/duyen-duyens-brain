@@ -88,7 +88,7 @@ Cần thêm: **1 buổi "đọc liền 6 câu"** kiểm mạch + Bit kể lại 
 ### Lịch từng tuần — mỗi tuần một trang riêng (quy tắc Duyên 7/10)
 
 - **Tuần 5/10 – 11/10 (chốt 7/10)**: [[bit-lich-tuan-2026-10-05]]
-- **Tuần 12/10 – 18/10 (nháp v1)**: [[bit-lich-tuan-2026-10-12]]
+- **Tuần 12/10 – 18/10 (bản v2, 15/10 — đang dùng)**: [[bit-lich-tuan-2026-10-12-v2]] · v1 nháp 7/10 giữ làm lịch sử: [[bit-lich-tuan-2026-10-12]]
 - Khung cố định mới: [[bit-tkb-tuan-chuan-v2]] (v1 [[bit-tkb-tuan-chuan]] giữ nguyên).
 
 Tuần mới → tạo trang `bit-lich-tuan-<ngày T2>.md` mới; không sửa trang tuần đã qua. Trang này chỉ giữ tổng quan, nhắc việc, mục tiêu, câu hỏi.
@@ -128,6 +128,8 @@ Ghi chú xếp lịch:
 - Dựng game/trải nghiệm tương tác cho giai đoạn từ 8/10 (chờ trả lời câu hỏi 1).
 
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
+
+- **2026-10-15 (lần 13)** — Duyên báo thực tế T2-T4 và ĐGNL 18/10: có mặt 7h30, ra khỏi nhà 7h; đề thi thử #1 chưa làm. Dựng [[bit-lich-tuan-2026-10-12-v2]] (thi thử 2 đợt: Toán+Văn T5 15/10, Anh T7 17/10; Radar nhanh T6-T7); nội dung focus: [[bit-dgnl-focus-3-mon-va-ke-hoach-thi-thu]]. Các bảng ngày ở mục "Lịch chi tiết" phía trên là bản 7/10, đã lỗi thời cho tuần 12/10 — xem trang v2.
 
 - **2026-10-07 (lần 12)** — Duyên báo: Present/Speaking chính thức 45'/buổi (T2 18h00-18h45, T6 19h00-19h45; trước giả định 30'); Piano nghỉ đến 12/2026; tranh đã bỏ (5/10); luận chép tay xong tối 7/10 → nộp T5 8/10; từ 8/10 chuyển sang giai đoạn "tương tác tạo giá trị thật" (game cho bố mẹ + game Bit tự chơi — chưa xếp slot); TIMO 10/10 online **90' lúc 20h-21h30** nghiêng về thi (xếp vào lịch T7 10/10, Chia sẻ dời 21h30). Chuyển lịch 1/10–6/10 sang [[bit-lich-tuan-luu-tru]]; xoá mục dự án tranh và các việc tranh khỏi lịch; cập nhật [[bit-tkb-tuan-chuan]].
 - **2026-10-01 (lần 11)** — Duyên phát hiện lịch mới đè mất lịch cũ → lập [[bit-lich-tuan-luu-tru]] (khôi phục từ git tuần 21-27/9 và tuần 28/9-4/10 bản lần 9); đưa lại hàng **T5 1/10** vào bảng tuần (luận đọc lại câu 5 + 1, MathSpace, tối chọn ý tranh 10 phút). Skill `bit-lich-trinh` thêm bước bắt buộc 4a: chuyển ngày đã qua sang trang lưu trữ trước khi viết lại.
