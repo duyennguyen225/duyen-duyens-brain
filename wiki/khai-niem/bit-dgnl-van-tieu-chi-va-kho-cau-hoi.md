@@ -55,10 +55,10 @@ Nhãn: [CT] chính thức · [BC] báo chí · [CS] phụ huynh/học sinh · [S
 | # | Chủ đề | Giá trị DGS chạm | Chất liệu của Bit |
 |---|---|---|---|
 | 1 | Nghề truyền thống và công nghệ (gốm, thêu, nón; robot) | tò mò, kết hợp cũ–mới | Robotics, Scratch |
-| 2 | Ông bà – cháu, khoảng cách thế hệ | Community (điểm yếu 4,5/10), lắng nghe | *Duyên điền chuyện thật* |
+| 2 | Ông bà – cháu, khoảng cách thế hệ | Community (điểm yếu 4,5/10), lắng nghe | **Lưu ý: cần 1 kỷ niệm thật với ông bà — Bit và mẹ cùng nhớ lại trước khi trả lời** |
 | 3 | Bão lũ, thiên tai, tương thân tương ái | Community, trách nhiệm, grit | Covid dỗ em Bool |
 | 4 | Giữ tiếng Việt, văn hoá khi học trường quốc tế | bản sắc + Cognition | đang học tiếng Anh nhiều, vẫn thi Văn |
-| 5 | Làng và phố | Community, quan điểm | *Duyên điền: quê, nơi Bit lớn lên* |
+| 5 | Làng và phố | Community, quan điểm | **Lưu ý: cần cảnh thật về quê / nơi Bit lớn lên — Bit và mẹ cùng nhớ lại trước khi trả lời** |
 | 6 | Biết ơn, "uống nước nhớ nguồn" | biết ơn (Riverdale–KIPP) | em Bool, cô Cathy, người từng giúp Bit |
 | 7 | Con vật, thiên nhiên Việt (dạng "đầu đàn") | lãnh đạo, môi trường | vũ trụ, Goku (mạnh để giúp người) |
 
@@ -68,13 +68,13 @@ Bit mạnh Cognition → ưu tiên chủ đề rèn Community: 2, 3, 5, 6.
 
 **1. Nghề truyền thống và công nghệ** — Con biết nghề thủ công nào của Việt Nam, thấy ở đâu? · Con thích điểm nào ở nghề đó? · ★ Nếu người thợ làng nghề dùng robot giúp mình, con thấy tốt ở đâu, lo ở đâu? · Làm sao máy giúp mà không mất nét riêng của nghề? · ★ Điều gì khiến con muốn giữ cái cũ mà vẫn học cái mới? — *Từ*: khéo léo, tỉ mỉ, truyền nghề, "có công mài sắt có ngày nên kim", tuy…nhưng…
 
-**2. Ông bà – cháu** — Con thường làm gì với ông bà, ông bà hay kể chuyện gì? · Điều ông bà dạy con nhớ mãi? · ★ Có lúc con và ông bà nghĩ khác nhau không, con làm thế nào? · Nếu ông bà muốn học dùng điện thoại, con dạy sao? · ★ Con học được gì từ ông bà mà bạn con chưa chắc biết? — *Từ*: kiên nhẫn, hiền từ, "kính già yêu trẻ", "ăn quả nhớ kẻ trồng cây", vì vậy
+**2. Ông bà – cháu** — Con thường làm gì với ông bà, ông bà hay kể chuyện gì? · Điều ông bà dạy con nhớ mãi? · ★ Có lúc con và ông bà nghĩ khác nhau không, con làm thế nào? · Nếu ông bà muốn học dùng điện thoại, con dạy sao? · ★ Con học được gì từ ông bà mà bạn con chưa chắc biết? — *Từ*: LƯU Ý cho Bit và mẹ: chủ đề này cần chuyện THẬT của nhà mình — trước khi trả lời, hai mẹ con cùng nhớ lại 1 kỷ niệm cụ thể với ông bà (ở đâu, làm gì, ông bà nói câu gì); không bịa chuyện cho hay. Từ gợi ý: kiên nhẫn, hiền từ, "kính già yêu trẻ", "ăn quả nhớ kẻ trồng cây", vì vậy
 
 **3. Bão lũ và tương thân tương ái** — Con nghe/xem gì về bão lũ, con nghĩ gì? · Người vùng bão giúp nhau thế nào? · ★ Nếu lớp con muốn giúp bạn vùng lũ, nhóm làm gì, con làm phần nào? · Giúp người ở xa có gì khó? · ★ Lúc nào con từng giúp ai, sau đó con thay đổi thế nào? — *Từ*: sạt lở, ngập lụt, chung tay, "lá lành đùm lá rách", nhờ…nên…
 
 **4. Giữ tiếng Việt** — Con thích điều gì ở tiếng Việt? · Từ tiếng Việt nào khó dịch sang tiếng Anh? · ★ Học trường nói tiếng Anh, con làm gì để không quên tiếng Việt? · Con kể cho bạn nước ngoài về một ngày Tết thế nào? · ★ Vì sao giữ tiếng mẹ đẻ vẫn quan trọng khi mình giỏi tiếng Anh? — *Từ*: bản sắc, gìn giữ, tiếng mẹ đẻ, tuy…nhưng…
 
-**5. Làng và phố** — Con thích sống ở phố hay làng, vì sao? · Hàng xóm nơi con ở thế nào? · ★ Nơi con ở, con muốn cải thiện điều gì, con làm được gì? · Làng có gì phố thiếu, và ngược lại? · ★ Nếu có một mảnh đất, con xây gì cho cả khu cùng dùng? — *Từ*: tấp nập, yên bình, "bán anh em xa mua láng giềng gần", "tối lửa tắt đèn có nhau"
+**5. Làng và phố** — Con thích sống ở phố hay làng, vì sao? · Hàng xóm nơi con ở thế nào? · ★ Nơi con ở, con muốn cải thiện điều gì, con làm được gì? · Làng có gì phố thiếu, và ngược lại? · ★ Nếu có một mảnh đất, con xây gì cho cả khu cùng dùng? — *Từ*: LƯU Ý cho Bit và mẹ: chủ đề này cần chuyện THẬT của nhà mình — trước khi trả lời, hai mẹ con cùng nhớ lại quê / nơi Bit lớn lên (1 cảnh cụ thể: con đường, người hàng xóm, âm thanh); không bịa chuyện cho hay. Từ gợi ý: tấp nập, yên bình, "bán anh em xa mua láng giềng gần", "tối lửa tắt đèn có nhau"
 
 **6. Biết ơn** — Con biết ơn ai nhất, vì sao? · Có lần nào con quên cảm ơn rồi thấy tiếc? · ★ Con cảm ơn một người cụ thể bằng cách nào ngoài lời nói? · Biết ơn khác lịch sự cảm ơn thế nào? · ★ Điều con từng được giúp, giờ con giúp lại ai chưa? — *Từ*: tri ân, trân trọng, "uống nước nhớ nguồn", nhờ
 

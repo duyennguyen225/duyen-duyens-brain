@@ -204,6 +204,9 @@ function viewQA() {
   h += '<div class="hd-face' + (S.flip ? " back" : "") + '" style="box-shadow:' + K.glowShadow(AC, .45) + '">' +
     '<div class="mtag" style="color:var(--ac);font-size:13px;font-weight:700">Câu ' + (pos + 1) + '/' + list.length + ' · ' + esc(SNAME[c.subject]) + ' · ' + esc(g.name) + (c.star ? " · ★" : "") + '</div>';
   if (!c.star) h += '<div class="hd-later">Chặng sau (T11 → phỏng vấn T12) — tuỳ Bit: làm luôn hoặc để sau</div>';
+  // Lưu ý của nhóm (vd "cần chuyện THẬT của nhà mình") hiện ngay mặt trước, trước khi Bit trả lời.
+  var noteM = /^(LƯU Ý[^.]*?;[^.]*?\.|LƯU Ý[^.]*\.)/.exec(g.words || "");
+  if (noteM) h += '<div class="hd-later" style="border-color:' + P.gold + ';color:' + P.gold + '">' + esc(noteM[1]) + '</div>';
   h += '<div class="hd-q">' + esc(c.q) + '</div>';
   if (!S.flip) {
     h += '<div class="row"><button class="btn" id="hdTalk"' + btnStyle(AC) + ' data-act="hd-talk">' + esc(talk.id === c.id ? talkLabel() : "Nói 60 giây") + '</button>' +

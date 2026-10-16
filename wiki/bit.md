@@ -33,7 +33,7 @@ tên theo ngày), không sửa file gốc trên Drive.
    [raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md](../raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md).
 
 Ngược lại, có 1 file trên Drive do AI ghi (ngoại lệ duy nhất) —
-[Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1raXOOMHBiuqTt5PeXNEza8pQHugASpBQxNYOPnOHpnU/edit)
+[Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1oddtC1ZIgyfqghl_S1YnEneIHsrq8GerzYEV4YQgO5E/edit)
 (Google Sheet, folder gốc "Bit") — chỉ gom link game ôn tập tương tác cho Bit tự mở chơi, không
 cần vào vault. Điểm số/kết quả + đánh giá mạnh-yếu từng lần kiểm tra chuyển hẳn về vault (không còn
 trên Drive nữa, vì Sheet không sửa/thêm dòng an toàn được) — xem

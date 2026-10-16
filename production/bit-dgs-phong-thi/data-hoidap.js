@@ -92,7 +92,7 @@ window.DGS_DATA.hoidap = {
    "id": "van-2",
    "subject": "van",
    "name": "Ông bà – cháu",
-   "words": "kiên nhẫn, hiền từ, \"kính già yêu trẻ\", \"ăn quả nhớ kẻ trồng cây\", vì vậy"
+   "words": "LƯU Ý cho Bit và mẹ: chủ đề này cần chuyện THẬT của nhà mình — trước khi trả lời, hai mẹ con cùng nhớ lại 1 kỷ niệm cụ thể với ông bà (ở đâu, làm gì, ông bà nói câu gì); không bịa chuyện cho hay. Từ gợi ý: kiên nhẫn, hiền từ, \"kính già yêu trẻ\", \"ăn quả nhớ kẻ trồng cây\", vì vậy"
   },
   {
    "id": "van-3",
@@ -110,7 +110,7 @@ window.DGS_DATA.hoidap = {
    "id": "van-5",
    "subject": "van",
    "name": "Làng và phố",
-   "words": "tấp nập, yên bình, \"bán anh em xa mua láng giềng gần\", \"tối lửa tắt đèn có nhau\""
+   "words": "LƯU Ý cho Bit và mẹ: chủ đề này cần chuyện THẬT của nhà mình — trước khi trả lời, hai mẹ con cùng nhớ lại quê / nơi Bit lớn lên (1 cảnh cụ thể: con đường, người hàng xóm, âm thanh); không bịa chuyện cho hay. Từ gợi ý: tấp nập, yên bình, \"bán anh em xa mua láng giềng gần\", \"tối lửa tắt đèn có nhau\""
   },
   {
    "id": "van-6",

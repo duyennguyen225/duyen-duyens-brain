@@ -68,7 +68,7 @@ không cần cài gì). Danh sách đầy đủ + lịch sử điểm số nằm
 | **Phòng Thi DGS** (15-16/10) — 9 đề + Thẻ Memo + **cửa Level 2 Cổng Chinh Phục** | [chơi](https://claude.ai/artifact/8fQWEFvgotzHyGE5ZBKZ96) | ĐGNL 18/10: đề Full + Vắn tắt Anh/Toán/Văn, checklist điểm mấu chốt (Bit tự tick, ba mẹ duyệt), trạm Thẻ Memo theo khung giờ |
 | Speed Rounds #1 (thẻ lật) | [chơi](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) · bản in `production/bit-speed-rounds-ban-in.pdf` | Nhật ký chất liệu luận, nói về chủ đề luận |
 
-- Sheet Bit (để Bit tự mở, không cần vào vault): [Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1raXOOMHBiuqTt5PeXNEza8pQHugASpBQxNYOPnOHpnU/edit)
+- Sheet Bit (để Bit tự mở, không cần vào vault): [Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1oddtC1ZIgyfqghl_S1YnEneIHsrq8GerzYEV4YQgO5E/edit)
 - [Bit - Master Schedule](https://docs.google.com/spreadsheets/d/1t5tWUC8j7j8cEy5NEBs1KoYMAgoi9FN-4ZNtiQ0weUg/edit) (Sheet) ↔ bản md `production/bit-master-schedule.md`
 - Đề thi thử ĐGNL #1: `production/bit-dgnl-thi-thu-1-de.md` + `production/bit-dgnl-thi-thu-1-dap-an.md`
 - ⚠️ Link cũ `https://claude.ai/artifact/9jHLEJoPb8oC6Hsd8iYnJT` (Trạm Vũ Trụ Toán bản đầu) **đã chết/không dùng nữa** — mọi nơi phải trỏ về `NDPeeJqpsyJK1ktbJEsAy4` ở trên.
