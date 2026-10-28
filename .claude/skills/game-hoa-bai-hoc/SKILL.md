@@ -172,6 +172,7 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   `tools/SCHEMA.md`; thêm đề cho môn có sẵn bằng file riêng `D.<môn>_extra` (không sửa data cũ); verify
   bằng `tools/real-test.js` (headless, chạy trọn luồng mọi đề). **Thêm phần mới vào game đang dùng thì
   làm module/file riêng, không sửa logic cũ** (Duyên chốt 15/10: phần mới là "cửa level cao hơn").
+- **Tự luận có barem từng bước + commit điểm + lịch sử lượt + huy hiệu (Châu Ngọc)** (từ 28/10/2026, game MathSpace CĐ3 của Bit, `production/bit-mathspace-cd3/`): mẫu để copy khi Duyên muốn tự luận chấm được. Cốt lõi: mỗi bước lời giải có điểm riêng (cộng = điểm bài), học sinh tick bước đúng → điểm tự tính → ô điểm sửa được + «Nhập lại điểm» sau khi cô chấm; mỗi chặng có `cur` (lượt đang làm) và `hist` (lượt đã chốt, không ghi đè); Next không bao giờ khoá. Câu điền đáp án có đơn vị: **sai đơn vị = sai**. Nguồn đáp án phải gắn nhãn (`src: MathX|AI`). Verify bằng `tools/real-test.js` (headless, mọi loại câu, mọi chặng). Quy trình ingest cho dòng MathSpace: skill `mathspace-ingest-buoi`.
 - **Nút in / tải file trong Artifact — KHÔNG dùng `window.print()`** (bắt buộc từ 15/10/2026, sau khi
   Duyên báo nút "In đề" của game "Phòng Thi DGS" bấm không ăn): trang Artifact chạy trong iframe chặn
   hộp thoại in **mà không ném lỗi** (nên `try/catch` không bắt được, nút "chết" im lặng). Cách đúng:
@@ -186,7 +187,7 @@ sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
   `wiki/log.md` mục [2026-09-27]): nhạc nền lặp nhẹ nhàng (bắt đầu khi Bit tự bấm nút nhạc — trình
   duyệt chặn autoplay), hiệu ứng âm thanh khi trả lời đúng/sai và khi hoàn thành 1 đề, kèm 2 nút
   bật/tắt riêng (nhạc nền / hiệu ứng) rõ ràng trong HUD. **Với game của Bit: dùng thẳng
-  `BitKit.Sound`** (nhúng `<script src="bit-game-kit.js"></script>`, đưa file vào `files` khi
+  `BitKit.Sound`** (từ 28/10/2026 có 2 track: mặc định `space` hơi đơn điệu, `Sound.setTrack("quest")` ấm + nhiều năng lượng hơn — Duyên chê nhạc cũ nên game mới nên gọi `setTrack("quest")`) (nhúng `<script src="bit-game-kit.js"></script>`, đưa file vào `files` khi
   publish Artifact) — KHÔNG tự viết module âm thanh riêng cho từng game/engine nữa (bài học 27/9:
   engine "Trạm Vũ Trụ" từng có 1 bản tự chế riêng ở v3, phải thay bằng BitKit ở v4 ngay sau đó vì
   trùng lặp công sức và không đồng bộ màu/icon với các game khác — xem

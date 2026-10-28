@@ -41,6 +41,9 @@ Chưa làm: **đề thi thử ĐGNL #1** (chưa làm lần nào) → xếp lại
 1. Thứ tự môn thi thật: chưa biết; Duyên giao (15/10) tự xếp thi thử theo lịch Bit → đã xếp Toán+Văn T5, Anh T6 (đủ) + T7 (ngắn).
 2. Slot "tương tác tạo giá trị thật" và kho câu hỏi phỏng vấn: **không xếp trong tuần taper**; xếp lại từ 19/10 (kho sâu phỏng vấn dùng từ T11).
 
+## Thực tế (thêm 19/10)
+- **CN 18/10: Bit đã thi xong ĐGNL DGS.** Đề + kết quả thi thử #1 Toán/Văn: Duyên sẽ gửi bổ sung sau. Tuần kế: [[bit-lich-tuan-2026-10-19]].
+
 ## Lịch sử bản này
 - **15/10 (v2)**: dựng từ v1 theo báo cáo Duyên; thêm thi thử 2 đợt + Radar nhanh; chuyển giờ ĐGNL (ra khỏi nhà 7h, có mặt 7h30); gỡ slot luận và Anh #1–#3, Văn TV, "Mảng đời sống" (không còn chỗ, dồn về thi thử).
 - **15/10 (v2, chỉnh lần 2 cùng ngày)**: Duyên xác nhận T5 kịp 16h05, T6 nghỉ cả bóng rổ + Toán BG2, thi thử Anh làm cả 2 bản (90' T6 + 35' T7), thêm 2 khung memo ⏰ sau dậy / 🌙 trước ngủ. Trang mới dựng trong ngày nên sửa trực tiếp, chưa thành lịch đã dùng.

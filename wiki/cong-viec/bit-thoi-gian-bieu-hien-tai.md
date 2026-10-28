@@ -88,7 +88,9 @@ Cần thêm: **1 buổi "đọc liền 6 câu"** kiểm mạch + Bit kể lại 
 ### Lịch từng tuần — mỗi tuần một trang riêng (quy tắc Duyên 7/10)
 
 - **Tuần 5/10 – 11/10 (chốt 7/10)**: [[bit-lich-tuan-2026-10-05]]
-- **Tuần 12/10 – 18/10 (bản v2, 15/10 — đang dùng)**: [[bit-lich-tuan-2026-10-12-v2]] · v1 nháp 7/10 giữ làm lịch sử: [[bit-lich-tuan-2026-10-12]]
+- **Tuần 26/10 – 1/11 (v1 sơ bộ, 21/10)**: [[bit-lich-tuan-2026-10-26]] · mốc đến hết T11: [[bit-moc-chay-den-het-thang-11-2026]]
+- **Tuần 19/10 – 25/10 (v1, 19/10 — đang dùng)**: [[bit-lich-tuan-2026-10-19]]
+- **Tuần 12/10 – 18/10 (bản v2, 15/10, đã qua)**: [[bit-lich-tuan-2026-10-12-v2]] · v1 nháp 7/10 giữ làm lịch sử: [[bit-lich-tuan-2026-10-12]]
 - Khung cố định mới: [[bit-tkb-tuan-chuan-v2]] (v1 [[bit-tkb-tuan-chuan]] giữ nguyên).
 
 Tuần mới → tạo trang `bit-lich-tuan-<ngày T2>.md` mới; không sửa trang tuần đã qua. Trang này chỉ giữ tổng quan, nhắc việc, mục tiêu, câu hỏi.
@@ -127,7 +129,18 @@ Ghi chú xếp lịch:
 - Nhật ký chất liệu hội thảo DGS CN 4/10 → đưa vào chất liệu câu 3 (nếu chưa ghi — luận đã xong nên chỉ còn giá trị lưu).
 - Dựng game/trải nghiệm tương tác cho giai đoạn từ 8/10 (chờ trả lời câu hỏi 1).
 
+## Lịch lên 19/10 (lần 14) — đọc trước các mục cũ phía trên
+
+Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / Câu hỏi" phía trên là bản 7/10, **đã lỗi thời** (luận đã nộp, ĐGNL 18/10 đã thi xong). Hiện hành:
+- **Chặng**: [[bit-roadmap-on-luyen]] Chặng 3 (19/10–14/11), hạ nhịp tuần này. Lịch: [[bit-lich-tuan-2026-10-19]].
+- **Nhắc Duyên**: Robotics 19–24/10 (hỏi ngày/dạng thi) · đề cương giữa kì 2–7/11 · Bit chọn hướng "Game lan toả" trước 25/10 · gửi đề + kết quả ĐGNL/thi thử · gửi lại bản Q4-Q6 đã nộp.
+- **Ưu tiên (Duyên hỏi 19/10)**: Robotics có (gấp, chỉ cần biết ngày thi) · giữa kì chuẩn bị, vào ôn từ 26/10 · Scratch giữ nhẹ như đam mê (không có mốc thi).
+
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
+
+- **2026-10-21 (lần 15)** — Duyên báo: Robotics đã thi xong, 5CI8 vô địch; PET 14/11 sáng cần đạt; Tin học QT = thi Scratch (3-4 buổi cùng ba); Check Progress CLC bỏ, chuyển sang task Cambridge; PV giữa T11 hoặc đầu T12; MILO 31/10 trận 1. Dựng [[bit-lich-tuan-2026-10-26]] (có bảng đối chiếu tuần 19/10) và [[bit-moc-chay-den-het-thang-11-2026]]. Các dòng "Nhắc Duyên" về Robotics ở mục "Lịch lên 19/10" phía trên đã xong.
+
+- **2026-10-19 (lần 14)** — ĐGNL 18/10 đã thi xong. Dựng [[bit-lich-tuan-2026-10-19]] (Chặng 3 hạ nhịp; Robotics 19–24/10, giữa kì từ 26/10, Scratch tuỳ chọn); thêm dòng "Thực tế" vào trang tuần 12/10 v2.
 
 - **2026-10-15 (lần 13)** — Duyên báo thực tế T2-T4 và ĐGNL 18/10: có mặt 7h30, ra khỏi nhà 7h; đề thi thử #1 chưa làm. Dựng [[bit-lich-tuan-2026-10-12-v2]] (thi thử 2 đợt: Toán+Văn T5 15/10, Anh T7 17/10; Radar nhanh T6-T7); nội dung focus: [[bit-dgnl-focus-3-mon-va-ke-hoach-thi-thu]]. Các bảng ngày ở mục "Lịch chi tiết" phía trên là bản 7/10, đã lỗi thời cho tuần 12/10 — xem trang v2.
 

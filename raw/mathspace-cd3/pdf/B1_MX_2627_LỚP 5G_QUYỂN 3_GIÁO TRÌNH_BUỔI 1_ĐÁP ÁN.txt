@@ -1,0 +1,331 @@
+MathX – Trung tâm Toán học & Phát triển tư duy                                                        Quyển 3 – 5G
+
+                         BUỔI 1. (Ngày …… tháng …… năm ………)
+                                     DIỆN TÍCH TAM GIÁC
+
+     A. TÓM TẮT LÝ THUYẾT
+1. Tam giác
+a) Hình tam giác
+
+                                                                                                   A
+
+   Tam giác ABC có:
+
+- Ba cạnh là: cạnh AB, cạnh AC, cạnh BC.
+
+- Ba đỉnh là: đỉnh A, đỉnh B, đỉnh C
+
+- Ba góc là:
+
++ Góc đỉnh A, cạnh AB và AC (gọi tắt là góc A)        B                                                             C
+
++ Góc đỉnh B, cạnh BA và BC (gọi tắt là góc B)
+
++ Góc đỉnh C, cạnh CA và CB (gọi tắt là góc C)
+
+Xét theo góc, có ba loại tam giác: tam giác nhọn, tam giác tù và tam giác vuông.
+
+   A                         N                        F
+
+B                         C     M                  PE G
+
+         (tam giác nhọn)            (tam giác tù)           (tam giác vuông)
+b) Đáy và đường cao
+
+   Đoạn vuông góc kẻ từ một đỉnh đến đường
+
+thẳng chứa cạnh đối diện gọi là đường cao của tam
+
+                                                                                            A
+
+giác đó. Độ dài của đường cao gọi là chiều cao của
+
+tam giác.
+VD: Ở hình bên có BC là đáy, AH là đường cao h
+
+tương ứng với đáy BC. Độ dài AH là chiều cao.
+
+                                                   B          H                                       C
+
+ mathx.vn  0984 886 277                                                                             Trang 1
+MathX – Trung tâm Toán học & Phát triển tư duy                 Quyển 3 – 5G
+
+ VD:                                                     A
+ AH là chiều cao tương ứng với cạnh đáy BC;                      I
+ BI là chiều cao tương ứng với cạnh AC;
+ CK là chiều cao tương ứng với cạnh AB.            K
+
+2. Chu vi tam giác và diện tích tam giác        B  H                            C
+
+     Công thức chu vi: Chu vi tam giác bằng tổng độ dài của ba cạnh (cùng
+đơn vị đo)
+
+                                            P=a+b+c
+(Trong đó: P là chu vi; a, b, c là độ dài ba cạnh tam giác)
+
+         Công thức diện tích: Diện tích tam giác bằng độ dài cạnh đáy nhân với
+    chiều cao tương ứng rồi chia cho 2 (cùng đơn vị đo)
+    Diện tích: S = a  h
+
+                        2
+    Chiều cao: h = S  2 ;
+
+                          a
+    Cạnh đáy: a = S  2 (trong đó h là chiều cao tương ứng với cạnh a).
+
+                         h
+
+3. Tam giác vuông
+
+     Tam giác vuông là tam giác có một
+góc vuông.
+
+Trong tam giác vuông, cạnh đối diện với B
+
+góc vuông gọi là cạnh huyền. Cạnh
+huyền là cạnh lớn nhất, hai cạnh còn lại a
+là hai cạnh góc vuông. c
+Diện tích tam giác vuông: S = b  c .
+
+                                       2Ab C
+
+ mathx.vn  0984 886 277                             Trang 2
+MathX – Trung tâm Toán học & Phát triển tư duy  Quyển 3 – 5G
+
+     B. BÀI TẬP VÍ DỤ
+Ví dụ 1: Tính diện tích tam giác, biết độ dài một cạnh là 12cm và chiều cao tương
+ứng là 5cm.
+Hướng dẫn:
+Diện tích tam giác là: 5 x 12 : 2 = 30 (cm2)
+Đáp số: 30cm2.
+Ví dụ 2: Một hình tam giác có cạnh đáy bằng 7 chiều cao tương ứng. Nếu kéo dài
+
+                                                            4
+cạnh đáy thêm 5cm thì diện tích của hình tam giác tăng thêm 30cm2. Tính diện
+tích hình tam giác đó.
+Hướng dẫn:
+
+Chiều cao của tam giác là: 30 x 2 : 5 = 12 (cm)
+Đáy của tam giác đó là: 7 x 12 = 21 (cm)
+
+                                4
+Diện tích của hình tam giác đó là: 12 x 21 : 2 = 126 (cm2)
+Đáp số: 126cm2
+
+    C. BÀI TẬP VẬN DỤNG
+Bài 1. Một hình tam giác có đáy 24cm và chiều cao ứng với cạnh đáy đó là 35cm.
+Tính diện tích tam giác đó.
+Hướng dẫn:
+Diện tích tam giác đó là:
+24 x 35 : 2 = 420 (cm2)
+Đáp số: 420cm2
+
+ mathx.vn  0984 886 277                       Trang 3
+MathX – Trung tâm Toán học & Phát triển tư duy            Quyển 3 – 5G
+
+Bài 2. Một khu vườn hình tam giác có diện tích 628m2, chiều cao 32m. Tính cạnh
+đáy của hình tam giác đó.
+Hướng dẫn:
+Độ dài cạnh đáy ứng với chiều cao đó là:
+628 x 2 : 32 = 39,25 (m)
+Đáp số: 39,25m
+Bài 3. Một thửa đất hình tam giác có chiều cao là 20m. Hỏi nếu kéo dài đáy thêm
+4m thì diện tích sẽ tăng thêm bao nhiêu mét vuông?
+Hướng dẫn: A
+
+              B            H                      C   D
+
+Gọi mảnh đất hình tam giác là ABC, cạnh tăng thêm là CD.
+
+Diện tích tăng thêm chính là diện tích tam giác ACD.
+
+Hai tam giác ABC và ACD có chung chiều cao AH.
+
+Vậy diện tích tăng thêm là: 4 x 20 : 2 = 40 (m2)
+
+Đáp số: 40m2
+
+Bài 4. Cho tam giác ABC có diện tích là 240cm2. Nếu kéo dài đáy BC (về phía B)
+thêm 5cm thì diện tích sẽ tăng thêm 40cm2. Tính độ dài đáy BC của tam giác.
+Hướng dẫn:
+
+ mathx.vn  0984 886 277                                 Trang 4
+MathX – Trung tâm Toán học & Phát triển tư duy   Quyển 3 – 5G
+
+Gọi BD là phần tăng thêm của đáy BC.
+Hai tam giác ABC và ABD có chung chiều cao kẻ từ A.
+Chiều cao tam giác ABC là: 40 x 2 : 5 = 16 (cm)
+Độ dài đáy BC là: 240 x 2 : 16 = 30 (cm)
+Đáp số: 30cm
+Bài 5. Một tấm bìa hình chữ nhật có diện tích 840cm2 và diện tích này bằng 4 diện
+
+                                                                                                   3
+tích tấm bìa hình tam giác. Tính độ dài cạnh đáy của tấm bìa hình tam giác biết
+chiều cao tấm bìa là 24cm.
+Hướng dẫn:
+Diện tích tấm bìa hình tam giác là: 840 : 4 = 630 (cm2)
+
+                                                      3
+Cạnh đáy tấm bìa hình tam giác là: 630 x 2 : 24 = 52,5 (cm)
+Đáp số: 52,5cm
+Bài 6. Cho tam giác ABC có đường cao AH bằng 6m (điểm H nằm trên đáy BC),
+HB = 1 HC. Tính diện tích tam giác ABC biết tam giác AHB có diện tích là 18m2.
+
+        3
+Hướng dẫn:
+
+Độ dài cạnh HB là: 18 x 2 : 6 = 6 (m)            Trang 5
+Độ dài cạnh BC là: 6 + 6 x 3 = 24 (m)
+Diện tích tam giác ABC là: 24 x 6 : 2 = 72 (m2)
+Đáp số: 72m2
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy                Quyển 3 – 5G
+
+Bài 7. Cho hình chữ nhật ABCD có BC = 16cm, AB = 11cm. Lấy điểm I bất kỳ trên
+cạnh BC.
+a) Tính diện tích tam giác AID.
+b) So sánh tổng diện tích tam giác ABI và diện tích tam giác ICD với diện tích tam
+giác AID.
+
+                           B                    I        C
+
+                         A                               D
+
+Hướng dẫn:
+
+a) Diện tích tam giác AID là:
+
+16 x 11 : 2 = 88 (cm2)
+
+b) Tổng diện tích tam giác ABI và diện tích tam giác ICD là:
+
+16 x 11 – 88 = 88 (cm2)
+
+Vậy: SAIB + SCID = SAID
+
+Bài 8. Cho tam giác ABC vuông tại A, cạnh AB bằng 4 cạnh AC, cạnh BC bằng 5
+                                                    3                    4
+
+cạnh AB. Chu vi của tam giác là 240cm. Tính diện tích của tam giác ABC.
+
+Hướng dẫn:
+
+Cạnh AB: I-----I-----I-----I-----I
+
+Cạnh AC: I-----I-----I-----I              240cm
+
+Cạnh BC: I-----I-----I-----I-----I-----I
+
+Độ dài cạnh AB là: 240 : (4 + 3 + 5) x 4 = 80 (cm)
+
+Độ dài cạnh AC là: 80 : 4 x 3 = 60 (cm)
+
+Diện tích của tam giác ABC là: 80 x 60 : 2 = 2400 (cm2)
+
+Đáp số: 2400cm2
+
+ mathx.vn  0984 886 277                                                Trang 6
+MathX – Trung tâm Toán học & Phát triển tư duy  Quyển 3 – 5G
+
+Bài 9. Cho tam giác ABC có diện tích 675 cm2. Biết chiều cao bằng 2 cạnh đáy.
+                                                                                            3
+
+Nếu kéo dài cạnh đáy thêm 5 cm thì diện tích tam giác tăng lên bao nhiêu xăng-
+ti-mét vuông?
+Hướng dẫn:
+
+Diện tích hình chữ nhật là:
+675 x 2 = 1350 (cm2)
+Chia hình chữ nhật thành 6 hình vuông có diện tích bằng nhau.
+Diện tích 1 hình vuông là:
+1350 : 6 = 225 (cm2)
+Vì 225 = 15 x 15 nên cạnh hình vuông là 15cm.
+Chiều cao tam giác là:
+15 x 2 = 30 (cm)
+Diện tích hình tam giác tăng lên là:
+30 x 5 : 2 = 75 (cm2)
+Đáp số: 75cm2
+Bài 10. Cho hình chữ nhật ABCD, cạnh AB = 30 cm, cạnh BC = 20 cm. Lấy M, N
+lần lượt là trung điểm của cạnh AB, BC. Tính diện tích tam giác DMN.
+Hướng dẫn:
+
+ mathx.vn  0984 886 277                       Trang 7
+MathX – Trung tâm Toán học & Phát triển tư duy             Quyển 3 – 5G
+
+Ta có: SABCD = 30 x 20 = 600 (cm2)
+
+SAMD = 1 SABD = 1 x 1 SABCD = 1 SABCD
+2               2 2        4
+
+SBMN = 1 SMBC = 1 x 1 SABC = 1 x 1 x 1 SABCD = 1 SABCD
+2               2 2        2 2 2                8
+
+SDNC = 1 SBDC = 1 x 1 SABCD = 1 SABCD
+2               2 2        4
+
+SDMN = SABCD – SAMD – SBMN – SDNC = SABCD – 1 SABCD – 1 SABCD – 1 SABCD
+                                       4           8    4
+
+= 3 SABCD = 600 x 3 = 225 (cm2)
+8                    8
+
+Đáp số: 225cm2
+
+     D. BÀI THỬ THÁCH
+Bài 11. Cho tam giác ABC có diện tích 360cm2.
+a) Lấy điểm M là trung điểm của cạnh BC. Tính diện tích tam giác ABM.
+b) Lấy điểm N là trung điểm của cạnh AC. Tính diện tích tam giác AMN.
+Hướng dẫn:
+
+Kẻ hai chiều cao AH và MK.
+a) Vì tam giác ABM và tam giác ABC có chung chiều cao AH; đáy BM = 1 BC.
+
+                                                                                                 2
+Nên SABM = 1 SABC = 360 : 2 = 180 (cm2)
+
+               2
+b) SAMC = SABC – SABM = 360 – 180 = 180 (cm2)
+
+ mathx.vn  0984 886 277                                                Trang 8
+MathX – Trung tâm Toán học & Phát triển tư duy  Quyển 3 – 5G
+
+Vì tam giác AMN và tam giác AMC có chung chiều cao MK; đáy AN = 1 AC.
+                                                                                                2
+
+Nên SAMN = 1 SAMC = 180 : 2 = 90 (cm2)
+                2
+
+Đáp số: a) 180cm2
+           b) 90cm2
+
+Bài 12. Cho tam giác ABC có diện tích 720cm2.
+a) Lấy điểm D là trung điểm của cạnh BC. Tính diện tích tam giác ABD.
+b) Lấy K là điểm nằm trên cạnh BC sao cho 3  BK = 2  CK . Tính diện tích tam
+giác ABK.
+Hướng dẫn:
+a)
+
+Vì tam giác ABD và tam giác ABC có chung chiều cao kẻ từ A; đáy BD = 1 BC.
+                                                                                                  2
+
+Nên SABD = 1 SABC = 720 : 2 = 360 (cm2)
+               2
+
+b)
+
+Vì 3 x BK = 2 x CK nên BK = 2 CK = 2 = 2 BC
+                              3  3+2 5
+
+Tam giác ABK và tam giác ABC có chung chiều cao kẻ từ A; cạnh đáy BK = 2 BC.
+                                                                                                     5
+
+Nên SABK = 2 SABC = 720 x 2 = 288 (cm2)
+5                          5
+
+Đáp số: a) 360cm2
+
+b) 288cm2
+
+ mathx.vn  0984 886 277                       Trang 9
+

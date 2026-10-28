@@ -1,0 +1,174 @@
+MathX – Trung tâm Toán học & Phát triển tư duy               BTVN - Quyển 3 – 5G
+
+                 BUỔI 1. (Ngày …… tháng …… năm ………)
+
+                           DIỆN TÍCH TAM GIÁC
+
+I. Điền đáp án
+
+STT                             Đề bài                           Đáp án
+                                                                 270cm2
+     Một hình tam giác có đáy 15cm và chiều cao ứng với    187,5cm2
+
+     cạnh đáy đó là 36cm. Tính diện tích tam giác đó.     C. 4,6dm
+                                                                   26m
+1 Hướng dẫn:
+
+     Diện tích tam giác đó là:
+
+     36 x 15 : 2 = 270 (cm2)
+
+     Một tấm biển báo giao thông hình tam giác có tổng
+
+     cạnh đáy và chiều cao tương ứng là 40cm, cạnh đáy
+
+     hơn chiều cao 10cm. Tính diện tích tấm biển đó.
+
+2 Hướng dẫn:
+
+     Cạnh đáy của tấm biển báo là: (40 + 10) : 2 = 25 (cm)
+
+     Chiều cao của tấm biển báo là: 25 – 10 = 15 (cm)
+
+     Diện tích tấm biển đó là: 25 x 15 : 2 = 187,5 (cm2)
+
+     (Marie Curie 2019 – 2020)
+
+     Một miếng bìa hình tam giác có diện tích 2,76dm2,
+
+     chiều cao 12cm. Độ dài cạnh đáy của miếng bìa hình
+
+     tam giác đó là:
+
+       A. 2,3cm                     B. 2,3dm
+3                                   D. 1,15dm
+
+       C. 4,6dm
+
+     Hướng dẫn:
+
+     Đổi 12cm = 1,2dm
+
+     Độ dài đáy của miếng bìa tam giác là:
+
+     2,76 x 2 : 1,2 = 4,6 (dm)
+
+     Một khu vườn hình tam giác có diện tích 624m2, cạnh
+
+     đáy 48m. Tính chiều cao tương ứng.
+
+4 Hướng dẫn:
+
+     Chiều cao của tam giác là:
+
+     624 x 2 : 48 = 26 (m)
+
+ mathx.vn  0984 886 277                                       Trang 1
+MathX – Trung tâm Toán học & Phát triển tư duy                 BTVN - Quyển 3 – 5G
+           (Ams 2019 – 2020) Tính diện tích hình sau đây:
+
+    5                                                                 1950cm2
+           Hướng dẫn:
+           Diện tích hình vuông ABCD là:                           120m2
+           30 x 30 = 900 (cm2)                                         250m2
+           Cạnh BN có độ dài là:
+           30 + 40 = 70 (cm)                                                   Trang 2
+           Diện tích tam giác BMN là:
+           30 x 70 : 2 = 1050 (cm2)
+           Diện tích hình vẽ trên là:
+           900 + 1050 = 1950 (cm2)
+           Một thửa đất hình tam giác có chiều cao là 30m. Hỏi
+           nếu kéo dài đáy thêm 8m thì diện tích sẽ tăng thêm bao
+
+    6 nhiêu mét vuông?
+           Hướng dẫn:
+           Diện tích tăng thêm là: 30 x 8 : 2 = 120 (m2)
+           Một mảnh đất hình tam giác có đáy là 25m. Nếu kéo
+           dài đáy thêm 5m thì diện tích sẽ tăng thêm là 50m2.
+           Tính diện tích mảnh đất khi chưa mở rộng.
+           Hướng dẫn:
+
+    7
+           Chiều cao của mảnh đất là:
+           50 x 2 : 5 = 20 (m)
+           Diện tích mảnh đất khi chưa mở rộng là:
+           25 x 20 : 2 = 250 (m2)
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy     BTVN - Quyển 3 – 5G
+
+   (LTV 2008-2009)
+
+   Có ba hình vuông. Hình vuông thứ nhất có cạnh là 3m.
+
+   Hình vuông thứ hai có cạnh là 4m. Hình vuông thứ 3
+
+   có diện tích bằng tổng diện tích của hai hình vuông thứ
+
+8  nhất và thứ hai. Hỏi hình vuông thứ ba có cạnh bằng        5m
+
+   bao nhiêu?
+
+   Hướng dẫn:
+
+   Diện tích hình vuông thứ ba là:
+
+   3 × 3 + 4 × 4 = 25 (m2)
+
+   Vì 25 = 5 × 5 nên cạnh hình vuông thứ 3 là 5m.
+
+II. Trình bày lời giải
+Bài 9. Một tấm bìa hình chữ nhật có diện tích 560cm2 và diện tích này bằng 5 diện
+
+                                                                                                   2
+tích tấm bìa hình tam giác. Tính cạnh đáy tấm bìa hình tam giác biết chiều cao tấm
+bìa là 28cm.
+Hướng dẫn:
+Diện tích tấm bìa tam giác là:
+560 : 5 x 2 = 224 (cm2)
+Cạnh đáy của tấm bìa là:
+224 x 2 : 28 = 16 (cm)
+Đáp số: 16cm
+Bài 10. Cho tam giác ABC có diện tích là 320cm2. Nếu kéo dài đáy BC (về phía B)
+thêm 10cm thì diện tích sẽ tăng thêm 80cm2. Tính đáy BC của tam giác.
+Hướng dẫn:
+
+ mathx.vn  0984 886 277                                         Trang 3
+MathX – Trung tâm Toán học & Phát triển tư duy     BTVN - Quyển 3 – 5G
+
+Gọi AE là chiều cao của tam giác ABC, cạnh tăng thêm là BD.
+Diện tích tăng thêm chính là diện tích tam giác ABD.
+
+Chiều cao AE là:
+80 x 2 : 10 = 16 (cm)
+Độ dài đáy BC là:
+320 x 2 : 16 = 40 (cm)
+Đáp số: 40cm
+Bài 11. Cho tam giác ABC vuông tại B, có cạnh AB = 15cm, cạnh BC = 2,8dm. Tính
+diện tích tam giác ABC.
+Hướng dẫn:
+Đổi: 2,8dm = 28cm
+Diện tích tam giác ABC là:
+15 × 28 : 2 = 210 (cm2)
+Đáp số: 210cm2
+Bài 12. Cho hình chữ nhật ABCD có: AB = 72cm, AD = 54cm. Biết AM = 24cm ,
+ND = 18cm . Tính diện tích hình tam giác MNC.
+
+                           A  M                 B
+
+                           N
+
+                           D                    C
+
+Hướng dẫn:
+AN = AD – ND = 54 – 18 = 36 (cm)
+BM = AB – AM = 72 – 24 = 48 (cm)
+Diện tích tam giác AMN là: AM × AN : 2 = 24 × 36 : 2 = 432 (cm2)
+Diện tích tam giác DNC là: DN × DC : 2 = 18 × 72 : 2 = 648 (cm2)
+Diện tích tam giác BMC là: BM × BC : 2 = 48 × 54 : 2 = 1296 (cm2)
+Diện tích hình chữ nhật ABCD là: 72 × 54 = 3888 (cm2)
+Diện tích tam giác MNC là: 3888 – 432 – 648 – 1296 = 1512 (cm2)
+Đáp số: 1512cm2
+
+ mathx.vn  0984 886 277                                           Trang 4
+

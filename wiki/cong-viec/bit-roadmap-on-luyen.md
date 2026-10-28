@@ -40,10 +40,10 @@ DGS, Check Progress CLC, từng Chặng).
 | 28/9-4/10 | **Dồn 4 câu còn lại** (Day 5-12) — tuần nặng nhất của luận | **Hạn nộp tranh phòng chống ma túy 05/10 (T2, nộp GV Mĩ thuật)** (việc mới 24/9, khởi động 26-27/9 để tuần này chỉ còn hoàn thiện, chốt trước T6 2/10) | — | 🔴🔴 |
 | 5-12/10 | Hoàn thiện + viết tay + **nộp luận** · hạn đăng ký 12/10 17h | TIMO trường 10/10 (phong trào) + ngày hội đọc sách | — | 🟡 |
 | 12-18/10 | Ôn format ĐGNL → **thi ĐGNL 18/10** | English Championship 12-17/10 | — | 🟡 |
-| 19-24/10 | Chờ kết quả, nhịp bình thường | Robotics khối 4,5 | — | 🟢 |
+| 19-24/10 | Chờ kết quả, nhịp bình thường | Robotics khối 4,5 — **đã thi xong 21/10, lớp 5CI8 vô địch** | — | 🟢 |
 | 25/10-1/11 | — | — | — | 🟢 |
-| 2-8/11 | — | Giữa HK1 Toán/TV 2-7/11 | Check #1 (~8/11, Toán) | 🟡 |
-| 9-14/11 | Có thể có kết quả ĐGNL + thư mời phỏng vấn (dự kiến T11) | Tin học QT 9-14/11 + chứng chỉ KET/PET 14/11 | — | 🔴 |
+| 2-8/11 | — | Giữa HK1 Toán/TV 2-7/11 | ~~Check #1~~ **bỏ (21/10)**: chuyển thành task hằng ngày Cambridge từ 8/11, xem [[bit-moc-chay-den-het-thang-11-2026]] | 🟡 |
+| 9-14/11 | Có thể có kết quả ĐGNL + thư mời phỏng vấn (dự kiến T11) | Tin học QT 9-14/11 (**theo Duyên 21/10: là thi Scratch**, 3-4 buổi cùng ba) + chứng chỉ KET/PET 14/11 | — | 🔴 |
 | 15-22/11 | — | — | — | 🟢 |
 | 23/11-5/12 | — | Cambridge Speaking 23-28/11 + Written 30/11-5/12 | — | 🟡 |
 | 6-13/12 | Phỏng vấn có thể rơi vào đây (verify ngay khi có thư mời) | TIMO QG 6/12 (phong trào) | — | 🔴 |

@@ -1,0 +1,36 @@
+---
+name: mathspace-ingest-buoi
+description: Ingest dữ liệu một hoặc vài buổi học Toán MathSpace của Bit từ Drive (folder "Toán_MathSpace/<số>. CHUYÊN ĐỀ …/Buổi X + Buổi Y") vào vault, KIỂM tra folder có đúng cấu trúc 2 thư mục Duyên đã chốt không, rồi cập nhật wiki và (khi Duyên yêu cầu) dựng game. Dùng mỗi khi Duyên nói "ingest MathSpace buổi N", "tớ cập nhật dữ liệu trên lớp", hoặc khi thấy thư mục buổi mới trong Toán_MathSpace. Đúc 28/10/2026 từ lần ingest CĐ3 buổi 1+2.
+---
+
+# Skill: Ingest buổi học MathSpace của Bit
+
+Duyên chốt 28/10/2026: **từ nay mọi buổi MathSpace đều theo cấu trúc dưới đây**. Việc của skill là *kiểm tra* cấu trúc ngay đầu phiên và báo lệch, để dữ liệu không bị thiếu mà không ai biết.
+
+## 1. Cấu trúc kỳ vọng (checklist đối chiếu đầu phiên)
+
+`G:\My Drive\Bit\Toán_MathSpace\<n>. CHUYÊN ĐỀ <n>_<TÊN> <tháng năm>\Buổi X + Buổi Y\`
+1. **NỘI DUNG DẠY VÀ BÀI CHỮA TRÊN LỚP** — (a) ảnh *bài chữa cô viết trên bảng*; (b) ảnh *bài chữa mẫu trong vở của 1 bạn* (bút khác, cô chấm đỏ — không phải bài của Bit); (c) Doc **"NỘI DUNG NHẬN XÉT BUỔI HỌC"** (nội dung buổi + nhận xét + dặn dò/BTVN của cô); thường cả PDF đáp án giáo trình + phiếu cô phát.
+2. **TÀI LIỆU CHỦ ĐỀ + BÀI TẬP VỀ NHÀ** — ảnh 3 nguồn: sách *Tài liệu chủ đề* (kiến thức mới), sách *Bài tập về nhà*, *Phiếu BTVN* (phiếu khởi động/thực hành), **kèm bài làm thật của Bit** và phần Bit sửa sau khi cô chữa.
+
+Lần ingest đầu (CĐ3 B1+B2) đã gặp lệch, nên với mỗi lần mới phải tự hỏi và ghi lại: PDF đáp án nằm ở thư mục nào? Có Doc nhận xét cho **mỗi** buổi không? Ảnh phiếu có tên sai (ảnh "B1_Phiếu BTVN" thực là Phiếu khởi động)? Có buổi nào thiếu đáp án BTVN? Sách BTVN đã được Bit làm chưa (ảnh trống)? Ghi các lệch này vào trang tiến độ, **báo Duyên bằng 1–3 dòng**, đừng im lặng bỏ qua.
+
+## 2. Cách đọc (theo skill `drive-doc-ghi-nguon`)
+- Ảnh/PDF trong mount `G:\My Drive` → **copy vào `raw/mathspace-<cđ>/assets/{lop,btvn}/` và `pdf/`**, đọc bản cục bộ bằng Read (không tải ảnh qua connector).
+- PDF → `pdftotext -enc UTF-8 -layout` (**bắt buộc `-enc UTF-8`**, mặc định ra rác font). Gdoc → `download_file_content` `text/plain` rồi đọc file kết quả. Nhận xét cô chép **nguyên văn** vào `raw/` (ghi chú nguồn có mẫu).
+- Ảnh bài làm Bit: quy ước dấu cô — "Đ" khoanh đỏ = đúng; "S" gạch = sai; "Viết lại" = yêu cầu sửa; ghi rõ khi nét mờ, đừng khẳng định.
+
+## 3. Cập nhật wiki (CLAUDE.md gốc: ingest → wiki → index → log → ban-giao)
+Đủ 3 thứ: trang **kiến thức** (khai-niem: công thức, mẫu bài, lỗi Bit hay gặp), trang **tiến độ** (cong-viec: dòng thời gian, bài làm thật, việc còn mở, game), và cập nhật `bit-mathspace-tien-do.md` + `bit.md` hub + index + `log.md` + `ban-giao.md`. Mẫu: [[bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc]], [[bit-mathspace-cd3-buoi-1-2-tien-do]].
+
+## 4. Dựng game (khi Duyên yêu cầu) — mẫu `production/bit-mathspace-cd3/`
+Theo `game-hoa-bai-hoc` + BitKit. Yêu cầu Duyên đã chốt cho dòng MathSpace (28/10): chặng theo buổi + chặng nâng cao; **kiểm tra lý thuyết**; **tự luận có đáp án chi tiết và barem từng bước** lấy từ bài chữa của cô + sách (đó là thước chấm chính xác nhất); **commit điểm**: sau khi hiện đáp án cho nhập/nhập lại điểm; ghi **tổng điểm mỗi lượt làm**; mỗi bài hoàn thành ghi nhận **một Châu Ngọc**. Tái dùng: copy `index.html` + `tools/real-test.js` + `build-publish.py`, chỉ viết lại `data-cd3.js` (CHANGS/GEMS; helper `mc/fill/es/F`).
+- Đáp án **không có trong nguồn** (BTVN chưa có đáp án, phiếu cô chưa trả) → AI tự giải, `src: "AI"` (hiện nhãn cam), kiểm bằng phép tính, đối chiếu khi cô gửi đáp án.
+- Điền đáp án: **sai đơn vị = sai** (lý do: cô nhận xét «nhầm đơn vị» cả hai buổi).
+- Châu Ngọc: vault tự tặng 7 huy hiệu (Duyên chốt 28/10: không cần khung Vietwise); gọi `Sound.setTrack("quest")` cho nhạc nền; phiếu khởi động/phiếu thực hành cũng đưa thành một chặng riêng "Khởi động & luyện thêm" (mẫu `b1k`).
+
+## 5. Verify trước khi báo xong (bắt buộc)
+- `node tools/real-test.js 400` trong thư mục game: phải **không FAIL**, log trống; chạy lại sau MỌI lần sửa dữ liệu (đã bắt được hình thiếu cạnh).
+- Tổng barem mỗi tự luận = điểm tối đa (script kiểm trong phiên 28/10: lệnh node ở log), mọi điểm trong `L/D/S` của hình tồn tại.
+- `Artifact list` scope files: đủ `index.html`, `data-cd3.js`, `bit-game-kit.js`.
+- Cập nhật hash commit vào `ban-giao.md` bằng skill `dong-phien-ban-giao`.

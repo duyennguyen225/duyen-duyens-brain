@@ -33,7 +33,7 @@ tên theo ngày), không sửa file gốc trên Drive.
    [raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md](../raw/bit/2026-09-26-mathx-dap-an-chinh-thuc-drive-snapshot.md).
 
 Ngược lại, có 1 file trên Drive do AI ghi (ngoại lệ duy nhất) —
-[Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1oddtC1ZIgyfqghl_S1YnEneIHsrq8GerzYEV4YQgO5E/edit)
+[Game Ôn Tập - Bit](https://docs.google.com/spreadsheets/d/1OPiyE8VGiikRh6HY9eSxAxwO-jr8Er8g-MCpDRIht5c/edit)
 (Google Sheet, folder gốc "Bit") — chỉ gom link game ôn tập tương tác cho Bit tự mở chơi, không
 cần vào vault. Điểm số/kết quả + đánh giá mạnh-yếu từng lần kiểm tra chuyển hẳn về vault (không còn
 trên Drive nữa, vì Sheet không sửa/thêm dòng an toàn được) — xem
@@ -43,17 +43,22 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 
 ## Công việc
 
+- [van-next-nobel.md](van-next-nobel.md) — **Hub Văn Next Nobel** (lớp Văn G1C, 26/10): kho kiến thức 15 buổi + game Phòng Thi Văn buổi 15 có đồng hồ.
 - ⭐ [bit-chien-luoc-tong-the.md](cong-viec/bit-chien-luoc-tong-the.md) — **Tầng trên cùng (bản 2, 27/9)**: 2 mũi nhọn song song DGS + CLC, trục lõi "Tư duy & Giọng riêng" (Speed Rounds, nhật ký, câu chuyện chữ ký), 5 giai đoạn + 5 cổng quyết định, chỉ số từng giai đoạn, ngân sách tải, sổ rủi ro, phân vai/model agent. Các trang dưới là kho dữ kiện.
 - [bit-ke-hoach-thi-lop-6-clc.md](cong-viec/bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC, hồ sơ Bit + 5 trường mục tiêu đã có, đang chờ xác nhận phạm vi trước khi dựng roadmap.
 - [bit-tkb-tuan-chuan.md](cong-viec/bit-tkb-tuan-chuan.md) — TKB tuần đã dọn gọn (khung cố định + lịch mốc thi tổng hợp), bản nháp chờ Duyên verify.
 - [bit-roadmap-on-luyen.md](cong-viec/bit-roadmap-on-luyen.md) — Roadmap ôn luyện chia theo 8 chặng thi (neo vào mốc thi thật, mức dồn sức 1-5/chặng), dùng làm nguồn cho lịch tự động.
+- [bit-lich-duyen-lam-game.md](cong-viec/bit-lich-duyen-lam-game.md) — **Lịch của DUYÊN** (không phải của Bit): ngày nào cập nhật phiếu bài + dựng game môn nào; hạn Duyên vs hạn Bit; slot Vietwise 20'/ngày (21/10).
 - [bit-lich-tuan-2026-10-05.md](cong-viec/bit-lich-tuan-2026-10-05.md) — Lịch tuần 5-11/10 (chốt 7/10). Mỗi tuần một trang riêng.
+- [bit-lich-tuan-2026-10-26.md](cong-viec/bit-lich-tuan-2026-10-26.md) — **Lịch tuần 26/10-1/11 (sơ bộ)** · [bit-moc-chay-den-het-thang-11-2026.md](cong-viec/bit-moc-chay-den-het-thang-11-2026.md) — **mốc đến hết T11**.
+- [bit-lich-tuan-2026-10-19.md](cong-viec/bit-lich-tuan-2026-10-19.md) — Lịch tuần 19-25/10.
 - [bit-lich-tuan-2026-10-12-v2.md](cong-viec/bit-lich-tuan-2026-10-12-v2.md) — **Lịch tuần 12-18/10, bản v2 (15/10)**.
 - [bit-lich-tuan-2026-10-12.md](cong-viec/bit-lich-tuan-2026-10-12.md) — Lịch tuần 12-18/10 (nháp v1, lịch sử).
 - [bit-tkb-tuan-chuan-v2.md](cong-viec/bit-tkb-tuan-chuan-v2.md) — Khung cố định v2 (7/10: Present 45', Piano nghỉ, bóng rổ T3/T4/T6). v1 giữ nguyên.
 - [bit-lich-tuan-luu-tru.md](cong-viec/bit-lich-tuan-luu-tru.md) — Lưu trữ lịch tuần đã qua (không xoá lịch cũ — skill lập lịch chuyển ngày đã qua vào đây).
 - [bit-thoi-gian-bieu-hien-tai.md](cong-viec/bit-thoi-gian-bieu-hien-tai.md) — Trang sống: thời gian biểu tuần hiện tại, do skill `bit-lich-trinh` tự sinh/cập nhật mỗi tối Chủ nhật + khi có việc phát sinh.
 - [bit-mathspace-tien-do.md](cong-viec/bit-mathspace-tien-do.md) — Toán MathSpace (ôn Toán CLC): bộ tài liệu 38+ PDF trong Drive, tiến độ tới Q2 buổi 5 (17/9), điểm minitest đang chờ. 2 game: "Trạm Vũ Trụ Toán" (3 trạm/13 đề, giữa kì I) và "Ngân Hàng Vũ Trụ" (8 đề/72 câu, Tỉ số % Chuyên đề 2, mới 30/9 — có câu tự điền + tự luận tự chấm).
+- [bit-mathspace-cd3-buoi-1-2-tien-do.md](cong-viec/bit-mathspace-cd3-buoi-1-2-tien-do.md) — **MathSpace CĐ3 buổi 1–2** (ingest 28/10): nhận xét cô Yến, bài làm thật của Bit, việc còn mở, game "Tinh Vân Tam Giác" (3 chặng, barem tự chấm, Châu Ngọc).
 - [bit-up-english-tien-do.md](cong-viec/bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh tại trung tâm Up: đã học 10 buổi (Phonetics → Tenses → Passive voice → Day 10 ôn tổng hợp thi thật). 2 game ôn tập riêng: "Trạm Kiểm Soát Anh Ngữ" (Day 1-9, chưa biết kết quả KTTD1) và "Trạm Chinh Phục Day 10-11" (mới, 8 trạm/18 đề Dễ→Khó cho Day 10-11).
 - [bit-ket-qua-kiem-tra.md](cong-viec/bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), kèm danh sách link game hiện có. Đang chờ Duyên xác nhận 2 việc để tự động hoá ghi điểm.
 
@@ -63,6 +68,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-dgs-tim-gi-o-mot-dua-tre.md](khai-niem/bit-dgs-tim-gi-o-mot-dua-tre.md) — **Tóm tắt 1 trang**: DGS tìm gì ở một đứa trẻ (đọc trước khi chấm/làm rõ luận).
 - [bit-dgs-tieu-chi-chon-loc-va-luan.md](khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md) — **Hồ sơ DGS**: định hướng 3C của trường, tiêu chí chọn lọc theo từng vòng, 10 tiêu chí làm nổi bật trong luận của Bit + ma trận 6 câu + đánh giá 3 bài Q1-Q3 của Bit + nhận xét cô Cathy + outline Q4 (cập nhật 2026-09-24); mục 10 (2026-10-01): chân dung + 4 giá trị, đánh giá Q1-Q5, bảng phân bổ 6 câu form 2026.
 - [bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md](khai-niem/bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md) — **Toán MathSpace lớp 5**: bản đồ 2 chuyên đề (phân số/hỗn số/lời văn; số thập phân/%), chìa khoá từng dạng (khử liên tiếp, 3 dạng hai tỉ số, công việc chung, tỉ lệ), nguồn đề thi thật.
+- [bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc.md](khai-niem/bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc.md) — **MathSpace CĐ3** (28/10): diện tích + tỉ số diện tích tam giác — công thức, mẫu bài, kỹ thuật nối thêm đường, lỗi thật của Bit (đơn vị, quên ×2, tỉ lệ đáy, dấu phẩy).
 - [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động + cấu trúc viết lại câu (sentence transformation), tổng hợp từ giáo trình Up English.
 - [gen-bit.md](khai-niem/gen-bit.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bit](../bit.md).
 - [bit-dgnl-anh-phan-tich-va-kho-cau-hoi.md](khai-niem/bit-dgnl-anh-phan-tich-va-kho-cau-hoi.md) — ĐGNL Anh: phân tích đề năm ngoái, điểm nổi bật theo dạng, 8 chủ đề thời đại + câu hỏi làm sâu + keyword, thẻ memo (15/10).

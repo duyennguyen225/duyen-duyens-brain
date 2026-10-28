@@ -141,6 +141,10 @@ Rounds sắc nét (tiêu đề glow, thẻ màu rực, nút viền bóng đặc)
 đổi `spaceGlowBg` mặc định còn 2 màu, áp lại vào game (version 4-5, cùng URL) và skeleton v5. Chi
 tiết đầy đủ: `wiki/log.md` mục cùng ngày, và comment trong `production/bit-game-kit.js`.
 
+## Chuyên đề 3 — Diện tích tam giác (cập nhật 28/10/2026)
+
+Quyển 3 bắt đầu sau khi cô trả bài kiểm tra hết CĐ2 (15/10). Buổi 1 (15/10) diện tích tam giác, buổi 2 (22/10) tỉ số diện tích tam giác — ingest đầy đủ (bảng cô, vở mẫu, nhận xét cô, sách + bài làm thật của Bit) ở [[bit-mathspace-cd3-buoi-1-2-tien-do]]; kiến thức + lỗi hay gặp ở [[bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc]]. Game riêng "Tinh Vân Tam Giác": https://claude.ai/artifact/CW8xVVYXhFwUoPTN9Yaajm. **Cấu trúc folder buổi học đã chốt** (2 thư mục: nội dung dạy + bài chữa trên lớp / tài liệu chủ đề + BTVN kèm bài làm thật) — checklist ở skill `mathspace-ingest-buoi`.
+
 ## Việc còn thiếu (cần Duyên cho biết)
 
 1. Điểm + bài sai minitest 17/9 (Duyên sẽ gửi sau).

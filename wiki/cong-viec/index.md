@@ -6,7 +6,11 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-ke-hoach-thi-lop-6-clc.md](bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC cho Bit, hồ sơ + 5 trường mục tiêu đã có từ Drive, đang chờ xác nhận phạm vi trước khi dựng roadmap. Xem thêm: [hub Bit](../bit.md).
 - [bit-tkb-tuan-chuan.md](bit-tkb-tuan-chuan.md) — TKB tuần của Bit đã dọn gọn (khung cố định + lịch mốc thi tổng hợp trường + kỳ thi ngoài), bản nháp chờ verify. Xem thêm: [hub Bit](../bit.md).
 - [bit-roadmap-on-luyen.md](bit-roadmap-on-luyen.md) — Roadmap ôn luyện 8 chặng thi + lộ trình chi tiết DGS theo bước (nay → hết T12) + thứ tự ưu tiên trường, nguồn cho lịch tự động. Xem thêm: [hub Bit](../bit.md).
+- [bit-lich-duyen-lam-game.md](bit-lich-duyen-lam-game.md) — **Lịch của Duyên** (chốt 21/10): ngày nào cập nhật phiếu bài + dựng game môn nào, hạn Duyên khác hạn Bit; slot Vietwise 20'/ngày.
 - [bit-lich-tuan-2026-10-05.md](bit-lich-tuan-2026-10-05.md) — Lịch tuần 5-11/10 của Bit (chốt 7/10).
+- [bit-lich-tuan-2026-10-26.md](bit-lich-tuan-2026-10-26.md) — **Lịch tuần 26/10-1/11 (sơ bộ, 21/10)**, có bảng đối chiếu với tuần 19/10.
+- [bit-moc-chay-den-het-thang-11-2026.md](bit-moc-chay-den-het-thang-11-2026.md) — **Mốc chạy đến hết T11/2026**: giữa kì, Scratch, PET 14/11, bộ PV nền, Cambridge.
+- [bit-lich-tuan-2026-10-19.md](bit-lich-tuan-2026-10-19.md) — Lịch tuần 19-25/10 (hạ nhịp sau ĐGNL).
 - [bit-lich-tuan-2026-10-12-v2.md](bit-lich-tuan-2026-10-12-v2.md) — **Lịch tuần 12-18/10 của Bit, bản v2 (15/10)**: ghi thực tế T2-T4, thi thử 2 đợt, Radar nhanh, giờ đi thi ĐGNL.
 - [bit-lich-tuan-2026-10-12.md](bit-lich-tuan-2026-10-12.md) — Lịch tuần 12-18/10 của Bit (nháp v1, giữ làm lịch sử).
 - [bit-tkb-tuan-chuan-v2.md](bit-tkb-tuan-chuan-v2.md) — Khung cố định tuần v2 (7/10); v1 giữ nguyên.
@@ -14,9 +18,11 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-thoi-gian-bieu-hien-tai.md](bit-thoi-gian-bieu-hien-tai.md) — Thời gian biểu tuần hiện tại của Bit, trang sống do skill `bit-lich-trinh` tự cập nhật. Xem thêm: [hub Bit](../bit.md).
 - [bit-dgs-luan-tien-do-va-ho-tro.md](bit-dgs-luan-tien-do-va-ho-tro.md) — Luận DGS: tiến độ Q2/Q3/Q4, quy trình gửi cô Cathy, mốc hết CN 27/9, hướng gợi mở Q4 (covid), việc chờ phiên sau
 - [bit-mathspace-tien-do.md](bit-mathspace-tien-do.md) — Toán MathSpace của Bit: bộ tài liệu Drive (38 PDF), tiến độ tới Q2 B5, điểm minitest đã biết, việc còn thiếu. Xem thêm: [hub Bit](../bit.md).
+- [bit-mathspace-cd3-buoi-1-2-tien-do.md](bit-mathspace-cd3-buoi-1-2-tien-do.md) — **MathSpace CĐ3 buổi 1–2** (ingest 28/10): nhận xét cô Yến, bài làm thật của Bit, việc còn mở, game "Tinh Vân Tam Giác" (3 chặng, barem tự chấm, Châu Ngọc). Xem thêm: [hub Bit](../bit.md)
 - [bit-up-english-tien-do.md](bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh Up (11 buổi đã học), nếp học/kỷ luật lớp. Có bộ ôn tập 12 đề (game + Blooket) cho Kiểm Tra Tiến Độ Số 1, chưa biết kết quả. Xem thêm: [hub Bit](../bit.md).
 - [bit-ket-qua-kiem-tra.md](bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bit (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bit](../bit.md).
 - [bool-on-thi-progress-check-unit2-tieng-anh.md](bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English của Bool (thi 22/9/2026), trọng tâm lỗi hay mắc. Có game ôn tập "Nữ Hoàng Unit 2" (5 cổng cơ bản + 4 cổng nâng cao, chị đại hồng-tím). Xem thêm: [hub Bool](../bool.md).
 - [bool-ket-qua-kiem-tra.md](bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bool (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bool](../bool.md).
 - [game-tac-tao-lo-trinh.md](game-tac-tao-lo-trinh.md) — Lộ trình 4 chặng game Tác tạo (Nền → Game mẫu → Giá trị & tự nâng trình → Nhân rộng), quyết định đã chốt, việc chờ Duyên. Xem thêm: [hub Game Tác tạo](../game-tac-tao.md).
 - [game-tac-tao-dac-ta-game-mau.md](game-tac-tao-dac-ta-game-mau.md) — Đặc tả 2 game mẫu (Xưởng Đề Vũ Trụ — Bit; Vương Miện Sách Tranh — Bool), chờ duyệt. Xem thêm: [hub Game Tác tạo](../game-tac-tao.md).
+- [van-next-nobel-game-phong-thi-buoi-15.md](van-next-nobel-game-phong-thi-buoi-15.md) — Game Phòng Thi Văn có đồng hồ cho buổi 15 Next Nobel: cấu trúc đề (bám phiếu + mở rộng), dàn ý chấm điểm, link, việc mở. Xem thêm: [hub Văn Next Nobel](../van-next-nobel.md).
