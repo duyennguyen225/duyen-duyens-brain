@@ -97,6 +97,14 @@ không gắn với một buổi lý thuyết riêng, gom lại thành mục tra 
   của nơi đó (đến thăm, không phải bệnh nhân/học sinh/tù nhân) — phân biệt `go to hospital` (không
   mạo từ, là bệnh nhân) vs `go to the hospital` (có mạo từ, đến thăm/làm việc).
 
+## 5. Day 15-16 (thêm 29/10/2026) — mỗi chủ đề một trang riêng
+
+- **Giới từ, cụm động từ** (Day 15, mini test + WSC): [[bit-gioi-tu-cum-dong-tu-day15]].
+- **Hòa hợp chủ ngữ – động từ** (Day 16, 11 quy tắc): [[bit-hoa-hop-chu-ngu-dong-tu]].
+- **Danh từ đếm được/không đếm được, đơn vị đếm, noun + noun** (Day 16): [[bit-danh-tu-dem-duoc-khong-dem-duoc]].
+- **23 cụm/từ vựng notes Day 16** (phiên âm, trọng âm): [[bit-up-english-day16-notes-23-muc]].
+- **Điểm ngữ pháp trong 2 đề thi thử UMS/NKSP** (thứ tự tính từ, -ing/-ed, so…that, prefer A to B…): [[bit-up-english-day15-btvn-2-de-thi-thu-dap-an]].
+
 ## Liên kết
 
 - [[bit-up-english-tien-do]] — tiến độ học theo buổi, buổi nào học nội dung nào ở trên.

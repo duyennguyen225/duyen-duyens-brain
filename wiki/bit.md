@@ -60,6 +60,10 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-mathspace-tien-do.md](cong-viec/bit-mathspace-tien-do.md) — Toán MathSpace (ôn Toán CLC): bộ tài liệu 38+ PDF trong Drive, tiến độ tới Q2 buổi 5 (17/9), điểm minitest đang chờ. 2 game: "Trạm Vũ Trụ Toán" (3 trạm/13 đề, giữa kì I) và "Ngân Hàng Vũ Trụ" (8 đề/72 câu, Tỉ số % Chuyên đề 2, mới 30/9 — có câu tự điền + tự luận tự chấm).
 - [bit-mathspace-cd3-buoi-1-2-tien-do.md](cong-viec/bit-mathspace-cd3-buoi-1-2-tien-do.md) — **MathSpace CĐ3 buổi 1–2** (ingest 28/10): nhận xét cô Yến, bài làm thật của Bit, việc còn mở, game "Tinh Vân Tam Giác" (3 chặng, barem tự chấm, Châu Ngọc).
 - [bit-up-english-tien-do.md](cong-viec/bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh tại trung tâm Up: đã học 10 buổi (Phonetics → Tenses → Passive voice → Day 10 ôn tổng hợp thi thật). 2 game ôn tập riêng: "Trạm Kiểm Soát Anh Ngữ" (Day 1-9, chưa biết kết quả KTTD1) và "Trạm Chinh Phục Day 10-11" (mới, 8 trạm/18 đề Dễ→Khó cho Day 10-11).
+- [bit-up-english-day15-day16-tien-do.md](cong-viec/bit-up-english-day15-day16-tien-do.md) — **Up English Day 15 + 16** (ingest 29/10): giới từ + 2 đề thi thử (Day 15), liên từ + hòa hợp chủ–vị + notes (Day 16), bài về nhà, việc đang mở, khoảng trống Day 12-14.
+- [bit-up-english-day15-day16-nhan-xet-co-diem-ne-nep.md](cong-viec/bit-up-english-day15-day16-nhan-xet-co-diem-ne-nep.md) — Nhận xét cô Day 15-16: nhóm điểm của Bit (mini test 6.6-7.7, Test 2 6-7, SGK 17-20/20) và nề nếp.
+- [bit-up-english-day16-mock-test-btvn.md](cong-viec/bit-up-english-day16-mock-test-btvn.md) — Phiếu BTVN Day 16 "mock test" (7 trang, ~83 ý): cấu trúc, notes liên quan; chưa có đáp án.
+- [bit-up-english-game-dao-trang-ninja-day15-16.md](cong-viec/bit-up-english-game-dao-trang-ninja-day15-16.md) — **Game Đạo Tràng Ninja** (29/10): 4 chặng 193 câu ôn Day 15-16; nguồn đáp án, cách kiểm chứng, việc chờ.
 - [bit-ket-qua-kiem-tra.md](cong-viec/bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), kèm danh sách link game hiện có. Đang chờ Duyên xác nhận 2 việc để tự động hoá ghi điểm.
 
 ## Khái niệm
@@ -70,6 +74,11 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md](khai-niem/bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md) — **Toán MathSpace lớp 5**: bản đồ 2 chuyên đề (phân số/hỗn số/lời văn; số thập phân/%), chìa khoá từng dạng (khử liên tiếp, 3 dạng hai tỉ số, công việc chung, tỉ lệ), nguồn đề thi thật.
 - [bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc.md](khai-niem/bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc.md) — **MathSpace CĐ3** (28/10): diện tích + tỉ số diện tích tam giác — công thức, mẫu bài, kỹ thuật nối thêm đường, lỗi thật của Bit (đơn vị, quên ×2, tỉ lệ đáy, dấu phẩy).
 - [bit-ngu-phap-ngu-am-tieng-anh.md](khai-niem/bit-ngu-phap-ngu-am-tieng-anh.md) — Lý thuyết ngữ âm (IPA) + bảng các thì động từ + câu bị động + cấu trúc viết lại câu (sentence transformation), tổng hợp từ giáo trình Up English.
+- [bit-gioi-tu-cum-dong-tu-day15.md](khai-niem/bit-gioi-tu-cum-dong-tu-day15.md) — Giới từ & cụm động từ Day 15 (mini test 35 câu + WSC trang 59-63, 111).
+- [bit-hoa-hop-chu-ngu-dong-tu.md](khai-niem/bit-hoa-hop-chu-ngu-dong-tu.md) — Hòa hợp chủ ngữ – động từ: 11 quy tắc Day 16 + cách làm nhanh.
+- [bit-danh-tu-dem-duoc-khong-dem-duoc.md](khai-niem/bit-danh-tu-dem-duoc-khong-dem-duoc.md) — Danh từ đếm được/không, đơn vị đếm, same noun–different meaning, noun + noun; đáp án SGK trang 88.
+- [bit-up-english-day16-notes-23-muc.md](khai-niem/bit-up-english-day16-notes-23-muc.md) — 23 cụm/từ notes Day 16: phiên âm, nghĩa, ví dụ, trọng âm, liên hệ phiếu BTVN.
+- [bit-up-english-day15-btvn-2-de-thi-thu-dap-an.md](khai-niem/bit-up-english-day15-btvn-2-de-thi-thu-dap-an.md) — BTVN Day 15: Test 1 UMS + Test 2 NKSP, khoá chính thức của cô, điểm ngữ pháp từng câu.
 - [gen-bit.md](khai-niem/gen-bit.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bit](../bit.md).
 - [bit-dgnl-anh-phan-tich-va-kho-cau-hoi.md](khai-niem/bit-dgnl-anh-phan-tich-va-kho-cau-hoi.md) — ĐGNL Anh: phân tích đề năm ngoái, điểm nổi bật theo dạng, 8 chủ đề thời đại + câu hỏi làm sâu + keyword, thẻ memo (15/10).
 - [bit-dgnl-van-tieu-chi-va-kho-cau-hoi.md](khai-niem/bit-dgnl-van-tieu-chi-va-kho-cau-hoi.md) — ĐGNL Văn: mục tiêu/tiêu chí [SL], cách làm nổi bật 30', 7 chủ đề góc Việt Nam + câu hỏi, thẻ memo (15/10).

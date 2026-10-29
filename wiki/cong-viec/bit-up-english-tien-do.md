@@ -9,6 +9,8 @@ mọi chủ đề gom nhóm trong vault, không riêng Bit). Nguồn:
 [raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md](../../raw/bit/2026-09-21-up-english-lop5-day10-day11-drive-snapshot.md)
 (Day 10→11), snapshot từ Drive folder "UP English_Lớp 5". Xem thêm [hub Bit](../bit.md).
 
+> **Cập nhật 29/10/2026**: ingest thêm **Day 15 (17/10)** và **Day 16 (24/10)** → xem [[bit-up-english-day15-day16-tien-do]] (trang gốc của hai buổi này) và game [[bit-up-english-game-dao-trang-ninja-day15-16]]. Hai buổi này nằm ở **cuối bảng** bên dưới. **Day 12, 13, 14 chưa có file trong Drive** (chỉ biết Day 14 có phiếu Stop and Check, Day 12 và 14 dạy giới từ). Các mục "chưa học"/"mới học đến Day 10" ở dưới là tình trạng **tại 21/9**, đã lỗi thời.
+
 ## Trạng thái: đã học 10/? buổi (tính đến 2026-09-21)
 
 Ngày học suy luận từ tên file — Duyên xác nhận đúng cho Day 1→9 (buổi cách nhau ~1 tuần, nghỉ ngày
@@ -35,7 +37,11 @@ Day 11/12 từ trung tâm**; xem mục "Đáp án tự giải phiếu Day 11" b�
 | Day 10 | chưa rõ | Practice Test đầy đủ 4 phần (Listening/Vocab-Grammar/Reading/Writing) — ôn tổng hợp, có đáp án | Đã có đề + đáp án chi tiết — **buổi mới nhất Bit đã học** |
 | Day 11 | chưa học | Practice Test đầy đủ (Phonetics/Reading/Grammar-Vocab/Conversation/Writing) | Phiếu gửi trước làm quen cho buổi tiếp theo, chưa học chính thức; không có đáp án chính thức — AI tự giải, xem mục bên dưới |
 
-Chi tiết từng buổi (danh sách file, nội dung trích) xem 2 raw snapshot ở trên.
+| Day 12-14 | ≈ 26/9, 3/10, 10/10 (**suy luận** từ chu kỳ tuần, chưa xác nhận) | Giới từ (Day 12, 14 — theo lời cô ở Day 15); Day 14 có phiếu Stop and Check + Reading/Listening | **Không có file trong Drive** — khoảng trống, hỏi Duyên |
+| Day 15 | 17/10 | Giới từ: mini test 35 câu + chữa WSC trang 59-63, 111; chữa Reading/Listening Day 14 | BTVN: 2 đề thi thử (UMS, NKSP). [[bit-gioi-tu-cum-dong-tu-day15]], [[bit-up-english-day15-btvn-2-de-thi-thu-dap-an]] |
+| Day 16 | 24/10 | Liên từ (conjunction) + **Subject–verb agreement** + Nouns and agreement; 23 từ notes | BTVN: phiếu mock test (7 trang) + 2 file nghe. [[bit-hoa-hop-chu-ngu-dong-tu]], [[bit-danh-tu-dem-duoc-khong-dem-duoc]], [[bit-up-english-day16-notes-23-muc]], [[bit-up-english-day16-mock-test-btvn]] |
+
+Chi tiết từng buổi (danh sách file, nội dung trích) xem 2 raw snapshot ở trên và [raw Day 15-16](../../raw/bit/2026-10-29-up-english-lop5-day15-day16-drive-snapshot.md). Điểm/nề nếp Day 15-16: [[bit-up-english-day15-day16-nhan-xet-co-diem-ne-nep]].
 
 ## Nội dung ngữ pháp/ngữ âm đã học — tổng hợp
 

@@ -16,6 +16,12 @@ Lý do tồn tại: các mẹo này trước đây nằm rải ở `bit.md`, ski
    - Sheet nhiều tab: CSV chỉ ra tab đầu → nếu cần tab khác, hỏi Duyên đưa tab đó lên đầu/tách file, hoặc dùng Composio (đường 3).
 3. **Composio** (`config/composio.py`, `execute_tool(...)`) khi connector lỗi "session expired" (đừng reconnect lặp), hoặc cần ghi vào Sheet gốc. **Gen** dùng entity riêng `duyen-personal-drive` (tài khoản `ngohoangthanhp2@gmail.com`) — xem [wiki/gen.md](../../../wiki/gen.md). Không xoá `config/`, `.env`, `requirements.txt`.
 
+**PDF đọc qua mount cục bộ (bổ sung 29/10/2026, ingest Up English Day 15-16)** — lý do: lần đầu chạy `pdftotext -layout` mặc định trên Windows ra chữ **mất dấu tiếng Việt** (Read báo "not valid UTF-8", toàn "�"), suýt chép nguồn hỏng vào raw:
+- Luôn thêm **`-enc UTF-8`** (`pdftotext -enc UTF-8 -layout file.pdf out.txt`), rồi đọc `out.txt` bằng Read. Kiểm bằng cách thấy dấu (ví dụ "Lý thuyết", "bị đuổi việc") trước khi dùng.
+- PDF **scan/ảnh** (ít chữ so với số trang: vài trăm byte cho 12 trang): `pdfimages -list` rồi `pdfimages -png file.pdf <thư-mục>/i` để lấy ảnh nhúng nguyên độ phân giải, **Read từng ảnh** (đọc đáp án bảng/chữ viết) — rõ hơn nhiều so với `pdftoppm` hạ độ phân giải. Ảnh JPG nhận xét của cô: Read trực tiếp.
+- Mọi phần chép từ ảnh vào raw phải ghi nhãn "chép từ ảnh" ở raw và đối chiếu lại số lượng (vd 35 câu, 12 trang) trước khi coi là đủ.
+- Bản trích text có thể mất **hình** (ma trận, tranh chọn đáp án): `pdfimages -f <trang> -l <trang>` lấy ảnh rồi mô tả bằng chữ trong raw.
+
 Chi tiết 3 đường: [wiki/bit.md](../../../wiki/bit.md) mục "Nguồn Drive".
 
 ### Snapshot vào `raw/`
