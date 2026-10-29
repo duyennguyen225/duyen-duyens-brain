@@ -54,7 +54,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 | 27/9/2026 | Thiết lập Composio (ghi Google Sheet khi connector MCP lỗi) | `37c4c53` |
 | 27/9/2026 | Ingest Toán MathSpace Bit + dựng game "Trạm Vũ Trụ Toán" | `614f0c4` |
 
-Trạng thái Git (kiểm 29/10/2026): commit `9a3c18e` (trên `4533e43`), **chưa push**. Commit này gồm 3 nhóm việc: (1) **MathSpace CĐ3** — ingest diện tích tam giác buổi 1+2 (`raw/mathspace-cd3/`, 2 trang wiki), game Tinh Vân Tam Giác (`production/bit-mathspace-cd3/`), track nhạc `quest` trong `bit-game-kit.js`, skill `mathspace-ingest-buoi`; (2) **Văn Next Nobel** — game Phòng Thi Văn buổi 15 ngày 18/10/2026 (`production/bit-van-next-nobel/`), ingest 15 buổi, 3 trang wiki Văn; (3) **Lịch** — lịch tuần 19/10 và 26/10, lịch Duyên làm game, lịch mốc đến hết tháng 11, cập nhật thời gian biểu/roadmap.
+Trạng thái Git (kiểm 29/10/2026): **đã push**, `origin/master` = `669752b` (gồm `9a3c18e`, `431f98a`, `669752b`; trên `4533e43`). Commit `9a3c18e` gồm 3 nhóm việc: (1) **MathSpace CĐ3** — ingest diện tích tam giác buổi 1+2 (`raw/mathspace-cd3/`, 2 trang wiki), game Tinh Vân Tam Giác (`production/bit-mathspace-cd3/`), track nhạc `quest` trong `bit-game-kit.js`, skill `mathspace-ingest-buoi`; (2) **Văn Next Nobel** — game Phòng Thi Văn buổi 15 ngày 18/10/2026 (`production/bit-van-next-nobel/`), ingest 15 buổi, 3 trang wiki Văn; (3) **Lịch** — lịch tuần 19/10 và 26/10, lịch Duyên làm game, lịch mốc đến hết tháng 11, cập nhật thời gian biểu/roadmap.
 
 ## 🎮 Sản phẩm đang dùng ngay (game / sheet / production)
 
