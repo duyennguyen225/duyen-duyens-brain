@@ -174,7 +174,7 @@ window.DGS_DATA = window.DGS_DATA || {};
   window.DGS_DATA.van = {
     id: "van",
     name: "Tiếng Việt — Next Nobel",
-    subtitle: "Buổi 15 (18/10): Sắp xếp ý trong văn tả cảnh",
+    subtitle: "Buổi 15-16 + tăng cường: văn tả cảnh, viết câu, kể chuyện sáng tạo",
     minutesNote: "Bám sát phiếu (cô cho) + mở rộng bổ trợ. Có đồng hồ, dàn ý chấm điểm cho 2 bài viết.",
     des: [
       {

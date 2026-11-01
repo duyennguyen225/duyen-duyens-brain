@@ -1,4 +1,4 @@
-# Văn Next Nobel — kho kiến thức & cách làm bài (buổi 1–15)
+# Văn Next Nobel — kho kiến thức & cách làm bài (buổi 1–16)
 
 Lớp Văn G1C tại trung tâm Next Nobel mà Bit học song song với chương trình trường, hướng tới thi lớp 6 CLC. Trang này gom **chủ đề từng buổi** và **cách làm bài đúng** mà cô dạy, dùng làm nguyên liệu cho game ([[van-next-nobel-game-phong-thi-buoi-15]]). Hub: [[van-next-nobel]].
 
@@ -23,8 +23,9 @@ Nguồn thô: `raw/van-next-nobel/` (16 file, một file mỗi buổi; buổi 14
 | 13 | 4/10 | Kể chuyện sáng tạo (tiếp): "Lời của hoa" | 4 bước cốt truyện; bài nhập vai cá vàng. Bit: 7,5 và 5,0 |
 | 14 | 11/10 | Tổng kết kể chuyện + **mở đầu văn tả cảnh** | Xem mục 3 và 4. Bit: phiếu 13 = "V" |
 | 15 | 18/10 | **Sắp xếp ý trong văn tả cảnh** | Xem mục 2. Bit: phiếu 14 "quên bài"; thực hành 7,5 |
+| 16 | 25/10 | **Cách viết câu văn tả cảnh** (câu mềm mại / sinh động / có cảm xúc) + chữa bài hồ vào thu | Xem [[van-next-nobel-cau-van-ta-canh-va-tang-cuong]]. Bit: phiếu 15 (hồ vào thu) 7,0 "chưa tả rõ đặc trưng thu"; thực hành 8,25 |
 
-"Tăng cường" (folder `0.TĂNG CƯỜNG`): một bài tập cảm nhận từ ngữ hay (rót, đong đầy, đọng, màu mật), chỉ có đề.
+"Tăng cường": (1) folder `0.TĂNG CƯỜNG`: một bài tập cảm nhận từ ngữ hay (rót, đong đầy, đọng, màu mật), chỉ có đề; (2) folder `Tăng Cường_Văn Tả Cảnh, Văn Sáng Tạo` (1/11): dàn ý chung văn tả cảnh, bảng tả hồ theo thời gian trong ngày, slide kể chuyện sáng tạo — xem [[van-next-nobel-cau-van-ta-canh-va-tang-cuong]].
 
 ## 2. Văn tả cảnh — cách làm bài đúng theo vở buổi 14–15
 

@@ -22,6 +22,11 @@ Lý do tồn tại: các mẹo này trước đây nằm rải ở `bit.md`, ski
 - Mọi phần chép từ ảnh vào raw phải ghi nhãn "chép từ ảnh" ở raw và đối chiếu lại số lượng (vd 35 câu, 12 trang) trước khi coi là đủ.
 - Bản trích text có thể mất **hình** (ma trận, tranh chọn đáp án): `pdfimages -f <trang> -l <trang>` lấy ảnh rồi mô tả bằng chữ trong raw.
 
+**PPTX và ghi file có dấu nháy (bổ sung 1/11/2026, ingest Văn Next Nobel buổi 16)** — lý do: lần đầu bóc pptx bằng `python -I -c` in thẳng ra Windows bị `UnicodeEncodeError` (cp1252), và một heredoc bash ghi file chứa chữ `'` lẫn tiếng Việt báo "unexpected EOF" nên **không file nào được ghi mà không báo lỗi rõ**:
+- pptx = zip: `zipfile` đọc `ppt/slides/slideN.xml`, gom `<a:t>` theo `<a:p>`, **ghi ra file UTF-8** (`io.open(..., encoding='utf8')`) rồi Read, đừng `print` ra console; ảnh nhúng ở `ppt/media/`, đối chiếu `ppt/slides/_rels/slideN.xml.rels` để biết ảnh thuộc slide nào (slide ảnh SGK không có chữ trong XML).
+- PDF bảng 2 cột (Hồ Gươm/Hồ Tây): `pdftotext -layout` **xáo thứ tự ô** → luôn `pdftoppm -r 80 -png` rồi Read ảnh để đối chiếu trước khi chép vào raw.
+- Ghi file raw/wiki dài có dấu nháy: dùng công cụ **Write**, đừng heredoc trong Bash. **Verify**: `ls` thư mục đích thấy file mới trước khi coi là đã ghi.
+
 Chi tiết 3 đường: [wiki/bit.md](../../../wiki/bit.md) mục "Nguồn Drive".
 
 ### Snapshot vào `raw/`

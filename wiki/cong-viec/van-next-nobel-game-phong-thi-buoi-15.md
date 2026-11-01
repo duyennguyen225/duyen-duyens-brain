@@ -47,6 +47,9 @@ Headless Chrome (400px): chạy trọn luồng cả 2 đề (làm → nộp → 
 - Chấp nhận buổi 1–13 do agent chép, chưa đối chiếu từng chữ.
 - Link game đã thêm vào Sheet "Game Ôn Tập - Bit" trên Drive (dòng đầu, ID Sheet mới `1OPiyE8VGiikRh6HY9eSxAxwO-jr8Er8g-MCpDRIht5c`; Drive không sửa được nội dung nên tạo mới + bỏ bản cũ vào thùng rác).
 
+## Cập nhật 1/11/2026
+Cùng link, thêm 3 đề (buổi 16 Full/Nhanh, tăng cường kể chuyện sáng tạo) bằng module riêng `data-van-nn16.js` — xem [[van-next-nobel-buoi-16-tang-cuong-tien-do-va-game]]. Đề buổi 15 giữ nguyên.
+
 ## Việc mở
 - Thử game trên thiết bị của Bit, nhất là nút In đề (chưa thử trên Artifact thật).
 - ~~Cô có thang chấm chính thức không~~ — Duyên 27/10: không có; dùng barem vault tự soạn (v2, đã đăng Artifact version 2).
