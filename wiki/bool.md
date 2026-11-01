@@ -81,9 +81,11 @@ Quy trình đúc/vá kit này đã đóng gói thành skill
 ## Công việc
 
 - [bool-on-thi-progress-check-unit2-tieng-anh.md](cong-viec/bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English (thi 22/9/2026), format đề dự đoán từ bài Unit 1 thật (24/25đ), trọng tâm lỗi hay mắc. Có game ôn tập ["Nữ Hoàng Unit 2"](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) (5 cổng cơ bản + 4 cổng nâng cao thêm 23/9, phong cách chị đại hồng-tím) và game riêng ["Người Bạn Bí Ẩn — Tuần 3"](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) (27/9, ôn tuần 21-25/9: từ vựng nơi chốn, đọc hiểu, bài "A lot of kids", viết thư).
+- [bool-math-tuan-6-7-8-tien-do-va-game.md](cong-viec/bool-math-tuan-6-7-8-tien-do-va-game.md) — Math Cambridge Stage 2 tuần 6–8 (ingest 1/11/2026): điểm 4 phiếu, lỗi thật (thiếu đơn vị, +7 ngày giữ thứ, "show one way"), game [Kho Báu Hoàng Gia](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) 2 chặng (202 câu gõ giống hệt phiếu/sách + 91 câu đề mới).
 - [bool-ket-qua-kiem-tra.md](cong-viec/bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), đồng bộ danh sách link game với Sheet trên Drive.
 
 ## Khái niệm
 
 - [bool-tu-vung-ngu-phap-unit2-tieng-anh.md](khai-niem/bool-tu-vung-ngu-phap-unit2-tieng-anh.md) — Từ vựng nghề nghiệp/giới từ vị trí + ngữ pháp Unit 2 (sở hữu cách, hiện tại đơn, there is/are), tổng hợp từ 21 worksheet thực tế + Workbook Cambridge Stage 2.
+- [bool-math-tien-te-lich-lam-tron-kien-thuc-tuan-8.md](khai-niem/bool-math-tien-te-lich-lam-tron-kien-thuc-tuan-8.md) — Math Stage 2: tiền Mỹ, lịch/viết ngày, số bằng chữ, làm tròn, tách số, tally–nhân–chia, đo lường (tuần 6–8).
 - [gen-bool.md](khai-niem/gen-bool.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bool](../bool.md).
