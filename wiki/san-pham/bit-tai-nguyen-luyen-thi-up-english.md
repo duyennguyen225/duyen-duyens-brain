@@ -32,6 +32,18 @@ Xếp theo chủ đề đang học ở lớp (present perfect quanh Day 2-5, fut
 Các bài này khớp đúng trình tự ngữ pháp trong [[bit-ngu-phap-ngu-am-tieng-anh]] — dùng để luyện
 thêm song song với buổi học tương ứng.
 
+## Link mới thêm theo buổi (thấy ở snapshot 29/10/2026)
+
+Cuối Sheet "Practice Test" có thêm 3 dòng đánh số theo **Day** (không phải số đề), trỏ tới trang Artifact (claude.ai), không phải Google Form:
+
+| Day | Tên | Link |
+|---|---|---|
+| 15 | Giới từ nâng cao | https://claude.ai/artifact/KDMssXwZ7noTKcGMbqmiqv |
+| 15 | Giới từ cơ bản | https://claude.ai/artifact/Gom3drPxEewCBch9ri7CmD |
+| 16 | 24/10/26 Bài thực hành bổ trợ | https://claude.ai/artifact/NeFrQh3qYNDcbDHdz8fzVy |
+
+Khớp chủ đề giới từ Day 15 ([[bit-gioi-tu-cum-dong-tu-day15]]) và buổi Day 16 ([[bit-up-english-day15-day16-tien-do]]). Chưa mở nội dung 3 link (không rõ ai tạo/nội dung chính xác) — nếu cần ôn, hỏi Duyên hoặc mở bằng Artifact read. Nguồn: [raw/bit/2026-10-29-up-english-practice-test-sheet-drive-snapshot.md](../../raw/bit/2026-10-29-up-english-practice-test-sheet-drive-snapshot.md).
+
 ## Sách giáo trình được nhắc tới
 
 - **Worksheet Collection (WSC)** — sách bài tập chính dùng từ Day 3 trở đi (BTVN thường lấy trang
