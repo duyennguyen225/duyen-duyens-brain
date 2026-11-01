@@ -34,6 +34,9 @@ Barem viết: 10 mục × 1 điểm, 4 nhóm như v2 của buổi 15 (đoạn m�
 
 **Kiểm tra đã chạy**: kiểm dữ liệu bằng node (mọi đáp án trong khoảng, sắp xếp hợp lệ, điểm 26 = 6+10+10; 10 điểm đề sáng tạo); headless Chrome 400px chạy trọn luồng (làm → nộp → tự chấm → duyệt → kết quả) cho 4 đề, in được cả 3 đề mới, không lỗi console. **Chưa** thử nút In đề trên Artifact thật, chưa nghe/thử trên máy Bit, chưa soát bằng mắt từng màn hình đề mới.
 
+## Tên các đề (đổi 1/11, version 4, theo yêu cầu Duyên: hào hùng sử/văn Việt Nam + ghi rõ buổi)
+Mã đề giữ nguyên (lịch sử điểm không mất). Buổi 15 Full = **Hịch Tướng Sĩ**; buổi 15 Nhanh = **Bạch Đằng Giang**; buổi 16 Full = **Bình Ngô Đại Cáo**; buổi 16 Nhanh = **Chi Lăng**; tăng cường = **Thánh Gióng**. Môn đổi tên "Văn Việt Nam — Next Nobel". Mỗi tên ghi thêm "Buổi N" và nội dung (sắp xếp ý / viết câu / kể chuyện sáng tạo).
+
 ## Việc mở
 - Thử game trên thiết bị của Bit; nút In đề.
 - Xác nhận ngày tăng cường (27/10, 28/10 suy từ tên file).

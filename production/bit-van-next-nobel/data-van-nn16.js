@@ -252,17 +252,17 @@ window.DGS_DATA = window.DGS_DATA || {};
 
   window.DGS_DATA.van_extra = (window.DGS_DATA.van_extra || []).concat([
     {
-      id: "van-nn16-full", mode: "full", name: "Buổi 16 · Đề Full — 40 phút", minutes: 40,
+      id: "van-nn16-full", mode: "full", name: "Buổi 16 · Bình Ngô Đại Cáo — Viết câu văn tả cảnh · Đề Full 40 phút", minutes: 40,
       intro: "Buổi 16 (25/10): Cách viết câu văn tả cảnh. Chia giờ: Phần A 22 phút (tám câu chọn/sắp xếp khoảng 8 phút, viết 4 câu khoảng 4 phút, viết đoạn mùa hè khoảng 10 phút); Phần B 18 phút (bảy câu khoảng 7 phút, viết lại đoạn hồ vào THU khoảng 11 phút). Viết bài lên giấy, hết giờ tự chấm theo dàn ý rồi ba mẹ duyệt.",
       sections: [A, B]
     },
     {
-      id: "van-nn16-nhanh", mode: "short", name: "Buổi 16 · Đề Nhanh — 15 phút (không viết giấy)", minutes: 15,
+      id: "van-nn16-nhanh", mode: "short", name: "Buổi 16 · Chi Lăng — Viết câu văn tả cảnh · Đề Nhanh 15 phút", minutes: 15,
       intro: "Chỉ gồm câu chọn đáp án và sắp xếp câu của hai phần (cách viết câu, mùa thu, hồ theo thời gian, dàn ý chung). Dùng khi có ít thời gian hoặc ôn lại lần hai.",
       sections: [autoOnly(A, "Phần A — Phiếu 16", 8), autoOnly(B, "Phần B — Hồ vào thu + tăng cường", 7)]
     },
     {
-      id: "van-nn16-sang-tao", mode: "full", name: "Tăng cường · Kể chuyện sáng tạo — 20 phút", minutes: 20,
+      id: "van-nn16-sang-tao", mode: "full", name: "Tăng cường · Thánh Gióng — Kể chuyện sáng tạo · 20 phút", minutes: 20,
       intro: "Tăng cường: kể chuyện sáng tạo (bổ sung chi tiết, viết tiếp đoạn kết, đóng vai nhân vật). Năm câu chọn khoảng 6 phút rồi viết đoạn đóng vai Bống khoảng 14 phút; có truyện gốc “Thanh âm của gió” để đối chiếu. Viết giấy, tự chấm theo dàn ý rồi ba mẹ duyệt.",
       sections: [C]
     }

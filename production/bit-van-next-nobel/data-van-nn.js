@@ -173,17 +173,17 @@ window.DGS_DATA = window.DGS_DATA || {};
 
   window.DGS_DATA.van = {
     id: "van",
-    name: "Tiếng Việt — Next Nobel",
+    name: "Văn Việt Nam — Next Nobel",
     subtitle: "Buổi 15-16 + tăng cường: văn tả cảnh, viết câu, kể chuyện sáng tạo",
     minutesNote: "Bám sát phiếu (cô cho) + mở rộng bổ trợ. Có đồng hồ, dàn ý chấm điểm cho 2 bài viết.",
     des: [
       {
-        id: "van-nn15-full", mode: "full", name: "Đề Full — 40 phút", minutes: 40,
+        id: "van-nn15-full", mode: "full", name: "Buổi 15 · Hịch Tướng Sĩ — Sắp xếp ý tả cảnh · Đề Full 40 phút", minutes: 40,
         intro: "Chia giờ: Phần A 22 phút (chín câu chọn/sắp xếp khoảng 10 phút, viết đoạn hồ Gươm khoảng 12 phút); Phần B 18 phút (bảy câu khoảng 7 phút, viết đoạn sân trường khoảng 11 phút). Viết bài lên giấy, hết giờ tự chấm theo dàn ý rồi ba mẹ duyệt.",
         sections: [A, B]
       },
       {
-        id: "van-nn15-nhanh", mode: "short", name: "Đề Nhanh — 15 phút (không viết giấy)", minutes: 15,
+        id: "van-nn15-nhanh", mode: "short", name: "Buổi 15 · Bạch Đằng Giang — Sắp xếp ý tả cảnh · Đề Nhanh 15 phút", minutes: 15,
         intro: "Chỉ gồm câu chọn đáp án và sắp xếp câu của hai phần. Dùng khi có ít thời gian hoặc ôn lại lần hai.",
         sections: [autoOnly(A, "Phần A — Bám sát phiếu", 8), autoOnly(B, "Phần B — Mở rộng", 7)]
       }

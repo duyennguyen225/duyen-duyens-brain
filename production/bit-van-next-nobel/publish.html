@@ -305,7 +305,7 @@ function histLines(arr, n) {
 }
 function examText(r, f, rec) {
   var c = calc(r, f.de), L = [];
-  L.push("PHÒNG THI VĂN (Next Nobel buổi 15) - " + f.de.name);
+  L.push("PHÒNG THI VĂN (Next Nobel) - " + f.de.name);
   L.push("Ngày: " + fmtDate(rec ? rec.ts : Date.now()));
   L.push("Câu chọn/sắp xếp: " + c.mcOk + "/" + c.mcT);
   L.push("Bài viết theo dàn ý chấm (điểm): Bit tự chấm " + c.sOk + "/" + c.clT + " · Ba mẹ duyệt " + c.pOk + "/" + c.clT + " (ba mẹ sửa " + c.edited + " mục)");
@@ -365,7 +365,7 @@ function render(top) {
 }
 function headerHtml(sub) {
   var S2 = K.Sound;
-  return '<div class="top"><div><div class="title">Phòng Thi Văn</div><div class="sub">' + esc(sub || "Next Nobel · Buổi 15 · Sắp xếp ý trong văn tả cảnh") + '</div></div>' +
+  return '<div class="top"><div><div class="title">Phòng Thi Văn</div><div class="sub">' + esc(sub || "Next Nobel · Buổi 15-16 + tăng cường · Văn tả cảnh, văn sáng tạo") + '</div></div>' +
     '<div class="tools"><button class="tog' + (S2.musicOn ? " on" : "") + '" data-act="music">Nhạc nền: ' + (S2.musicOn ? "Bật" : "Tắt") + '</button>' +
     '<button class="tog' + (S2.sfxOn ? " on" : "") + '" data-act="sfx">Âm thanh: ' + (S2.sfxOn ? "Bật" : "Tắt") + '</button></div></div>';
 }
@@ -599,7 +599,7 @@ function memoAns(v) {
 
 // ---------- print ----------
 function buildPrint(de, subj) {
-  var h = '<h1>Phòng Thi Văn - Next Nobel b15 - ' + esc(de.name) + '</h1><div class="pm">' + de.minutes + ' phút · Họ tên: ........................................ · Ngày: ................</div>';
+  var h = '<h1>Phòng Thi Văn - Next Nobel - ' + esc(de.name) + '</h1><div class="pm">' + de.minutes + ' phút · Họ tên: ........................................ · Ngày: ................</div>';
   if (de.intro) h += '<div class="pm"><i>' + esc(de.intro) + '</i></div>';
   var n = 0;
   de.sections.forEach(function (s, si) {
