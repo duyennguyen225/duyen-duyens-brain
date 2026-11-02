@@ -15,6 +15,7 @@ giữa Drive và vault.
 |---|---|---|
 | Tiếng Anh — Unit 2 (Phần 1 cơ bản: Jobs, Prepositions, Possessives, Present Simple; Phần 2 nâng cao: đọc hiểu, viết câu, bẫy ngữ pháp, boss) | Nữ Hoàng Unit 2 | [Bấm vào đây để chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) |
 | Tiếng Anh — Tuần 3 (từ vựng nơi chốn, đọc hiểu, bài "A lot of kids", tiền tố un-, viết thư, ôn tổng hợp) | Người Bạn Bí Ẩn — Tuần 3 | [Bấm vào đây để chơi](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) |
+| Tiếng Anh — tuần 6–8 (V-ing, Unit 3 Progression Check, was/were, Light and shadow, past simple -ed) | Lâu Đài Tiếng Anh (4 chặng: Tuần 6, Tuần 7, Tuần 8, Tổng hợp) | [Bấm vào đây để chơi](https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy) |
 | Toán — Math tuần 6–8 (phiếu Week 6/7/8 + sách Cambridge Unit 6, 7, 8.1) | Kho Báu Hoàng Gia (2 chặng) | [Bấm vào đây để chơi](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) |
 
 Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bool" (folder gốc "Bool", id
@@ -29,6 +30,7 @@ thứ khác trên Drive là nguồn thô chỉ đọc, không sửa/xoá) — th
 |---|---|---|---|---|---|
 | 22/09/2026 | Tiếng Anh — Unit 2 | Progress Check Unit 2 (Nguyễn Siêu) | [Nữ Hoàng Unit 2](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) | *(chưa có — hỏi Duyên)* | Dự đoán trước thi (chưa phải lỗi thực tế, xem [[bool-tu-vung-ngu-phap-unit2-tieng-anh]]): (1) đổi nhầm chủ ngữ He/She khi chuyển câu tả nghề nghiệp — lỗi mới nhất, rõ nhất trong worksheet 20/9; (2) chia động từ -s/-es thì hiện tại đơn với chủ ngữ số ít; (3) dùng "There is" thay vì "There are" khi liệt kê nhiều đồ vật khác loại. |
 | 22/09/2026 | Tiếng Anh — Tuần 3 | Phiếu "Reading and Writing Practice" Week 3 (Nguyễn Siêu, 3 trang) | [Người Bạn Bí Ẩn — Tuần 3](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) | Gần như đúng hết (đã chấm "Checked -3") | Lỗi thực tế duy nhất: "The magazines **is** on the table" → đúng phải là **are** (hoà hợp chủ ngữ số nhiều với động từ to be, không riêng cấu trúc there is/are). Xem [[bool-tu-vung-ngu-phap-unit2-tieng-anh]] mục 6.5. |
+| 19–27/10/2026 | Tiếng Anh — phiếu Cambridge English | Week 6 (V-ing) well done · Progression Check Unit 3 **25/25** · Was/Were ★ · Was/Were Questions "Checked!" | [Lâu Đài Tiếng Anh](https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy) | chưa chơi | Lỗi thật: studying/eating (quy tắc -ing), Dick was, There are some, feathers, không thêm go sau was/were, Were there a lot of trees → No, there weren't, Was it rainy? (xem [bool-english-tuan-6-7-8-tien-do-va-game](bool-english-tuan-6-7-8-tien-do-va-game.md)) |
 | 11/9–24/10/2026 | Toán — phiếu Cambridge Maths | Week 1 (Measures) · Week 6 (Check Your Progress 3) · Week 7 (Dates) · Week 8 (Money & Time) | [Kho Báu Hoàng Gia](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) | **10/10 · 27,5/30 · chưa chấm · 4/10 ("Do it again")** | Lỗi thật: thiếu đơn vị (−1,5đ W6), "show one way" chép lại giá, "còn lại" trả bằng xu, +1 tuần sai thứ, before/after nhầm. Chi tiết [[bool-math-tuan-6-7-8-tien-do-va-game]]. Game chưa có kết quả chơi. |
 
 ## Cách Bool tự xem điểm — dùng chung cơ chế với Bit (đã có sẵn trong game)

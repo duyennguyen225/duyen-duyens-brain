@@ -1866,3 +1866,9 @@ Artifact https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx (v1, riêng tư). Cod
 
 ## [2026-11-02] lint | Đúc skill `bool-ingest-tuan` + cập nhật skill liên quan
 Từ phiên Bool Math tuần 6-7-8: skill mới `bool-ingest-tuan`; sửa `game-hoa-bai-hoc`, `drive-doc-ghi-nguon`, `dung-bo-thiet-ke-game`; hub Bool trỏ tới skill. Câu hỏi chuẩn lint: quy tắc "thiếu đơn vị = sai", kiểm máy dữ liệu, mẫu 2 chặng — đã nằm trong skill + code (`check-data.js`, `real-test.js`), không chỉ trong wiki.
+
+## [2026-11-02] ingest | Bool English tuần 6-7-8: 5 phiếu + sách Cam English + bảng kiến thức tuần 8
+Duyên up 7 ảnh vào `2CI3/English/W7`. Sách Cam English không ở folder Bool mà ở `Bit/Cambridge/Level 2` (LB 229MB + WB 41MB, `pdftotext` qua mount `G:` đọc được). Bảng tuần 8 dòng English: 4.2 Light and shadow + Past simple regular. Snapshot `raw/bool/2026-11-02-english-w678-...-drive-snapshot.md`; wiki mới: khái niệm `bool-english-v-ing-was-were-past-simple-kien-thuc-tuan-6-8`, công việc `bool-english-tuan-6-7-8-tien-do-va-game`; cập nhật hub Bool, 2 index, bool-ket-qua-kiem-tra, ban-giao. Mâu thuẫn ghi nhận: phiếu 27/10 (file W8) in "WEEK 7"; Progression Check 25/25 lệch tổng thang 27.
+
+## [2026-11-02] production | Game "Lâu Đài Tiếng Anh" (Bool, English tuần 6-7-8)
+Artifact https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy (v1, riêng tư). Code `production/bool-english-tuan678/`. 4 chặng: Tuần 6 (63 câu), Tuần 7 (80), Tuần 8 (96), Tổng hợp (61). Mỗi chặng có mục giống phiếu/sách và mục đề mới. check-data (luật -ing/-ed, was/were, đếm ≥3 câu nhắm mỗi lỗi thật) khớp 100%; real-test 400px toàn OK. Chưa thử trên máy Bool.

@@ -44,7 +44,13 @@ Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phi
 3. Xem ảnh chụp giao diện (home, câu có lịch/hình) bằng Read; kiểm checklist thiết kế (kit CSS, glow, nhạc, nút sao chép).
 4. Báo Duyên: những gì vault tự suy, phiếu chưa chấm/chưa làm lại, mâu thuẫn nguồn, việc chưa thử trên máy Bool.
 
+## English (đúc 2/11/2026 từ English tuần 6-8)
+- Phiếu ở `Bool/2CI3/English/W<n>/` (tên file lẫn tuần: `W8_*` có thể in đầu "WEEK 7" — xếp tuần theo NGÀY ghi trên phiếu + bảng kiến thức tuần của trường). **Sách Cam English KHÔNG nằm trong folder Bool**: `G:\My Drive\Bit\Cambridge\Level 2\Global EN-Stage 2_Learner_s book.pdf` (229MB) + `Global EN_Stage 2_Workbook.pdf` — `pdftotext` qua mount `G:` vẫn đọc được (LB ~3 phút, chạy nền).
+- Game English: chặng theo từng tuần (mục "giống phiếu/sách" `real:true` + mục "đề mới") rồi 1 chặng tổng hợp toàn đề mới. Mẫu: `production/bool-english-tuan678/` (khung `bool-math-tuan8`, `chang()` nhận cờ real theo mục). Kiểm máy bằng `tools/check-data.js` bản English: luật -ing/-ed + was/were theo chủ ngữ + **đếm ≥3 câu nhắm trúng mỗi lỗi thật**.
+- Hình trong phiếu (nối hình, tranh Hilltown) không đưa vào game được: viết mô tả chữ, ghi nhãn "vault mô tả/suy từ đáp án cô chấm".
+- Sách không in đáp án → câu suy từ hình/gợi ý ghi "vault suy" (vd bóng dài/ngắn theo giờ).
+
 ## Việc chưa làm / ý tưởng (cập nhật khi có)
-- Chưa có skill/quy trình riêng cho English và Science của Bool (dùng khung này + `game-hoa-bai-hoc`).
+- Chưa có quy trình riêng cho Science của Bool (dùng khung này + `game-hoa-bai-hoc`).
 - Chưa có kit âm thanh riêng cho Bool (đang dùng `BitKit.Sound`); khi có đợt thứ 3 cân nhắc tách module âm thanh trung tính thành `production/game-audio-kit.js`.
 - Chưa có `ArtifactData`/Sheet tự động ghi điểm; điểm vẫn qua nút "Sao chép kết quả".
