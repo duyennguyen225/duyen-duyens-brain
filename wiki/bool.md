@@ -86,10 +86,12 @@ Quy trình đúc/vá kit này đã đóng gói thành skill
 - [bool-english-tuan-6-7-8-tien-do-va-game.md](cong-viec/bool-english-tuan-6-7-8-tien-do-va-game.md) — English tuần 6–8 (ingest 2/11/2026): điểm 4 phiếu, lỗi thật (studying/eating, Dick was, feathers, trees, "Was it rainy?"), game Lâu Đài Tiếng Anh (4 chặng, 300 câu).
 - [bool-english-v-ing-was-were-past-simple-kien-thuc-tuan-6-8.md](khai-niem/bool-english-v-ing-was-were-past-simple-kien-thuc-tuan-6-8.md) — V-ing, All/Most/Some, was/were, past simple -ed, Light and shadow.
 - [bool-math-tuan-6-7-8-tien-do-va-game.md](cong-viec/bool-math-tuan-6-7-8-tien-do-va-game.md) — Math Cambridge Stage 2 tuần 6–8 (ingest 1/11/2026): điểm 4 phiếu, lỗi thật (thiếu đơn vị, +7 ngày giữ thứ, "show one way"), game [Kho Báu Hoàng Gia](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) 2 chặng (202 câu gõ giống hệt phiếu/sách + 91 câu đề mới).
+- [bool-math-tuan-5-8-tien-do-va-game.md](cong-viec/bool-math-tuan-5-8-tien-do-va-game.md) — Math phiếu tiếng Việt tuần 5–8 (ingest 2/11/2026): lỗi thật (nhân/chia, thứ tự phép tính, gà–thỏ, đọc kĩ đề tiền, đơn vị thời gian) + game Kho Báu Hoàng Gia Toán 5 chặng (401 câu).
 - [bool-ket-qua-kiem-tra.md](cong-viec/bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), đồng bộ danh sách link game với Sheet trên Drive.
 
 ## Khái niệm
 
 - [bool-tu-vung-ngu-phap-unit2-tieng-anh.md](khai-niem/bool-tu-vung-ngu-phap-unit2-tieng-anh.md) — Từ vựng nghề nghiệp/giới từ vị trí + ngữ pháp Unit 2 (sở hữu cách, hiện tại đơn, there is/are), tổng hợp từ 21 worksheet thực tế + Workbook Cambridge Stage 2.
 - [bool-math-tien-te-lich-lam-tron-kien-thuc-tuan-8.md](khai-niem/bool-math-tien-te-lich-lam-tron-kien-thuc-tuan-8.md) — Math Stage 2: tiền Mỹ, lịch/viết ngày, số bằng chữ, làm tròn, tách số, tally–nhân–chia, đo lường (tuần 6–8).
+- [bool-math-phep-chia-tien-viet-thoi-gian-kien-thuc-tuan-5-8.md](khai-niem/bool-math-phep-chia-tien-viet-thoi-gian-kien-thuc-tuan-5-8.md) — Toán lớp 2 tuần 5–8: phép chia, thứ tự phép tính, tiền Việt Nam (100–1000 đồng), thời gian/lịch, cộng trừ.
 - [gen-bool.md](khai-niem/gen-bool.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bool](../bool.md).

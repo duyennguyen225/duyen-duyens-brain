@@ -1872,3 +1872,9 @@ Duyên up 7 ảnh vào `2CI3/English/W7`. Sách Cam English không ở folder Bo
 
 ## [2026-11-02] production | Game "Lâu Đài Tiếng Anh" (Bool, English tuần 6-7-8)
 Artifact https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy (v1, riêng tư). Code `production/bool-english-tuan678/`. 4 chặng: Tuần 6 (63 câu), Tuần 7 (80), Tuần 8 (96), Tổng hợp (61). Mỗi chặng có mục giống phiếu/sách và mục đề mới. check-data (luật -ing/-ed, was/were, đếm ≥3 câu nhắm mỗi lỗi thật) khớp 100%; real-test 400px toàn OK. Chưa thử trên máy Bool.
+
+## [2026-11-02] ingest | Bool Math phiếu tiếng Việt tuần 5-8 (16 ảnh `Bool/2CI3/Toán/W5~W7`)
+Phiếu "Bồi dưỡng năng lực Toán" (T5 phép chia, T6 tiền tệ, T7 thời gian) + "Hướng dẫn học cuối tuần" T6/T7/T8. Snapshot `raw/bool/2026-11-02-math-phieu-w5-w8-vn-drive-snapshot.md`, ảnh ở `raw/bool/assets/2026-11-02-math-phieu-w5-w7/`. Wiki mới: khái niệm `bool-math-phep-chia-tien-viet-thoi-gian-kien-thuc-tuan-5-8`, công việc `bool-math-tuan-5-8-tien-do-va-game`; cập nhật hub Bool, 2 index, bool-ket-qua-kiem-tra, ban-giao. "Toán lớp 2" hiểu là chương trình lớp 2 = các phiếu + sách Cambridge đã ingest (Drive không có sách riêng). Thiếu: T5 phiếu 1 câu 6 (IMG_0739), T7 phiếu 1, HDHC T5, phiếu T8; vài nét bút không rõ nên không đưa vào game.
+
+## [2026-11-02] production | Game "Kho Báu Hoàng Gia Toán" (Bool, tuần 5-8)
+Artifact https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD (v1, riêng tư). Code `production/bool-math-tuan5-8/`. 5 chặng = 4 tuần + chặng tổng hợp level cao; tổng 401 câu (62/78/57/166/38), mỗi chặng có mục "giống phiếu" và "đề mới nhắm lỗi thật". check-data (thêm `vdow`/`vboth`/`vplus` cho thứ-ngày tiếng Việt) khớp 100%; real-test 400px toàn OK. Chưa thử trên máy Bool.

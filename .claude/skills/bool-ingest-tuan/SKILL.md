@@ -50,6 +50,14 @@ Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phi
 - Hình trong phiếu (nối hình, tranh Hilltown) không đưa vào game được: viết mô tả chữ, ghi nhãn "vault mô tả/suy từ đáp án cô chấm".
 - Sách không in đáp án → câu suy từ hình/gợi ý ghi "vault suy" (vd bóng dài/ngắn theo giờ).
 
+## 6. Bổ sung 2/11/2026 (ingest phiếu tiếng Việt tuần 5-8, game 5 chặng)
+- **Nguồn mới**: `Bool/2CI3/Toán/W5~W7/` — phiếu tiếng Việt "Bồi dưỡng năng lực Toán" (số 1/2) + "Hướng dẫn học cuối tuần" (HDHC), cả tuần 8. Tên folder không khớp nội dung → đọc tiêu đề từng ảnh. **Dò số IMG liền nhau**: thiếu số (IMG_0739) = thiếu trang, ghi vào lỗ hổng. File trùng hệt (so hash) thì bỏ.
+- **Đọc dấu cô**: ✓ là nét "đ", ✗ là nét "ʌ" nhỏ — dễ nhầm. Bool tự sửa lại sau khi cô gạch bằng **mực tím/bút chì** (khoanh 2 đáp án trên cùng câu): đáp án cuối là đáp án đúng, câu đầu là lỗi thật. Nét bút không chắc (vd số ngày giữa hai mốc) → **không đưa vào game**, ghi "không dùng" trong snapshot.
+- **Layout game khi Duyên yêu cầu "mỗi chặng 1 tuần, chặng cuối tổng hợp"** (2/11): mỗi chặng = phần "y hệt phiếu" + các mục "đề mới nhắm lỗi thật" (≥3-5 câu/lỗi) + (nếu có) phiếu Cambridge cùng tuần; chặng cuối toàn đề mới nhiều bước trộn mọi tuần. Mẫu: `production/bool-math-tuan5-8/` (data = `part-reuse.txt` tái dùng dữ liệu Cambridge của game tuần 8 + `part-new.js` phiếu Việt; ghép thành `data-math-w5-8.js`).
+- **Khung**: `chang(o)` nhận `secs: [tên, mảng, isNew]` và gắn `it.isNew`; badge "Giống phiếu / Đề mới" theo `it.isNew` (không theo id chặng). `real-test.js` lặp qua mọi chặng.
+- **Kiểm máy ngày-thứ tiếng Việt** (tầng 2, đã trong `tools/check-data.js`): `vdow:[y,m,d,"Thứ Năm"]` (thứ của ngày), `vboth:[y,m,d]` (đáp án phải có đúng thứ + ngày), `vplus:[[y,m,d], n, [d2,m2]]` (cộng/lùi n ngày qua tháng); lịch chữ tiếng Việt `calVi(y,m)` (T2 đầu tuần) trong data. Lý do: tính ngày qua tháng và thứ bằng tay rất dễ lệch; chỉ dùng `vboth` với năm/tháng mà thứ khớp thật (vd T6 15 → chọn tháng 5/2026).
+- **Verify**: `node tools/check-data.js` và `node tools/real-test.js 400` trong thư mục game, rồi xem ảnh chụp (home, lịch tiếng Việt, hình chia nhóm).
+
 ## Việc chưa làm / ý tưởng (cập nhật khi có)
 - Chưa có quy trình riêng cho Science của Bool (dùng khung này + `game-hoa-bai-hoc`).
 - Chưa có kit âm thanh riêng cho Bool (đang dùng `BitKit.Sound`); khi có đợt thứ 3 cân nhắc tách module âm thanh trung tính thành `production/game-audio-kit.js`.
