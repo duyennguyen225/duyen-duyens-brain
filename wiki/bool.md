@@ -6,6 +6,8 @@ danh mục thường (Khái niệm/Quy trình/Công việc/Sản phẩm) như m�
 được đánh dấu bằng tiền tố file `bool-` và liệt kê lại ở đây để dễ thao tác theo chủ đề. Nguồn thô
 liên quan gom ở [`raw/bool/`](../raw/bool/).
 
+Quy trình ingest tuần học + dựng game 2 chặng cho Bool đã đóng gói thành skill [`bool-ingest-tuan`](../.claude/skills/bool-ingest-tuan/SKILL.md) (đúc 2/11/2026 từ lần Math tuần 6-7-8) — dùng mỗi khi Duyên up dữ liệu mới vào `Bool/2CI3`.
+
 Quy ước: mỗi khi tạo/cập nhật một trang `bool-*.md` ở bất kỳ danh mục nào, thêm/cập nhật link ở đây.
 
 Nguồn Drive: dữ liệu riêng của Bool sống trên Google Drive, folder gốc "Bool"

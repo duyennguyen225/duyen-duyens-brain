@@ -1,0 +1,50 @@
+---
+name: bool-ingest-tuan
+description: Ingest dữ liệu học tập hằng tuần của Bool (folder "Bool/2CI3" trên Drive — phiếu bài chụp ảnh, sách Cambridge PDF, ảnh bảng "Kiến thức tuần" của trường) vào vault, rồi tổng hợp kiến thức, rút lỗi thật từ bài cô chấm và dựng game 2 chặng (Chặng 1 gõ lại đúng phiếu/sách + chính tả từ vựng, Chặng 2 đề mới biến hoá). Dùng khi Duyên nói "tớ up dữ liệu Math/English/Science mới của Bool", "ingest Bool tuần N", hoặc thấy file mới trong Bool/2CI3. Đúc 2/11/2026 từ lần ingest Math tuần 6-7-8.
+---
+
+# Skill: Ingest tuần học của Bool + dựng game 2 chặng
+
+Bool (Nhật Linh, 7 tuổi, lớp 2CI3 Nguyễn Siêu, Cambridge Stage 2). Dùng cùng khung với `mathspace-ingest-buoi` (Bit) nhưng nguồn khác hẳn: **ảnh phiếu cô chấm bằng bút đỏ + sách PDF + ảnh bảng kiến thức tuần**, không có Doc nhận xét. Skill này đóng gói lại những gì làm ở phiên 1/11/2026 để lần sau (Math tuần 9+, English, Science) không phải mò lại.
+
+## 1. Cấu trúc nguồn kỳ vọng (đối chiếu đầu phiên, báo lệch 1-3 dòng)
+
+`G:\My Drive\Bool\2CI3\`
+- `Math\WEEK <a>+<b>+<c>\` — ảnh phiếu `IMG_xxxx.jpg` (nhiều tuần gộp một folder, **tên file không ghi tuần** → tuần nằm trong chính tờ phiếu: "GRADE 2 – WEEK 08").
+- `Math\Sách Cam\` — `Maths_Stage 2_Learner_s book.pdf` (~91MB) + `Workbook.pdf` (~66MB). Dưới ngưỡng 100MB nên **đọc được** (khác Learner's Book English 240MB).
+- `Nội dung, Kiến thức\Kiến Thức Tuần\Tuần N_<ngày>\` — 4 ảnh `W<N>_1..4.jpg` chụp màn hình Excel của trường (cột: Môn · Từ vựng/Ngữ pháp · Sách · Yêu cầu giáo viên · Kế hoạch tuần tiếp theo). Đây là **nguồn quyết định phạm vi ôn**, luôn ingest đầu tiên.
+- `English\`, `Science\Sách Science\`, `Đạo Đức_…` — các môn khác (chưa có quy trình riêng; dùng cùng khung).
+
+Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phiếu nào chưa chấm (ô điểm trống)? Phiếu thiếu trang? Bảng tuần có mâu thuẫn với sách không (tuần 8: bảng ghi "Unit 6 Time + Unit 7 Money", sách/phiếu là Unit 6 Money, Unit 7 Time → coi là nhầm thứ tự, ghi vào wiki)?
+
+## 2. Cách đọc (chi tiết kỹ thuật ở skill `drive-doc-ghi-nguon`)
+1. Copy ảnh sang `raw/bool/assets/<ngày>-<mô-tả>/`, đọc bằng **Read** (ảnh phiếu chụp **xoay 90°** vẫn đọc được; nhãn chỗ không chắc "(?)").
+2. Với mỗi phiếu ghi: tuần, ngày, điểm cô ghi, từng câu: đề + **chữ Bool viết** + **dấu cô** (✓, ✗, "−0.5 no unit", "Do it again", mực tím = cô/Bool sửa lại). Đây là dữ liệu lỗi thật.
+3. PDF sách: `pdftotext -enc UTF-8 -layout` ra file `.txt` trong scratchpad (không vào vault), tìm trang bằng vòng `for p in …; pdftotext -f $p -l $p …| grep`, trang có **hình** (khối chục, thước, tranh chọn đáp án) thì `pdftoppm -f N -l N -r 60 -png` rồi Read. Số trang in ≈ số trang PDF − 1. Bản sách là "SAMPLE" của CUP: chữ lẫn watermark, ô trống — **sách không in đáp án** → mọi đáp án suy ra phải ghi nhãn "vault tự suy".
+4. Ghi một file snapshot `raw/bool/<ngày>-<môn>-…-drive-snapshot.md`: nguồn → bảng kiến thức tuần nguyên văn → từng phiếu → trích sách (đề + đáp án sách/vault) → mục "Chưa ingest / lỗ hổng". Số tally/hình không đọc chắc: suy từ các đáp số cô đã chấm đúng (vd Mon 17 + Tue + Wed = 62, Wed − Tue = 3) và ghi nhãn.
+
+## 3. Phân tích → wiki (CLAUDE.md gốc)
+- Trang **khai-niem** `bool-<môn>-…-kien-thuc-tuan-N.md`: quy tắc/đáp án chuẩn theo từng mảng, mâu thuẫn nguồn.
+- Trang **cong-viec** `bool-<môn>-tuan-…-tien-do-va-game.md`: bảng điểm các phiếu, **lỗi thật** (nhóm theo nguyên nhân, không theo câu), điểm mạnh, tuần cần ôn theo bảng trường, link + cấu trúc game, việc còn mở.
+- Cập nhật hub `wiki/bool.md`, 2 index, `bool-ket-qua-kiem-tra.md` (danh sách game + dòng lịch sử), `log.md`, `ban-giao.md` (qua skill `dong-phien-ban-giao`).
+- Mẫu: [[bool-math-tien-te-lich-lam-tron-kien-thuc-tuan-8]], [[bool-math-tuan-6-7-8-tien-do-va-game]].
+
+## 4. Dựng game 2 chặng (Duyên chốt 1/11/2026) — mẫu `production/bool-math-tuan8/`
+- **Chặng 1 "ôn lại, gõ"**: (a) chính tả từ vựng/số bằng chữ (từ bảng "Từ vựng" của trường + sách), (b) **các câu giống hệt phiếu và bài tập sách** (đề giữ nguyên, đáp án cô chấm/sách). Mọi câu là ô gõ; câu hỏi từ vựng tiếng Việt → gõ từ Anh có gợi ý chữ đầu + số chữ cái (`sp:true`).
+- **Chặng 2 "củng cố & nâng cao"**: đề MỚI biến hoá cùng kiến thức (đổi số/ngày/tình huống), thêm vài câu suy luận từ phần "Let's investigate"/"Challenge" của sách. **Không thêm kiến thức ngoài chương trình** (xem memory `feedback_advanced_in_curriculum`).
+- Phủ đủ mọi mảng trong bảng kiến thức tuần, không chỉ phần chắc thi (memory `feedback_learning_beyond_test`).
+- **Mỗi lỗi thật của Bool phải có ≥3-5 câu nhắm trúng** và nhãn rõ trong lời giải ("cô đã sửa lỗi này của Bool"). Lý do: game ôn đúng chỗ hổng mới có giá trị hơn đọc lại phiếu.
+- **Đơn vị**: câu có đơn vị đánh `unit:true`, `accept` chỉ có dạng CÓ đơn vị, hiện nhãn "Nhớ ghi đơn vị!" (cô trừ 0,5đ mỗi lần thiếu).
+- Khung: copy `index.html`, `tools/`, `build-publish.py` của `bool-math-tuan8`, viết lại `data-*.js` (`chang()`, `mc/fill/sp`, hàm hình SVG `tally/ruler/rulerLines/arr/blocks`, `calPre` lịch chữ). Giao diện: nhúng `bool-game-kit.css`, lớp riêng tiền tố `m`; âm thanh/pháo hoa `BitKit.Sound/makeBurst`. Thang điểm /10 trên toàn bộ câu chặng; lịch sử lượt; nút sao chép; Châu Ngọc (5 loại) khi đúng. Theo `game-hoa-bai-hoc` bước 6 + `dung-bo-thiet-ke-game`.
+- Publish: `python -I build-publish.py` rồi Artifact (`files`: data, `bit-game-kit.js`, `bool-game-kit.css`; `icon: "crown"`), xong `Artifact list` kiểm link.
+
+## 5. Verify (bắt buộc trước khi báo xong)
+1. `node tools/check-data.js` — **kiểm máy** số→chữ, làm tròn, thứ/ngày bằng `Date`, phép tính (thuộc tính `num/wnum/rnd/date/dnum/chk`): phải "khớp 100%". Lý do: 293 câu chép tay, một chữ lệch là dạy sai.
+2. `node tools/real-test.js 400` — headless Chrome: mọi `accept` đúng, HOA/dấu chấm, sai, **thiếu đơn vị = sai**, Next không khoá, ngọc = số câu đúng, lịch sử không ghi đè, reload, không tràn ngang, không lỗi JS. Chạy lại sau MỌI lần sửa dữ liệu.
+3. Xem ảnh chụp giao diện (home, câu có lịch/hình) bằng Read; kiểm checklist thiết kế (kit CSS, glow, nhạc, nút sao chép).
+4. Báo Duyên: những gì vault tự suy, phiếu chưa chấm/chưa làm lại, mâu thuẫn nguồn, việc chưa thử trên máy Bool.
+
+## Việc chưa làm / ý tưởng (cập nhật khi có)
+- Chưa có skill/quy trình riêng cho English và Science của Bool (dùng khung này + `game-hoa-bai-hoc`).
+- Chưa có kit âm thanh riêng cho Bool (đang dùng `BitKit.Sound`); khi có đợt thứ 3 cân nhắc tách module âm thanh trung tính thành `production/game-audio-kit.js`.
+- Chưa có `ArtifactData`/Sheet tự động ghi điểm; điểm vẫn qua nút "Sao chép kết quả".

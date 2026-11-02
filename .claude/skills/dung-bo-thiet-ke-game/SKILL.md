@@ -93,6 +93,7 @@ hổng phát hiện được).
 
 - [production/bit-game-kit.js](../../production/bit-game-kit.js) · trang hồ sơ liên quan: xem hub
   Bit trong vault (mục "Bộ thiết kế game dùng chung" ở trang hồ sơ cá nhân hoá của Bit).
+- **Cập nhật 1/11/2026 (Bool, game "Kho Báu Hoàng Gia")**: `bool-game-kit.css` dùng được làm nền tảng cho game có engine riêng — nhúng file, dùng `--pink/--lilac/--gold/--bg-*`, `.btn .btn-primary .btn-ghost .btn-copy`, `#app`; **lớp riêng của game đặt tiền tố `m`** để không đè `.btn/.opt/.gem` của kit (kit có sẵn class cùng tên). Mỗi chặng đổi `--ac` (hồng/lilac) để có ≥2 accent. Kit **chưa** có phần âm thanh/pháo hoa → game Bool đang mượn `BitKit.Sound/makeBurst`; nếu có game Bool thứ 3, tách module trung tính đó thành `production/game-audio-kit.js` dùng chung (tầng 2, chưa làm). Icon: bộ `<svg><symbol>` kit vẫn chưa đóng gói riêng; game này dùng 3 icon inline (gem, crown, star).
 - [production/bool-game-kit.css](../../production/bool-game-kit.css) · trang hồ sơ liên quan: mục
   "Bộ thiết kế game dùng chung" ở hub Bool trong vault.
 - Skill [`game-hoa-bai-hoc`](../game-hoa-bai-hoc/SKILL.md) — nơi gọi tới skill này ở bước 2/6, và

@@ -1863,3 +1863,6 @@ Duyên up 3 nguồn (`2CI3/Math/WEEK 6+7+8`, `Math/Sách Cam`, `Nội dung, Ki�
 
 ## [2026-11-01] production | Game "Kho Báu Hoàng Gia" (Bool, Math tuần 8)
 Artifact https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx (v1, riêng tư). Code `production/bool-math-tuan8/` (index.html, data-math-w8.js, tools/check-data.js, tools/real-test.js). Chặng 1 "Kho Báu Chính Tả" 202 câu gõ giống hệt phiếu/sách + chính tả từ vựng; Chặng 2 "Cung Điện Thử Thách" 91 câu đề mới biến hoá. Giao diện nhúng `bool-game-kit.css`; âm thanh/pháo hoa dùng module trung tính của `bit-game-kit.js`. Kiểm máy: check-data khớp 293 câu; real-test headless đạt (kể cả thiếu đơn vị = sai). Câu vault tự suy ghi rõ trong wiki (Marcus, Arun, 9 cách 20c, số tally cupcakes).
+
+## [2026-11-02] lint | Đúc skill `bool-ingest-tuan` + cập nhật skill liên quan
+Từ phiên Bool Math tuần 6-7-8: skill mới `bool-ingest-tuan`; sửa `game-hoa-bai-hoc`, `drive-doc-ghi-nguon`, `dung-bo-thiet-ke-game`; hub Bool trỏ tới skill. Câu hỏi chuẩn lint: quy tắc "thiếu đơn vị = sai", kiểm máy dữ liệu, mẫu 2 chặng — đã nằm trong skill + code (`check-data.js`, `real-test.js`), không chỉ trong wiki.

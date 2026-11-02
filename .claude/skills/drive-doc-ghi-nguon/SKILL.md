@@ -27,6 +27,12 @@ Lý do tồn tại: các mẹo này trước đây nằm rải ở `bit.md`, ski
 - PDF bảng 2 cột (Hồ Gươm/Hồ Tây): `pdftotext -layout` **xáo thứ tự ô** → luôn `pdftoppm -r 80 -png` rồi Read ảnh để đối chiếu trước khi chép vào raw.
 - Ghi file raw/wiki dài có dấu nháy: dùng công cụ **Write**, đừng heredoc trong Bash. **Verify**: `ls` thư mục đích thấy file mới trước khi coi là đã ghi.
 
+**Ảnh phiếu chụp tay có chấm đỏ + PDF sách Cambridge (bổ sung 2/11/2026, ingest Bool Math tuần 6-7-8; quy trình đầy đủ ở skill `bool-ingest-tuan`)** — lý do: phiếu chụp xoay 90°, nhiều tuần lẫn một folder, sách PDF 66-91MB, và bản text sách lẫn watermark "SAMPLE":
+- Ảnh phiếu Read thẳng được dù xoay; ghi riêng **chữ học sinh viết** và **dấu cô** (✓/✗/"−0.5 no unit"/"Do it again"/mực tím sửa); số điểm ở ô góc. Tuần lấy từ tiêu đề trong phiếu, không từ tên file.
+- PDF **dưới 100MB** đọc được bằng `pdftotext -enc UTF-8 -layout` ra file trong scratchpad; tìm trang: vòng `for p in $(seq A B); do pdftotext -f $p -l $p file.pdf - | grep -c "<tiêu đề mục>"`; trang có hình → `pdftoppm -f N -l N -r 60 -png` rồi Read (hình khối chục/thước/tranh chọn đáp án bị mất khi trích text). Sách mẫu **không in đáp án**: đáp án vault suy ra phải ghi nhãn.
+- Chép số liệu vault suy (vd số vạch tally không rõ) từ các đáp số cô đã chấm đúng, ghi nhãn "suy", không tự khẳng định.
+- Sửa file raw dài có dấu nháy: `python -I - <<'EOF'` đọc/ghi UTF-8 chạy tốt trong Bash (khác heredoc ghi file trực tiếp); verify bằng `grep -n`.
+
 Chi tiết 3 đường: [wiki/bit.md](../../../wiki/bit.md) mục "Nguồn Drive".
 
 ### Snapshot vào `raw/`
