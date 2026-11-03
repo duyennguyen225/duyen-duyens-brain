@@ -4,7 +4,7 @@
 //  thiếu đơn vị = sai, chốt lượt + lịch sử không ghi đè, reload giữ dữ liệu, checklist thiết kế (kit CSS, glow, nhạc, nút sao chép), không lỗi JS.
 const { spawn } = require('child_process'); const fs = require('fs'); const path = require('path'); const os = require('os');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'boolm58-')); const here = path.resolve(__dirname, '..');
-['index.html', 'data-math-w5-8.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
+['index.html', 'data-math-w5-8.js', 'visuals-math.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
 fs.copyFileSync(path.join(here, '..', 'bit-game-kit.js'), path.join(tmp, 'bit-game-kit.js')); fs.copyFileSync(path.join(here, '..', 'bool-game-kit.css'), path.join(tmp, 'bool-game-kit.css'));
 const chrome = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe'].find(p => fs.existsSync(p));
 const url = 'file:///' + path.join(tmp, 'index.html').replace(/\\/g, '/'); const port = 9357, W = +(process.argv[2] || 400);
@@ -65,9 +65,9 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const find = async (cond) => ev(`(()=>{for(const ch of CHANGS){const i=ch.items.findIndex(it=>${cond});if(i>=0)return [ch.id,i];}return null})()`);
   const goI = async ([c, i]) => { await ev(`go('item','${c}',${i})`); await sleep(200); };
   await goI(await find('it.svg&&it.svg.includes("rect")&&it.num===84')); await shot('boolm58-blocks.png');
-  await goI(await find('it.ctxPre&&it.ctx===undefined&&it.q.includes("7th May")')); await shot('boolm58-calendar.png');
+  await goI(await find('it.svg&&it.q.includes("7th May")')); await shot('boolm58-calendar.png');
   await goI(await find('it.unit&&it.svg&&it.q.includes("MONDAY")')); await shot('boolm58-unit.png');
-  await goI(await find('it.ctxPre&&it.q.includes("Nhà giáo")')); await shot('boolm58-calvi.png');
+  await goI(await find('it.svg&&it.q.includes("Nhà giáo")')); await shot('boolm58-calvi.png');
   ok('không tràn ngang (lịch tiếng Việt)', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
   await goI(await find('it.svg&&it.q.includes("Chia 12 quả lê")')); await shot('boolm58-groups.png');
   ok('không tràn ngang (câu có lịch)', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));

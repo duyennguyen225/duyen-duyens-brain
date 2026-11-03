@@ -30,6 +30,9 @@ Artifact **https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD** (v1, riêng tư �
 - **Chặng 5 · Tổng hợp tuần 5→8 "Ngai Vàng Hoàng Gia" — 38 câu, level cao**: toàn đề mới nhiều bước (chia + tiền + lịch + cộng trừ + làm tròn), không kiến thức ngoài chương trình.
 Tổng 401 câu. Nhãn "Giống phiếu / sách" và "Đề mới · vault tự tính" hiện trên từng câu. **Kiểm**: `check-data.js` khớp 100% (thêm `vdow`, `vboth`, `vplus` cho thứ/ngày tiếng Việt); `real-test.js` 400px toàn OK (5 chặng, ngọc = câu đúng, lịch sử không ghi đè, không tràn ngang, không lỗi JS). Chưa thử trên máy Bool.
 
+## Hình vẽ trực quan (3/11/2026, bản 2)
+Thêm `visuals-math.js`: 255/401 câu có hình sinh từ số trong đề (tiền, đồng hồ, lịch lưới, nhóm đồ vật, gà–thỏ, bảng chia, sơ đồ đoạn thẳng, trục số, làm tròn, gạch, Carroll...). Quy tắc: chỉ vẽ dữ kiện, không vẽ đáp án; câu mới có hình thì thêm hàm trong file này theo id. Xem trước hình: `node tools/visual-gallery.js c2`.
+
 ## Việc còn mở / hỏi Duyên
 - Đáp án vault tự suy: số cách trả 1000 (3), que kem 19, mọi câu "Đề mới". Câu "hình D" (T5 câu 8) đọc hình chưa chắc.
 - Nét bút không chắc nên **không đưa vào game**: T7 phiếu 2 câu 6b/6c, T6 thử thách 2 (68 nghìn).

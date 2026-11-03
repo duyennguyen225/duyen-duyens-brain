@@ -1,5 +1,5 @@
 """Tạo publish.html (không có doctype/html/head/body, theo hợp đồng của công cụ Artifact) từ index.html.
-Chạy:  python -I build-publish.py   (trong thư mục này). Publish kèm files: data-math-w5-8.js và ../bit-game-kit.js (đặt cùng cấp với trang)."""
+Chạy:  python -I build-publish.py   (trong thư mục này). Publish kèm files: data-math-w5-8.js, visuals-math.js và ../bit-game-kit.js (đặt cùng cấp với trang)."""
 import pathlib
 d = pathlib.Path(__file__).parent
 s = (d / "index.html").read_text(encoding="utf-8")

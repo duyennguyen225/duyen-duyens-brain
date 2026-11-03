@@ -1878,3 +1878,7 @@ Phiếu "Bồi dưỡng năng lực Toán" (T5 phép chia, T6 tiền tệ, T7 th
 
 ## [2026-11-02] production | Game "Kho Báu Hoàng Gia Toán" (Bool, tuần 5-8)
 Artifact https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD (v1, riêng tư). Code `production/bool-math-tuan5-8/`. 5 chặng = 4 tuần + chặng tổng hợp level cao; tổng 401 câu (62/78/57/166/38), mỗi chặng có mục "giống phiếu" và "đề mới nhắm lỗi thật". check-data (thêm `vdow`/`vboth`/`vplus` cho thứ-ngày tiếng Việt) khớp 100%; real-test 400px toàn OK. Chưa thử trên máy Bool.
+
+## [2026-11-03] production | Game "Kho Báu Hoàng Gia Toán" v2: thêm hình vẽ trực quan
+Duyên yêu cầu bổ sung hình như phiếu của Bool. Thêm `production/bool-math-tuan5-8/visuals-math.js` (nạp sau file dữ liệu, không sửa dữ liệu): sinh SVG từ con số trong đề cho 255/401 câu — tờ tiền VN/Mỹ + xu, hoá đơn/thối tiền, bảng giá & khuyến mãi, đồng hồ, lịch dạng lưới (thay lịch chữ), nhóm đồ vật (túi/hộp/đĩa, chia cho bạn), gà–thỏ (đếm chân), bảng chia, sơ đồ đoạn thẳng, trục số (nhảy cách, làm tròn), gạch xếp, khối chục–đơn vị, Carroll. Chỉ vẽ dữ kiện, không vẽ đáp án. Kiểm: `tools/visual-gallery.js` (chụp xem từng hình), `check-data.js` 100%, `real-test.js` 400px toàn OK. Artifact bản 2 cùng link. Chỉ sửa game này; game cũ chưa đụng (Duyên sẽ yêu cầu riêng).
+

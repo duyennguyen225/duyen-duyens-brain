@@ -91,7 +91,7 @@ không cần cài gì). Danh sách đầy đủ + lịch sử điểm số nằm
 |---|---|---|
 | Nữ Hoàng Unit 2 | [chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) | Tiếng Anh Unit 2 (Cambridge) |
 | **Kho Báu Hoàng Gia — Math tuần 6-8** (1/11) | [chơi](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) | Chặng 1 gõ giống hệt phiếu Week 1/6/7/8 + sách + chính tả từ vựng (202 câu); Chặng 2 đề mới (91 câu). Chưa nghe nhạc bằng tai / chưa thử trên máy Bool. Link riêng tư, cần Share |
-| **Kho Báu Hoàng Gia Toán — tuần 5-8** (2/11) | [chơi](https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD) | 5 chặng: T5 phép chia, T6 tiền Việt Nam, T7 thời gian, T8 cộng trừ + Cambridge 8.1, Chặng 5 tổng hợp level cao (401 câu). Chưa thử trên máy Bool. |
+| **Kho Báu Hoàng Gia Toán — tuần 5-8** (2/11) | [chơi](https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD) | 5 chặng: T5 phép chia, T6 tiền Việt Nam, T7 thời gian, T8 cộng trừ + Cambridge 8.1, Chặng 5 tổng hợp level cao (401 câu). Chưa thử trên máy Bool. **v2 (3/11): đã thêm hình vẽ cho 255/401 câu.** |
 | **Lâu Đài Tiếng Anh — English tuần 6-8** (2/11) | [chơi](https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy) | 4 chặng: Tuần 6 (-ing), Tuần 7 (Unit 3 + was/were), Tuần 8 (was/were questions + Light and shadow + past -ed), Tổng hợp; 300 câu. Link riêng tư, cần Share; chưa thử trên máy Bool |
 | Người Bạn Bí Ẩn — Tuần 3 | [chơi](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) | Tiếng Anh tuần 3 (từ vựng nơi chốn, đọc hiểu, viết thư) |
 
