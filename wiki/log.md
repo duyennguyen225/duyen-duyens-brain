@@ -1882,3 +1882,6 @@ Artifact https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD (v1, riêng tư). Cod
 ## [2026-11-03] production | Game "Kho Báu Hoàng Gia Toán" v2: thêm hình vẽ trực quan
 Duyên yêu cầu bổ sung hình như phiếu của Bool. Thêm `production/bool-math-tuan5-8/visuals-math.js` (nạp sau file dữ liệu, không sửa dữ liệu): sinh SVG từ con số trong đề cho 255/401 câu — tờ tiền VN/Mỹ + xu, hoá đơn/thối tiền, bảng giá & khuyến mãi, đồng hồ, lịch dạng lưới (thay lịch chữ), nhóm đồ vật (túi/hộp/đĩa, chia cho bạn), gà–thỏ (đếm chân), bảng chia, sơ đồ đoạn thẳng, trục số (nhảy cách, làm tròn), gạch xếp, khối chục–đơn vị, Carroll. Chỉ vẽ dữ kiện, không vẽ đáp án. Kiểm: `tools/visual-gallery.js` (chụp xem từng hình), `check-data.js` 100%, `real-test.js` 400px toàn OK. Artifact bản 2 cùng link. Chỉ sửa game này; game cũ chưa đụng (Duyên sẽ yêu cầu riêng).
 
+
+## [2026-11-04] production | Lịch Bit tuần 2/11 – 8/11 (bit-lich-trinh, lần 16)
+Duyên báo: thi giữa kì Toán + TV T5 5/11 và T6 6/11; nghỉ UP-ENG T7 7/11, Bit xem ba Thành đá bóng ~11h. Dựng `wiki/cong-viec/bit-lich-tuan-2026-11-02.md` (v1; chưa có trang tuần này), cập nhật tổng quan. Chặng 3, tuần 🔴 không thêm việc. Chờ Duyên: môn/giờ thi từng ngày, MathSpace T5 + Toán BG2 T6 giữ hay nghỉ, bóng rổ từ T11, giờ trận ba, ngày thi Scratch/PET.
