@@ -1,5 +1,5 @@
-// DỮ LIỆU GAME "Kho Báu Hoàng Gia — Toán Tuần 9" (Bool, lớp 2CI3). Tách khỏi khung trang (index.html).
-// 3 chặng tăng dần độ khó: C1 HDHC tuần 9 · C2 Phiếu bồi dưỡng số 1 tuần 9 + Góc thử tài · C3 Ngai Vàng tổng hợp (level cao). (Bài thi giữa kì I có game riêng — phiên khác.)
+// DỮ LIỆU GAME "Đảo Ngọc Thuyền Giấy — Toán Tuần 9" (Bool, lớp 2CI3). Tách khỏi khung trang (index.html).
+// 3 chặng tăng dần độ khó: C1 HDHC tuần 9 · C2 Phiếu bồi dưỡng số 1 tuần 9 + Góc thử tài · C3 Đỉnh Núi Ngọc tổng hợp (level cao). (Bài thi giữa kì I có game riêng — phiên khác.)
 // NGUỒN: raw/bool/2026-11-07-math-w9-drive-snapshot.md (ảnh IMG_0886-0889 tuần 9).
 // Mỗi chặng: phần "y hệt phiếu/đề" (isNew=false, đáp án theo cô chấm hoặc vault tự giải ghi rõ) + "đề mới nhắm lỗi thật của Bool" (isNew=true, kiểm bằng tools/check-data.js).
 // Thuộc tính kiểm máy: chk (phép tính), vdow (thứ của ngày), vplus (cộng/lùi ngày qua tháng), vboth.
@@ -226,7 +226,7 @@ const B2 = [
 // =====================================================================
 // CHẶNG 3 — NGAI VÀNG HOÀNG GIA (tổng hợp, level cao, toàn đề mới)
 // =====================================================================
-const N4 = "Ngai Vàng · đề mới";
+const N4 = "Đỉnh Núi Ngọc · đề mới";
 const X1 = [
   fill("Lan có 40 viên bi. Lan cho Mai 8 viên rồi cho Hà 9 viên, sau đó nhặt thêm 5 viên. Lan có ___ viên bi.", ["28", "28 viên", "28 viên bi"], "40 − 8 = 32; 32 − 9 = 23; 23 + 5 = 28.", N4, { chk: ["40-8-9+5", 28], g: "thongminh" }),
   fill("Lan có 12 quyển truyện. Huệ ÍT HƠN Lan 4 quyển. Mai NHIỀU HƠN Huệ 5 quyển. Mai có ___ quyển.", ["13", "13 quyển", "13 quyển truyện"], "Huệ: 12 − 4 = 8. Mai: 8 + 5 = 13.", N4, { chk: ["12-4+5", 13], g: "thongminh" }),
@@ -268,7 +268,7 @@ const CH1 = chang({ id: "c1", name: "Hang Số Đẹp", short: "Chặng 1 · HDH
 const CH2 = chang({ id: "c2", name: "Rừng Tiền & Thuyền Giấy", short: "Chặng 2 · Phiếu số 1 + Góc thử tài", date: "Bồi dưỡng năng lực Toán · Tuần 9 · phiếu số 1", color: "#7b3fe4", icon: "key",
   blurb: "Làm lại phiếu số 1 (các số trong phạm vi 100) và Góc thử tài. Đề mới nhắm đúng lỗi cô đã sửa: nhiều hơn → cộng / ít hơn → trừ, nhớ GHI ĐƠN VỊ, tờ tiền (không có tờ 300 đồng!), trừ liên tiếp, lập số từ các chữ số.",
   secs: [["Y hệt phiếu số 1 tuần 9", A2, false], ["Y hệt Góc thử tài", C2TT, false], ["Đề mới nhắm lỗi: nhiều/ít hơn, đơn vị, tiền, trừ liên tiếp, lập số, thuận tiện", B2, true]] });
-const CH3 = chang({ id: "c3", name: "Ngai Vàng Hoàng Gia", short: "Chặng 3 · Tổng hợp", date: "Tổng hợp Tuần 9 · LEVEL CAO · toàn đề mới", color: "#ff2d6b", icon: "crown",
+const CH3 = chang({ id: "c3", name: "Đỉnh Núi Ngọc", short: "Chặng 3 · Tổng hợp", date: "Tổng hợp Tuần 9 · LEVEL CAO · toàn đề mới", color: "#ff2d6b", icon: "crown",
   blurb: "Chặng cuối, khó nhất: nhiều bước, trộn so sánh, trừ liên tiếp, tiền & khuyến mại, giờ – lịch, thuận tiện, số lập từ chữ số. KHÔNG có kiến thức ngoài chương trình — chỉ là gặp lại tất cả những gì đã học, nối nhiều bước.",
   secs: [["Tổng hợp nhiều bước", X1, true]] });
 

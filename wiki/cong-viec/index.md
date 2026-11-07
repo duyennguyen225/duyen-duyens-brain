@@ -28,7 +28,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bool-on-thi-progress-check-unit2-tieng-anh.md](bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English của Bool (thi 22/9/2026), trọng tâm lỗi hay mắc. Có game ôn tập "Nữ Hoàng Unit 2" (5 cổng cơ bản + 4 cổng nâng cao, chị đại hồng-tím). Xem thêm: [hub Bool](../bool.md).
 - [bool-math-giua-ky-1-ket-qua-va-game.md](bool-math-giua-ky-1-ket-qua-va-game.md) — Bool Toán thi giữa kì I: 7,25/10, lỗi thật, game Vương Miện Giữa Kì (7 chặng nhỏ). Xem thêm: [hub Bool](../bool.md).
 - [bool-math-tuan-5-8-tien-do-va-game.md](bool-math-tuan-5-8-tien-do-va-game.md) — Bool Math phiếu tiếng Việt tuần 5–8: lỗi thật + game Kho Báu Hoàng Gia Toán (5 chặng). Xem thêm: [hub Bool](../bool.md).
-- [bool-math-tuan-9-tien-do-va-game.md](bool-math-tuan-9-tien-do-va-game.md) — Bool Math tuần 9: lỗi thật + game Kho Báu Hoàng Gia Toán 9 (3 chặng, 112 câu). Xem thêm: [hub Bool](../bool.md).
+- [bool-math-tuan-9-tien-do-va-game.md](bool-math-tuan-9-tien-do-va-game.md) — Bool Math tuần 9: lỗi thật + game Đảo Ngọc Thuyền Giấy (3 chặng, 112 câu). Xem thêm: [hub Bool](../bool.md).
 - [bool-math-tuan-6-7-8-tien-do-va-game.md](bool-math-tuan-6-7-8-tien-do-va-game.md) — Bool Math tuần 6–8: điểm phiếu, lỗi thật, game Kho Báu Hoàng Gia (2 chặng). Xem thêm: [hub Bool](../bool.md).
 - [bool-english-tuan-6-7-8-tien-do-va-game.md](bool-english-tuan-6-7-8-tien-do-va-game.md) — Bool English tuần 6–8: điểm phiếu, lỗi thật, game Lâu Đài Tiếng Anh (4 chặng, 300 câu).
 - [bool-ket-qua-kiem-tra.md](bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bool (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bool](../bool.md).

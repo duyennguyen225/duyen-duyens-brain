@@ -88,7 +88,7 @@ Quy trình đúc/vá kit này đã đóng gói thành skill
 - [bool-math-tuan-6-7-8-tien-do-va-game.md](cong-viec/bool-math-tuan-6-7-8-tien-do-va-game.md) — Math Cambridge Stage 2 tuần 6–8 (ingest 1/11/2026): điểm 4 phiếu, lỗi thật (thiếu đơn vị, +7 ngày giữ thứ, "show one way"), game [Kho Báu Hoàng Gia](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) 2 chặng (202 câu gõ giống hệt phiếu/sách + 91 câu đề mới).
 - [bool-math-giua-ky-1-ket-qua-va-game.md](cong-viec/bool-math-giua-ky-1-ket-qua-va-game.md) — Toán thi giữa kì I (ingest 7/11/2026): **7,25/10**, mất điểm ở giờ chiều, lịch qua tháng, thẳng hàng, khuyến mại; game [Vương Miện Giữa Kì](https://claude.ai/artifact/RGDPaqwNyFB7g256R643Z3) 7 chặng nhỏ (126 câu, có hình; Duyên duyệt 7/11).
 - [bool-math-tuan-5-8-tien-do-va-game.md](cong-viec/bool-math-tuan-5-8-tien-do-va-game.md) — Math phiếu tiếng Việt tuần 5–8 (ingest 2/11/2026): lỗi thật (nhân/chia, thứ tự phép tính, gà–thỏ, đọc kĩ đề tiền, đơn vị thời gian) + game Kho Báu Hoàng Gia Toán 5 chặng (401 câu).
-- [bool-math-tuan-9-tien-do-va-game.md](cong-viec/bool-math-tuan-9-tien-do-va-game.md) — Math tuần 9 (ingest 7/11/2026): lỗi thật (nhiều hơn/ít hơn bị đảo, thiếu đơn vị, tờ 300 đồng, trừ liên tiếp chép sai số) + game Kho Báu Hoàng Gia Toán 9 (3 chặng, 112 câu, có hình).
+- [bool-math-tuan-9-tien-do-va-game.md](cong-viec/bool-math-tuan-9-tien-do-va-game.md) — Math tuần 9 (ingest 7/11/2026): lỗi thật (nhiều hơn/ít hơn bị đảo, thiếu đơn vị, tờ 300 đồng, trừ liên tiếp chép sai số) + game Đảo Ngọc Thuyền Giấy (3 chặng, 112 câu, có hình).
 - [bool-ket-qua-kiem-tra.md](cong-viec/bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), đồng bộ danh sách link game với Sheet trên Drive.
 
 ## Khái niệm

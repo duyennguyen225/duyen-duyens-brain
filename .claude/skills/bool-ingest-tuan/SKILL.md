@@ -64,6 +64,7 @@ Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phi
 - **Hình**: khi hình gốc đọc không chắc (lưới ô xám/trắng, phép tính trên quả dưa) → không đưa câu gốc vào game; nếu dựng lại thì ghi "dựng lại từ đáp án cô chấm" và đối chiếu số lượng với bảng cô đã chấm. Hình SVG viết thẳng trong file data (`barCmp`, `notes`, `clock`, `calSvg`…) thay vì `visuals-math.js` tự đoán từ chữ — khung tuan9 không còn dùng `visuals-math.js`.
 - **`tools/real-test.js` có id chặng và câu mẫu chụp ảnh viết cứng** (`['c1'..'c5']`, `find('…7th May…')`): đổi số chặng/đề thì sửa các chỗ đó (lần này sai 3 lần mới chạy được). Tiến trình test Chrome treo thì dừng bằng PID của chính nó.
 - Lịch kiểm đoán thứ: dùng năm 2022 cho tờ lịch tháng 5 của đề giữa kì (1/5/2022 là Chủ nhật), tháng 11/2026 cho đề mới (1/11 là Chủ nhật, 1/12 là Thứ Ba).
+- **Đặt tên game mới khác hẳn game cũ** (Duyên 7/11): khung `bool-math-tuan5-8` đang mang tên "Kho Báu Hoàng Gia" — khi copy khung phải đổi `<title>`, `.mtitle`, 2 chuỗi "Sao chép kết quả" (`KHO BAU HOANG GIA…`) và tên chặng cuối; xem bảng tên đã dùng ở skill `game-hoa-bai-hoc` mục "Nguyên tắc quan trọng".
 
 ## Việc chưa làm / ý tưởng (cập nhật khi có)
 - Chưa có quy trình riêng cho Science của Bool (dùng khung này + `game-hoa-bai-hoc`).

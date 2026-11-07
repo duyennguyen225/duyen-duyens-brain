@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kho Báu Hoàng Gia Toán 9</title>
+<title>Đảo Ngọc Thuyền Giấy</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="bool-game-kit.css">
 <style>
@@ -76,7 +76,7 @@
 <script>
 "use strict";
 // ============================================================
-// KHO BÁU HOÀNG GIA — Toán Tuần 9 của Bool. Dữ liệu ở data-math-w9.js (CHANGS, GEMS). Khung từ game Đạo Tràng Ninja (Bit),
+// ĐẢO NGỌC THUYỀN GIẤY — Toán Tuần 9 của Bool. Dữ liệu ở data-math-w9.js (CHANGS, GEMS). Khung từ game Đạo Tràng Ninja (Bit),
 // giao diện từ bool-game-kit.css. Âm thanh/pháo hoa dùng module trung tính của bit-game-kit.js (Web Audio thuần, không gắn màu Bit).
 // Lưu: localStorage khoá KEY (bọc try/catch). Mỗi chặng có `cur` (lượt đang làm) và `hist` (lượt đã chốt, không ghi đè).
 // ============================================================
@@ -114,7 +114,7 @@ function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = 
 
 function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
 function render(top) { app.innerHTML = view.v === "home" ? vHome() : view.v === "ch" ? vCh() : view.v === "item" ? vItem() : vRes(); if (top) window.scrollTo(0, 0); }
-const hdr = right => `<div class="mtop"><div><div class="mtitle">Kho Báu Hoàng Gia</div><div class="msub">Toán tuần 9 · Bool · 3 chặng, càng lên càng khó</div></div><div class="mtools">${right || ""}<button class="mtog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="mtog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+const hdr = right => `<div class="mtop"><div><div class="mtitle">Đảo Ngọc Thuyền Giấy</div><div class="msub">Toán tuần 9 · Bool · 3 chặng, càng lên càng khó</div></div><div class="mtools">${right || ""}<button class="mtog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="mtog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
 
 function vHome() {
   const allHist = [];
@@ -210,9 +210,9 @@ function attemptText(ch, rec) {
   return s;
 }
 function gemLine() { return "Châu Ngọc tích luỹ: " + Object.keys(GEMS).map(g => GEMS[g].name + " " + (S.gems[g] || 0)).join(", ") + "\n"; }
-function copyAttempt(id) { const ch = chOf(id), c = chState(id); copyText("KHO BAU HOANG GIA (Bool, Toan tuan 9) — kết quả\n" + attemptText(ch, c.hist[c.hist.length - 1]) + gemLine()); }
+function copyAttempt(id) { const ch = chOf(id), c = chState(id); copyText("DAO NGOC THUYEN GIAY (Bool, Toan tuan 9) — kết quả\n" + attemptText(ch, c.hist[c.hist.length - 1]) + gemLine()); }
 function copyAll() {
-  let s = "KHO BAU HOANG GIA (Bool, Toan tuan 9) — toàn bộ kết quả\n";
+  let s = "DAO NGOC THUYEN GIAY (Bool, Toan tuan 9) — toàn bộ kết quả\n";
   CHANGS.forEach(ch => { const c = chState(ch.id); s += `\n[${ch.name}]\n`; if (!c.hist.length) s += "  (chưa chốt lượt nào)\n"; c.hist.forEach((h, i) => { s += `Lần ${i + 1}: ` + attemptText(ch, h); }); });
   copyText(s + "\n" + gemLine());
 }
