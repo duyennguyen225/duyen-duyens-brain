@@ -58,6 +58,13 @@ Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phi
 - **Kiểm máy ngày-thứ tiếng Việt** (tầng 2, đã trong `tools/check-data.js`): `vdow:[y,m,d,"Thứ Năm"]` (thứ của ngày), `vboth:[y,m,d]` (đáp án phải có đúng thứ + ngày), `vplus:[[y,m,d], n, [d2,m2]]` (cộng/lùi n ngày qua tháng); lịch chữ tiếng Việt `calVi(y,m)` (T2 đầu tuần) trong data. Lý do: tính ngày qua tháng và thứ bằng tay rất dễ lệch; chỉ dùng `vboth` với năm/tháng mà thứ khớp thật (vd T6 15 → chọn tháng 5/2026).
 - **Verify**: `node tools/check-data.js` và `node tools/real-test.js 400` trong thư mục game, rồi xem ảnh chụp (home, lịch tiếng Việt, hình chia nhóm).
 
+## 8. Bổ sung 7/11/2026 (Math tuần 9, game 3 chặng)
+- **Trước khi dựng game, `git status` + `ls production/` xem phiên khác có đang làm cùng đợt up không.** Duyên up cùng lúc 2 folder (`Toán/3. W9` và `Toán/3. Thi Giữa Kỳ 1`); một phiên khác dựng game giữa kì song song → tớ đã dựng thừa chặng "sửa đề giữa kì" rồi phải bỏ. Chỉ làm đúng folder Duyên nêu; folder lạ khác thì ghi chú, không dựng trùng.
+- **Mỗi câu `mc` chỉ được ĐÚNG MỘT đáp án** — `check-data.js` không bắt được (chỉ kiểm chỉ số hợp lệ + không trùng chữ). Tự rà các câu tiền/tờ tiền: 2 phương án cùng cộng ra đúng số (vd 500+400 và 500+2×200) là lỗi đã gặp 2 lần trong phiên.
+- **Hình**: khi hình gốc đọc không chắc (lưới ô xám/trắng, phép tính trên quả dưa) → không đưa câu gốc vào game; nếu dựng lại thì ghi "dựng lại từ đáp án cô chấm" và đối chiếu số lượng với bảng cô đã chấm. Hình SVG viết thẳng trong file data (`barCmp`, `notes`, `clock`, `calSvg`…) thay vì `visuals-math.js` tự đoán từ chữ — khung tuan9 không còn dùng `visuals-math.js`.
+- **`tools/real-test.js` có id chặng và câu mẫu chụp ảnh viết cứng** (`['c1'..'c5']`, `find('…7th May…')`): đổi số chặng/đề thì sửa các chỗ đó (lần này sai 3 lần mới chạy được). Tiến trình test Chrome treo thì dừng bằng PID của chính nó.
+- Lịch kiểm đoán thứ: dùng năm 2022 cho tờ lịch tháng 5 của đề giữa kì (1/5/2022 là Chủ nhật), tháng 11/2026 cho đề mới (1/11 là Chủ nhật, 1/12 là Thứ Ba).
+
 ## Việc chưa làm / ý tưởng (cập nhật khi có)
 - Chưa có quy trình riêng cho Science của Bool (dùng khung này + `game-hoa-bai-hoc`).
 - Chưa có kit âm thanh riêng cho Bool (đang dùng `BitKit.Sound`); khi có đợt thứ 3 cân nhắc tách module âm thanh trung tính thành `production/game-audio-kit.js`.

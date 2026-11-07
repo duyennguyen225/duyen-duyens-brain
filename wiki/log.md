@@ -1891,3 +1891,9 @@ Bài khảo sát giữa học kì I, Bool **7,25/10** (mất 2,75: câu 4 giờ 
 
 ## [2026-11-07] production | Game "Vương Miện Giữa Kì" (Bool, Toán giữa kì I)
 Artifact https://claude.ai/artifact/RGDPaqwNyFB7g256R643Z3 (v1, riêng tư). Code `production/bool-math-giua-ky-1/`. Theo yêu cầu Duyên: **7 chặng nhỏ 17–20 câu** (không làm đề 60 câu dễ nản), 126 câu, có hình SVG như phiếu thật: 2 chặng gõ lại đề thật + soi lỗi, 4 chặng nhắm lỗi (giờ chiều, lịch, hình học, khuyến mại/toán đố), 1 chặng thi thử lần 2. check-data mở rộng (đếm đoạn/tam giác/tứ giác từ tọa độ, thẳng hàng, tuần sau/trước, đổi giờ, đếm dưa) khớp 100%; real-test 400px OK. Chưa thử trên máy Bool.
+
+## [2026-11-07] ingest | Bool Toán tuần 9 (4 ảnh `Bool/2CI3/Toán/3. W9`)
+HDHC tuần 9 + Phiếu bồi dưỡng số 1 + Góc thử tài. Lỗi thật: nhiều hơn/ít hơn bị đảo (16 + 2 thay vì 16 − 2; Đ/S "quýt ít hơn cam 12" ghi S), thiếu đơn vị (36 → 36 cân), tờ 300 đồng không tồn tại, chép sai số khi trừ liên tiếp (27−3−9), cộng 30+10+20 ghi 0. Raw `raw/bool/2026-11-07-math-w9-drive-snapshot.md`; wiki [[bool-math-so-trong-pham-vi-100-nhieu-it-hon-kien-thuc-tuan-9]], [[bool-math-tuan-9-tien-do-va-game]]. Phát hiện: folder W8 có `IMG_0889 (1).jpg` trùng hệt W9/IMG_0889.
+
+## [2026-11-07] production | Game "Kho Báu Hoàng Gia Toán 9" (Bool, tuần 9)
+Artifact https://claude.ai/artifact/2fMM3nnaTWcwiBN4crjHXu (v1, riêng tư). Code `production/bool-math-tuan9/` (khung Kho Báu Hoàng Gia, hình SVG ngay trong data, không dùng visuals-math.js). 3 chặng tăng độ khó, 112 câu: Hang Số Đẹp (HDHC, 33), Rừng Tiền & Thuyền Giấy (phiếu số 1 + Góc thử tài, 46), Ngai Vàng (tổng hợp, 33). check-data khớp 100%, real-test 400 đạt, đã xem ảnh chụp. Chặng "sửa đề giữa kì" nháp xong rồi bỏ vì phiên khác đã có game giữa kì riêng.
