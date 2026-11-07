@@ -163,7 +163,7 @@ function vItem() {
     const hint = it.sp ? `<div class="mmeta">Gợi ý: bắt đầu bằng chữ “${esc(w[0].toUpperCase())}”, có ${w.length} chữ cái.</div>` : "";
     body = `${hint}<input type="text" id="fi" class="minput ${cl}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ đáp án" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} onkeydown="if(event.key==='Enter')answerFill()">
       ${rec.done ? "" : `<button class="btn btn-primary btn-block" onclick="answerFill()">Kiểm tra</button>`}`;
-    if (rec.done) body += `<div class="mexpl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng."}</b> Đáp án: <b>${esc(it.accept[0])}</b>${it.accept.length > 1 && it.accept.length < 8 ? " <span class='mmeta'>(cũng nhận: " + esc(it.accept.slice(1).join(" · ")) + ")</span>" : ""}<br>${T(it.why)}</div>`;
+    if (rec.done) body += `<div class="mexpl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : rec.sepFail ? "Chưa đúng — các điểm phải cách nhau bằng DẤU PHẨY, ví dụ «D, E, C» (viết liền như một chữ thì không được)." : "Chưa đúng."}</b> Đáp án: <b>${esc(it.accept[0])}</b>${it.accept.length > 1 && it.accept.length < 8 ? " <span class='mmeta'>(cũng nhận: " + esc(it.accept.slice(1).join(" · ")) + ")</span>" : ""}<br>${T(it.why)}</div>`;
   }
   const last = view.i === ch.items.length - 1;
   return hdr(`<button class="mtog" onclick="go('ch','${ch.id}')">← Danh sách</button>`) + `<div style="${theme(ch.color)}"><div class="mpanel glow">
@@ -178,6 +178,7 @@ function answerMC(i) { const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done
 function answerFill() {
   const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
   const raw = (document.getElementById("fi").value || "").trim(); if (!raw) { toast("Gõ đáp án trước đã nhé"); return; }
+  if (it.sep && !/[A-Za-z]\s*[,;]\s*[A-Za-z]/.test(raw)) { rec.done = true; rec.val = raw; rec.e = 0; rec.sepFail = 1; Snd.play("wrong"); save(); render(); return; }   // ba điểm phải ngăn cách bằng dấu phẩy
   const ok = it.accept.some(a => cmp(a) === cmp(raw));
   rec.done = true; rec.val = raw; rec.e = ok ? 1 : 0; Snd.play(ok ? "right" : "wrong"); award(it, rec); save(); render();
 }

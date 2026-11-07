@@ -77,3 +77,4 @@ Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phi
 - **Không lộ đáp án trước khi trả lời**: `ref` hiển thị trên câu hỏi không được ghi "Bool sai/trừ điểm" — `chang()` tự cắt đuôi " · Bool…" khỏi `ref`; chi tiết lỗi của Bool nằm ở lời giải (`why`).
 - Ghi điểm bài thi: kiểm tổng điểm bị trừ ở lề trái cộng lại khớp điểm cô ghi (vd −2,75 → 7,25) trước khi đưa vào wiki.
 - Mẫu hoàn chỉnh: `production/bool-math-giua-ky-1/` (7 chặng, 126 câu).
+- **Đáp án gọi tên điểm/chữ cái (vd «D, E, C») phải chấm theo CÁCH VIẾT**: item có cờ `sep:true` → engine chấm sai nếu không có dấu phẩy giữa các chữ (viết liền «DEC» = một chữ, không phải 3 điểm), `accept` chỉ chứa dạng có dấu phẩy, `check-data.js` kiểm accept có dấu phẩy, `real-test.js` thử gõ liền phải sai. Lý do: ở đề giữa kì Bool viết «D, E, C» rồi gạch dấu phẩy → cô trừ 0,5đ (Duyên giải thích 7/11/2026). Khi cô trừ điểm mà lý do không rõ, HỎI Duyên trước khi cho game chấp nhận cả hai dạng.

@@ -1897,3 +1897,6 @@ HDHC tuần 9 + Phiếu bồi dưỡng số 1 + Góc thử tài. Lỗi thật: n
 
 ## [2026-11-07] production | Game "Kho Báu Hoàng Gia Toán 9" (Bool, tuần 9)
 Artifact https://claude.ai/artifact/2fMM3nnaTWcwiBN4crjHXu (v1, riêng tư). Code `production/bool-math-tuan9/` (khung Kho Báu Hoàng Gia, hình SVG ngay trong data, không dùng visuals-math.js). 3 chặng tăng độ khó, 112 câu: Hang Số Đẹp (HDHC, 33), Rừng Tiền & Thuyền Giấy (phiếu số 1 + Góc thử tài, 46), Ngai Vàng (tổng hợp, 33). check-data khớp 100%, real-test 400 đạt, đã xem ảnh chụp. Chặng "sửa đề giữa kì" nháp xong rồi bỏ vì phiên khác đã có game giữa kì riêng.
+
+## [2026-11-07] production | Game "Vương Miện Giữa Kì" v2 + chốt phiên
+Duyên duyệt game ("xịn đẹp, hình rõ nét"). Giải thích lỗi câu 10c: Bool viết «D, E, C» rồi gạch dấu phẩy → «DEC» liền nên cô không tính là 3 điểm. Game v2: cờ `sep` (gõ liền bị chấm sai + nhắc dấu phẩy), `accept` chỉ dạng có dấu phẩy, check-data + real-test kiểm cờ này (22/22 OK). Tầng 3: skill `bool-ingest-tuan` mục 7 thêm quy tắc chấm theo cách viết + hỏi Duyên khi lý do cô trừ điểm không rõ. Cập nhật snapshot/2 trang wiki/ban-giao. Chưa ingest `Toán/3. W9`, `2. W8`.

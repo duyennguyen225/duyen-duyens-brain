@@ -147,7 +147,7 @@ const A2 = [
   fill("Câu 9b (đề thi): Tính độ dài đoạn đường ốc sên số 1 đã đi. (đường gấp khúc ABCD: AB = 7 cm, BC = 13 cm, CD = 15 cm)", ["35 cm", "35cm", "7 + 13 + 15 = 35 cm", "7+13+15=35cm"], "Độ dài đường gấp khúc = tổng các đoạn: 7 + 13 + 15 = 35 cm. Nhớ ghi đơn vị cm. (Bool đúng.)", REFX("9b"), { svg: vsnail, unit: true, chk: ["7+13+15", 35], g: "canthan" }),
   fill("Câu 10a (đề thi): Trong hình vẽ, có ... đoạn thẳng.", ["8", "8 đoạn thẳng"], "AB, BC, DA, AE, BE và trên cạnh đáy DE, EC, DC → 5 + 3 = 8 đoạn thẳng. (Bool đúng.)", REFX("10a"), { svg: figSvg("ex"), fig: ["ex", "seg"], g: "tinhmat" }),
   fill("Câu 10b (đề thi): Trong hình vẽ, có ... hình tứ giác.", ["3", "3 hình tứ giác"], "ABCD, ABED, ABCE → 3 hình tứ giác (mỗi hình có đúng 4 cạnh, 4 đỉnh). (Bool đúng.)", REFX("10b"), { svg: figSvg("ex"), fig: ["ex", "quad"], g: "tinhmat" }),
-  fill("Câu 10c (đề thi): Ba điểm thẳng hàng là … (gõ ba chữ cái, ví dụ «D, E, C»)", ["D, E, C", "DEC", "C, E, D", "CED", "E, D, C", "EDC", "D, C, E", "DCE", "E, C, D", "ECD", "C, D, E", "CDE"], "D, E, C cùng nằm trên cạnh đáy DC của hình. CÔ ĐÃ TRỪ 0,5đ ở câu 10 (chưa rõ cô gạch vì viết đè nét hay vì thiếu dấu phẩy «D, E, C» — vault chỉ suy đoán). Cứ viết sạch, có dấu phẩy ngăn cách.", REFX("10c") + " · Bool bị gạch", { svg: figSvg("ex"), fig: ["ex", "col"], g: "tinhmat" }),
+  fill("Câu 10c (đề thi): Ba điểm thẳng hàng là … (gõ ba chữ cái, ví dụ «D, E, C»)", ["D, E, C", "C, E, D", "E, D, C", "D, C, E", "E, C, D", "C, D, E"], "D, E, C cùng nằm trên cạnh đáy DC của hình. CÔ ĐÃ TRỪ 0,5đ: Bool viết «D, E, C» có dấu phẩy rồi lại GẠCH dấu phẩy đi → thành «DEC» viết liền, trông như một chữ chứ không phải 3 điểm. Phải viết MỖI ĐIỂM CÁCH NHAU bằng dấu phẩy, và đừng gạch bỏ dấu phẩy. (Game này cũng chấm sai nếu gõ liền «DEC».)", REFX("10c") + " · Bool bị gạch", { svg: figSvg("ex"), fig: ["ex", "col"], sep: true, g: "tinhmat" }),
   fill("Câu 11 (đề thi): Tủ thư viện lớp 2C có 3 chục quyển truyện. Các bạn mang thêm 15 quyển truyện nữa. Hỏi tủ thư viện lớp 2C có tất cả bao nhiêu quyển truyện?", ["45", "45 quyển", "45 quyển truyện"], "3 chục = 30. Bài giải: 30 + 15 = 45 (quyển). Đáp số: 45 quyển truyện. (Bool đúng, trình bày đủ lời giải – phép tính – đáp số.)", REFX(11), { chk: ["30+15", 45] }),
   fill("Câu 12 (đề thi): Giá một viên bi là 500 đồng. Hiệu sách đang có chương trình khuyến mại: giảm 200 đồng mỗi viên bi cho khách hàng mua từ 2 viên bi trở lên. Vậy với số tiền 1000 đồng, em có thể mua được nhiều nhất bao nhiêu viên bi? (gõ số)", "3", "Mua từ 2 viên được giảm 200 đồng MỖI viên → mỗi viên chỉ còn 500 − 200 = 300 đồng. 1000 : 300 = 3 (dư 100): mua được 3 viên (3 × 300 = 900 đồng). Bool đáp 2 (lấy 1000 : 500, quên giảm giá) nên cô trừ 0,5đ.", REFX(12) + " · Bool đáp 2, cô trừ 0,5đ", { chk: ["Math.floor(1000/(500-200))", 3], g: "thongminh" })
 ];
@@ -242,7 +242,7 @@ const B5 = [
   ds("Ba điểm L, I, K thẳng hàng.", false, "L nằm phía trên, I và K nằm ngang → L, I, K tạo thành góc, KHÔNG thẳng hàng.", "Nhắm lỗi: thẳng hàng (câu 9, 10c)", { svg: figSvg("col1"), colq: ["col1", "L", "I", "K", false] }),
   ds("Ba điểm M, N, P thẳng hàng.", true, "M, N, P nằm trên một đường thẳng nghiêng → thẳng hàng. (Thẳng hàng không cần nằm ngang!)", "Nhắm lỗi: thẳng hàng (câu 9, 10c)", { svg: figSvg("col2"), colq: ["col2", "M", "N", "P", true] }),
   ds("Ba điểm M, N, Q thẳng hàng.", false, "Q nằm lệch xuống dưới đường M–N–P → M, N, Q không thẳng hàng.", "Nhắm lỗi: thẳng hàng (câu 9, 10c)", { svg: figSvg("col2"), colq: ["col2", "M", "N", "Q", false] }),
-  H("Trong hình: ba điểm thẳng hàng là … (gõ ba chữ cái, ví dụ «H, I, K»)", ["H, I, K", "K, I, H", "HIK", "KIH"], "H, I, K nằm trên cùng một đường thẳng. Viết sạch từng chữ, có dấu phẩy.", { svg: figSvg("col1"), fig: ["col1", "col"] })
+  H("Trong hình: ba điểm thẳng hàng là … (gõ ba chữ cái, ví dụ «H, I, K»)", ["H, I, K", "K, I, H"], "H, I, K nằm trên cùng một đường thẳng. Viết mỗi điểm cách nhau bằng dấu phẩy («H, I, K») — viết liền «HIK» là chữ, không phải ba điểm; Bool bị cô trừ 0,5đ ở đề thật vì lỗi này.", { svg: figSvg("col1"), fig: ["col1", "col"], sep: true })
 ];
 const BR = (pts, lab, nm) => brokenSvg(pts, lab, nm);
 const C5 = [
@@ -332,7 +332,7 @@ const REPORT = [
   ["Câu 4 · giờ chiều", "−0,5", "chọn «7 giờ», đúng phải là 19 giờ (7 giờ chiều)"],
   ["Câu 8 · lịch", "−1", "cả 3 ý sai: tháng 5 lùi là tháng 4 (không phải 3); đi ngược «tuần sau»; 1/6 là thứ Tư"],
   ["Câu 9 · ốc sên", "−0,25", "ghi S cho «M, N, P thẳng hàng» — thật ra ĐÚNG"],
-  ["Câu 10 · hình", "−0,5", "đếm đúng 8 đoạn, 3 tứ giác; mất ở ý «ba điểm thẳng hàng» (cô gạch DEC)"],
+  ["Câu 10 · hình", "−0,5", "đếm đúng 8 đoạn, 3 tứ giác; mất ở ý «ba điểm thẳng hàng»: viết «D, E, C» rồi gạch dấu phẩy → «DEC» liền, không hiểu là 3 điểm"],
   ["Câu 12 · khuyến mại", "−0,5", "lấy 1000 : 500 = 2, quên tính giá sau giảm (300 đồng) → đúng là 3 viên"]
 ];
 

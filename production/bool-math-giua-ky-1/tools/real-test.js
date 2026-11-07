@@ -34,6 +34,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     it.accept.forEach(a=>{if(tryIt(a)!==1)bad.push(it.id+' accept '+a);});
     if(tryIt('  '+it.accept[0].toUpperCase()+'.  ')!==1)bad.push(it.id+' HOA+chấm');
     if(tryIt('zzz qqq')!==0)bad.push(it.id+' sai-phải-sai');
+    if(it.sep&&tryIt(it.accept[0].replace(/[^A-Z]/g,''))!==0)bad.push(it.id+' viết liền vẫn đúng');
     if(it.unit){const bare=String(it.accept[0]).replace(/[^0-9$]*(?=$)/,'');const m=/^(US\\$|\\$)?\\d+/.exec(it.accept[0]);if(m&&!/US\\$|\\$/.test(it.accept[0])){if(tryIt(m[0])!==0)bad.push(it.id+' thiếu đơn vị vẫn đúng: '+m[0]);}}
   }));return bad.join('; ')||'ok'})()`);
   ok('fill: mọi accept đúng / HOA+chấm / sai / thiếu đơn vị = sai', fillRes === 'ok', fillRes);

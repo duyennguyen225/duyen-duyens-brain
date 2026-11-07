@@ -53,6 +53,7 @@ CHANGS.forEach(ch => ch.items.forEach(it => {
   else if (!it.accept || !it.accept.length || !it.accept[0]) bad.push(tag + ' fill thiếu accept');
   if (!it.why) bad.push(tag + ' thiếu lời giải');
   if (it.chk) { const v = Function('return ' + it.chk[0])(); if (v !== it.chk[1]) bad.push(`${tag} chk ${it.chk[0]} = ${v} ≠ ${it.chk[1]}`); }
+  if (it.sep && !it.accept.every(a => /[A-Z],\s*[A-Z]/.test(a))) bad.push(`${tag} sep: accept thiếu dấu phẩy`);
   if (it.vdow) { const [y, m, d, name] = it.vdow, w = VN[dow(y, m, d)]; if (name !== w) bad.push(`${tag} vdow ${d}/${m}/${y} là ${w} ≠ ${name}`); if (!it.accept.includes(name)) bad.push(`${tag} vdow accept thiếu ${name}`); }
   if (it.isdow) { const [y, m, d, name] = it.isdow, w = VN[dow(y, m, d)]; if (name !== w) bad.push(`${tag} isdow ${d}/${m}/${y} là ${w} ≠ ${name}`); if (!ansText(it).includes(String(d)) && !it.accept.includes(name)) bad.push(`${tag} isdow đáp án không khớp`); }
   if (it.vplus) { const [[y, m, d], k, [d2, m2]] = it.vplus, dt = new Date(y, m - 1, d + k); if (dt.getDate() !== d2 || dt.getMonth() + 1 !== m2) bad.push(`${tag} vplus ${d}/${m} ${k >= 0 ? '+' : ''}${k} = ${dt.getDate()}/${dt.getMonth() + 1} ≠ ${d2}/${m2}`);
