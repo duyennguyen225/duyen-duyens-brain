@@ -62,3 +62,11 @@ Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phi
 - Chưa có quy trình riêng cho Science của Bool (dùng khung này + `game-hoa-bai-hoc`).
 - Chưa có kit âm thanh riêng cho Bool (đang dùng `BitKit.Sound`); khi có đợt thứ 3 cân nhắc tách module âm thanh trung tính thành `production/game-audio-kit.js`.
 - Chưa có `ArtifactData`/Sheet tự động ghi điểm; điểm vẫn qua nút "Sao chép kết quả".
+
+## 7. Bổ sung 7/11/2026 (ingest bài thi giữa kì Toán, game 7 chặng nhỏ) — QUY TẮC BẮT BUỘC
+- **Mỗi chặng 15–20 câu, không hơn.** Lý do: Duyên báo đề 60 câu trước đó làm Bool rất nản. Bài nhiều câu thì CHIA thêm chặng (vd đề thật 12 câu → 2 chặng "gõ lại" + chặng nhắm lỗi theo từng nhóm lỗi + 1 chặng thi thử lần 2). Verify: `node -e` đếm `CHANGS[i].items.length` trong khoảng 15–20 trước khi báo xong.
+- **Đề thi có hình → vẽ lại bằng SVG ngay trong data** (đồng hồ kim, tờ lịch có ô xám của tháng kề, sọt dưa, hình ốc sên, hình đếm đoạn/tứ giác…), không nhúng ảnh gốc (có chữ viết tay của Bool). Mẫu hàm: `clockSvg/calSvg/melonSvg/groupsSvg/figSvg` trong `production/bool-math-giua-ky-1/data-math-gk1.js`. SVG phải có `style="max-height:none"` (khung .mfig đang giới hạn 240px làm méo lịch).
+- **Hình học tính BẰNG MÁY từ tọa độ**: `FIGS[id] = {P: điểm, L: các đường thẳng}`; `tools/check-data.js` đếm đoạn/tam giác/tứ giác, ba điểm thẳng hàng (`fig`, `colq`), lịch tuần sau/trước (`wk`), đổi giờ (`h24`), đếm dưa (`melon`). Lý do: đếm hình bằng tay rất dễ lệch.
+- **Không lộ đáp án trước khi trả lời**: `ref` hiển thị trên câu hỏi không được ghi "Bool sai/trừ điểm" — `chang()` tự cắt đuôi " · Bool…" khỏi `ref`; chi tiết lỗi của Bool nằm ở lời giải (`why`).
+- Ghi điểm bài thi: kiểm tổng điểm bị trừ ở lề trái cộng lại khớp điểm cô ghi (vd −2,75 → 7,25) trước khi đưa vào wiki.
+- Mẫu hoàn chỉnh: `production/bool-math-giua-ky-1/` (7 chặng, 126 câu).

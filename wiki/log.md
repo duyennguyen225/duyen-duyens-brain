@@ -1885,3 +1885,9 @@ Duyên yêu cầu bổ sung hình như phiếu của Bool. Thêm `production/boo
 
 ## [2026-11-04] production | Lịch Bit tuần 2/11 – 8/11 (bit-lich-trinh, lần 16)
 Duyên báo: thi giữa kì Toán + TV T5 5/11 và T6 6/11; nghỉ UP-ENG T7 7/11, Bit xem ba Thành đá bóng ~11h. Dựng `wiki/cong-viec/bit-lich-tuan-2026-11-02.md` (v1; chưa có trang tuần này), cập nhật tổng quan. Chặng 3, tuần 🔴 không thêm việc. Chờ Duyên: môn/giờ thi từng ngày, MathSpace T5 + Toán BG2 T6 giữ hay nghỉ, bóng rổ từ T11, giờ trận ba, ngày thi Scratch/PET.
+
+## [2026-11-07] ingest | Bool Toán giữa kì I (4 ảnh `Bool/2CI3/Toán/3. Thi Giữa Kỳ 1`)
+Bài khảo sát giữa học kì I, Bool **7,25/10** (mất 2,75: câu 4 giờ chiều −0,5 · câu 8 lịch −1 · câu 9 thẳng hàng −0,25 · câu 10 −0,5 · câu 12 khuyến mại −0,5; cộng khớp đúng 7,25). Snapshot `raw/bool/2026-11-07-math-thi-giua-ky-1-drive-snapshot.md`, ảnh ở `raw/bool/assets/2026-11-07-toan-thi-giua-ky-1/` (IMG_0884 = IMG_0885 cùng trang). Wiki mới: [[bool-math-giua-ky-1-danh-gia-de-thi-va-kien-thuc]], [[bool-math-giua-ky-1-ket-qua-va-game]]; cập nhật hub Bool, 2 index, bool-ket-qua-kiem-tra. Chưa ingest `Toán/3. W9` và `2. W8`. Lý do cô gạch ý 3 câu 10 chưa rõ.
+
+## [2026-11-07] production | Game "Vương Miện Giữa Kì" (Bool, Toán giữa kì I)
+Artifact https://claude.ai/artifact/RGDPaqwNyFB7g256R643Z3 (v1, riêng tư). Code `production/bool-math-giua-ky-1/`. Theo yêu cầu Duyên: **7 chặng nhỏ 17–20 câu** (không làm đề 60 câu dễ nản), 126 câu, có hình SVG như phiếu thật: 2 chặng gõ lại đề thật + soi lỗi, 4 chặng nhắm lỗi (giờ chiều, lịch, hình học, khuyến mại/toán đố), 1 chặng thi thử lần 2. check-data mở rộng (đếm đoạn/tam giác/tứ giác từ tọa độ, thẳng hàng, tuần sau/trước, đổi giờ, đếm dưa) khớp 100%; real-test 400px OK. Chưa thử trên máy Bool.
