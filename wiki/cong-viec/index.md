@@ -34,6 +34,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bool-math-tuan-6-7-8-tien-do-va-game.md](bool-math-tuan-6-7-8-tien-do-va-game.md) — Bool Math tuần 6–8: điểm phiếu, lỗi thật, game Kho Báu Hoàng Gia (2 chặng). Xem thêm: [hub Bool](../bool.md).
 - [bool-english-tuan-6-7-8-tien-do-va-game.md](bool-english-tuan-6-7-8-tien-do-va-game.md) — Bool English tuần 6–8: điểm phiếu, lỗi thật, game Lâu Đài Tiếng Anh (4 chặng, 300 câu).
 - [bool-english-tuan-8-9-tien-do-va-game.md](bool-english-tuan-8-9-tien-do-va-game.md) — Bool English tuần 8–9: phiếu past simple, lỗi thật, game Cỗ Máy Thời Gian (9 chặng, 176 câu).
+- [bool-tieng-viet-tuan-6-9-giua-ky-1-tien-do-va-game.md](bool-tieng-viet-tuan-6-9-giua-ky-1-tien-do-va-game.md) — Bool Tiếng Việt tuần 6–9 + giữa kì I (9,5/10): lỗi thật, 3 game (Thư Viện Bút Màu, Tiệm Chữ Ngọt Ngào, Giỏ Than Kỳ Diệu).
 - [bool-ket-qua-kiem-tra.md](bool-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bool (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bool](../bool.md).
 - [game-tac-tao-lo-trinh.md](game-tac-tao-lo-trinh.md) — Lộ trình 4 chặng game Tác tạo (Nền → Game mẫu → Giá trị & tự nâng trình → Nhân rộng), quyết định đã chốt, việc chờ Duyên. Xem thêm: [hub Game Tác tạo](../game-tac-tao.md).
 - [game-tac-tao-dac-ta-game-mau.md](game-tac-tao-dac-ta-game-mau.md) — Đặc tả 2 game mẫu (Xưởng Đề Vũ Trụ — Bit; Vương Miện Sách Tranh — Bool), chờ duyệt. Xem thêm: [hub Game Tác tạo](../game-tac-tao.md).

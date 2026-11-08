@@ -1917,3 +1917,7 @@ Artifact https://claude.ai/artifact/9pPwyyAfqKaJdnqSRf73yQ (riêng tư; localSto
 
 ## [2026-11-08] query | Kết quả lượt 1 game Cỗ Máy Thời Gian (Bool)
 Chặng 1 Cổng -ed và -d: 18/18 = 10/10 (8/11 22:01). Ngọc: Hồng Ngọc Cẩn Thận 44, còn lại 0. Ghi vào [[bool-english-tuan-8-9-tien-do-va-game]] và [[bool-ket-qua-kiem-tra]].
+
+
+## [2026-11-08] ingest | Bool Tiếng Việt tuần 6–9 + giữa kì I (folder Drive `Văn-Tiếng Việt`) + 3 game
+20 ảnh: phiếu BDNL/HDHC tuần 5–9, luyện viết đoạn tuần 7/8/9, **bài khảo sát giữa kì I = 9,5/10** (mất 0,5 câu 8, câu giới thiệu). Raw `raw/bool/2026-11-08-tieng-viet-tuan6-9-giua-ky1-drive-snapshot.md` (+ ảnh gốc ở `raw/bool/assets/2026-11-08-van-tuan6-9-giua-ky1/`) + 2 trang wiki [[bool-tieng-viet-tu-loai-kieu-cau-dan-y-viet-doan-tuan-6-9]], [[bool-tieng-viet-tuan-6-9-giua-ky-1-tien-do-va-game]]. Lỗi thật: nhầm câu giới thiệu/đặc điểm; "có bao giờ … đâu" điền chấm; sót "khóm hoa"; đặc điểm sơ sài; lẫn an/ang. 3 game cùng engine mới `production/bool-van/` (câu "viết" tự đặt câu hỏi dàn ý → ghép đoạn → tự chấm, có hình SVG/emoji): Thư Viện Bút Màu (tuần 6–7, 105 câu) https://claude.ai/artifact/3QpLfptaNaCG3p6mt9yS4F · Tiệm Chữ Ngọt Ngào (tuần 8–9, 102 câu) https://claude.ai/artifact/3s9Zw1rLotASe7WYR4Qs3v · Giỏ Than Kỳ Diệu (giữa kì I, 101 câu, có thi thử lần 2) https://claude.ai/artifact/UzX4NBNJuTtHFnP89Sm4xL. check-data khớp 100%, real-test OK cả 3. Thiếu: IMG_0946 + HDHC tuần 9. Tầng 3: skill `bool-ingest-tuan` mục 10; `check-data.js` tự quét trùng tên biến với khung.
