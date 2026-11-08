@@ -1900,3 +1900,6 @@ Artifact https://claude.ai/artifact/2fMM3nnaTWcwiBN4crjHXu (v1, riêng tư). Cod
 
 ## [2026-11-07] production | Game "Vương Miện Giữa Kì" v2 + chốt phiên
 Duyên duyệt game ("xịn đẹp, hình rõ nét"). Giải thích lỗi câu 10c: Bool viết «D, E, C» rồi gạch dấu phẩy → «DEC» liền nên cô không tính là 3 điểm. Game v2: cờ `sep` (gõ liền bị chấm sai + nhắc dấu phẩy), `accept` chỉ dạng có dấu phẩy, check-data + real-test kiểm cờ này (22/22 OK). Tầng 3: skill `bool-ingest-tuan` mục 7 thêm quy tắc chấm theo cách viết + hỏi Duyên khi lý do cô trừ điểm không rõ. Cập nhật snapshot/2 trang wiki/ban-giao. Chưa ingest `Toán/3. W9`, `2. W8`.
+
+## [2026-11-08] production | Lịch CN 8/11 – 15/11 (lần 17) + quy tắc "Xem lại & tự kiểm tra" hằng ngày
+Duyên: Bit đang làm video chuẩn bị phỏng vấn học bổng IB (xong chiều 8/11); tuần 9–15/11 ưu tiên PET 14/11 + ôn phỏng vấn (kể tự nhiên, không drill), Math/Up nhẹ đều, giữ nhịp môn lớp. Dựng `wiki/cong-viec/bit-lich-tuan-2026-11-09.md` (v1, 4 khối A–D), cập nhật tổng quan + index. Tầng 3: skill `bit-lich-trinh` thêm quy tắc khối "Xem lại & tự kiểm tra" mỗi ngày kèm lý do + bước verify. Chờ Duyên: phạm vi "chốt bộ phỏng vấn", game Văn (từ vựng + đoạn 3–5 câu), ngày thi Scratch/giờ PET, MathSpace T5 + Toán BG2 T6, nguồn ôn PET.

@@ -128,6 +128,17 @@ trang đã cập nhật.
 
 ## Nguyên tắc quan trọng
 
+- **Mỗi ngày học có khối "Xem lại & tự kiểm tra" 15–20' (Duyên chốt 8/11/2026, bắt buộc trong mọi
+  trang lịch tuần).** *Lý do*: các môn trên lớp (Cambridge Eng/Sci/Math, Toán VN, Tiếng Việt) rất dễ
+  trôi khi tuần dồn PET/phỏng vấn/thi — giữ nhịp hằng ngày rẻ hơn học bù cuối tuần. Cách xếp: sau BTVN
+  (16h–18h), mở vở/phiếu **của đúng ngày hôm đó**, Bit tự nói lại 3 ý chính + tự kiểm 3–5 câu, câu sai
+  ghi sổ lỗi; CN ba mẹ rà sổ lỗi. Ngày taper/thi thì rút còn 10'. *Verify*: mở trang tuần vừa dựng,
+  đếm đủ ngày học (T2–T6 + CN) có chữ "A" / "Xem lại" ở ô chiều hoặc tối; thiếu ngày nào thì bổ sung.
+  Mẫu: [[bit-lich-tuan-2026-11-09]]. Khối này **không thay** cho game ôn tuần (game vẫn theo quy tắc
+  24/9), mà là phần kiểm tra ngắn hằng ngày.
+- **Khi Duyên đặt phỏng vấn DGS làm mục tiêu cao**: vẫn không drill/đọc thuộc — xếp mỗi ngày một cảnh
+  trong kho chuyện thật (slot Chia sẻ + Present), Bit kể bằng lời mình, ba mẹ hỏi nối và ghi đúng lời.
+
 - **Không tự quyết khi thiếu thông tin** — hỏi Duyên thay vì đoán, đặc biệt về giờ giấc chính xác
   và việc có nên giãn năng khiếu nào không.
 - **Thể thao (Karate, bóng rổ) bất khả xâm phạm** — không bao giờ đề xuất cắt/giãn, kể cả ở chặng

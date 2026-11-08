@@ -143,7 +143,15 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 - **Mốc gần**: **T5 5/11 + T6 6/11 thi giữa kì Toán/TV** · T7 7/11 nghỉ UP-ENG, Bit xem ba Thành đá bóng ~11h; chốt bộ PV nền · CN 8/11 Scratch buổi 3 + bắt đầu task Cambridge · 9–14/11 Scratch thi + PET 14/11 sáng.
 - **Nhắc Duyên**: ngày/giờ thi từng môn · giữ hay rút MathSpace T5 và Toán BG2 T6 · bóng rổ từ T11 · giờ/địa điểm trận ba Thành · ngày thi Scratch + giờ PET.
 
+## Hiện hành 8/11 (lần 17) — đọc trước các mục cũ phía trên
+
+- **Lịch**: [[bit-lich-tuan-2026-11-09]] (v1) — CN 8/11 + tuần 9–15/11; thay ô CN của [[bit-lich-tuan-2026-11-02]]. Mục tiêu cao nhất: **PET 14/11 sáng + ôn phỏng vấn DGS (kể tự nhiên)**; giữ nhịp môn lớp bằng khối "Xem lại & tự kiểm tra" mỗi ngày (quy tắc mới trong skill).
+- **Việc hôm nay**: Bit làm video chuẩn bị phỏng vấn học bổng IB (xong trong 1–2 tiếng chiều 8/11).
+- **Nhắc Duyên**: ngày thi Scratch + giờ PET · giữ/rút MathSpace T5 12/11 và Toán BG2 T6 13/11 · nguồn ôn PET · bóng rổ · phạm vi "bộ phỏng vấn DGS".
+
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
+
+- **2026-11-08 (lần 17)** — Duyên: Bit đang làm video PV học bổng IB (xong chiều 8/11); lịch 8/11–15/11 ưu tiên PET + PV, giữ nhịp môn lớp, thêm game Văn từ vựng + đoạn ngắn. Dựng [[bit-lich-tuan-2026-11-09]]; skill `bit-lich-trinh` thêm quy tắc khối "Xem lại & tự kiểm tra" hằng ngày.
 
 - **2026-11-04 (lần 16)** — Duyên báo: giữa kì Toán + TV vào T5 5/11 và T6 6/11; nghỉ UP-ENG T7 7/11 vì Bit muốn xem ba Thành đá bóng ~11h. Dựng [[bit-lich-tuan-2026-11-02]] (chưa có trang tuần 2/11 trước đó); tuần giữa kì không thêm việc mới.
 
