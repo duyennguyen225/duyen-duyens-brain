@@ -1913,3 +1913,7 @@ Artifact https://claude.ai/artifact/9pPwyyAfqKaJdnqSRf73yQ (riêng tư; localSto
 
 ## [2026-11-08] ingest | Bool English tuần 8-9 (folder Drive `English/Week 8 & Week 9`) + game Cỗ Máy Thời Gian
 5 ảnh: phiếu Week 8 (4/11, past simple regular + negative/question, cô chấm "Well done!") và Week 9 (6/11, chưa chấm). Raw snapshot `raw/bool/2026-11-08-english-w8-w9-phieu-past-simple-drive-snapshot.md` + 2 trang wiki [[bool-english-past-simple-didnt-did-va-on-chia-thi-tuan-8-9]], [[bool-english-tuan-8-9-tien-do-va-game]]. Lỗi thật: eated→ate, finish/chat/pretend/slip (cô sửa); Week 9 nghi: didn't thiếu động từ, bird/brush chép sai, True/False câu 3. Game https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2: 9 chặng (4 chặng tuần 8, 2 tuần 9, 2 ôn chia thì, 1 tổng hợp), 176 câu, mỗi chặng 18-20; check-data khớp 100%, real-test OK. Phát hiện: khung index.html có hàm `T` toàn cục — data không được khai báo `const T`.
+
+
+## [2026-11-08] query | Kết quả lượt 1 game Cỗ Máy Thời Gian (Bool)
+Chặng 1 Cổng -ed và -d: 18/18 = 10/10 (8/11 22:01). Ngọc: Hồng Ngọc Cẩn Thận 44, còn lại 0. Ghi vào [[bool-english-tuan-8-9-tien-do-va-game]] và [[bool-ket-qua-kiem-tra]].

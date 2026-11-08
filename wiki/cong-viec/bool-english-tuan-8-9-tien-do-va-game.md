@@ -34,6 +34,13 @@ Artifact https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2 (v1, riêng tư, cầ
 
 Verify: `check-data.js` khớp 100% (luật -ed/-ing/-s, was/were, ≥3 câu mỗi lỗi, chặng 15–20 câu); `real-test.js 400` OK toàn bộ, không lỗi JS. Nhãn "vault tự soạn" cho mọi đề mới; hình phần III là mô tả chữ + biểu tượng. **Chưa thử trên máy Bool, chưa nghe nhạc bằng tai.**
 
+## Kết quả Bool chơi game
+| Lúc | Chặng | Kết quả |
+|---|---|---|
+| 8/11 22:01 | 1 · Cổng -ed và -d | **18/18 = 10/10** (lượt 1, làm đủ 18 câu) |
+
+Châu Ngọc tích luỹ lúc đó: Hồng Ngọc Cẩn Thận **44**, các ngọc khác 0. Vì chặng 1 chỉ có 18 câu mà ngọc là 44, vault suy Bool đã làm thêm các chặng chính tả khác (ngọc cộng khi đúng, kể cả chưa chốt lượt) — chỉ chặng 1 được chốt điểm; chờ Bool gửi thêm. Chặng 1 gồm đúng 10 động từ phiếu + 8 mới nên chính tả -ed/-d đã vững; lỗi cô sửa ở finish/pretend chưa phải điểm yếu ở game.
+
 ## Việc còn mở
 - Chờ cô chấm phiếu Week 9 → đối chiếu 5 "lỗi nghi" ở trên; gửi ảnh trang sau của Week 9 (nếu có).
 - Bảng kiến thức tuần 9 của trường + sách LB 4.4 để phủ đúng phạm vi.
