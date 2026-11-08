@@ -5,7 +5,7 @@ Nguồn yêu cầu: [thư Vòng 3](../../raw/bit/2026-11-08-hoc-bong-ib-dewey-th
 ## 1. Đề bài, hiểu cho đúng
 Video **tiếng Anh, ≤ 5 phút**, về **một** phẩm chất Chân dung người học IB (Inquirers · Knowledgeable · Thinkers · Communicators · Principled · Open-minded · Caring · Risk-takers · Balanced · Reflective), thể hiện: **rõ ràng · ứng dụng thực tế · sáng tạo & tương tác · giao tiếp · suy ngẫm, liên hệ bản thân.** Hạn nộp **11/11**; tên file `G6_Ngo Nhat Minh_ddmmyyyy` (cần ngày sinh).
 
-**Độ dài mục tiêu: 3:00–3:45**, không cần chạm 5:00. Người xem xem hàng trăm clip; ngắn mà sâu thắng dài mà loãng. Cứng nhất: **không vượt 5:00.**
+**Độ dài mục tiêu (điều chỉnh 8/11 chiều): 4:00–4:30**, cứng nhất **không vượt 5:00**. Bản đầu đề xuất 3:00–3:45 (ước lượng của vault theo lượng nội dung, không phải yêu cầu của trường); khi có thêm chuyện Robotics 3 giai đoạn + đổi vai + cho xem bộ robot thì nội dung cần ~4:30. Không nhắm 5:00 vì nói chậm/căng thẳng dễ vượt, và người xem xem rất nhiều clip.
 
 ## 2. Chọn phẩm chất (quyết định số 1, làm trong 10 phút đầu)
 Chọn phẩm chất mà Bit **có chuyện thật để kể về một lần làm khác đi**, không chọn phẩm chất nghe hay nhất. Gợi ý từ nguyên liệu vault (Bit/Duyên tự chốt):
@@ -25,7 +25,7 @@ Ba câu "phép thử" để chốt phẩm chất (Bit trả lời bằng miệng
 3. Sau lần đó con **làm khác đi** điều gì?
 Ba "có" → chọn.
 
-## 3. Cấu trúc 6 khối (mốc thời gian để kiểm tra, không đọc thuộc)
+## 3. Cấu trúc 6 khối (mốc thời gian để kiểm tra, không đọc thuộc) — **bản đầu, đã điều chỉnh ở mục 3b**
 | # | Khối | Mốc | Mục đích (khớp yêu cầu thư) | Bit nói về |
 |---|---|---|---|---|
 | 1 | **Mở** | 0:00–0:20 | Giao tiếp, tự tin | Chào, tên, "I'm in grade 5, applying for grade 6", **nêu phẩm chất + 1 câu vì sao chọn** |
@@ -40,6 +40,26 @@ Ba "có" → chọn.
 - **Một thao tác thật trước máy** (30 giây): chỉ cách robot hoạt động/lắp một bước, hoặc đặt câu hỏi rồi tự thử một thí nghiệm nhỏ.
 - **Hỏi thẳng người xem** một câu ở khối 6 ("If you were me, what would you try next?"), rồi trả lời bằng lời mình.
 - Tránh: hiệu ứng nhiều, nhạc nền to, chữ chạy kín khung. Nội dung phải nghe rõ.
+
+## 3b. Điều chỉnh 8/11 chiều: Bit chọn Inquirers + chuyện Robotics của đội (thay mốc ở mục 3)
+Nguồn: [Duyên kể](../../raw/bit/2026-11-08-bit-robotics-duyen-ke-cho-video-ib.md). Phẩm chất: **Inquirers**.
+
+| # | Khối | Mốc | Nội dung |
+|---|---|---|---|
+| 1 | Mở đầu | 0:00–0:20 | Chào, nêu Inquirers, một câu vì sao chọn |
+| 2 | Hiểu tò mò là gì | 0:20–0:50 | Theo cách Bit hiểu + ví dụ đời thường |
+| 3 | **Chuyện Robotics** | 0:50–2:30 | Đội 4 bạn, 3 nhiệm vụ; GĐ1 tìm hiểu cách robot hoạt động; GĐ2 vừa điều khiển vừa phân tích tìm cách tối ưu; ngày thi: Bit điều khiển các trận đầu, trận cuối chuyển sang chỉ đường vì bạn quên vai. Giải nhất nói một câu rồi quay về câu hỏi của Bit |
+| 4 | **Kids A-Z + cho xem bộ Robotics** | 2:30–3:30 | ~30" thói quen tự học; ~30" làm thật một thao tác với bộ robot được tặng |
+| 5 | Suy ngẫm | 3:30–4:10 | Học được gì · một điều chưa giỏi · nối sang trường mới |
+| 6 | Câu hỏi và kết | 4:10–4:30 | Một câu hỏi cho người xem + câu kết |
+
+Lý do chọn cặp Robotics + Kids A-Z: Robotics = tò mò **hành động** (hỏi, thử, sửa) trong đội; Kids A-Z = tò mò **bền bỉ, tự học** một mình khoảng 4 năm; ghép lại cho thấy tò mò cả khi có đội lẫn khi ở một mình. Giải nhất là thành tích của đội, tiêu chí của trường là về một mình Bit → cúp chỉ là bối cảnh.
+
+**Sợi chỉ nối:** việc Bit đổi vai được ngay ở trận cuối có thể là **hệ quả của giai đoạn 1-2** (hiểu robot sâu nên làm được cả hai vai). Đây là giả thuyết của vault, **Bit phải xác nhận bằng lời mình**; nếu không đúng thì không dùng. Khi kể, nhắc bạn quên vai một cách nhẹ nhàng, không chê bạn.
+
+**Phẩm chất khác lồng vào:** video chỉ chứng minh Inquirers. Phần suy ngẫm tự nhiên chạm phẩm chất khác (kiên nhẫn, hợp tác, biết suy ngẫm) trong một câu, không thành khối riêng. Phép thử: bỏ phẩm chất đó đi, video còn nguyên là video về tò mò không.
+
+**Phần cho xem bộ Robotics:** chọn thao tác Bit tự nghĩ ra/tự thử, tập 3 lần cho chắc chạy, có phương án dự phòng (lắp rồi giải thích nếu robot không bật).
 
 ## 4. Bit chuẩn bị bằng cách nói chuyện (20–25')
 Không viết thành văn. Mỗi tối bố mẹ hay hỏi nối; hôm nay Bit **nói 2 lần** trước khi quay:
