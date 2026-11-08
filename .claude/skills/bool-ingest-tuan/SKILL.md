@@ -66,6 +66,13 @@ Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phi
 - Lịch kiểm đoán thứ: dùng năm 2022 cho tờ lịch tháng 5 của đề giữa kì (1/5/2022 là Chủ nhật), tháng 11/2026 cho đề mới (1/11 là Chủ nhật, 1/12 là Thứ Ba).
 - **Đặt tên game mới khác hẳn game cũ** (Duyên 7/11): khung `bool-math-tuan5-8` đang mang tên "Kho Báu Hoàng Gia" — khi copy khung phải đổi `<title>`, `.mtitle`, 2 chuỗi "Sao chép kết quả" (`KHO BAU HOANG GIA…`) và tên chặng cuối; xem bảng tên đã dùng ở skill `game-hoa-bai-hoc` mục "Nguyên tắc quan trọng".
 
+## 9. Bổ sung 8/11/2026 (English tuần 8-9, game 9 chặng "Cỗ Máy Thời Gian")
+- **Khi Duyên yêu cầu "chia chặng từng tuần" + ôn thêm ngữ pháp**: mỗi phiếu nhiều phần → CHIA phần ra nhiều chặng ≤20 câu (phiếu Week 8 = 4 chặng A-D theo dạng bài: bảng động từ ×2, chọn đáp án, nhìn hình viết câu), rồi chặng "ôn chia thì" riêng (hiện tại đơn/-ing/was-were; chọn thì theo từ chỉ thời gian), cuối cùng chặng tổng hợp. Mẫu: `production/bool-english-tuan89/`.
+- **Phiếu CHƯA chấm** (Week 9, bút chì): vẫn dựng "giống phiếu" nhưng đáp án = vault đối chiếu với đề; wiki ghi "lỗi nghi", không khẳng định. Lỗi hay gặp: chỉ viết "didn't" thiếu động từ, chép sai dạng/số nhiều khi sắp xếp câu, khoanh sai True/False.
+- **Tên biến data không được trùng hàm toàn cục của index.html** (`T`, `S`, `esc`, `cmp`…): lần này `const T = "Chọn thì · "` làm cả trang chết (real-test báo "S is not defined"). Đặt tiền tố riêng (`TH`, `W8`…); **verify**: chạy `real-test.js` ngay sau khi viết data lần đầu.
+- `check-data.js` bản tuan89 có luật `s3` (he/she -s/-es/-ies) và kiểm chặng 15-20 câu; luật CVC của máy ngây thơ (open → "openned") → tránh động từ trọng âm đầu (open, visit OK vì ≥5 chữ).
+- Viết file nhiều dòng có `'` vvào vault: dùng công cụ Write, không heredoc Bash (heredoc lỗi "unexpected EOF" khi đường dẫn có dấu nháy).
+
 ## Việc chưa làm / ý tưởng (cập nhật khi có)
 - Chưa có quy trình riêng cho Science của Bool (dùng khung này + `game-hoa-bai-hoc`).
 - Chưa có kit âm thanh riêng cho Bool (đang dùng `BitKit.Sound`); khi có đợt thứ 3 cân nhắc tách module âm thanh trung tính thành `production/game-audio-kit.js`.

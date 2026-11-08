@@ -1909,3 +1909,7 @@ Folder chỉ có 2 file: Doc "Email request" (thư báo Bit qua Vòng 2 MAP, và
 
 ## [2026-11-08] production | Trang cho Bit "Nhiệm Vụ Video IB" + cập nhật chiều 8/11
 Artifact https://claude.ai/artifact/9pPwyyAfqKaJdnqSRf73yQ (riêng tư; localStorage cho tick/thẻ nhắc). Duyên báo Bit chọn Inquirers và kể chuyện Robotics (4 bạn, 3 giai đoạn, Bit đổi vai trận cuối, được tặng bộ robot) → raw `raw/bit/2026-11-08-bit-robotics-duyen-ke-cho-video-ib.md`; trang kế hoạch video thêm mục 3b (khung 4:30, Robotics + Kids A-Z + cho xem robot); trang chiến lược cập nhật nguyên liệu; Artifact sửa theo (đồng hồ/khối/thẻ nhắc). Độ dài chỉnh 3:45 → 4:30 vì nội dung tăng (3:45 là ước lượng của vault, không phải yêu cầu trường).
+
+
+## [2026-11-08] ingest | Bool English tuần 8-9 (folder Drive `English/Week 8 & Week 9`) + game Cỗ Máy Thời Gian
+5 ảnh: phiếu Week 8 (4/11, past simple regular + negative/question, cô chấm "Well done!") và Week 9 (6/11, chưa chấm). Raw snapshot `raw/bool/2026-11-08-english-w8-w9-phieu-past-simple-drive-snapshot.md` + 2 trang wiki [[bool-english-past-simple-didnt-did-va-on-chia-thi-tuan-8-9]], [[bool-english-tuan-8-9-tien-do-va-game]]. Lỗi thật: eated→ate, finish/chat/pretend/slip (cô sửa); Week 9 nghi: didn't thiếu động từ, bird/brush chép sai, True/False câu 3. Game https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2: 9 chặng (4 chặng tuần 8, 2 tuần 9, 2 ôn chia thì, 1 tổng hợp), 176 câu, mỗi chặng 18-20; check-data khớp 100%, real-test OK. Phát hiện: khung index.html có hàm `T` toàn cục — data không được khai báo `const T`.
