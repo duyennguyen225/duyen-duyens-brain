@@ -8,6 +8,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-roadmap-on-luyen.md](bit-roadmap-on-luyen.md) — Roadmap ôn luyện 8 chặng thi + lộ trình chi tiết DGS theo bước (nay → hết T12) + thứ tự ưu tiên trường, nguồn cho lịch tự động. Xem thêm: [hub Bit](../bit.md).
 - [bit-lich-duyen-lam-game.md](bit-lich-duyen-lam-game.md) — **Lịch của Duyên** (chốt 21/10): ngày nào cập nhật phiếu bài + dựng game môn nào, hạn Duyên khác hạn Bit; slot Vietwise 20'/ngày.
 - [bit-lich-tuan-2026-10-05.md](bit-lich-tuan-2026-10-05.md) — Lịch tuần 5-11/10 của Bit (chốt 7/10).
+- [bit-hoc-bong-ib-dewey-chien-luoc-va-moc.md](bit-hoc-bong-ib-dewey-chien-luoc-va-moc.md) — **Học bổng IB-MYP Dewey Tây Hồ Tây 2027-28 (8/11)**: Bit qua vòng 1+2; video ≤5' hạn 11/11, phỏng vấn 12/12; chiến lược, portfolio, mốc, câu hỏi chờ Duyên. Hub: [Bit](../bit.md).
 - [bit-lich-tuan-2026-11-09.md](bit-lich-tuan-2026-11-09.md) — **Lịch CN 8/11 + tuần 9–15/11 (v1, 8/11)**: PET 14/11 + ôn phỏng vấn kể tự nhiên, khối "Xem lại & tự kiểm tra" hằng ngày, Văn từ vựng/đoạn ngắn.
 - [bit-lich-tuan-2026-10-26.md](bit-lich-tuan-2026-10-26.md) — **Lịch tuần 26/10-1/11 (sơ bộ, 21/10)**, có bảng đối chiếu với tuần 19/10.
 - [bit-moc-chay-den-het-thang-11-2026.md](bit-moc-chay-den-het-thang-11-2026.md) — **Mốc chạy đến hết T11/2026**: giữa kì, Scratch, PET 14/11, bộ PV nền, Cambridge.
