@@ -1940,3 +1940,7 @@ Duyên gửi lịch thi PET thật (T7 14/11, có mặt 7:30; Đọc 8:00, Viế
 ## [2026-11-09] production | Lịch tuần 9–15/11 v3 + Artifact bảng dán tường (video IB, T6 nghỉ Toán Bà, T4 nghỉ Karate)
 
 Duyên gửi ảnh thời gian biểu dán tường, yêu cầu dựng lịch tuần cùng dạng, khối 1 giờ, ghi giờ chi tiết trong khối. Duyên báo: video IB chưa xong/chưa viết/chưa quay; đồng ý T6 nghỉ Toán Bà; T4 nghỉ Karate. Dựng `wiki/cong-viec/bit-lich-tuan-2026-11-09-v3.md` (thay v2) và Artifact https://claude.ai/artifact/XNkbCLoDjSy8P9hdhsqisA từ `production/bit-lich-tuan-2026-11-09.html` (grid 7 ngày × 9 hàng giờ, màu bút dạ theo loại, tô cột hôm nay). Không viết hộ lời video (luật `bit-luan-dgs`): chỉ xếp giờ. Chưa xem render thật của Artifact (không có công cụ preview trong phiên). Chờ Duyên: MathSpace T5, ngày thi Scratch, dung lượng link nộp video.
+
+## [2026-11-09] production | Lịch 9–15/11 v4 + PET theo trang sách + Mini Speak 5'
+
+Duyên: xếp lại T4 (Karate nghỉ); hỏi "thẻ nhắc 6 ô" là gì; nhờ chiến lược/game Mini Speak 5'; yêu cầu ôn PET dùng bài cụ thể trong sách, không tạo đề. OCR (Tesseract) tiêu đề trang 2 PDF scan để lập bản đồ trang. Tạo `bit-pet-noi-dung-tung-ngay-theo-sach.md` (bản đồ trang, thẻ nhắc 6 ô, Ki Meter), `bit-lich-tuan-2026-11-09-v4.md`; cập nhật Artifact lịch. Ranh giới trang ±1 chưa kiểm từng trang.
