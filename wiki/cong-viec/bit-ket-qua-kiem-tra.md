@@ -29,6 +29,22 @@ giá kết quả cùng một chỗ, không phải nhảy qua lại giữa Drive 
 Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bit" (folder gốc "Bit") — để Bit tự mở
 mà không cần vào vault. Cập nhật cả 2 nơi mỗi khi có game mới.
 
+## Trang Artifact khác (không phải game) — cập nhật 09/11/2026
+
+Sheet Drive riêng: [Trang Artifact Khác (không phải game) - Bit](https://docs.google.com/spreadsheets/d/1QxLYAwReyvq7LbK6nOIZ-gII5WSKwzEBtc5kYRXg3oY/edit) (10 dòng, gồm cả 3 trang tài nguyên Up English Day 15–16 ở [[bit-tai-nguyen-luyen-thi-up-english]]).
+
+| Trang | Nội dung | Ngày | Link | Ghi chú |
+|---|---|---|---|---|
+| **Nhiệm Vụ Video IB** | Học bổng IB-Dewey: video ≤5' tiếng Anh (hạn 11/11, phỏng vấn 12/12) | 08/11/2026 | [Mở](https://claude.ai/artifact/9pPwyyAfqKaJdnqSRf73yQ) | Riêng tư, cần Share |
+| **Lịch Bit tháng 11** | Lịch tuần 2/11–8/11 + lộ trình tháng 11 (chưa có lịch tuần 9/11) | 04/11/2026 | [Mở](https://claude.ai/artifact/JyhKMr71jyUf3crpEqHpfG) | Riêng tư, cần Share |
+| **Scratch cùng Bit (bản A)** | Ôn thi Scratch 2 buổi: biến, Mèo bắt bóng, hỏi–đáp, tính toán, bút vẽ | 28/10/2026 | [Mở](https://claude.ai/artifact/18n2bqKenHubicQ1QceP58) | Trùng tên bản B — chờ Duyên chọn bản |
+| **Scratch cùng Bit (bản B)** | Như bản A | 28/10/2026 | [Mở](https://claude.ai/artifact/7pXW8GKQVMh5iu3pioPNAz) | Trùng tên bản A |
+| **Sổ Tay Tả Cảnh** | Văn Next Nobel buổi 15: trình tự thời gian/không gian, 9 câu có chấm /10 (barem vault tự dựng) | 26/10/2026 | [Mở](https://claude.ai/artifact/KRJzwogaQD7kFAcq11dZs7) | Anyone with the link |
+| **Ngân Hàng Đề Ôn Tập** | Đáp án + lý do 7 đề Up English Day 1–9 (đối chiếu sau khi chơi Trạm Kiểm Soát Anh Ngữ) | 11/09/2026 | [Mở](https://claude.ai/artifact/4cdSpLY7bdptkpwaNSnAfJ) | Riêng tư |
+| **Game Tác Tạo — Chiến lược v1** | Tài liệu chiến lược dòng game Tác Tạo cho phụ huynh/Minewise | 28/09/2026 | [Mở](https://claude.ai/artifact/Vcq8TDbV1m9BseLwfmmcen) |  |
+
+*Lưu ý:* không có Artifact riêng cho "kết quả DGS" — kết quả thi thử DGS nằm ở dòng Phòng Thi DGS trong bảng lịch sử phía trên (hiện chưa có điểm). Các Artifact công việc Vietwise (CTV, Hải Hà, doanh thu…) không thuộc vault này nên không đưa vào.
+
 ## Lịch sử kết quả
 
 | Ngày | Môn / Chủ đề | Bài kiểm tra | Game | Điểm số | Ghi chú - phần hay nhầm/sai |

@@ -1928,3 +1928,7 @@ Chặng 1 Cổng -ed và -d: 18/18 = 10/10 (8/11 22:01). Ngọc: Hồng Ngọc C
 ## [2026-11-09] production | Dựng lại Sheet danh sách game Bit + Bool (đủ cột tên/môn/tuần/nội dung/ngày tạo/kết quả)
 
 Theo yêu cầu Duyên: rà các phiên gần đây (git sạch, đã push, HEAD = origin/master `212318a`), tạo lại 2 Sheet Drive bằng `create_file` CSV (Bit 10 game, Bool 11 game; đọc lại bằng download xác nhận dấu tiếng Việt), đồng bộ bảng vào `bit-ket-qua-kiem-tra` và `bool-ket-qua-kiem-tra`, sửa ID Sheet ở `bit.md`, `bool.md`, `bit-up-english-tien-do.md`, `ban-giao.md`. Sheet Bool cũ vào thùng rác; Sheet Bit cũ `1OPiyE8...` không trash được (bị chặn quyền) nên còn tồn tại song song. Ngày tạo của các game cũ (12/9–1/10) lấy từ log.md; một số ngày là xấp xỉ theo ngày ingest.
+
+## [2026-11-09] production | Sheet riêng cho Artifact không phải game (Bit)
+
+Duyên chỉ ra danh sách còn thiếu IB, lịch tuần… Quét `Artifact list` (54 trang, lọc phần của Bit) + grep link trong wiki: tìm ra 4 Artifact chưa từng ghi vào vault (Sổ Tay Tả Cảnh, Scratch cùng Bit x2, Ngân Hàng Đề Ôn Tập). Mở đọc nội dung 3 trang đó để mô tả đúng. Tạo Sheet `1QxLYAw...` (10 dòng) + mục mới trong `bit-ket-qua-kiem-tra`. Bool không có Artifact ngoài game. Không có Artifact "kết quả DGS" riêng. Còn mở: 2 bản Scratch trùng tên; 3 trang Up English Day 15-16 chưa mở lại kiểm nội dung.
