@@ -145,7 +145,7 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 
 ## Hiện hành 9/11 (lần 18) — đọc trước các mục cũ phía trên
 
-- **Lịch**: [[bit-lich-tuan-2026-11-09-v2]] (v2, thay v1 từ T2 9/11) · **Chiến lược PET**: [[bit-pet-chien-luoc-on-1-tuan-9-14-11]] · cấu trúc đề: [[bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat]].
+- **Lịch**: [[bit-lich-tuan-2026-11-09-v3]] (v3: thêm video IB viết T2/quay T3/nộp T4 hạn 11/11, T6 nghỉ Toán Bà, T4 nghỉ Karate; thay v2, v2 trước đó thay v1) · **Chiến lược PET**: [[bit-pet-chien-luoc-on-1-tuan-9-14-11]] · cấu trúc đề: [[bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat]].
 - **PET T7 14/11**: có mặt 7:30 · Đọc 8:00-8:45 · Viết 9:00-9:45 · Nói 10:00-11:00 (2CI5) · Nghe 11:15-12:00 (4CI8). Mục tiêu đỗ B1 có đệm. **Bóng rổ nghỉ cả tuần.**
 - **Nhắc Duyên**: gửi ảnh Writing P1 (T3) để tớ chấm · giải nén audio/in đề · ai làm "bạn thi" Speaking T5 · giữ/rút MathSpace T5 và Toán BG2 T6 · hỏi trường (bút, giấy tờ, tô đáp án) · ngày thi Scratch.
 
@@ -156,6 +156,8 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 - **Nhắc Duyên**: ngày thi Scratch + giờ PET · giữ/rút MathSpace T5 12/11 và Toán BG2 T6 13/11 · nguồn ôn PET · bóng rổ · phạm vi "bộ phỏng vấn DGS".
 
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
+
+- **2026-11-09 (lần 18b)** — Duyên: video IB chưa viết/quay, T6 nghỉ Toán Bà, T4 nghỉ Karate. Dựng [[bit-lich-tuan-2026-11-09-v3]] + Artifact bảng dán tường https://claude.ai/artifact/XNkbCLoDjSy8P9hdhsqisA.
 
 - **2026-11-09 (lần 18)** — Duyên báo: lịch thi PET thật (14/11, 7:30), có folder `PET_112026` (3 PDF + 2 audio), bóng rổ nghỉ cả tuần. Dựng [[bit-lich-tuan-2026-11-09-v2]] (thay v1 từ T2) + [[bit-pet-chien-luoc-on-1-tuan-9-14-11]] + [[bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat]].
 

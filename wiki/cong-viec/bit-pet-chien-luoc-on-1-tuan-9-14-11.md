@@ -1,6 +1,6 @@
 # Chiến lược ôn PET trong 1 tuần (9/11 → thi 14/11/2026) — Bit
 
-Dựng 9/11/2026 theo Duyên: PET thi **T7 14/11** (có mặt 7:30, 4 kỹ năng), Bit **chưa đọc, chưa ôn**, bóng rổ **nghỉ cả tuần**. Cấu trúc đề + bảng điểm + kỹ thuật: [[bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat]]. Lịch ngày-theo-ngày: [[bit-lich-tuan-2026-11-09-v2]]. Mốc: [[bit-moc-chay-den-het-thang-11-2026]]. Hub: [[bit]].
+Dựng 9/11/2026 theo Duyên: PET thi **T7 14/11** (có mặt 7:30, 4 kỹ năng), Bit **chưa đọc, chưa ôn**, bóng rổ **nghỉ cả tuần**. Cấu trúc đề + bảng điểm + kỹ thuật: [[bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat]]. Lịch ngày-theo-ngày: [[bit-lich-tuan-2026-11-09-v3]] (v3 thêm video IB, T4 nghỉ Karate; T2 Nghe rút còn 45'). Mốc: [[bit-moc-chay-den-het-thang-11-2026]]. Hub: [[bit]].
 
 ## 1. Kết luận
 

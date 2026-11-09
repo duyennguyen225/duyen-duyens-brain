@@ -1,0 +1,219 @@
+<title>Lịch Tuần Bit 9/11</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Special+Elite&display=swap">
+<style>
+/* Layout: bảng lịch dán tường (cột Time + 7 ngày, mỗi khối 1 giờ), giữ kiểu viết tay + bút dạ quang của bản gốc. */
+:root{
+  --bg:#dce4f1; --paper:#f5f7fc; --cell:#fdfdff; --ink:#262b42; --muted:#5b627e; --line:#bfcae0;
+  --h-time:#3d5a9b; --h-mon:#a3623f; --h-tue:#3f7a58; --h-wed:#a5473a; --h-thu:#3d5a9b; --h-fri:#a3623f; --h-sat:#3f7a58; --h-sun:#a5473a;
+  --c-pet:#bcd5ff; --c-video:#ffcf94; --c-class:#fff09a; --c-sport:#bfe8a6; --c-review:#bdeee4; --c-story:#e6c9f5;
+  --c-rest:#e9edf4; --c-hw:#f8d4c8; --c-other:#efe2c2; --c-school:#d5dbe8;
+  --today:#e0502d;
+  --f-hand:'Patrick Hand','Comic Sans MS','Segoe Print',cursive; --f-type:'Special Elite','Courier New',monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#171c2b; --paper:#1f2638; --cell:#262e45; --ink:#e9edf8; --muted:#a2abc6; --line:#3a4565;
+  --h-time:#4c6cb5; --h-mon:#b8734f; --h-tue:#4f9068; --h-wed:#bb5a4b; --h-thu:#4c6cb5; --h-fri:#b8734f; --h-sat:#4f9068; --h-sun:#bb5a4b;
+  --c-pet:#2c4a82; --c-video:#7d4a1c; --c-class:#6b5f12; --c-sport:#2f5f25; --c-review:#1f5f57; --c-story:#5b3a73;
+  --c-rest:#2f3852; --c-hw:#74392b; --c-other:#5a4c2a; --c-school:#38425e; --today:#ff7a55; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#171c2b; --paper:#1f2638; --cell:#262e45; --ink:#e9edf8; --muted:#a2abc6; --line:#3a4565;
+  --h-time:#4c6cb5; --h-mon:#b8734f; --h-tue:#4f9068; --h-wed:#bb5a4b; --h-thu:#4c6cb5; --h-fri:#b8734f; --h-sat:#4f9068; --h-sun:#bb5a4b;
+  --c-pet:#2c4a82; --c-video:#7d4a1c; --c-class:#6b5f12; --c-sport:#2f5f25; --c-review:#1f5f57; --c-story:#5b3a73;
+  --c-rest:#2f3852; --c-hw:#74392b; --c-other:#5a4c2a; --c-school:#38425e; --today:#ff7a55; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-hand);font-size:15px;line-height:1.25;
+  padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.title{background:var(--paper);border-radius:12px;padding:12px 18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.title h1{font-family:var(--f-type);font-weight:400;font-size:30px;margin:0;text-wrap:balance}
+.title .range{font-family:var(--f-type);font-size:20px;color:var(--muted)}
+.title .deadlines{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:16px}
+.title .deadlines b{font-family:var(--f-type);font-weight:400}
+.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.legend span.l{color:var(--muted);margin-right:4px}
+.legend button{font:inherit;color:var(--ink);border:2px solid transparent;border-radius:999px;padding:2px 12px;cursor:pointer}
+.legend button[aria-pressed="true"]{border-color:var(--ink)}
+.scroller{overflow-x:auto;border-radius:12px;background:var(--paper);padding:10px}
+.grid{display:grid;grid-template-columns:86px repeat(7,minmax(150px,1fr));gap:6px;min-width:1190px}
+.hd{border-radius:8px;color:#fff;text-align:center;padding:6px 4px;font-family:var(--f-type);font-size:15px;position:relative}
+.hd small{display:block;font-family:var(--f-hand);font-size:14px;opacity:.95}
+.hd.today::after{content:"hôm nay";position:absolute;top:-9px;right:6px;background:var(--today);color:#fff;font-family:var(--f-hand);font-size:13px;padding:0 8px;border-radius:999px}
+.hd .bd{display:block;margin-top:2px;background:rgba(255,255,255,.88);color:#222;border-radius:999px;font-family:var(--f-hand);font-size:13px;padding:0 6px}
+.rl{background:var(--cell);border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px;font-size:16px;color:var(--muted)}
+.cell{background:var(--cell);border:1px solid var(--line);border-radius:8px;padding:4px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.cell.empty{background:transparent;border-style:dashed;opacity:.55}
+.col-today{outline:2px solid var(--today);outline-offset:-2px}
+.it{border-radius:6px;padding:3px 7px 4px;overflow-wrap:anywhere}
+.it .t{display:block;font-family:var(--f-type);font-size:12px;color:var(--muted);letter-spacing:.02em}
+.it .x{font-size:15px;font-weight:400}
+.it.cont{opacity:.7}
+.it.strike .t{text-decoration:line-through}
+.dim{opacity:.22}
+.pet{background:var(--c-pet)} .video{background:var(--c-video)} .class{background:var(--c-class)} .sport{background:var(--c-sport)}
+.review{background:var(--c-review)} .story{background:var(--c-story)} .rest{background:var(--c-rest)} .hw{background:var(--c-hw)}
+.other{background:var(--c-other)} .school{background:var(--c-school)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.card{background:var(--paper);border-radius:12px;padding:12px 16px}
+.card h2{font-family:var(--f-type);font-weight:400;font-size:19px;margin:0 0 6px}
+.card ul,.card ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:3px}
+.card p{margin:0 0 6px}
+@media (prefers-reduced-motion:no-preference){.legend button{transition:border-color .15s}}
+</style>
+
+<div class="wrap">
+  <header class="title">
+    <h1>Weekly Calendar</h1>
+    <span class="range">9/11 ~ 15/11</span>
+    <div class="deadlines"><span>Video IB hạn <b>T4 11/11</b></span><span>PET <b>T7 14/11</b></span><span>Phỏng vấn IB <b>12/12</b></span></div>
+  </header>
+
+  <div class="legend" id="legend"><span class="l">Bấm để làm nổi:</span></div>
+
+  <div class="scroller"><div class="grid" id="grid"></div></div>
+
+  <div class="notes">
+    <section class="card">
+      <h2>Video IB: 3 bước</h2>
+      <ol>
+        <li><b>T2 19:15</b> Bit tự viết ý chính + thẻ nhắc 6 ô, nói thử 2 lần (20:50)</li>
+        <li><b>T3 16:15</b> dựng góc quay, tập 1 lượt, quay 3–4 lượt. Trước 16:00 ba mẹ chọn góc cạnh cửa sổ, gom robot, đai, sổ Kids A-Z</li>
+        <li><b>T4 16:15</b> chọn bản, đặt tên file, nộp, chụp màn hình xác nhận. Chưa ưng thì quay lại trong cùng giờ (T4 nghỉ Karate nên có đệm)</li>
+      </ol>
+      <p style="margin-top:6px;color:var(--muted)">Lời trong video là lời Bit. Ba mẹ chỉ hỏi nối "lúc đó con thấy gì, làm gì, chỗ nào khó".</p>
+    </section>
+    <section class="card">
+      <h2>PET trong tuần</h2>
+      <ul>
+        <li>T2 Nghe (đo trình độ) · T3 Đọc + Viết email</li>
+        <li>T4 Viết sửa lại + truyện + Nghe P3–4</li>
+        <li>T5 Nói mock 4 Part · T6 chỉ rà sổ lỗi</li>
+        <li>Mục tiêu đỗ B1: Đọc ≥26/32 · Viết ≥28/40 · Nghe ≥20/25 · Nói ≥21/30</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Chờ Duyên</h2>
+      <ul>
+        <li>MathSpace T5: giữ đến 20:45 hay rút còn 17:30–19:30?</li>
+        <li>Scratch tuần này tạm dừng (nhường video). Ngày thi Scratch?</li>
+        <li>Link nộp video: giới hạn dung lượng, định dạng</li>
+        <li>Giải nén audio, in đề; ai làm "bạn thi" Speaking T5</li>
+        <li>Hỏi trường: bút, giấy tờ, cách tô đáp án</li>
+        <li>Tối T3: chụp bài Viết email gửi tớ chấm</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<script>
+var TYPES=[["pet","PET"],["video","Video IB"],["class","Lớp / Present"],["sport","Karate"],["hw","BTVN"],["review","A: xem lại"],["story","C: kể chuyện"],["other","Văn nhẹ / khác"],["rest","Nghỉ / ăn"]];
+var ROWS=[["luyen",2,"6h–7h"],["sang",3,"Sáng 7h–12h"],["trua",4,"Trưa 12h–16h"],["h16",5,"16h–17h"],["h17",6,"17h–18h"],["h18",7,"18h–19h"],["h19",8,"19h–20h"],["h20",9,"20h–21h"],["h21",10,"21h–22h"]];
+var RI={};ROWS.forEach(function(r){RI[r[0]]=r[1]});
+var DAYS=[
+ {k:"mon",n:"Monday",d:"T2 · 9/11",date:[2026,11,9]},
+ {k:"tue",n:"Tuesday",d:"T3 · 10/11",date:[2026,11,10]},
+ {k:"wed",n:"Wednesday",d:"T4 · 11/11",date:[2026,11,11],badge:"hạn video IB"},
+ {k:"thu",n:"Thursday",d:"T5 · 12/11",date:[2026,11,12]},
+ {k:"fri",n:"Friday",d:"T6 · 13/11",date:[2026,11,13]},
+ {k:"sat",n:"Saturday",d:"T7 · 14/11",date:[2026,11,14],badge:"THI PET"},
+ {k:"sun",n:"Sunday",d:"CN · 15/11",date:[2026,11,15]}
+];
+var SCH=["7:30–16:00","Trường","school"];
+var LUYEN=["6:00–7:00","Tắm nắng + luyện não","rest"];
+var DATA={
+ mon:[
+  {r:"luyen",i:[LUYEN]},{r:"sang",span:2,i:[SCH]},
+  {r:"h16",i:[["16:00–16:20","Nghỉ","rest"],["16:20–17:20","BTVN + A (xem lại 15')","hw"]]},
+  {r:"h17",i:[["17:20–17:50","Nghỉ, ăn nhẹ","rest"]]},
+  {r:"h18",i:[["18:00–18:45","Present (Speaking)","class"],["18:45–19:15","Ăn tối + Speaking mini 5'","rest"]]},
+  {r:"h19",i:[["19:15–19:55","Video IB: Bit TỰ VIẾT ý chính + thẻ nhắc 6 ô","video"],["19:55–20:05","Nghỉ","rest"]]},
+  {r:"h20",i:[["20:05–20:50","PET Nghe Test 1: nghe 30' + chấm 10'","pet"],["20:50–21:15","C: nói thử video lần 1 (chuyện Robotics)","story"]]},
+  {r:"h21",i:[["21:15–22:00","Chill · 22:00 lên giường","rest"]]}
+ ],
+ tue:[
+  {r:"luyen",i:[LUYEN]},{r:"sang",span:2,i:[SCH]},
+  {r:"h16",i:[["16:00–16:15","Nghỉ, ăn nhẹ","rest"],["16:15–17:15","Video IB: dựng góc, tập 1 lượt, QUAY 3–4 lượt (còn nắng)","video"]]},
+  {r:"h17",i:[["17:15–18:00","BTVN + A (15')","hw"]]},
+  {r:"h18",i:[["18:00–18:10","Nghỉ","rest"],["18:10–19:10","PET Đọc Test 1: 45' bấm giờ + chấm 15'","pet"]]},
+  {r:"h19",i:[["19:10–19:35","Ăn tối + Speaking mini 5'","rest"],["19:35–20:00","PET Viết P1 email: 20' + soát 5' (che Writing Tutor)","pet"]]},
+  {r:"h20",i:[["20:00–21:00","Toán Bà 1","class"]]},
+  {r:"h21",i:[["21:00–21:20","C: xem lại các bản quay, chọn 1 bản","story"],["tối","Duyên chụp bài Viết P1 gửi tớ chấm","other"]]}
+ ],
+ wed:[
+  {r:"luyen",i:[LUYEN]},{r:"sang",span:2,i:[SCH]},
+  {r:"h16",i:[["16:00–16:15","Nghỉ","rest"],["16:15–17:15","Video IB: chọn bản cuối, đặt tên file, NỘP + chụp xác nhận. Chưa ưng thì quay lại ngay trong giờ này","video"]]},
+  {r:"h17",i:[["17:15–18:00","BTVN + A (15')","hw"],["18:00–18:10","Nghỉ","rest"],["17:15–19:15","Karate: NGHỈ tuần này (Duyên đồng ý)","rest strike"]]},
+  {r:"h18",i:[["18:10–18:20","PET sửa lại Viết P1 theo nhận xét","pet"],["18:20–18:45","PET Viết P2 truyện/bài báo: 20' + soát 5'","pet"],["18:45–19:15","PET Nghe Test 2 P3+P4: 20' + chấm 10'","pet"]]},
+  {r:"h19",i:[["19:15–19:45","Ăn tối + Speaking mini 5'","rest"],["19:45–20:00","D: Văn nhẹ","other"]]},
+  {r:"h20",i:[["20:00–21:00","Nghỉ ngơi, không thêm bài","rest"]]},
+  {r:"h21",i:[["21:00–21:20","C: cảnh thua / muốn bỏ Karate","story"],["21:20–22:00","Chill · 22:00 lên giường","rest"]]}
+ ],
+ thu:[
+  {r:"luyen",i:[LUYEN]},{r:"sang",span:2,i:[SCH]},
+  {r:"h16",i:[["16:00–16:15","Nghỉ","rest"],["16:15–17:00","PET Nói mock 4 Part, ghi âm: 20' làm + 15' nghe lại + 10' chỉnh","pet"]]},
+  {r:"h17",i:[["17:00–17:30","BTVN + A (10')","hw"],["17:30–19:30","MathSpace (đề xuất rút, chờ Duyên chốt)","class"]]},
+  {r:"h18",i:[["↳","MathSpace tiếp tục đến 19:30","class cont"]]},
+  {r:"h19",i:[["19:30–20:00","Ăn nhẹ, soạn đồ, không thêm bài","rest"]]},
+  {r:"h20",i:[["20:30–20:50","C: bóng rổ (ghen tị, tập, chỉ bạn)","story"]]},
+  {r:"h21",i:[["21:00–22:00","Chill · 22:00 lên giường","rest"]]}
+ ],
+ fri:[
+  {r:"luyen",i:[LUYEN]},{r:"sang",span:2,i:[SCH]},
+  {r:"h16",i:[["16:00–16:30","Nghỉ","rest"],["16:30–17:15","BTVN + A (10')","hw"]]},
+  {r:"h17",i:[["17:15–17:45","PET rà sổ lỗi (không đề mới) + tả 1 ảnh trong 1'","pet"],["17:45–19:00","Ăn, nghỉ","rest"]]},
+  {r:"h18",i:[["↳","Ăn, nghỉ đến 19:00","rest cont"]]},
+  {r:"h19",i:[["19:00–19:45","Present (Speaking)","class"],["19:45–20:00","D: Văn chơi nhẹ","other"]]},
+  {r:"h20",i:[["20:00–21:30","Toán Bà 2: NGHỈ (Duyên đồng ý)","rest strike"],["20:00–20:15","Soạn đồ thi: giấy tờ, bút, nước, đồ ăn nhẹ","pet"],["20:15–20:35","C nhẹ: \"con thấy sẵn sàng chưa?\"","story"]]},
+  {r:"h21",i:[["21:30","LÊN GIƯỜNG SỚM (mai thi)","rest"]]}
+ ],
+ sat:[
+  {r:"luyen",i:[["6:00","Dậy, ăn sáng đủ món quen · 7:00 đi · Up-English nghỉ","rest"]]},
+  {r:"sang",i:[["7:30","Có mặt","pet"],["8:00–8:45","ĐỌC · phòng 4CI8","pet"],["9:00–9:45","VIẾT · phòng 4CI8","pet"],["10:00–11:00","NÓI · phòng 2CI5 (chờ lượt)","pet"],["11:15–12:00","NGHE · phòng 4CI8","pet"]]},
+  {r:"trua",i:[["12:00","Về, nghỉ trưa","rest"],["14:00–14:40","A nhẹ: chơi game ôn tuần","review"]]},
+  {r:"h17",span:2,i:[["17:00–18:30","Võ (Karate), giữ nếu Bit không mệt","sport"]]},
+  {r:"h21",i:[["21:00–21:20","C: \"buổi thi sáng nay con thấy thế nào?\"","story"]]}
+ ],
+ sun:[
+  {r:"luyen",i:[LUYEN]},
+  {r:"sang",i:[["10:00–11:30","GMA / Luyện não","class"]]},
+  {r:"trua",i:[["13:00–15:30","Nghỉ thật","rest"],["15:30–16:00","A: rà sổ lỗi cả tuần","review"]]},
+  {r:"h16",span:3,i:[["16:45–19:15","Văn (Next Nobel)","class"]]},
+  {r:"h19",i:[["19:15–19:30","Nghỉ","rest"],["19:30–20:00","Cambridge task nhẹ","hw"]]},
+  {r:"h20",i:[["20:00–20:30","D: đọc đoạn mẫu, viết 3–5 câu","other"],["20:45–21:15","Bit's Take, chọn chuyện hay nhất 2 tuần, rà tuần 16–22/11","story"]]}
+ ]
+};
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+var grid=document.getElementById("grid");
+var now=new Date(),todayIdx=-1;
+DAYS.forEach(function(d,i){var a=d.date;if(now.getFullYear()===a[0]&&now.getMonth()+1===a[1]&&now.getDate()===a[2])todayIdx=i});
+var th=el("div","hd","Time");th.style.background="var(--h-time)";th.style.gridColumn=1;th.style.gridRow=1;grid.appendChild(th);
+DAYS.forEach(function(d,i){
+  var h=el("div","hd"+(i===todayIdx?" today":""),d.n);h.style.background="var(--h-"+d.k+")";h.style.gridColumn=i+2;h.style.gridRow=1;
+  h.appendChild(el("small",null,d.d));if(d.badge)h.appendChild(el("span","bd",d.badge));grid.appendChild(h);
+});
+ROWS.forEach(function(r){var l=el("div","rl",r[2]);l.style.gridColumn=1;l.style.gridRow=r[1];grid.appendChild(l)});
+DAYS.forEach(function(d,ci){
+  var covered={};
+  DATA[d.k].forEach(function(c){
+    var row=RI[c.r],span=c.span||1;
+    for(var s=0;s<span;s++)covered[row+s]=1;
+    var cell=el("div","cell"+(ci===todayIdx?" col-today":""));cell.style.gridColumn=ci+2;cell.style.gridRow=row+" / span "+span;
+    c.i.forEach(function(it){
+      var cls=it[2].split(" ");var n=el("div","it "+it[2]);n.setAttribute("data-type",cls[0]);
+      n.appendChild(el("span","t",it[0]));n.appendChild(el("span","x",it[1]));cell.appendChild(n);
+    });
+    grid.appendChild(cell);
+  });
+  ROWS.forEach(function(r){if(!covered[r[1]]){var e=el("div","cell empty"+(ci===todayIdx?" col-today":""));e.style.gridColumn=ci+2;e.style.gridRow=r[1];grid.appendChild(e)}});
+});
+var legend=document.getElementById("legend"),active=null;
+TYPES.forEach(function(t){
+  var b=el("button",t[0],t[1]);b.type="button";b.setAttribute("aria-pressed","false");
+  b.addEventListener("click",function(){
+    active=(active===t[0])?null:t[0];
+    legend.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b&&active!==null))});
+    grid.querySelectorAll(".it").forEach(function(n){n.classList.toggle("dim",active!==null&&n.getAttribute("data-type")!==active)});
+  });
+  legend.appendChild(b);
+});
+</script>
