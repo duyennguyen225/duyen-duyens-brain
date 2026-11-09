@@ -78,7 +78,7 @@ Cách dùng: Bit viết thẻ **sau khi nói miệng 1 lần** ở bữa tối T
 
 **Bộ câu hỏi Part 1 có sẵn trong sách** (Speaking Test 1 Phase 2, Tests tr.144): How do you get to school every day? · Who is your favourite teacher? · What do you do in your free time? · How often do you use a mobile phone? · What do you usually have for breakfast? · Where did you go for your last holiday? · Do you think you will continue your studies at university in the future? · Tell us about your neighbourhood. Dùng thêm bộ Test 2–8 (tr.149, 153, 157, …) nếu cần câu mới.
 
-Nếu Duyên muốn bản có đồng hồ + bộ thẻ câu hỏi + bộ đếm Ki trên điện thoại (Artifact), tớ dựng sau — hiện giữ dạng giấy, ăn cơm không cần màn hình.
+**Đã dựng (9/11)**: Artifact **Ki Meter** https://claude.ai/artifact/8nRek6sX9L9PQjPzY5Fm3p (nguồn `production/bit-mini-speak-ki-meter.html`): ba/mẹ cầm điện thoại, đồng hồ 5' tự chuyển phần, câu hỏi cố định theo 4 Part (P1 lấy từ sách Tests tr.144; P4 tớ soạn; P2/P3 trỏ ảnh/hình trong sách), 5 ô chấm Ki (P2 và P3 có tiêu chí riêng), thanh Ki phát sáng + mốc SS1/2/3, Ki Burst, lịch sử lưu theo máy + nút sao chép. Bit không phải nhìn màn hình. Đã test logic tính Ki + chạy headless Chrome; **chưa nghe âm thanh bằng tai, chưa thử trên điện thoại**.
 
 ## Lịch sử
 - **9/11/2026**: dựng theo câu hỏi của Duyên ("nội dung từng ngày có thể là nội dung cụ thể trong sách không?"). Vị trí trang xác định bằng OCR tiêu đề trang (Tesseract) trên 2 PDF scan.

@@ -1944,3 +1944,7 @@ Duyên gửi ảnh thời gian biểu dán tường, yêu cầu dựng lịch tu
 ## [2026-11-09] production | Lịch 9–15/11 v4 + PET theo trang sách + Mini Speak 5'
 
 Duyên: xếp lại T4 (Karate nghỉ); hỏi "thẻ nhắc 6 ô" là gì; nhờ chiến lược/game Mini Speak 5'; yêu cầu ôn PET dùng bài cụ thể trong sách, không tạo đề. OCR (Tesseract) tiêu đề trang 2 PDF scan để lập bản đồ trang. Tạo `bit-pet-noi-dung-tung-ngay-theo-sach.md` (bản đồ trang, thẻ nhắc 6 ô, Ki Meter), `bit-lich-tuan-2026-11-09-v4.md`; cập nhật Artifact lịch. Ranh giới trang ±1 chưa kiểm từng trang.
+
+## [2026-11-09] production | Game Ki Meter (Mini Speak 5') + giải nén audio PET
+
+Duyên chỉ ra: (1) chưa unzip 2 file nghe mà đã nói có Part nào → thừa nhận chỉ đọc tên file, giải nén bằng 7-Zip vào `PET_112026/Audio_Simply_PET` (32 mp3) và `Audio_Exam_Booster` (28 mp3); (2) "game đâu" → trước đó mới viết luật, nay dựng Artifact Ki Meter. Test: logic Ki (node) + headless Chrome chạy trọn luồng. Không dùng BitKit (công cụ cho ba/mẹ, không phải game hỏi đáp); chưa nghe âm thanh, chưa thử điện thoại.

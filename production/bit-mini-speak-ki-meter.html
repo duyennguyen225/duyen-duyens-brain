@@ -1,0 +1,298 @@
+<title>Ki Meter Mini Speak</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;800&display=swap">
+<style>
+/* Layout: công cụ cho ba/mẹ cầm điện thoại khi hỏi Bit: đồng hồ 5', câu hỏi to, 5 ô chấm Ki, thanh Ki phát sáng. Một tông tối (không gian + hào quang vàng), chủ đề Dragon Ball. */
+:root{
+  --bg:#0d1226; --panel:#171e3d; --panel2:#1f2850; --ink:#eef1ff; --muted:#9aa5d1; --line:#313c6e;
+  --blue:#4aa3ff; --gold:#ffc93c; --orange:#ff8a2b; --green:#49d17d; --red:#ff5a5a;
+  --f-title:'Bangers','Impact','Arial Black',sans-serif; --f-body:'Nunito','Segoe UI',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#1d2a63 0%,var(--bg) 60%);background-color:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.35;
+  padding-block:18px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));min-height:100vh}
+.app{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-family:var(--f-title);font-weight:400;font-size:40px;letter-spacing:.04em;margin:0;color:var(--gold);text-shadow:0 0 22px rgba(255,201,60,.45);text-wrap:balance}
+h2{font-family:var(--f-title);font-weight:400;letter-spacing:.04em;font-size:24px;margin:0}
+p{margin:0}
+.muted{color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.card.today{border-color:var(--gold);box-shadow:0 0 22px -6px rgba(255,201,60,.55)}
+.tag{display:inline-block;font-size:13px;font-weight:800;color:#1b1400;background:var(--gold);border-radius:999px;padding:1px 10px;width:fit-content}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.btn{background:var(--blue);color:#06142b;border:0;border-radius:12px;padding:12px 18px;font-weight:800;box-shadow:0 4px 0 #2b6eb3,0 0 18px -2px rgba(74,163,255,.5)}
+.btn.gold{background:var(--gold);box-shadow:0 4px 0 #b88a14,0 0 20px -2px rgba(255,201,60,.55);color:#1b1400}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none;padding:8px 14px}
+.btn:active{transform:translateY(2px)}
+.btn:focus-visible,.crit:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grow{flex:1 1 auto}
+.timer{font-family:var(--f-title);font-size:64px;letter-spacing:.05em;line-height:1;text-align:center;color:var(--ink)}
+.phase{text-align:center;font-weight:800;color:var(--gold);font-size:18px}
+.q{background:var(--panel2);border-radius:12px;padding:14px;font-size:22px;font-weight:800;text-wrap:balance}
+.q small{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:6px}
+.crits{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.crit{background:var(--panel2);border:2px solid var(--line);border-radius:12px;padding:10px 10px;text-align:left;font-weight:700;display:flex;gap:8px;align-items:flex-start}
+.crit b{display:block;color:var(--gold)}
+.crit span.d{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.crit[aria-pressed="true"]{border-color:var(--gold);background:#3a3216;box-shadow:0 0 16px -4px rgba(255,201,60,.6)}
+.crit .box{width:22px;height:22px;border-radius:6px;border:2px solid var(--muted);flex:none;display:grid;place-items:center;font-size:15px;line-height:1}
+.crit[aria-pressed="true"] .box{background:var(--gold);border-color:var(--gold);color:#1b1400}
+.ki{display:flex;flex-direction:column;gap:6px}
+.kibar{height:26px;border-radius:999px;background:#0a0f20;border:1px solid var(--line);overflow:hidden;position:relative}
+.kifill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--gold));border-radius:999px;transition:width .35s ease,box-shadow .35s;box-shadow:0 0 16px 2px rgba(74,163,255,.7)}
+.kibar .mark{position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.35)}
+.kilabel{display:flex;justify-content:space-between;font-weight:800}
+.tier{font-family:var(--f-title);font-size:26px;letter-spacing:.04em}
+.qtabs{display:flex;gap:6px;flex-wrap:wrap}
+.qtab{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+.qtab[aria-current="true"]{border-color:var(--gold);color:var(--gold)}
+select,textarea{font:inherit;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px;width:100%}
+textarea{min-height:56px;resize:vertical}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left}
+.scroll{overflow-x:auto}
+.hint{background:#14213f;border-left:0;border-radius:10px;padding:8px 12px;font-size:14px;color:var(--muted)}
+.aura-1{box-shadow:0 0 30px 4px rgba(255,201,60,.55)} .aura-2{box-shadow:0 0 36px 6px rgba(255,138,43,.7)} .aura-3{box-shadow:0 0 44px 10px rgba(255,255,255,.75)}
+@media (prefers-reduced-motion:reduce){.kifill{transition:none}}
+</style>
+
+<div class="app">
+  <header>
+    <h1>Ki Meter</h1>
+    <p class="muted">Mini Speak 5 phút cho PET Speaking. Ba/mẹ cầm máy, đọc câu hỏi, chấm Ki. Bit không cần nhìn màn hình.</p>
+  </header>
+
+  <section id="home" class="app"></section>
+  <section id="session" class="app" hidden></section>
+  <section id="result" class="app" hidden></section>
+</div>
+
+<script>
+/*PURE*/
+var CRIT_STD=[
+  {k:"full",t:"Trọn câu",d:"Không chỉ 1 từ"},
+  {k:"why",t:"Có lý do",d:"because / so"},
+  {k:"ex",t:"Ví dụ cụ thể",d:"tên, nơi, lúc"},
+  {k:"tense",t:"Đúng thì",d:"quá khứ / tương lai"},
+  {k:"link",t:"Nối ý",d:"and, but, also, however"}
+];
+function kiOf(flags){var n=0;for(var i=0;i<flags.length;i++)if(flags[i])n++;return n}
+function totalKi(main,burst,burstQ){
+  var tot=0,per=[];
+  for(var q=0;q<main.length;q++){
+    var s=kiOf(main[q]);
+    if(q===burstQ){var b=kiOf(burst);if(b>s)s=b}
+    per.push(s);tot+=s;
+  }
+  return {per:per,total:tot};
+}
+function tierOf(k){
+  if(k>=15)return {n:3,name:"Super Saiyan 3"};
+  if(k>=12)return {n:2,name:"Super Saiyan 2"};
+  if(k>=8)return {n:1,name:"Super Saiyan 1"};
+  return {n:0,name:"Chưa lên cấp"};
+}
+function weakestQ(main){var w=0,m=99;for(var q=0;q<main.length;q++){var s=kiOf(main[q]);if(s<m){m=s;w=q}}return w}
+/*ENDPURE*/
+
+var MODES={
+ p1:{name:"Part 1 · Hỏi đáp cá nhân",src:"Sách: Speaking Test 1, Tests tr.144 (Phase 2)",crit:CRIT_STD,
+  warm:"What's your name? How old are you? Where do you live?",
+  qs:["How do you get to school every day?","What do you do in your free time?","Where did you go for your last holiday?"],
+  tip:"Mục tiêu: trả lời 2 câu thay vì 1 từ (câu trả lời + because)."},
+ p4:{name:"Part 4 · Trò chuyện chung",src:"Câu mở rộng của Part 1 + câu tớ soạn theo dạng Part 4",crit:CRIT_STD,
+  warm:"Do you like talking about your hobbies?",
+  qs:["Tell me about a sport or hobby you enjoy. Why do you like it?","Tell me about something you did last weekend.","What would you like to do when you are older? Why?"],
+  tip:"Mục tiêu: dùng chuyện thật của Bit (Robotics, bóng rổ, Karate…), có quá khứ và tương lai."},
+ p2:{name:"Part 2 · Tả 1 ảnh 1 phút",src:"Sách: Speaking Test 1, Tests tr.146 (ảnh 1A bóng rổ, 1B piano)",
+  crit:[
+   {k:"where",t:"Ở đâu",d:"It looks like… / in the background"},
+   {k:"who",t:"Ai + đang làm gì",d:"is/are + -ing"},
+   {k:"around",t:"Xung quanh có gì",d:"on the left / right"},
+   {k:"feel",t:"Cảm xúc + lý do",d:"I think … because…"},
+   {k:"time",t:"Nói đủ ~1 phút",d:"không im lặng; quên từ thì tả công dụng"}],
+  warm:"Mở sách đến Tests tr.146. Cho Bit nhìn ảnh 5 giây.",
+  qs:["Ảnh 1A (bóng rổ): Please tell us what you can see in the photograph.","Ảnh 1B (piano): Please tell us what you can see in the photograph.","Một ảnh bất kỳ ở Tests tr.150 (Test 2): Please tell us what you can see in the photograph."],
+  tip:"Khung: ở đâu · ai · đang làm gì · xung quanh · cảm xúc · ý mình."},
+ p3:{name:"Part 3 · Thảo luận với 1 người",src:"Sách: hình P3 Test 1 tr.148, Test 2 tr.152, Test 3 tr.156",
+  crit:[
+   {k:"ask",t:"Hỏi lại bạn",d:"What do you think? How about…?"},
+   {k:"sug",t:"Đưa đề nghị",d:"We could… / Let's…"},
+   {k:"opi",t:"Đồng ý hoặc không, có lý do",d:"I agree because… / I'm not sure…"},
+   {k:"close",t:"Chốt chung",d:"So shall we choose…?"},
+   {k:"turn",t:"Không độc thoại",d:"nghe bạn nói rồi mới nói"}],
+  warm:"Ba/mẹ đóng vai bạn thi. Mở hình P3 trong sách.",
+  qs:["Vòng 1: hình Test 1, Tests tr.148. Cùng chọn 1 phương án.","Vòng 2: hình Test 2, Tests tr.152.","Vòng 3: hình Test 3, Tests tr.156."],
+  tip:"Mục tiêu: hỏi lại bạn, đưa ý, và cùng chốt một lựa chọn."}
+};
+var SUGGEST={9:"p1",10:"p4",11:"p2",13:"p3"}; /* ngày trong tháng 11/2026 */
+var PHASES=[
+  {n:"Khởi động",s:30,kind:"warm"},
+  {n:"Câu 1",s:60,kind:"q",q:0},{n:"Câu 2",s:60,kind:"q",q:1},{n:"Câu 3",s:60,kind:"q",q:2},
+  {n:"Ki Burst: trả lời lại câu yếu nhất",s:60,kind:"burst"},
+  {n:"Nhận xét: 1 điều giữ, 1 điều đổi",s:30,kind:"fb"}
+];
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function mmss(s){s=Math.max(0,s);var m=Math.floor(s/60),r=s%60;return m+":"+(r<10?"0":"")+r}
+var HKEY="kimeter.history.v1";
+function loadH(){try{return JSON.parse(localStorage.getItem(HKEY)||"[]")}catch(e){return []}}
+function saveH(h){try{localStorage.setItem(HKEY,JSON.stringify(h))}catch(e){}}
+var home=document.getElementById("home"),sess=document.getElementById("session"),res=document.getElementById("result");
+function show(v){home.hidden=v!=="home";sess.hidden=v!=="session";res.hidden=v!=="result";window.scrollTo(0,0)}
+
+/* âm thanh: chỉ sau khi bấm */
+var AC=null,soundOn=true;
+function beep(f,d,t){if(!soundOn)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain();o.type=t||"sine";o.frequency.value=f;g.gain.value=.12;o.connect(g);g.connect(AC.destination);var n=AC.currentTime;g.gain.setValueAtTime(.12,n);g.gain.exponentialRampToValueAtTime(.001,n+d);o.start(n);o.stop(n+d)}catch(e){}}
+function tierSound(n){[523,659,784,1047].slice(0,n+1).forEach(function(f,i){setTimeout(function(){beep(f,.18,"triangle")},i*110)})}
+
+function renderHome(){
+  home.textContent="";
+  var d=new Date(),sug=null;
+  if(d.getFullYear()===2026&&d.getMonth()===10&&SUGGEST[d.getDate()])sug=SUGGEST[d.getDate()];
+  var intro=el("div","card");
+  intro.appendChild(el("h2",null,"Cách chơi"));
+  var ul=el("ul");ul.style.margin="0";ul.style.paddingLeft="20px";
+  ["Mỗi câu Bit trả lời, ba/mẹ chạm vào ô nào Bit làm được: tối đa 5 Ki mỗi câu, 3 câu = 15 Ki.","8 Ki Super Saiyan 1 · 12 Ki Super Saiyan 2 · 15 Ki Super Saiyan 3.","Ki Burst: Bit trả lời lại câu yếu nhất, điểm cao hơn thì lấy điểm mới.","T5 12/11 làm mock đủ 4 Part trong sách (Tests tr.144–148), không dùng trang này."].forEach(function(t){ul.appendChild(el("li",null,t))});
+  intro.appendChild(ul);home.appendChild(intro);
+  var order=["p1","p4","p2","p3"];
+  order.forEach(function(k){
+    var m=MODES[k],c=el("div","card"+(k===sug?" today":""));
+    if(k===sug)c.appendChild(el("span","tag","Hôm nay"));
+    c.appendChild(el("h2",null,m.name));
+    c.appendChild(el("p","muted",m.src));
+    c.appendChild(el("p",null,m.tip));
+    var b=el("button","btn gold","Bắt đầu 5 phút");b.type="button";b.addEventListener("click",function(){beep(660,.12,"triangle");startSession(k)});
+    c.appendChild(b);home.appendChild(c);
+  });
+  var H=loadH();
+  var hc=el("div","card");hc.appendChild(el("h2",null,"Lịch sử trên máy này"));
+  if(!H.length){hc.appendChild(el("p","muted","Chưa có lần nào. Xong 1 lượt thì kết quả hiện ở đây."))}
+  else{
+    var sc=el("div","scroll"),t=el("table"),hd=el("tr");["Ngày","Part","Ki","Cấp","Giữ / Đổi"].forEach(function(x){hd.appendChild(el("th",null,x))});t.appendChild(hd);
+    H.slice().reverse().slice(0,12).forEach(function(r){var tr=el("tr");var dt=new Date(r.ts);
+      [dt.getDate()+"/"+(dt.getMonth()+1),MODES[r.mode]?MODES[r.mode].name.split(" · ")[0]:r.mode,r.total+"/15",r.tier,(r.keep||"-")+" / "+(r.change||"-")].forEach(function(x){tr.appendChild(el("td",null,x))});t.appendChild(tr)});
+    sc.appendChild(t);hc.appendChild(sc);
+  }
+  home.appendChild(hc);
+  var sb=el("button","btn ghost",soundOn?"Âm thanh: bật":"Âm thanh: tắt");sb.type="button";sb.addEventListener("click",function(){soundOn=!soundOn;renderHome()});home.appendChild(sb);
+  show("home");
+}
+
+var S=null,tick=null;
+function startSession(mode){
+  S={mode:mode,main:[[0,0,0,0,0].map(Boolean),[0,0,0,0,0].map(Boolean),[0,0,0,0,0].map(Boolean)],burst:[0,0,0,0,0].map(Boolean),burstQ:0,ph:0,left:PHASES[0].s,running:false,lastTier:0};
+  renderSession();show("session");
+}
+function curKind(){return PHASES[S.ph].kind}
+function activeFlags(){var k=curKind();if(k==="q")return S.main[PHASES[S.ph].q];if(k==="burst")return S.burst;return null}
+function renderSession(){
+  var m=MODES[S.mode],P=PHASES[S.ph];
+  sess.textContent="";
+  var top=el("div","card");
+  top.appendChild(el("div","phase",P.n));
+  var tm=el("div","timer",mmss(S.left));tm.id="tm";top.appendChild(tm);
+  var row=el("div","row");
+  var go=el("button","btn gold",S.running?"Tạm dừng":"Bắt đầu / tiếp tục");go.type="button";go.addEventListener("click",function(){toggleRun()});
+  var nx=el("button","btn ghost",S.ph<PHASES.length-1?"Phần tiếp":"Xong, xem kết quả");nx.type="button";nx.addEventListener("click",function(){nextPhase(true)});
+  var ex=el("button","btn ghost","Thoát");ex.type="button";ex.addEventListener("click",function(){stopTick();renderHome()});
+  row.appendChild(go);row.appendChild(nx);row.appendChild(ex);top.appendChild(row);sess.appendChild(top);
+
+  var qc=el("div","card");
+  var q=el("div","q");
+  if(P.kind==="warm"){q.textContent=m.warm}
+  else if(P.kind==="q"){q.textContent=m.qs[P.q];q.appendChild(el("small",null,"Ba/mẹ đọc to cho Bit. Bit trả lời, ba/mẹ chạm ô Ki bên dưới."))}
+  else if(P.kind==="burst"){q.textContent="Chọn câu Bit thấy yếu nhất để trả lời lại:";q.appendChild(el("small",null,"Mặc định là câu đang ít Ki nhất."))}
+  else{q.textContent="Ba/mẹ nói đúng 2 ý: 1 điều Bit làm tốt, 1 điều đổi lần sau. Ghi ở màn kết quả.";}
+  qc.appendChild(q);
+  if(P.kind==="burst"){
+    var sel=el("select");sel.id="bq";sel.setAttribute("aria-label","Câu trả lời lại");
+    m.qs.forEach(function(t,i){var o=el("option",null,"Câu "+(i+1)+": "+t);o.value=String(i);sel.appendChild(o)});
+    if(!S.burstChosen){S.burstQ=weakestQ(S.main);S.burstChosen=true}
+    sel.value=String(S.burstQ);
+    sel.addEventListener("change",function(){S.burstQ=parseInt(sel.value,10);S.burst=[false,false,false,false,false];renderSession()});
+    qc.appendChild(sel);
+    qc.appendChild(el("p","hint",m.qs[S.burstQ]));
+  }
+  var flags=activeFlags();
+  if(flags){
+    var g=el("div","crits");
+    m.crit.forEach(function(c,i){
+      var b=el("button","crit");b.type="button";b.setAttribute("aria-pressed",String(!!flags[i]));
+      var bx=el("span","box",flags[i]?"✓":"");b.appendChild(bx);
+      var tx=el("span");tx.appendChild(el("b",null,c.t));tx.appendChild(el("span","d",c.d));b.appendChild(tx);
+      b.addEventListener("click",function(){flags[i]=!flags[i];beep(flags[i]?880:440,.08,"square");renderSession();checkTier()});
+      g.appendChild(b);
+    });
+    qc.appendChild(g);
+  }
+  sess.appendChild(qc);
+  var tabs=el("div","qtabs");
+  S.main.forEach(function(f,i){var t=el("span","qtab","Câu "+(i+1)+": "+kiOf(f)+" Ki");if(P.kind==="q"&&P.q===i)t.setAttribute("aria-current","true");tabs.appendChild(t)});
+  var bt=el("span","qtab","Burst: "+kiOf(S.burst)+" Ki");if(P.kind==="burst")bt.setAttribute("aria-current","true");tabs.appendChild(bt);
+  sess.appendChild(tabs);
+  sess.appendChild(kiMeter());
+}
+function kiMeter(){
+  var r=totalKi(S.main,S.burst,S.burstQ),t=tierOf(r.total);
+  var box=el("div","card ki");
+  var lab=el("div","kilabel");lab.appendChild(el("span","tier",t.name));lab.appendChild(el("span",null,r.total+" / 15 Ki"));box.appendChild(lab);
+  var bar=el("div","kibar");var f=el("div","kifill");f.style.width=(r.total/15*100)+"%";
+  if(t.n>=1)f.style.boxShadow=["","0 0 18px 3px rgba(255,201,60,.8)","0 0 22px 5px rgba(255,138,43,.9)","0 0 28px 8px rgba(255,255,255,.95)"][t.n];
+  if(t.n>=2)f.style.background="linear-gradient(90deg,var(--gold),var(--orange))";
+  if(t.n>=3)f.style.background="linear-gradient(90deg,var(--orange),#fff)";
+  bar.appendChild(f);[8,12].forEach(function(v){var mk=el("div","mark");mk.style.left=(v/15*100)+"%";bar.appendChild(mk)});
+  box.appendChild(bar);
+  box.appendChild(el("div","muted","Mốc: 8 · 12 · 15"));
+  return box;
+}
+function checkTier(){var t=tierOf(totalKi(S.main,S.burst,S.burstQ).total).n;if(t>S.lastTier)tierSound(t);S.lastTier=t}
+function stopTick(){if(tick){clearInterval(tick);tick=null}if(S)S.running=false}
+function toggleRun(){
+  if(S.running){stopTick();renderSession();return}
+  S.running=true;beep(660,.1,"triangle");
+  tick=setInterval(function(){
+    S.left--;var tm=document.getElementById("tm");if(tm)tm.textContent=mmss(S.left);
+    if(S.left<=0){beep(990,.3,"triangle");nextPhase(false)}
+  },1000);
+  renderSession();
+}
+function nextPhase(manual){
+  if(S.ph>=PHASES.length-1){stopTick();finish();return}
+  S.ph++;S.left=PHASES[S.ph].s;
+  if(PHASES[S.ph].kind==="burst"){S.burstChosen=false}
+  var was=S.running;renderSession();
+  if(manual&&!was){stopTick()}
+}
+function finish(){
+  var r=totalKi(S.main,S.burst,S.burstQ),t=tierOf(r.total);
+  res.textContent="";
+  var m=MODES[S.mode];
+  var c=el("div","card aura-"+t.n);
+  c.appendChild(el("h2",null,"Kết quả: "+m.name));
+  c.appendChild(el("div","tier",t.name+" · "+r.total+" / 15 Ki"));
+  r.per.forEach(function(s,i){c.appendChild(el("p",null,"Câu "+(i+1)+": "+s+" Ki"+(i===S.burstQ&&kiOf(S.burst)>kiOf(S.main[i])?" (nhờ Ki Burst)":"")))});
+  c.appendChild(el("p","muted","Ba/mẹ chỉ nói 2 ý. Gõ ngắn bên dưới (có thể bỏ trống)."));
+  var k1=el("textarea");k1.id="keep";k1.placeholder="1 điều giữ (vd: có because ở cả 3 câu)";
+  var k2=el("textarea");k2.id="chg";k2.placeholder="1 điều đổi (vd: thêm ví dụ cụ thể)";
+  c.appendChild(k1);c.appendChild(k2);
+  var row=el("div","row");
+  var sv=el("button","btn gold","Lưu vào lịch sử");sv.type="button";
+  var cp=el("button","btn","Sao chép kết quả");cp.type="button";
+  var nw=el("button","btn ghost","Về trang đầu");nw.type="button";
+  var msg=el("p","muted","");
+  sv.addEventListener("click",function(){
+    var H=loadH();H.push({ts:Date.now(),mode:S.mode,total:r.total,tier:t.name,keep:k1.value.trim(),change:k2.value.trim(),per:r.per});saveH(H);msg.textContent="Đã lưu.";sv.disabled=true;
+  });
+  cp.addEventListener("click",function(){
+    var d=new Date(),txt="Ki Meter "+d.getDate()+"/"+(d.getMonth()+1)+" · "+m.name+": "+r.total+"/15 ("+t.name+"); câu: "+r.per.join(", ")+"; giữ: "+(k1.value.trim()||"-")+"; đổi: "+(k2.value.trim()||"-");
+    function fb(){var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");msg.textContent="Đã sao chép."}catch(e){msg.textContent=txt}document.body.removeChild(ta)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){msg.textContent="Đã sao chép."},fb)}else fb();
+  });
+  nw.addEventListener("click",function(){renderHome()});
+  row.appendChild(sv);row.appendChild(cp);row.appendChild(nw);c.appendChild(row);c.appendChild(msg);
+  res.appendChild(c);show("result");tierSound(t.n);
+}
+renderHome();
+</script>
