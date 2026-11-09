@@ -1952,3 +1952,7 @@ Duyên chỉ ra: (1) chưa unzip 2 file nghe mà đã nói có Part nào → th�
 ## [2026-11-09] production | Ki Meter bản 2: trang hướng dẫn + dàn ý/tips/yếu tố ăn điểm + mẫu tham khảo
 
 Theo Duyên: trước 5' có trang tutorial; mỗi Part có hướng dẫn + dàn ý + tips + yếu tố gây điểm + đáp án. Thêm tutorial chung, guide từng Part (P1, P4, P2, P3), mẫu tham khảo dưới từng câu (AI soạn, ghi rõ không phải đáp án sách). Test headless Chrome: 4 guide + tutorial + session render đủ. Chưa thử điện thoại.
+
+## [2026-11-09] production | Lịch v5: T6 tổng duyệt full Test 3
+
+Duyên: tối T6 cho Bit làm full đề 1 lần từ 16:30, nghỉ Toán. Dựng v5 (T6 xếp lại), cập nhật Artifact lịch và trang PET theo sách. Tớ coi đây là buổi tổng duyệt (sức bền + thứ tự thi), không chữa lỗi kỹ vì sát ngày thi; nêu phương án thay thế T5. OCR xác nhận trang Test 3.

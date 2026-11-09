@@ -33,7 +33,7 @@ Cuốn **Exam Booster** (15MB, có text): dùng cho *từ vựng + worksheet the
 | **T4 11/11** Viết P2 + Nghe P3–4 | Sửa lại Q1 theo nhận xét (10') · **Test 2 Writing Q2 hoặc Q3 (Bit chọn)** 20'+soát 5' · nghe lại 2 Part sai của T2 (10') · **Test 2 Listening P3+P4** | Tests **tr.48** · Test 1 audio theo Part sai · Tests **tr.51–52**, audio **07, 08** | Bài mẫu Guide **tr.24–25** (sau khi viết); Guide **tr.71–72** + audioscript Test 2 **tr.54–55** |
 | **T5 12/11** Nói mock | **Speaking Test 1 đủ 4 Part** (ba/mẹ đọc lời giám khảo trong sách; "bạn thi" xem chung ảnh), ghi âm | Tests **tr.144–148** (ảnh P2 **tr.146**; hình P3 **tr.148**) | Nghe lại: 1 điều giữ, 1 điều đổi; khung câu ở Speaking Tutor **tr.136–142** |
 | **T5/T6** Phần sai nhiều (theo luật điều chỉnh) | Làm lại **đúng Part** sai nhiều nhất ở **Test 2**: Reading P1–P6 = tr.41–46 · Listening P1–P2 = tr.49–50 (audio 05–06) | như bảng 1 | Guide tr.71–72 + giải thích tr.5–7 |
-| **T6 13/11** rà lỗi, **không đề mới** | Đọc sổ lỗi 4 kỹ năng · trang Từ vựng **tr.25–26 và 39–40** · 1 chủ đề trong Booster "Exam topic lists" · tả 1 ảnh 1': Speaking Test 2 **tr.150** | | |
+| **T6 13/11** tổng duyệt (Duyên chốt 9/11) | **Test 3 full theo thứ tự thi thật**: Đọc 45' → nghỉ 10' → Viết 45' → nghỉ 15' → Nghe ~36'. Nói = giờ Present | Tests **tr.55–60** (Đọc) · **tr.61–62** (Viết) · **tr.63–66** + audio **09–12** (Nghe); vị trí đã OCR xác nhận 9/11 | Chấm nhanh R+L bằng Guide **tr.71–72**, chỉ lấy số (giải thích Test 3: Guide tr.7–9, audioscript tr.55–57). Writing: gửi tớ, chỉ nhận **1 lỗi cần nhớ**. Không chữa kỹ tối nay |
 
 Dự phòng nếu còn giờ: Test 3 (Reading cộng 14 trang: tr.55–60, Listening tr.63–66) — không bắt buộc.
 
