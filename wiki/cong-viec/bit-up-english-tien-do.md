@@ -86,7 +86,7 @@ Phạm vi: toàn bộ Day 1→9 (khối lượng lớn — phát âm + 5 nhóm t
    (Artifact, chơi ngay không cần đăng nhập). 5 trạm: Phát Âm (2 đề + 1 đề Trọng âm chuyên sâu),
    Thì Động Từ (3 đề), Câu Bị Động (2 đề), Mảng Hay Nhầm (1 đề), Tổng Hợp 3 mảng (3 đề). Mỗi câu
    trả lời xong hiện ngay lý do đúng/sai + buổi/phiếu cần đối chiếu. Link này cũng đã gom vào
-   [Google Sheet "Game Ôn Tập - Bit"](https://docs.google.com/spreadsheets/d/1OPiyE8VGiikRh6HY9eSxAxwO-jr8Er8g-MCpDRIht5c/edit)
+   [Google Sheet "Game Ôn Tập - Bit"](https://docs.google.com/spreadsheets/d/19LzAJ03FBiEzv5tzsyO_d9IbK9GaHECWckzfwKLydmU/edit)
    trong folder gốc "Bit" trên Drive (chỉ link, để Bit tự mở mà không cần vào vault), và vào
    [[bit-ket-qua-kiem-tra]] trong vault (link + điểm số/kết quả + đánh giá mạnh-yếu cùng chỗ, xem
    mục "Chưa biết kết quả" bên dưới). **Lưu ý (21/9)**: game này từng bị chỉnh sửa nhầm để nhét

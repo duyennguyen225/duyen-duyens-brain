@@ -17,7 +17,7 @@ số tài liệu dùng chung với anh trai Bit (vd kho sách giáo trình Cambr
 dung Drive vào `raw/bool/` (đặt tên theo ngày), không sửa file gốc trên Drive.
 
 **Ngoại lệ duy nhất** được phép ghi trực tiếp lên Drive của Bool: Sheet "Game Ôn Tập - Bool"
-(id `1kPvGq0wFt-Bi2NQdOvm4Dta01IPOBPlY8zzW8rQWwl4`, cùng folder gốc "Bool" — id đổi mỗi lần cập
+(id `1bgjCNbND3moGHwOplt5yehoQDqoRiZJ7x2u1TgHHIdQ`, cùng folder gốc "Bool" — id đổi mỗi lần cập
 nhật vì Drive API không sửa nội dung Sheet đã tồn tại, chỉ tạo file mới rồi trash file cũ, xem
 `game-hoa-bai-hoc/SKILL.md`) — chỉ chứa danh sách
 link game ôn tập để Bool tự mở, không chứa dữ liệu điểm số/đánh giá (phần đó nằm trong vault, xem

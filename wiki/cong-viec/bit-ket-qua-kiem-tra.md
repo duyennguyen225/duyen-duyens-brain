@@ -11,14 +11,20 @@ giá kết quả cùng một chỗ, không phải nhảy qua lại giữa Drive 
 
 ## Danh sách game hiện có
 
-| Môn / Chủ đề | Game | Link |
-|---|---|---|
-| Tiếng Anh — Up English (Day 1-9) | Trạm Kiểm Soát Anh Ngữ | [Bấm vào đây để chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) |
-| Tiếng Anh — Up English (Day 10-11) | Trạm Chinh Phục Day 10-11 | [Bấm vào đây để chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) |
-| Tiếng Anh — English 5CI8 (tuần 6-7: câu WISH, 4 phiếu cô chấm) | Sao Băng Ước Nguyện *(link riêng tư — cần Share)* | [Bấm vào đây để chơi](https://claude.ai/artifact/NQsjwMafhuHiaoNSN4QSDQ) |
-| Tiếng Anh — Up English (Day 15-16: BTVN 2 đề thi thử, notes, lý thuyết hòa hợp chủ–vị, mini test giới từ) | Đạo Tràng Ninja *(link riêng tư — cần Share)* | [Bấm vào đây để chơi](https://claude.ai/artifact/8oEBhWSUZQucMRnysycKc6) |
-| Toán — MathSpace (Số thập phân/%, đề cương + 5 đề giữa kì I) | Trạm Vũ Trụ Toán | [Bấm vào đây để chơi](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) |
-| ĐGNL DGS 18/10 — Anh, Toán, Văn + thẻ memo | Phòng Thi DGS | [Bấm vào đây để chơi](https://claude.ai/artifact/8fQWEFvgotzHyGE5ZBKZ96) |
+(Cập nhật 09/11/2026 — mới nhất trên cùng; thêm cột Tuần, Nội dung chính, Ngày tạo, Kết quả. Cùng nội dung có trên Drive.)
+
+| Tên game | Môn | Tuần / Phạm vi | Nội dung chính | Ngày tạo | Kết quả (cập nhật 09/11/2026) | Link |
+|---|---|---|---|---|---|---|
+| **Sao Băng Ước Nguyện** *(Riêng tư, cần Share)* | Tiếng Anh (lớp 5CI8) | Tuần 6-7 | Câu WISH: ước hiện tại, hối tiếc quá khứ (had+V3), would/could; 9 chặng 162 câu | 08/11/2026 | Cô chấm: 9,5/13 · 15/20 · 15/20 · 19/20. Lỗi: chọn nhầm thì, V3 (taken/knew), wishes, would have↔had. Bit chưa chơi | [Chơi](https://claude.ai/artifact/NQsjwMafhuHiaoNSN4QSDQ) |
+| **Đạo Tràng Ninja** *(Riêng tư, cần Share)* | Tiếng Anh (Up English) | Day 15-16 | BTVN 2 đề thi thử, notes, hòa hợp chủ–vị, danh từ, mini test giới từ; 4 chặng 193 câu | 29/10/2026 | Mini test giới từ 6,6-7,7/10; Test 2 BTVN 6-7/10; SGK tr.88 đúng 17-20/20. Bit chưa chơi | [Chơi](https://claude.ai/artifact/8oEBhWSUZQucMRnysycKc6) |
+| **Phòng Thi Văn - Next Nobel** *(Link Anyone with the link)* | Tiếng Việt (Văn) | Buổi 15, 16 + tăng cường | 5 đề: Full 40' + Nhanh 15' buổi 15; Full + Nhanh buổi 16 (tả cảnh, viết lại hồ vào thu); Tăng cường Kể chuyện sáng tạo | 26/10/2026 (v4: 01/11) | Bài Văn buổi 15 phiếu 7.0 (cô); thực hành 8.25. Bit chưa chơi game | [Chơi](https://claude.ai/artifact/DfbpJRJWzRXWTScQpjRpiN) |
+| **Tinh Vân Tam Giác** *(Riêng tư, cần Share)* | Toán (MathSpace CĐ3) | Buổi 1-2 | Diện tích tam giác: lý thuyết, điền đáp án, tự luận có barem; 4 chặng | 28/10/2026 (v2) | Lỗi thật: đơn vị, quên ×2, tỉ lệ đáy, dấu phẩy. Chưa có điểm chơi game | [Chơi](https://claude.ai/artifact/CW8xVVYXhFwUoPTN9Yaajm) |
+| **Phòng Thi DGS** | ĐGNL DGS (Anh · Toán · Văn) | Ôn thi 18/10 | 9 đề (Full + Vắn tắt 3 môn, Bẫy dấu phẩy, Leader), Thẻ Memo, cửa Level 2 Cổng Chinh Phục | 15/10/2026 (v5-6: 15-16/10) | Chưa có điểm thi thử qua game (Duyên chưa gửi) | [Chơi](https://claude.ai/artifact/8fQWEFvgotzHyGE5ZBKZ96) |
+| **Ngân Hàng Vũ Trụ** | Toán (MathSpace CĐ2) | Chuyên đề 2 | Tỉ số phần trăm: 8 đề / 72 câu, có câu tự điền + tự luận | 01/10/2026 | Link này còn lỗi kẹt Next ở tự luận (bản vá chỉ ở file production/) | [Chơi](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz) |
+| **Trạm Vũ Trụ Toán** *(Link cũ 9jHLEJo... đã chết)* | Toán (MathSpace) | Số thập phân / % | Đề cương + 5 đề giữa kì I; đề 'A4 Tổng hợp' dựng lại minitest Quyển 2 Buổi 5 | 27/09/2026 | Chưa có điểm thật (Duyên sẽ gửi) | [Chơi](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) |
+| **Speed Rounds #1 (thẻ lật)** | Tiếng Anh/Văn (luận DGS) | Nhật ký chất liệu | Thẻ lật nói về chủ đề luận; có bản in PDF | 27/09/2026 | Không chấm điểm | [Chơi](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) |
+| **Trạm Chinh Phục Day 10-11** | Tiếng Anh (Up English) | Day 10-11 | 8 trạm / 18 đề ôn tổng hợp dạng đề thi thật cho Day 10 + Day 11 | 21/09/2026 | Bit chơi thử, chưa có điểm | [Chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) |
+| **Trạm Kiểm Soát Anh Ngữ** | Tiếng Anh (Up English) | Day 1-9 | Ôn Kiểm Tra Tiến Độ Số 1: bộ 12 đề (7 đề trong game) cho 9 buổi đầu khoá Up English | 12/09/2026 | Điểm thi thật chưa có (hỏi Duyên) | [Chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) |
 
 Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bit" (folder gốc "Bit") — để Bit tự mở
 mà không cần vào vault. Cập nhật cả 2 nơi mỗi khi có game mới.

@@ -11,16 +11,21 @@ giữa Drive và vault.
 
 ## Danh sách game hiện có
 
-| Môn / Chủ đề | Game | Link |
-|---|---|---|
-| Tiếng Anh — Unit 2 (Phần 1 cơ bản: Jobs, Prepositions, Possessives, Present Simple; Phần 2 nâng cao: đọc hiểu, viết câu, bẫy ngữ pháp, boss) | Nữ Hoàng Unit 2 | [Bấm vào đây để chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) |
-| Tiếng Anh — Tuần 3 (từ vựng nơi chốn, đọc hiểu, bài "A lot of kids", tiền tố un-, viết thư, ôn tổng hợp) | Người Bạn Bí Ẩn — Tuần 3 | [Bấm vào đây để chơi](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) |
-| Tiếng Anh — tuần 6–8 (V-ing, Unit 3 Progression Check, was/were, Light and shadow, past simple -ed) | Lâu Đài Tiếng Anh (4 chặng: Tuần 6, Tuần 7, Tuần 8, Tổng hợp) | [Bấm vào đây để chơi](https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy) |
-| Tiếng Anh — tuần 8–9 (Past simple, didn't/Did, ôn chia thì) | [Cỗ Máy Thời Gian](https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2) | 9 chặng 18–20 câu, 176 câu (8/11/2026); phiếu Week 8 + 9; riêng tư, cần Share; chưa thử trên máy Bool |
-| Tiếng Việt — tuần 6–7 (từ loại, đọc hiểu, dấu câu, dàn ý viết đoạn) | [Thư Viện Bút Màu](https://claude.ai/artifact/3QpLfptaNaCG3p6mt9yS4F) | 6 chặng, 105 câu (8/11/2026); có hình, hướng dẫn lập dàn ý; riêng tư, cần Share; chưa thử trên máy Bool |
-| Tiếng Việt — tuần 8–9 (chính tả n/ng, kiểu câu, viết tả đồ vật / đồ dùng gia đình) | [Tiệm Chữ Ngọt Ngào](https://claude.ai/artifact/3s9Zw1rLotASe7WYR4Qs3v) | 6 chặng, 102 câu (8/11/2026); riêng tư, cần Share; chưa thử trên máy Bool |
-| Tiếng Việt — giữa kì I (đề thật 9,5/10 + thi thử lần 2) | [Giỏ Than Kỳ Diệu](https://claude.ai/artifact/UzX4NBNJuTtHFnP89Sm4xL) | 6 chặng, 101 câu (8/11/2026); riêng tư, cần Share; chưa thử trên máy Bool |
-| Toán — Math tuần 6–8 (phiếu Week 6/7/8 + sách Cambridge Unit 6, 7, 8.1) | Kho Báu Hoàng Gia (2 chặng) | [Bấm vào đây để chơi](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) |
+(Cập nhật 09/11/2026 — mới nhất trên cùng; thêm cột Tuần, Nội dung chính, Ngày tạo, Kết quả. Cùng nội dung có trên Drive.)
+
+| Tên game | Môn | Tuần / Phạm vi | Nội dung chính | Ngày tạo | Kết quả (cập nhật 09/11/2026) | Link |
+|---|---|---|---|---|---|---|
+| **Cỗ Máy Thời Gian** *(Riêng tư, cần Share)* | Tiếng Anh | Tuần 8-9 | Past simple: -ed/-d, didn't/Did, nhìn hình, chia động từ, đọc Oliver & Grace, ôn chia thì; 9 chặng 176 câu | 08/11/2026 | Week 8 cô chấm 'Well done!'; Week 9 chưa chấm. Game lượt 1 chặng 1 = 10/10 (22:01 8/11) | [Chơi](https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2) |
+| **Thư Viện Bút Màu** *(Riêng tư, cần Share)* | Tiếng Việt | Tuần 6-7 | Từ loại, đọc hiểu, dấu câu, 5 câu hỏi vàng lập dàn ý + viết đoạn; 6 chặng 105 câu | 08/11/2026 | Phiếu tuần 6-7 đúng gần hết (sao ⭐). Bool chưa chơi | [Chơi](https://claude.ai/artifact/3QpLfptaNaCG3p6mt9yS4F) |
+| **Tiệm Chữ Ngọt Ngào** *(Riêng tư, cần Share)* | Tiếng Việt | Tuần 8-9 | Chính tả n/ng, kiểu câu, dàn ý bánh burger, viết tả đồ vật / đồ dùng / môn học; 6 chặng 102 câu | 08/11/2026 | Lỗi thật: lẫn an/ang, câu giới thiệu vs đặc điểm. Bool chưa chơi | [Chơi](https://claude.ai/artifact/3s9Zw1rLotASe7WYR4Qs3v) |
+| **Giỏ Than Kỳ Diệu** *(Riêng tư, cần Share)* | Tiếng Việt | Giữa kì I | Gõ lại đề thật, sửa lỗi dễ nhầm, xưởng viết, thi thử lần 2; 6 chặng 101 câu | 08/11/2026 | Đề giữa kì thật: 9,5/10 (−0,5 câu 8 câu giới thiệu). Bool chưa chơi | [Chơi](https://claude.ai/artifact/UzX4NBNJuTtHFnP89Sm4xL) |
+| **Đảo Ngọc Thuyền Giấy** *(Link Anyone with the link)* | Toán | Tuần 9 | Số trong phạm vi 100, nhiều hơn/ít hơn, tiền, Góc thử tài; 3 chặng 112 câu, có hình | 07/11/2026 (v2) | Phiếu số 1 sai câu 1, 4, 7, TT1b; không điểm tổng. Bool chưa chơi | [Chơi](https://claude.ai/artifact/2fMM3nnaTWcwiBN4crjHXu) |
+| **Vương Miện Giữa Kì** *(Link Anyone with the link)* | Toán | Giữa kì I | Gõ lại đề thật, giờ chiều, lịch, hình học, khuyến mại, thi thử lần 2; 7 chặng 126 câu, có hình | 07/11/2026 (v2) | Đề giữa kì thật: 7,25/10 (mất ở giờ chiều, lịch, thẳng hàng, khuyến mại). Duyên duyệt game 7/11 | [Chơi](https://claude.ai/artifact/RGDPaqwNyFB7g256R643Z3) |
+| **Kho Báu Hoàng Gia Toán** *(Riêng tư, cần Share)* | Toán | Tuần 5-8 (phiếu tiếng Việt) | Phép chia, tiền Việt Nam, thời gian, cộng trừ + Cambridge 8.1, tổng hợp; 5 chặng 401 câu (255 có hình) | 02/11/2026 (v2: 03/11) | Cô chấm ✓/✗ từng câu, không điểm tổng. Bool chưa chơi | [Chơi](https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD) |
+| **Kho Báu Hoàng Gia (Math Cambridge)** *(Riêng tư, cần Share)* | Toán (phiếu tiếng Anh) | Tuần 6-8 | Chặng 1 gõ giống phiếu Week 1/6/7/8 + sách (202 câu), Chặng 2 đề mới (91 câu) | 01/11/2026 | W1 10/10 · W6 27,5/30 · W8 4/10 'Do it again'. Bool chưa chơi | [Chơi](https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx) |
+| **Lâu Đài Tiếng Anh** *(Riêng tư, cần Share)* | Tiếng Anh | Tuần 6-8 | V-ing, Unit 3 Progression Check, was/were, Light and shadow, past -ed; 4 chặng 300 câu | 02/11/2026 | Progression Check Unit 3: 25/25; Week 6 well done. Bool chưa chơi | [Chơi](https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy) |
+| **Người Bạn Bí Ẩn** | Tiếng Anh | Tuần 3 | Từ vựng nơi chốn, đọc hiểu 'A lot of kids', tiền tố un-, viết thư, ôn tổng hợp | 28/09/2026 | Phiếu Week 3 gần như đúng hết; lỗi 'The magazines is' → are | [Chơi](https://claude.ai/artifact/KNUpjaJ6ADrpjo9vn3BBUy) |
+| **Nữ Hoàng Unit 2** | Tiếng Anh | Unit 2 (Progress Check 22/9) | Jobs, Prepositions, Possessives, Present Simple; Phần 2: đọc hiểu, viết câu, bẫy ngữ pháp, boss | 21/09/2026 | Điểm thi thật chưa có (hỏi Duyên) | [Chơi](https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd) |
 
 Cùng danh sách này cũng có trên Drive, Sheet "Game Ôn Tập - Bool" (folder gốc "Bool", id
 `1_GKcPKEaRi-qAu9P24PcGPoqZeKl57rh`) — để Bool tự mở mà không cần vào vault. Cập nhật cả 2 nơi mỗi
