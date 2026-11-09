@@ -54,6 +54,10 @@ table{border-collapse:collapse;width:100%;font-size:14px}
 td,th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left}
 .scroll{overflow-x:auto}
 .hint{background:#14213f;border-left:0;border-radius:10px;padding:8px 12px;font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}
+.step{display:flex;gap:10px}.step b{color:var(--gold);min-width:84px;flex:none}
+details{background:var(--panel2);border-radius:10px;padding:8px 12px}summary{cursor:pointer;font-weight:800;color:var(--gold)}details[open] summary{margin-bottom:6px}
+.model{white-space:pre-line;font-size:15px}
 .aura-1{box-shadow:0 0 30px 4px rgba(255,201,60,.55)} .aura-2{box-shadow:0 0 36px 6px rgba(255,138,43,.7)} .aura-3{box-shadow:0 0 44px 10px rgba(255,255,255,.75)}
 @media (prefers-reduced-motion:reduce){.kifill{transition:none}}
 </style>
@@ -65,6 +69,8 @@ td,th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left}
   </header>
 
   <section id="home" class="app"></section>
+  <section id="guide" class="app" hidden></section>
+  <section id="tutorial" class="app" hidden></section>
   <section id="session" class="app" hidden></section>
   <section id="result" class="app" hidden></section>
 </div>
@@ -127,6 +133,95 @@ var MODES={
   qs:["Vòng 1: hình Test 1, Tests tr.148. Cùng chọn 1 phương án.","Vòng 2: hình Test 2, Tests tr.152.","Vòng 3: hình Test 3, Tests tr.156."],
   tip:"Mục tiêu: hỏi lại bạn, đưa ý, và cùng chốt một lựa chọn."}
 };
+var CRI4=[
+ ["Grammar & Vocabulary","dùng đúng thì và nhiều từ khác nhau (không chỉ 'good, nice')"],
+ ["Discourse Management","nói thành mạch dài vừa đủ, ý nối với nhau, có lý do"],
+ ["Pronunciation","từng từ rõ, nhấn đúng, nói đủ to và không quá nhanh"],
+ ["Interactive Communication","nghe, phản hồi, nhường lượt, hỏi lại khi cần"]
+];
+var GUIDE={
+ p1:{what:"Giám khảo hỏi từng bạn. Trước hết là tên, tuổi, ở đâu, sống với ai. Sau đó 1–2 câu chung về thói quen, trường lớp, sở thích, kỳ nghỉ. Khoảng 2–3 phút cho cả hai bạn.",
+  outline:[["Answer","Trả lời thẳng vào câu hỏi, 1 câu."],["Reason","Nói vì sao (because / so)."],["Example","Thêm 1 chi tiết thật: tên, nơi, lúc. Dừng sau 2–3 câu."]],
+  phrases:["I usually… / I often… / Sometimes I…","because… / so…","My favourite … is … because…","Last summer I went to… with…","I'd like to… / I'm going to…","Sorry, could you say that again?","Let me think…"],
+  tips:["Không học thuộc. Nghe câu hỏi rồi trả lời bằng chuyện thật.","Thói quen dùng hiện tại đơn + usually/sometimes. Chuyện đã qua (kỳ nghỉ vừa rồi) dùng quá khứ đơn.","Trả lời xong thì dừng, đừng kể dài vì còn lượt của bạn.","Không nghe rõ thì xin nhắc lại lịch sự, không bị trừ điểm.","Nhìn giám khảo, nói to và chậm hơn bình thường một chút."],
+  score:["Grammar & Vocabulary: đúng thì quá khứ khi nói kỳ nghỉ, dùng từ cụ thể ('exciting', 'quite far') thay vì 'good'.","Discourse Management: mỗi câu có lý do, không chỉ 1 từ.","Pronunciation: rõ từng từ, không nuốt âm cuối (-ed, -s).","Interactive: nhìn giám khảo, nghe kỹ câu hỏi."],
+  mistakes:["Trả lời 1 từ ('Bus.').","Thiếu 'because'.","Quá khứ lẫn lộn (go → went, không phải 'goed').","Nói nhỏ hoặc quá nhanh."]},
+ p4:{what:"Giám khảo trò chuyện chung với hai bạn về chủ đề gần Part 3: sở thích, trải nghiệm, ý kiến, thói quen, kế hoạch tương lai. Khoảng 3 phút, hai bạn có thể nói qua lại.",
+  outline:[["Opinion","Nói ý kiến hoặc câu trả lời."],["Reason","Vì sao."],["Example","Kể 1 chuyện thật: lúc nào, ở đâu, chuyện gì."],["Close","Chốt 1 câu: 'That's why…' hoặc so sánh 'But…'."]],
+  phrases:["In my opinion… / I think… because…","I prefer … to …","For example, last year… / Last month…","On the other hand…","I agree with … but…","Me too! / I don't agree because…","In the future I'd like to…"],
+  tips:["Dùng chuyện thật (Robotics, bóng rổ, Karate…) làm ví dụ. Đây cũng là kho chuyện dùng cho phỏng vấn.","Có cả quá khứ (chuyện đã làm) và tương lai (muốn làm gì).","Nghe bạn nói rồi thêm ý: 'I agree with …, and I also think…'.","Không cần ý kiến 'đúng', cần có lý do.","Hết ý thì thêm một ví dụ, đừng im lặng."],
+  score:["Discourse Management: ý nối mạch (ý kiến, lý do, ví dụ).","Grammar & Vocabulary: có cả quá khứ, hiện tại, tương lai; từ đa dạng.","Interactive: phản hồi ý của bạn thi.","Pronunciation: rõ ràng khi kể chuyện dài hơn."],
+  mistakes:["Chỉ liệt kê sở thích, không nói lý do.","Không có ví dụ cụ thể.","Chỉ dùng hiện tại đơn.","Chỉ nói với giám khảo, không quan tâm bạn thi."]},
+ p2:{what:"Mỗi bạn nhận 1 ảnh màu và tả khoảng 1 phút. Không cần biết hết từ. Quan trọng là nói liền mạch và có suy đoán, cảm nhận.",
+  outline:[["WHERE","Ảnh ở đâu: 'It looks like a basketball court.'"],["WHO","Có ai: 'I can see a boy and a man.'"],["DOING","Đang làm gì: 'The boy is dribbling the ball.'"],["AROUND","Xung quanh: 'There are trees behind them.'"],["FEEL","Cảm xúc: 'They look happy because…'"],["MY IDEA","Ý mình: 'I'd like to play like this too.'"]],
+  phrases:["In the photo I can see…","It looks like… / It seems to be…","He might be… / maybe / probably","in the foreground / in the background","on the left / on the right / behind / next to","is wearing / is holding","They look happy / tired / excited because…","I think… because…","Quên từ thì tả: 'a thing you use for…', 'a kind of…'"],
+  tips:["Bắt đầu ngay, không im lặng chuẩn bị.","Dùng hiện tại tiếp diễn (is playing) cho hành động trong ảnh.","Thêm suy đoán (might, probably) vì giám khảo cộng điểm Discourse + Grammar.","Hết ý sớm thì thêm ý kiến: 'I think it's… because…', 'I'd like to…'.","Đừng chỉ liệt kê đồ vật. Hãy kể ai, làm gì, cảm giác ra sao.","Quên từ: nói cách khác, không dừng."],
+  score:["Discourse Management: đủ ~1 phút, có trình tự (6 bước).","Grammar & Vocabulary: hiện tại tiếp diễn, might/probably, tính từ mô tả.","Pronunciation: rõ, nhịp đều.","Interactive: nghe lời giám khảo, nhìn ảnh rồi nói tự nhiên."],
+  mistakes:["Dừng sau 20 giây.","Chỉ liệt kê vật.","Không có suy đoán và cảm xúc.","Im lặng khi quên từ."]},
+ p3:{what:"Hai bạn cùng nhìn một hình (tình huống và 5 phương án), thảo luận và cùng đi đến một lựa chọn. Giám khảo giao nhiệm vụ rồi chỉ nghe. Khoảng 2–3 phút thảo luận.",
+  outline:[["Suggest","Đưa 1 phương án + lý do: 'How about a book? It's useful.'"],["Ask","Hỏi lại bạn: 'What do you think?'"],["React","Đồng ý hoặc không, có lý do: 'Good idea, but…'"],["Decide","Chốt chung: 'So shall we choose…?'"]],
+  phrases:["How about…? / What about…? / Let's… / We could…","What do you think? / Do you agree?","I agree because… / That's a good idea, but… / I'm not sure because…","Which is better, … or …?","So, shall we choose…? / OK, let's go with…"],
+  tips:["Chọn phương án nào không quan trọng. Cách tương tác mới được chấm.","Mỗi lượt 2–3 câu rồi nhường lượt cho bạn.","Nghe bạn nói, phản hồi vào ý bạn, đừng chỉ nói ý mình.","Bạn im thì hỏi: 'What do you think about…?'.","Đừng ngắt lời. Nói 'Sorry, can I add something?' nếu muốn thêm.","Nói tiếp cho đến khi giám khảo bảo dừng, và nhớ chốt chung."],
+  score:["Interactive Communication (quan trọng nhất): luân phiên, hỏi lại, phản hồi.","Discourse Management: đưa ý có lý do.","Grammar: could/should/would, 'if'.","Pronunciation: rõ ràng."],
+  mistakes:["Độc thoại một mình.","Chỉ nói 'yes' hoặc 'OK'.","Không chốt phương án.","Ngắt lời bạn."]}
+};
+var MODEL={
+ p1:["I usually go to school by car with my dad because our house is quite far. Sometimes, when the weather is nice, I ride my bike with my friends, and I really enjoy that.",
+     "In my free time I like reading books and playing basketball with my friends. I play basketball because it's exciting and I can be with my team. At the weekend I also like building things, for example a small robot.",
+     "Last summer I went to the beach with my family. We stayed in a hotel for three days and swam in the sea every morning. It was great because the water was warm and we had a lot of fun."],
+ p4:["I enjoy basketball because it's a team sport, so I learn to work with others. For example, last month our team lost a match, but we practised more and we played much better the next time. I think that's why I like it.",
+     "Last weekend I went to my grandparents' house with my family. We had lunch together and then I played chess with my grandfather. I lost the first game, but I won the second one, so I was really happy.",
+     "When I'm older I'd like to be an engineer who builds robots, because I love science and solving problems. I'm going to keep learning and practising, and maybe I'll study abroad."],
+ p2:["In the photo I can see a little boy and a man playing basketball outside. The boy is wearing a blue T-shirt and orange shorts and he's dribbling the ball. The man in the orange top is trying to stop him, maybe he's the boy's father or a coach. They are on a court and there are trees behind them. In the background there's another person walking. I think they're having a good time because they look busy but happy. I'd like to play like this with my friends.",
+     "In the photo I can see someone playing the piano. We can only see her back and her hands on the keys. There is sheet music on the stand with a lot of notes, so I think she's reading the music and practising a song. It looks like she is at home in a bright room. She might be a student, and I think she's concentrating because it isn't easy to use both hands. I'd like to play an instrument too.",
+     "Mẫu chung cho ảnh khác (thay phần trong ngoặc): In the photo I can see (who) in (where). (He/She) is (doing). Around them there are (things). In the background (something). I think (they) feel (feeling) because (reason). I'd like to (idea)."],
+ p3:["Mẫu hội thoại (chủ đề tặng quà cho bạn). A: So we need to choose a present for our friend. How about a book? What do you think?\nB: Good idea, but he already has a lot of books. Maybe a sports bag is better because he plays football.\nA: I agree, that's useful. But it might be expensive. We could also choose a game. Which do you prefer?\nB: I prefer the bag. It's useful every day.\nA: OK, so shall we choose the bag?\nB: Yes, let's go with the bag.",
+     "Dùng cùng khung: Suggest + lý do, Ask 'What do you think?', React 'Good idea, but…', so sánh 2 phương án, rồi Decide 'So shall we choose…?'. Chủ đề theo hình trong sách.",
+     "Dùng cùng khung như Vòng 1 và 2. Chốt chung trước khi giám khảo bảo dừng."]
+};
+function chips(arr){var c=el("div","chips");arr.forEach(function(t){c.appendChild(el("span","chip",t))});return c}
+function list(arr){var u=el("ul");u.style.margin="0";u.style.paddingLeft="20px";arr.forEach(function(t){u.appendChild(el("li",null,t))});return u}
+function buildGuide(mode){
+  var g=GUIDE[mode],box=el("div","app");
+  var a=el("div","card");a.appendChild(el("h2",null,"Part này là gì?"));a.appendChild(el("p",null,g.what));box.appendChild(a);
+  var b=el("div","card");b.appendChild(el("h2",null,"Dàn ý"));
+  g.outline.forEach(function(s){var r=el("div","step");r.appendChild(el("b",null,s[0]));r.appendChild(el("span",null,s[1]));b.appendChild(r)});
+  box.appendChild(b);
+  var c=el("div","card");c.appendChild(el("h2",null,"Cụm câu dùng được"));c.appendChild(chips(g.phrases));box.appendChild(c);
+  var d=el("div","card");d.appendChild(el("h2",null,"Tips"));d.appendChild(list(g.tips));box.appendChild(d);
+  var e=el("div","card");e.appendChild(el("h2",null,"Yếu tố ăn điểm"));e.appendChild(list(g.score));e.appendChild(el("p","muted","Giám khảo chấm 4 tiêu chí này mỗi bạn: Grammar & Vocabulary, Discourse Management, Pronunciation, Interactive Communication, cộng điểm tổng thể (Global Achievement)."));box.appendChild(e);
+  var f=el("div","card");f.appendChild(el("h2",null,"Lỗi hay mất điểm"));f.appendChild(list(g.mistakes));box.appendChild(f);
+  return box;
+}
+var guideV=document.getElementById("guide"),tutV=document.getElementById("tutorial");
+function renderTutorial(){
+  tutV.textContent="";
+  tutV.appendChild(el("h1",null,"Hướng dẫn chơi"));
+  var a=el("div","card");a.appendChild(el("h2",null,"Mini Speak 5' để làm gì?"));
+  a.appendChild(el("p",null,"Mỗi ngày luyện đúng 1 Part của PET Speaking. Bit nói, ba/mẹ hỏi và chấm Ki. Chỉ ba/mẹ cầm điện thoại, Bit không cần nhìn màn hình."));tutV.appendChild(a);
+  var b=el("div","card");b.appendChild(el("h2",null,"Các bước"));
+  b.appendChild(list(["Chọn Part hôm nay, đọc trang hướng dẫn Part (1–2 phút, ba/mẹ đọc cùng Bit).","Mở sách đúng trang nếu Part cần (ảnh, hình). Có ghi trên thẻ.","Bấm 'Bắt đầu'. Đồng hồ chạy 5 phút: khởi động, 3 câu chính, Ki Burst, nhận xét.","Ba/mẹ đọc câu hỏi to. Bit trả lời. Chạm ô Ki nào Bit làm được (không sửa lỗi giữa chừng).","Sau mỗi câu có 'Mẫu tham khảo'. Mở để so sánh sau khi Bit đã nói xong, đừng đọc cho Bit trước.","Cuối: nói đúng 2 ý (1 giữ, 1 đổi), lưu kết quả."]));tutV.appendChild(b);
+  var c=el("div","card");c.appendChild(el("h2",null,"Vai ba/mẹ"));
+  c.appendChild(list(["Là giám khảo: hỏi, lắng nghe, không gợi đáp án, không chữa lỗi giữa chừng.","Chấm Ki thật thà. Bit tự đếm trước, ba/mẹ xác nhận.","Khen điều cụ thể ('con có lý do ở cả 3 câu'), chỉ 1 điều cần đổi.","Mẫu tham khảo chỉ để so cấu trúc. Bit nói chuyện thật của mình, không đọc thuộc."]));tutV.appendChild(c);
+  var d=el("div","card");d.appendChild(el("h2",null,"Ki ứng với tiêu chí thật của kỳ thi"));
+  d.appendChild(list(["Trọn câu + Có lý do + Ví dụ ↔ Discourse Management","Đúng thì + Nối ý ↔ Grammar & Vocabulary","Nói rõ, to, vừa tốc độ ↔ Pronunciation (nhận xét miệng cuối buổi)","Hỏi lại, phản hồi bạn ↔ Interactive Communication (Part 3)"]));
+  d.appendChild(el("p","muted","Speaking chiếm 30 điểm: mỗi tiêu chí 0–5 (giám khảo cộng thêm điểm tổng thể nhân đôi). Mục tiêu đỗ: khoảng 18/30, mục tiêu an toàn 21/30."));tutV.appendChild(d);
+  var bk=el("button","btn gold","Về trang đầu");bk.type="button";bk.addEventListener("click",function(){renderHome()});tutV.appendChild(bk);
+  show("tutorial");
+}
+function renderGuide(mode){
+  guideV.textContent="";
+  var m=MODES[mode];
+  guideV.appendChild(el("h1",null,m.name));
+  guideV.appendChild(el("p","muted","Đọc 1–2 phút trước khi bắt đầu. "+m.src));
+  guideV.appendChild(buildGuide(mode));
+  var r=el("div","row");
+  var go=el("button","btn gold","Bắt đầu 5 phút");go.type="button";go.addEventListener("click",function(){beep(660,.12,"triangle");startSession(mode)});
+  var bk=el("button","btn ghost","Quay lại");bk.type="button";bk.addEventListener("click",function(){renderHome()});
+  r.appendChild(go);r.appendChild(bk);guideV.appendChild(r);
+  show("guide");
+}
+
 var SUGGEST={9:"p1",10:"p4",11:"p2",13:"p3"}; /* ngày trong tháng 11/2026 */
 var PHASES=[
   {n:"Khởi động",s:30,kind:"warm"},
@@ -140,7 +235,7 @@ var HKEY="kimeter.history.v1";
 function loadH(){try{return JSON.parse(localStorage.getItem(HKEY)||"[]")}catch(e){return []}}
 function saveH(h){try{localStorage.setItem(HKEY,JSON.stringify(h))}catch(e){}}
 var home=document.getElementById("home"),sess=document.getElementById("session"),res=document.getElementById("result");
-function show(v){home.hidden=v!=="home";sess.hidden=v!=="session";res.hidden=v!=="result";window.scrollTo(0,0)}
+function show(v){document.getElementById("guide").hidden=v!=="guide";document.getElementById("tutorial").hidden=v!=="tutorial";home.hidden=v!=="home";sess.hidden=v!=="session";res.hidden=v!=="result";window.scrollTo(0,0)}
 
 /* âm thanh: chỉ sau khi bấm */
 var AC=null,soundOn=true;
@@ -155,7 +250,8 @@ function renderHome(){
   intro.appendChild(el("h2",null,"Cách chơi"));
   var ul=el("ul");ul.style.margin="0";ul.style.paddingLeft="20px";
   ["Mỗi câu Bit trả lời, ba/mẹ chạm vào ô nào Bit làm được: tối đa 5 Ki mỗi câu, 3 câu = 15 Ki.","8 Ki Super Saiyan 1 · 12 Ki Super Saiyan 2 · 15 Ki Super Saiyan 3.","Ki Burst: Bit trả lời lại câu yếu nhất, điểm cao hơn thì lấy điểm mới.","T5 12/11 làm mock đủ 4 Part trong sách (Tests tr.144–148), không dùng trang này."].forEach(function(t){ul.appendChild(el("li",null,t))});
-  intro.appendChild(ul);home.appendChild(intro);
+  intro.appendChild(ul);
+  var tb=el("button","btn","Đọc hướng dẫn chơi (1 trang)");tb.type="button";tb.addEventListener("click",function(){renderTutorial()});intro.appendChild(tb);home.appendChild(intro);
   var order=["p1","p4","p2","p3"];
   order.forEach(function(k){
     var m=MODES[k],c=el("div","card"+(k===sug?" today":""));
@@ -163,8 +259,9 @@ function renderHome(){
     c.appendChild(el("h2",null,m.name));
     c.appendChild(el("p","muted",m.src));
     c.appendChild(el("p",null,m.tip));
-    var b=el("button","btn gold","Bắt đầu 5 phút");b.type="button";b.addEventListener("click",function(){beep(660,.12,"triangle");startSession(k)});
-    c.appendChild(b);home.appendChild(c);
+    var rw=el("div","row");var b=el("button","btn gold","Hướng dẫn Part, rồi bắt đầu");b.type="button";b.addEventListener("click",function(){renderGuide(k)});
+    var b2=el("button","btn ghost","Bắt đầu ngay");b2.type="button";b2.addEventListener("click",function(){beep(660,.12,"triangle");startSession(k)});
+    rw.appendChild(b);rw.appendChild(b2);c.appendChild(rw);home.appendChild(c);
   });
   var H=loadH();
   var hc=el("div","card");hc.appendChild(el("h2",null,"Lịch sử trên máy này"));
@@ -182,7 +279,7 @@ function renderHome(){
 
 var S=null,tick=null;
 function startSession(mode){
-  S={mode:mode,main:[[0,0,0,0,0].map(Boolean),[0,0,0,0,0].map(Boolean),[0,0,0,0,0].map(Boolean)],burst:[0,0,0,0,0].map(Boolean),burstQ:0,ph:0,left:PHASES[0].s,running:false,lastTier:0};
+  S={mode:mode,main:[[0,0,0,0,0].map(Boolean),[0,0,0,0,0].map(Boolean),[0,0,0,0,0].map(Boolean)],burst:[0,0,0,0,0].map(Boolean),burstQ:0,ph:0,left:PHASES[0].s,running:false,lastTier:0,mo:{}};
   renderSession();show("session");
 }
 function curKind(){return PHASES[S.ph].kind}
@@ -206,6 +303,7 @@ function renderSession(){
   else if(P.kind==="burst"){q.textContent="Chọn câu Bit thấy yếu nhất để trả lời lại:";q.appendChild(el("small",null,"Mặc định là câu đang ít Ki nhất."))}
   else{q.textContent="Ba/mẹ nói đúng 2 ý: 1 điều Bit làm tốt, 1 điều đổi lần sau. Ghi ở màn kết quả.";}
   qc.appendChild(q);
+  if(P.kind==="q"){var md=el("details");md.appendChild(el("summary",null,"Mẫu tham khảo (mở sau khi Bit đã nói)"));md.appendChild(el("p","model",MODEL[S.mode][P.q]));md.appendChild(el("p","muted","Chỉ để so cấu trúc. Bit nói chuyện thật của mình."));md.open=!!S.mo["m"+P.q];md.addEventListener("toggle",function(){S.mo["m"+P.q]=md.open});qc.appendChild(md)}
   if(P.kind==="burst"){
     var sel=el("select");sel.id="bq";sel.setAttribute("aria-label","Câu trả lời lại");
     m.qs.forEach(function(t,i){var o=el("option",null,"Câu "+(i+1)+": "+t);o.value=String(i);sel.appendChild(o)});
@@ -233,6 +331,7 @@ function renderSession(){
   var bt=el("span","qtab","Burst: "+kiOf(S.burst)+" Ki");if(P.kind==="burst")bt.setAttribute("aria-current","true");tabs.appendChild(bt);
   sess.appendChild(tabs);
   sess.appendChild(kiMeter());
+  var gd=el("details");gd.appendChild(el("summary",null,"Xem lại hướng dẫn Part này"));gd.appendChild(buildGuide(S.mode));gd.open=!!S.mo.g;gd.addEventListener("toggle",function(){S.mo.g=gd.open});sess.appendChild(gd);
 }
 function kiMeter(){
   var r=totalKi(S.main,S.burst,S.burstQ),t=tierOf(r.total);

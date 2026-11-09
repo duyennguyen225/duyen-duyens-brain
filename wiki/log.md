@@ -1948,3 +1948,7 @@ Duyên: xếp lại T4 (Karate nghỉ); hỏi "thẻ nhắc 6 ô" là gì; nhờ
 ## [2026-11-09] production | Game Ki Meter (Mini Speak 5') + giải nén audio PET
 
 Duyên chỉ ra: (1) chưa unzip 2 file nghe mà đã nói có Part nào → thừa nhận chỉ đọc tên file, giải nén bằng 7-Zip vào `PET_112026/Audio_Simply_PET` (32 mp3) và `Audio_Exam_Booster` (28 mp3); (2) "game đâu" → trước đó mới viết luật, nay dựng Artifact Ki Meter. Test: logic Ki (node) + headless Chrome chạy trọn luồng. Không dùng BitKit (công cụ cho ba/mẹ, không phải game hỏi đáp); chưa nghe âm thanh, chưa thử điện thoại.
+
+## [2026-11-09] production | Ki Meter bản 2: trang hướng dẫn + dàn ý/tips/yếu tố ăn điểm + mẫu tham khảo
+
+Theo Duyên: trước 5' có trang tutorial; mỗi Part có hướng dẫn + dàn ý + tips + yếu tố gây điểm + đáp án. Thêm tutorial chung, guide từng Part (P1, P4, P2, P3), mẫu tham khảo dưới từng câu (AI soạn, ghi rõ không phải đáp án sách). Test headless Chrome: 4 guide + tutorial + session render đủ. Chưa thử điện thoại.
