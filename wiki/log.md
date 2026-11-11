@@ -1956,3 +1956,7 @@ Theo Duyên: trước 5' có trang tutorial; mỗi Part có hướng dẫn + dà
 ## [2026-11-09] production | Lịch v5: T6 tổng duyệt full Test 3
 
 Duyên: tối T6 cho Bit làm full đề 1 lần từ 16:30, nghỉ Toán. Dựng v5 (T6 xếp lại), cập nhật Artifact lịch và trang PET theo sách. Tớ coi đây là buổi tổng duyệt (sức bền + thứ tự thi), không chữa lỗi kỹ vì sát ngày thi; nêu phương án thay thế T5. OCR xác nhận trang Test 3.
+
+## [2026-11-11] ingest | Script video IB của Bit (Doc `IB_Video Script`) + phân tích + sửa chính tả
+
+Duyên báo Bit đã đưa script lên folder Học Bổng IB; yêu cầu ingest, phân tích, sửa chính tả (việc 3 dời sau). Raw nguyên văn `raw/bit/2026-11-11-bit-ib-video-script-goc-drive-snapshot.md`; trang `bit-hoc-bong-ib-video-script-phan-tich-va-sua-loi.md` (phân tích 5 tiêu chí, bản sửa tối thiểu giữ giọng Bit, bảng lỗi, ⚠ chỗ cần Bit xác nhận). Điểm yếu chính: đoạn suy ngẫm mâu thuẫn ("not good at teamwork") và chưa nối trường mới. Chưa ghi đè Doc của Bit trên Drive.

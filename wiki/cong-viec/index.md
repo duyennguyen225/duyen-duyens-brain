@@ -9,6 +9,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-lich-duyen-lam-game.md](bit-lich-duyen-lam-game.md) — **Lịch của Duyên** (chốt 21/10): ngày nào cập nhật phiếu bài + dựng game môn nào, hạn Duyên khác hạn Bit; slot Vietwise 20'/ngày.
 - [bit-lich-tuan-2026-10-05.md](bit-lich-tuan-2026-10-05.md) — Lịch tuần 5-11/10 của Bit (chốt 7/10).
 - [bit-hoc-bong-ib-dewey-chien-luoc-va-moc.md](bit-hoc-bong-ib-dewey-chien-luoc-va-moc.md) — **Học bổng IB-MYP Dewey Tây Hồ Tây 2027-28 (8/11)**: Bit qua vòng 1+2; video ≤5' hạn 11/11, phỏng vấn 12/12; chiến lược, portfolio, mốc, câu hỏi chờ Duyên. Hub: [Bit](../bit.md).
+- [bit-hoc-bong-ib-video-script-phan-tich-va-sua-loi.md](bit-hoc-bong-ib-video-script-phan-tich-va-sua-loi.md) — **Script video IB của Bit (11/11)**: phân tích theo 5 tiêu chí thư (mạnh: câu hỏi thật, Robotics; yếu: suy ngẫm mâu thuẫn "not good at teamwork", chưa nối trường mới) + bản sửa chính tả/ngữ pháp + bảng lỗi + câu hỏi cho Bit.
 - [bit-pet-chien-luoc-on-1-tuan-9-14-11.md](bit-pet-chien-luoc-on-1-tuan-9-14-11.md) — **Chiến lược ôn PET 1 tuần (9/11)**: mục tiêu đỗ B1 có đệm (R≥26/W≥28/L≥20/S≥21), chỉ Test 1–2, mỗi ngày 1 kỹ năng bấm giờ, luật điều chỉnh sau T2–T3.
 - [bit-pet-noi-dung-tung-ngay-theo-sach.md](bit-pet-noi-dung-tung-ngay-theo-sach.md) — **PET: từng ngày làm đúng trang nào** (Simply PET Test 1–2, audio, đáp án), thẻ nhắc 6 ô video IB, Mini Speak 5' (Ki Meter).
 - [bit-lich-tuan-2026-11-09-v5.md](bit-lich-tuan-2026-11-09-v5.md) — **Lịch 9–15/11 v5 (9/11)**: T6 tổng duyệt full Test 3 từ 16:30, nghỉ Toán.

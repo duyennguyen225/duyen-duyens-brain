@@ -28,7 +28,7 @@ Hai món Bit phải nộp/mang đến đều đo cùng một thứ: **một đ�
 
 ## 4. Nguyên liệu Bit đang có (từ vault, Bit/Duyên xác nhận trước khi dùng)
 Từ [bit-moc-chay-den-het-thang-11-2026](bit-moc-chay-den-het-thang-11-2026.md), [bit-ho-so-ca-nhan-hoa](../khai-niem/bit-ho-so-ca-nhan-hoa.md), các trang luận DGS:
-- **Robotics**: đội 4 bạn lớp 5CI8 **đoạt giải nhất**, Bit được tặng bộ Robotics tự lắp. Duyên kể (8/11): 3 giai đoạn (phân tích robot → vừa điều khiển vừa tối ưu → thi đấu), Bit điều khiển các trận đầu, **trận cuối chuyển sang chỉ đường** vì bạn quên vai ([raw](../../raw/bit/2026-11-08-bit-robotics-duyen-ke-cho-video-ib.md)). **Chưa có lời Bit** về câu hỏi/phát hiện của đội. **Bit đã chọn phẩm chất Inquirers.**
+- **Robotics**: đội 4 bạn lớp 5CI8 **đoạt giải nhất**, Bit được tặng bộ Robotics tự lắp. Duyên kể (8/11): 3 giai đoạn (phân tích robot → vừa điều khiển vừa tối ưu → thi đấu), Bit điều khiển các trận đầu, **trận cuối chuyển sang chỉ đường** vì bạn quên vai ([raw](../../raw/bit/2026-11-08-bit-robotics-duyen-ke-cho-video-ib.md)). **Cập nhật 11/11: đã có script của Bit** ([phân tích + bản sửa](bit-hoc-bong-ib-video-script-phan-tich-va-sua-loi.md)): câu hỏi đầu của Bit = "làm sao điều khiển robot mượt để thắng"; còn thiếu phát hiện cụ thể của đội, lý do đổi vai, và bộ robot mới đang tò mò gì. **Bit đã chọn phẩm chất Inquirers.**
 - **Karate** đai nâu 1 (từng muốn bỏ), **bóng rổ** từ 3 tuổi, vào đội tuyển trường, **Kids A-Z** tự học ~4 năm với thử thách tự đặt 7 → 180 ngày, **Scratch**, Covid cả nhà, buổi ĐGNL 18/10.
 - Luận DGS Bit tự chọn 3 phẩm chất: **Bền chí · Hiếu kỳ · EQ**.
 → Video IB nên dùng cùng gốc chuyện thật (nhất quán giữa DGS và IB, vì cùng hệ trường), nhưng **không lặp nguyên văn** một đoạn luận đã nộp.
