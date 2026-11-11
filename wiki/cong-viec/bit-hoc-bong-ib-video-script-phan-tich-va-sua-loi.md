@@ -85,4 +85,7 @@ Giữ có chủ đích: *"the big yellow spheres"* (hỏi Bit quả to có mấy
 3. Bấm giờ khi tập (≤ 5:00; mục tiêu ≤ 4:45).
 4. Hạn nộp **11/11 (hôm nay)**; tên file `G6_Ngo Nhat Minh_<ddmmyyyy>`.
 
+## 5. Cập nhật 11/11 ~15:45: Duyên làm rõ mốc đổi vai
+Ý Bit (Duyên xác nhận): Bit **tham gia nhiều trận luyện tập trước đó với vai điều khiển, nhưng chỉ ở trận cuối mới thành người chỉ đường** (bạn được giao chỉ đường quên vai). Bản chấm ở mục 1–3 gợi "from the later games" là **sai ý**, bỏ. Doc Bit sửa thành *"at the first game, I only controlled the robots. But after the first game, I both controlled the robots and told…"* — vẫn **chưa khớp** (nói "sau trận đầu", nghe như nhiều trận đều chỉ đường). Câu gợi ý đúng ý: *"In the practice games, I only controlled the robot. But in the final game, I became the guide and told my teammate how to control it."* Bit tự chọn lời. Doc "(sửa chính tả)" trên Drive còn câu "from the later games" cũ → cần sửa tay theo câu Bit chốt.
+
 Liên kết: [hub Bit](../bit.md) · [kế hoạch video](../quy-trinh/bit-hoc-bong-ib-video-ke-hoach-trien-khai.md) · [bit-dgs-tieu-chi-chon-loc-va-luan](../khai-niem/bit-dgs-tieu-chi-chon-loc-va-luan.md)
