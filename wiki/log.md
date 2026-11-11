@@ -1960,3 +1960,7 @@ Duyên: tối T6 cho Bit làm full đề 1 lần từ 16:30, nghỉ Toán. Dựn
 ## [2026-11-11] ingest | Script video IB của Bit (Doc `IB_Video Script`) + phân tích + sửa chính tả
 
 Duyên báo Bit đã đưa script lên folder Học Bổng IB; yêu cầu ingest, phân tích, sửa chính tả (việc 3 dời sau). Raw nguyên văn `raw/bit/2026-11-11-bit-ib-video-script-goc-drive-snapshot.md`; trang `bit-hoc-bong-ib-video-script-phan-tich-va-sua-loi.md` (phân tích 5 tiêu chí, bản sửa tối thiểu giữ giọng Bit, bảng lỗi, ⚠ chỗ cần Bit xác nhận). Điểm yếu chính: đoạn suy ngẫm mâu thuẫn ("not good at teamwork") và chưa nối trường mới. Chưa ghi đè Doc của Bit trên Drive.
+
+## [2026-11-11] ingest | Script video IB của Bit bản 2 (sửa 15:32) + viết lại phân tích
+
+Duyên/Bit tự sửa Doc sau lần ingest đầu (15:12) và hỏi vì sao không thấy lỗi tớ nêu. Đối chiếu: "we was", "become" có thật ở bản 1; bản 2 đã sửa; tớ gõ nhầm "becoming" trong tin nhắn chat (trang vault ghi đúng). Raw bản 2 `raw/bit/2026-11-11-bit-ib-video-script-v2-drive-snapshot.md` (bản 1 giữ nguyên). Viết lại `bit-hoc-bong-ib-video-script-phan-tich-va-sua-loi.md` cho bản 2: có thêm lý do đổi vvai, "Why does it fall right away?", câu về trường mới; bỏ "not good at teamwork". Còn yếu: suy ngẫm/nối trường mới còn mỏng, ~570 từ ≈ 4:30–4:50 sát trần 5:00. Bài học: đọc lại Doc trước khi phân tích khi Duyên/Bit có thể đang sửa song song.
