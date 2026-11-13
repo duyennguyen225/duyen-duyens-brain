@@ -38,6 +38,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bool-math-giua-ky-1-ket-qua-va-game.md](bool-math-giua-ky-1-ket-qua-va-game.md) — Bool Toán thi giữa kì I: 7,25/10, lỗi thật, game Vương Miện Giữa Kì (7 chặng nhỏ). Xem thêm: [hub Bool](../bool.md).
 - [bool-math-tuan-5-8-tien-do-va-game.md](bool-math-tuan-5-8-tien-do-va-game.md) — Bool Math phiếu tiếng Việt tuần 5–8: lỗi thật + game Kho Báu Hoàng Gia Toán (5 chặng). Xem thêm: [hub Bool](../bool.md).
 - [bool-math-tuan-9-tien-do-va-game.md](bool-math-tuan-9-tien-do-va-game.md) — Bool Math tuần 9: lỗi thật + game Đảo Ngọc Thuyền Giấy (3 chặng, 112 câu). Xem thêm: [hub Bool](../bool.md).
+- [bool-lich-tuan-2026-11-16.md](bool-lich-tuan-2026-11-16.md) — Bool: lịch tuần 16–22/11 + mốc thi học kỳ I (Nói 25/11, TIMO 6/12, Toán 7/12, Science 8/12, Anh 9/12). Xem thêm: [hub Bool](../bool.md).
 - [bool-math-tuan-6-7-8-tien-do-va-game.md](bool-math-tuan-6-7-8-tien-do-va-game.md) — Bool Math tuần 6–8: điểm phiếu, lỗi thật, game Kho Báu Hoàng Gia (2 chặng). Xem thêm: [hub Bool](../bool.md).
 - [bool-english-tuan-6-7-8-tien-do-va-game.md](bool-english-tuan-6-7-8-tien-do-va-game.md) — Bool English tuần 6–8: điểm phiếu, lỗi thật, game Lâu Đài Tiếng Anh (4 chặng, 300 câu).
 - [bool-english-tuan-8-9-tien-do-va-game.md](bool-english-tuan-8-9-tien-do-va-game.md) — Bool English tuần 8–9: phiếu past simple, lỗi thật, game Cỗ Máy Thời Gian (9 chặng, 176 câu).

@@ -1,0 +1,245 @@
+<title>Lịch Tuần Bool 16/11</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+/* Layout: bảng lịch dán tường như tờ giấy của Bool (cột Time + 7 ngày, mỗi khối 1 giờ, 8h–23h), đêm tím than + hồng neon theo bool-game-kit. */
+:root{
+  --bg:#150b22; --paper:#1f1230; --cell:#2a1a3d; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; --today:#ffd166;
+  --h-time:#6a4aa8; --h-mon:#c2307f; --h-tue:#7d52d6; --h-wed:#d4465f; --h-thu:#5b6fd6; --h-fri:#b2459e; --h-sat:#3c9e92; --h-sun:#d4465f;
+  --c-hw:#6b3f3a; --c-sport:#1f5a45; --c-art:#7a2b66; --c-speak:#4a3a9a; --c-eng:#2c4a82; --c-math:#8a5a14; --c-sci:#1c5a78;
+  --c-review:#2d5f63; --c-read:#5a3d7a; --c-rest:#2a1e3d; --c-school:#33264d;
+  --f-display:'Baloo 2','Trebuchet MS',sans-serif; --f-body:'Be Vietnam Pro','Segoe UI',system-ui,sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]){
+  --bg:#f6effc; --paper:#ffffff; --cell:#fcf8ff; --ink:#2a1840; --muted:#6b5a85; --line:#d8c8ee;
+  --pink:#d81b84; --lilac:#7a4fd0; --gold:#a8680a; --today:#d81b84;
+  --h-time:#6a4aa8; --h-mon:#c2307f; --h-tue:#7d52d6; --h-wed:#d4465f; --h-thu:#5b6fd6; --h-fri:#b2459e; --h-sat:#2f8a7f; --h-sun:#d4465f;
+  --c-hw:#ffd9d3; --c-sport:#c9f0dc; --c-art:#ffcfe9; --c-speak:#d9ccff; --c-eng:#cfe0ff; --c-math:#ffe3a3; --c-sci:#c4e6fa;
+  --c-review:#cdeeea; --c-read:#e8d4f7; --c-rest:#f1ebf8; --c-school:#e7def5;
+  color-scheme:light } }
+:root[data-theme="light"]{
+  --bg:#f6effc; --paper:#ffffff; --cell:#fcf8ff; --ink:#2a1840; --muted:#6b5a85; --line:#d8c8ee;
+  --pink:#d81b84; --lilac:#7a4fd0; --gold:#a8680a; --today:#d81b84;
+  --h-time:#6a4aa8; --h-mon:#c2307f; --h-tue:#7d52d6; --h-wed:#d4465f; --h-thu:#5b6fd6; --h-fri:#b2459e; --h-sat:#2f8a7f; --h-sun:#d4465f;
+  --c-hw:#ffd9d3; --c-sport:#c9f0dc; --c-art:#ffcfe9; --c-speak:#d9ccff; --c-eng:#cfe0ff; --c-math:#ffe3a3; --c-sci:#c4e6fa;
+  --c-review:#cdeeea; --c-read:#e8d4f7; --c-rest:#f1ebf8; --c-school:#e7def5;
+  color-scheme:light }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.35;
+  padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.title{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.title h1{font-family:var(--f-display);font-weight:700;font-size:32px;margin:0;line-height:1.1;background:linear-gradient(90deg,var(--pink),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.title .range{font-family:var(--f-display);font-size:20px;color:var(--muted)}
+.title .deadlines{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--muted)}
+.title .deadlines b{font-family:var(--f-display);font-weight:700;color:var(--gold);font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.legend span.l{color:var(--muted);margin-right:4px}
+.legend button{font:inherit;color:var(--ink);border:2px solid transparent;border-radius:999px;padding:2px 12px;cursor:pointer}
+.legend button:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.legend button[aria-pressed="true"]{border-color:var(--ink)}
+.scroller{overflow-x:auto;border-radius:14px;background:var(--paper);border:1px solid var(--line);padding:10px}
+.grid{display:grid;grid-template-columns:78px repeat(7,minmax(150px,1fr));gap:6px;min-width:1160px}
+.hd{border-radius:8px;color:#fff;text-align:center;padding:6px 4px;font-family:var(--f-display);font-weight:700;font-size:15px;position:relative}
+.hd small{display:block;font-family:var(--f-body);font-weight:400;font-size:12px;opacity:.95}
+.hd.today::after{content:"hôm nay";position:absolute;top:-9px;right:6px;background:var(--today);color:#150b22;font-family:var(--f-body);font-weight:600;font-size:11px;padding:0 8px;border-radius:999px}
+.hd .bd{display:block;margin-top:2px;background:rgba(255,255,255,.9);color:#2a1840;border-radius:999px;font-family:var(--f-body);font-weight:600;font-size:11px;padding:0 6px}
+.rl{background:var(--cell);border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px;font-size:12px;color:var(--muted)}
+.cell{background:var(--cell);border:1px solid var(--line);border-radius:8px;padding:4px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.cell.empty{background:transparent;border-style:dashed;opacity:.5}
+.col-today{outline:2px solid var(--today);outline-offset:-2px}
+.it{border-radius:6px;padding:3px 7px 4px;overflow-wrap:anywhere;color:var(--ink)}
+.it .t{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.it .x{font-size:13.5px}
+.dim{opacity:.2}
+.hw{background:var(--c-hw)} .sport{background:var(--c-sport)} .art{background:var(--c-art)} .speak{background:var(--c-speak)}
+.eng{background:var(--c-eng)} .math{background:var(--c-math)} .sci{background:var(--c-sci)} .review{background:var(--c-review)}
+.read{background:var(--c-read)} .rest{background:var(--c-rest)} .school{background:var(--c-school)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px;min-width:0}
+.card h2{font-family:var(--f-display);font-weight:700;font-size:19px;margin:0 0 6px;color:var(--pink)}
+.card ul,.card ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.card a{color:var(--lilac)}
+.card p{margin:0 0 6px}
+@media (prefers-reduced-motion:no-preference){.legend button{transition:border-color .15s}}
+</style>
+
+<div class="wrap">
+  <header class="title">
+    <h1>Rainbow Xinh</h1>
+    <span class="range">Weekly Calendar 16/11 ~ 22/11</span>
+    <div class="deadlines"><span>Nói <b>từ 25/11</b></span><span>TIMO quốc gia <b>CN 6/12</b></span><span>Toán <b>7/12</b></span><span>Science <b>8/12</b></span><span>Nghe–Đọc–Viết <b>9/12</b></span></div>
+  </header>
+
+  <div class="legend" id="legend"><span class="l">Bấm để làm nổi:</span></div>
+
+  <div class="scroller"><div class="grid" id="grid"></div></div>
+
+  <div class="notes">
+    <section class="card">
+      <h2>3 tuần tới</h2>
+      <ul>
+        <li><b>16–22/11 (tuần này):</b> Nói đi đầu, làm quen Science, sửa lỗi Toán giữa kì</li>
+        <li><b>23–29/11:</b> tuần thi Nói (từ T4 25/11), giữ Speaking mỗi tối</li>
+        <li><b>30/11–6/12:</b> Toán + Science chạy song song, TIMO thử 90' (CN 29/11), CN 6/12 thi TIMO quốc gia</li>
+        <li><b>7–9/12:</b> ba ngày thi liên tiếp, chỉ xem lại nhẹ</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Trọng tâm tuần này</h2>
+      <ul>
+        <li>Nói: mỗi tối T2–T6 có Speaking hoặc Shadowing. Hai dạng đề: trả lời thông tin cá nhân và nhìn tranh trả lời</li>
+        <li>Science: 3 buổi làm quen chủ đề Forces and movement (đẩy, kéo, đổi hình dạng, tốc độ, hướng)</li>
+        <li>Toán: sửa 4 lỗi giữa kì (giờ chiều, lịch, thẳng hàng, khuyến mại), TIMO 3 lần ngắn</li>
+        <li>Võ, Bóng rổ, Piano, Hát, Ukulele giữ nguyên như tờ lịch của Bool</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Game dùng trong tuần</h2>
+      <ul>
+        <li>T2 English: <a href="https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2">Cỗ Máy Thời Gian</a> (quá khứ đơn)</li>
+        <li>T6 Toán: <a href="https://claude.ai/artifact/RGDPaqwNyFB7g256R643Z3">Vương Miện Giữa Kì</a></li>
+        <li>T7 tối: <a href="https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy">Lâu Đài Tiếng Anh</a> (V-ing, was/were, Light and shadow)</li>
+        <li>Science: chưa có game, chờ phiếu hoặc sách của Bool</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Chờ Duyên</h2>
+      <ul>
+        <li>Ô "Speaking" 21:00 là lớp cô Cathy hay tự luyện? Ngày giờ lớp thật?</li>
+        <li>T4–T6 từ 13h đến 16h Bool đang ở đâu, xếp thêm ôn được không?</li>
+        <li>Memo hack / đọc truyện 22h–23h: Bool đi ngủ lúc mấy giờ?</li>
+        <li>KTCT: tớ hiểu là ôn kiến thức tuần của trường, đúng chưa?</li>
+        <li>T7 17h: Võ hay Bóng rổ tự luyện (ảnh bị gạch)?</li>
+        <li>TIMO 6/12: thi online hay tại điểm thi, mấy giờ?</li>
+        <li>Kênh Speaking: trang riêng trong nhà hay đăng thật?</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<script>
+var TYPES=[["hw","BTVN"],["sport","Võ / Bóng rổ"],["art","Piano / Hát / Ukulele"],["speak","Speaking"],["eng","English"],["math","Toán / TIMO"],["sci","Science"],["review","Ôn KTCT / Memo"],["read","Văn / Đọc sách"],["rest","Tắm / Ăn / Chơi"]];
+var ROWS=[["sang",2,"Sáng 8h–12h"],["h13",3,"13h–14h"],["h14",4,"14h–15h"],["h15",5,"15h–16h"],["h16",6,"16h–17h"],["h17",7,"17h–18h"],["h18",8,"18h–19h"],["h19",9,"19h–20h"],["h20",10,"20h–21h"],["h21",11,"21h–22h"],["h22",12,"22h–23h"]];
+var RI={};ROWS.forEach(function(r){RI[r[0]]=r[1]});
+var DAYS=[
+ {k:"mon",n:"Monday",d:"T2 · 16/11",date:[2026,11,16]},
+ {k:"tue",n:"Tuesday",d:"T3 · 17/11",date:[2026,11,17]},
+ {k:"wed",n:"Wednesday",d:"T4 · 18/11",date:[2026,11,18]},
+ {k:"thu",n:"Thursday",d:"T5 · 19/11",date:[2026,11,19]},
+ {k:"fri",n:"Friday",d:"T6 · 20/11",date:[2026,11,20]},
+ {k:"sat",n:"Saturday",d:"T7 · 21/11",date:[2026,11,21]},
+ {k:"sun",n:"Sunday",d:"CN · 22/11",date:[2026,11,22]}
+];
+var SCH=["Sáng","Trường","school"];
+var TAM=["19:00–20:00","Tắm / Ăn","rest"];
+var DATA={
+ mon:[
+  {r:"sang",i:[SCH]},
+  {r:"h13",i:[["13:00–14:00","BTVN","hw"]]},
+  {r:"h16",i:[["16:00–17:00","BTVN + xem lại bài hôm nay 10'","hw"]]},
+  {r:"h17",span:2,i:[["17:00–19:00","Võ","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–21:00","Game học English: Cỗ Máy Thời Gian, chặng quá khứ đơn (Unit 4)","eng"]]},
+  {r:"h21",i:[["21:00–21:30","Speaking","speak"],["21:30–22:00","Toán TIMO 20': quy luật, đếm hình","math"]]},
+  {r:"h22",i:[["22:00–23:00","Đọc sách / Tâm sự","read"]]}
+ ],
+ tue:[
+  {r:"sang",i:[SCH]},
+  {r:"h13",i:[["13:00–14:00","BTVN","hw"]]},
+  {r:"h16",i:[["16:00–17:00","BTVN + xem lại bài hôm nay 10'","hw"]]},
+  {r:"h17",span:2,i:[["17:00–19:00","Bóng rổ","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–21:00","Shadowing: trả lời câu hỏi thông tin cá nhân (bài thi Nói)","speak"]]},
+  {r:"h21",i:[["21:00–21:30","Speaking","speak"],["21:30–22:00","Toán TIMO 20': số học, logic","math"]]},
+  {r:"h22",i:[["22:00–22:15","Memo hack 15'","review"]]}
+ ],
+ wed:[
+  {r:"sang",i:[SCH]},
+  {r:"h16",i:[["16:00–17:00","BTVN + xem lại bài hôm nay 10'","hw"]]},
+  {r:"h17",span:2,i:[["17:00–19:00","Võ","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–21:00","Shadowing: nhìn tranh nói về nghề nghiệp và vị trí (Unit 1–2)","speak"]]},
+  {r:"h21",i:[["21:00–22:00","Văn / Đọc sách","read"]]},
+  {r:"h22",i:[["22:00–22:15","Memo hack 15'","review"]]}
+ ],
+ thu:[
+  {r:"sang",i:[SCH]},
+  {r:"h16",i:[["16:00–17:00","BTVN + xem lại bài hôm nay 10'","hw"]]},
+  {r:"h17",span:2,i:[["17:00–19:00","Bóng rổ","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–21:00","Game học Science: Forces and movement, đẩy và kéo (làm quen)","sci"]]},
+  {r:"h21",i:[["21:00–22:00","Speaking","speak"]]},
+  {r:"h22",i:[["22:00–22:15","Memo hack 15'","review"]]}
+ ],
+ fri:[
+  {r:"sang",i:[SCH]},
+  {r:"h16",i:[["16:00–17:00","BTVN + xem lại bài hôm nay 10'","hw"]]},
+  {r:"h17",i:[["17:00–18:00","Bóng rổ tự tập","sport"]]},
+  {r:"h18",i:[["18:00–19:00","Ôn KTCT Toán: chơi Vương Miện Giữa Kì (giờ chiều, lịch)","math"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–21:00","Văn / Đọc sách","read"]]},
+  {r:"h21",i:[["21:00–22:00","Speaking","speak"]]},
+  {r:"h22",i:[["22:00–22:15","Memo hack 15'","review"]]}
+ ],
+ sat:[
+  {r:"sang",i:[["8:00–9:00","Piano","art"],["9:00–10:00","Hát","art"],["10:00–11:00","Văn / Đọc sách","read"],["11:00–12:00","KTCT 3 môn: lướt qua, đánh dấu chỗ chưa chắc","review"]]},
+  {r:"h14",i:[["14:00–15:00","KTCT English: từ vựng Unit 1–2","eng"]]},
+  {r:"h15",i:[["15:00–16:00","KTCT Science: Forces and movement","sci"]]},
+  {r:"h16",i:[["16:00–17:00","KTCT Math: số đến 100, cộng trừ","math"]]},
+  {r:"h17",span:2,i:[["17:00–19:00","Võ (xác nhận)","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–21:00","Game học: Lâu Đài Tiếng Anh, chặng Light and shadow","eng"]]},
+  {r:"h21",i:[["21:00–22:00","Board Game","rest"]]},
+  {r:"h22",i:[["22:00–23:00","Đọc truyện đêm khuya","read"]]}
+ ],
+ sun:[
+  {r:"sang",i:[["8:00–9:00","Piano","art"],["9:00–10:00","Ukulele","art"],["10:00–12:00","Memo hack","review"]]},
+  {r:"h14",i:[["14:00–15:00","Văn / Đọc sách","read"]]},
+  {r:"h15",i:[["15:00–16:00","Toán TIMO: 1 đề vòng quốc gia, bấm 25', làm quen dạng điền đáp án","math"]]},
+  {r:"h16",i:[["16:00–17:00","Writing: viết 5 câu quá khứ đơn (Unit 4)","eng"]]},
+  {r:"h17",i:[["17:00–18:00","Reading: đọc đoạn ngắn Unit 3–4, trả lời câu hỏi","eng"]]},
+  {r:"h18",i:[["18:00–19:00","Thể dục","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–21:00","Toán TIMO / Arch: chữa đề chiều nay","math"]]},
+  {r:"h21",i:[["21:00–22:00","Game học Science: đổi hình dạng, tốc độ, hướng","sci"]]},
+  {r:"h22",i:[["22:00–23:00","Đọc truyện đêm khuya","read"]]}
+ ]
+};
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+var grid=document.getElementById("grid");
+var now=new Date(),todayIdx=-1;
+DAYS.forEach(function(d,i){var a=d.date;if(now.getFullYear()===a[0]&&now.getMonth()+1===a[1]&&now.getDate()===a[2])todayIdx=i});
+var th=el("div","hd","Time");th.style.background="var(--h-time)";th.style.gridColumn=1;th.style.gridRow=1;grid.appendChild(th);
+DAYS.forEach(function(d,i){
+  var h=el("div","hd"+(i===todayIdx?" today":""),d.n);h.style.background="var(--h-"+d.k+")";h.style.gridColumn=i+2;h.style.gridRow=1;
+  h.appendChild(el("small",null,d.d));if(d.badge)h.appendChild(el("span","bd",d.badge));grid.appendChild(h);
+});
+ROWS.forEach(function(r){var l=el("div","rl",r[2]);l.style.gridColumn=1;l.style.gridRow=r[1];grid.appendChild(l)});
+DAYS.forEach(function(d,ci){
+  var covered={};
+  DATA[d.k].forEach(function(c){
+    var row=RI[c.r],span=c.span||1;
+    for(var s=0;s<span;s++)covered[row+s]=1;
+    var cell=el("div","cell"+(ci===todayIdx?" col-today":""));cell.style.gridColumn=ci+2;cell.style.gridRow=row+" / span "+span;
+    c.i.forEach(function(it){
+      var n=el("div","it "+it[2]);n.setAttribute("data-type",it[2]);
+      n.appendChild(el("span","t",it[0]));n.appendChild(el("span","x",it[1]));cell.appendChild(n);
+    });
+    grid.appendChild(cell);
+  });
+  ROWS.forEach(function(r){if(!covered[r[1]]){var e=el("div","cell empty"+(ci===todayIdx?" col-today":""));e.style.gridColumn=ci+2;e.style.gridRow=r[1];grid.appendChild(e)}});
+});
+var legend=document.getElementById("legend"),active=null;
+TYPES.forEach(function(t){
+  var b=el("button",t[0],t[1]);b.type="button";b.setAttribute("aria-pressed","false");
+  b.addEventListener("click",function(){
+    active=(active===t[0])?null:t[0];
+    legend.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b&&active!==null))});
+    grid.querySelectorAll(".it").forEach(function(n){n.classList.toggle("dim",active!==null&&n.getAttribute("data-type")!==active)});
+  });
+  legend.appendChild(b);
+});
+</script>
