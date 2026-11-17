@@ -36,3 +36,4 @@
 - [van-next-nobel-kien-thuc-va-cach-lam-bai.md](van-next-nobel-kien-thuc-va-cach-lam-bai.md) — Văn Next Nobel (Bit): mạch 15 buổi, cách làm bài tả cảnh/kể chuyện/cảm thụ, lỗi cô nhắc nhiều. Xem thêm: [hub Văn Next Nobel](../van-next-nobel.md).
 - [bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat.md](bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat.md) — PET (B1 Preliminary): cấu trúc 4 kỹ năng, bảng đổi điểm (đỗ 140 = R23/W24/L17/S18), kỹ thuật từng Part, nguồn ôn trong `PET_112026`.
 - [bit-english-cau-truc-wish-5ci8-tuan-6-7.md](bit-english-cau-truc-wish-5ci8-tuan-6-7.md) — Cấu trúc WISH (hiện tại / quá khứ / would-could) từ 4 phiếu 5CI8 tuần 6-7 + lỗi thật của Bit (chọn thì, V3, wishes, would have).
+- [bit-science-unit-1-co-the-nguoi-unit-2-vat-chat-kien-thuc-on-hk1.md](bit-science-unit-1-co-the-nguoi-unit-2-vat-chat-kien-thuc-on-hk1.md) — Science lớp 5 (SGK Cam Level 6): Unit 1 cơ thể người + Unit 2 vật chất, lỗi thật của Bit (45,5/58) và các câu Unit 2 cần xem lại.
