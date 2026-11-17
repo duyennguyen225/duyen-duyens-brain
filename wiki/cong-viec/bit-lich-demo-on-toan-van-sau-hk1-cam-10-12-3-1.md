@@ -4,11 +4,11 @@
 
 ## 1. Tiền đề và giả định
 
-- **Tết Dương lịch 2027 rơi T6 1/1**, nên nghỉ ~1–3/1; lớp quay lại ~**T2 4/1/2027**. Demo dựng theo **kịch bản sớm nhất**: thi từ **5/1**, nên ôn xong trước 3/1. Nếu lịch thật muộn hơn → giãn vòng 3, giữ nguyên thứ tự.
+- **Tết Dương lịch 2027 rơi T6 1/1**, chỉ nghỉ đúng 1 ngày 1/1 (2–3/1 là cuối tuần). **Sửa 17/11 theo Duyên**: kịch bản sớm nhất là thi từ **T2 4/1/2027** (bản trước ghi 5/1 vì tưởng nghỉ 1–3/1). Ôn vẫn xong trước 3/1. Nếu lịch thật muộn hơn → giãn vòng 3, giữ nguyên thứ tự.
 - **Chưa có phạm vi.** Phạm vi Toán + Văn HK1 chung của quận/thành phố chưa có (trường chưa phát thông báo như Cam). Demo chỉ dựng *hình dáng*, các ô nội dung bên dưới gọi theo tên chương trình lớp 5 hiện có trong vault.
 - Đề chung khác đề riêng ở chỗ: **dạng đề lạ hơn, không bám phiếu cô**. Nên cần ít ôn lại phiếu, nhiều đề tổng hợp và đọc hiểu văn bản mới.
 - Cố định bên cạnh: Next Nobel CN 16:45–19:15 (Văn) · MathSpace T5 · Toán Bà T3/T6 (Toán). Hàng ngày như Cam: 15' Memohack + nến, 30' game/hoạt hình cùng bố mẹ.
-- **Mốc ngoài**: phỏng vấn IB Dewey **T7 12/12** · TIMO đã xong 6/12 · kết quả IB **18/1/2027** · **Noel 24–25/12** · Tết Dương lịch 1–3/1.
+- **Mốc ngoài**: phỏng vấn IB Dewey **T7 12/12** · TIMO đã xong 6/12 · kết quả IB **18/1/2027** · **Noel 24–25/12** · Tết Dương lịch chỉ nghỉ T6 1/1.
 
 ## 2. Ba pha
 
@@ -17,7 +17,7 @@
 | **P0 Hạ nhịp + PV** | T5 10/12 → CN 13/12 | Hồi sức sau Cam; chuẩn bị nhẹ phỏng vấn IB 12/12 (kể tự nhiên, không drill); CN 13/12 Next Nobel như thường |
 | **P1 Quét & đo** | T2 14/12 → CN 20/12 | Lấy phạm vi + đề mẫu của trường/quận; đo Toán–Văn bằng đề thử; chốt mảng hụt |
 | **P2 Vá & đề tổng hợp** | T2 21/12 → CN 27/12 | Mỗi môn 2–3 đề tổng hợp; vá lỗi lặp; Noel nghỉ nhẹ |
-| **P3 Thi thử & taper** | T2 28/12 → CN 3/1 | 1 đề thi thử đúng giờ mỗi môn; 31/12–3/1 nghỉ gần như hẳn |
+| **P3 Thi thử & taper** | T2 28/12 → CN 3/1 | 1 đề thi thử đúng giờ mỗi môn; T6 1/1 nghỉ; 2–3/1 chỉ ôn nhẹ, tối CN 3/1 đi ngủ sớm trước thi T2 4/1 |
 
 ## 3. Khung tuần (P1–P2, 40–45' mỗi khối)
 
@@ -51,4 +51,4 @@ Mức tải: ~6–7 khối/tuần, nhẹ hơn Cam (không còn 3 môn song song,
 2. Thông báo ôn tập HK1 Toán, Tiếng Việt (như thông báo Cam 13/11).
 3. Lịch **phỏng vấn DGS** nếu rơi vào 10–13/12 hoặc cuối tháng 12.
 4. **Giữ nguyên MathSpace + Toán Bà** hay giảm khi gần thi?
-5. Có muốn nghỉ hẳn 31/12–3/1 hay giữ Văn nhẹ 20'/ngày?
+5. Có muốn nghỉ hẳn 31/12–1/1 hay giữ Văn nhẹ 20'/ngày?

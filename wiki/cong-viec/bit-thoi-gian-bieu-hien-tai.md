@@ -143,7 +143,19 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 - **Mốc gần**: **T5 5/11 + T6 6/11 thi giữa kì Toán/TV** · T7 7/11 nghỉ UP-ENG, Bit xem ba Thành đá bóng ~11h; chốt bộ PV nền · CN 8/11 Scratch buổi 3 + bắt đầu task Cambridge · 9–14/11 Scratch thi + PET 14/11 sáng.
 - **Nhắc Duyên**: ngày/giờ thi từng môn · giữ hay rút MathSpace T5 và Toán BG2 T6 · bóng rổ từ T11 · giờ/địa điểm trận ba Thành · ngày thi Scratch + giờ PET.
 
-## Hiện hành 9/11 (lần 18) — đọc trước các mục cũ phía trên
+## Hiện hành 17/11 (lần 20) — đọc trước các mục cũ phía trên
+
+- **Lịch**: [[bit-lich-tuan-2026-11-16]] (v1, dựng T3 17/11): vòng 1 ôn HK1 Cambridge, **Speaking ôn xong trong tuần này** (thi Nói từ T4 25/11), ưu tiên **MathSpace + UP-ENG**; mỗi ngày 30' game/hoạt hình + 15' Memohack + nến. Chiến lược: [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]] · lịch thi: [[bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi]] · demo Toán–Văn thi 4/1: [[bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1]].
+- **Mốc**: Nói từ 25/11 · Toán 7/12 · Science 8/12 · Anh LRW 9/12 · TIMO 6/12 · PV IB 12/12 · Toán–Văn đề chung dự đoán T2 4/1/2027.
+- **⏰ Nhắc Duyên mai 18/11**: up folder Math 5CI8, English tuần 8–12, Science `Week 11` + `Enquery`.
+- **Chờ Duyên**: bóng rổ/MILO T11 · cô Cathy đóng giám khảo Speaking T6 20/11 · phiếu Day 16 đáp án · ngày thi Nói của Bit khi cô gọi.
+
+## Hiện hành 13/11 (lần 19) — đọc trước các mục cũ phía trên
+
+- **Lịch**: [[bit-lich-tuan-2026-11-09-v6]] (v6 thay v5: tối T4 + T5 chưa làm PET; **tối nay T6 tổng duyệt Test 3 full R/W/L 16:30-19:00 + Speaking mock 19:00 + chữa đề 20:15-21:00, nghỉ Toán Bà, ngủ 21:30**). Thi PET **mai T7 14/11**, có mặt 7:30.
+- **Nhắc Duyên tối nay**: báo giờ Bit về · chụp bài Viết Test 3 gửi tớ ngay sau 18:10 · ai đóng giám khảo/bạn thi Speaking · soạn đồ thi (bút, giấy tờ).
+
+## Hiện hành 9/11 (lần 18) — đã được 13/11 thay phần T6
 
 - **Lịch**: [[bit-lich-tuan-2026-11-09-v5]] (v5 = v4 + T6 full Test 3 từ 16:30; v4 = v3 + T4 xếp lại vì Karate nghỉ + ghi trang sách PET, xem [[bit-pet-noi-dung-tung-ngay-theo-sach]]; v3: thêm video IB viết T2/quay T3/nộp T4 hạn 11/11, T6 nghỉ Toán Bà, T4 nghỉ Karate; thay v2, v2 trước đó thay v1) · **Chiến lược PET**: [[bit-pet-chien-luoc-on-1-tuan-9-14-11]] · cấu trúc đề: [[bit-pet-b1-cau-truc-de-diem-dat-va-ky-thuat]].
 - **PET T7 14/11**: có mặt 7:30 · Đọc 8:00-8:45 · Viết 9:00-9:45 · Nói 10:00-11:00 (2CI5) · Nghe 11:15-12:00 (4CI8). Mục tiêu đỗ B1 có đệm. **Bóng rổ nghỉ cả tuần.**
@@ -156,6 +168,10 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 - **Nhắc Duyên**: ngày thi Scratch + giờ PET · giữ/rút MathSpace T5 12/11 và Toán BG2 T6 13/11 · nguồn ôn PET · bóng rổ · phạm vi "bộ phỏng vấn DGS".
 
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
+
+- **2026-11-17 (lần 20)** — Duyên chốt: Speaking xong trong tuần, ưu tiên MathSpace + UP-ENG. Dựng [[bit-lich-tuan-2026-11-16]] v1.
+
+- **2026-11-13 (lần 19)** — Duyên: tối T4/T5 Bit chưa làm PET, tối T6 nghỉ Toán Bà → đề xuất full skill + chữa đề. Dựng [[bit-lich-tuan-2026-11-09-v6]] (T6: Test 3 full R/W/L + Speaking mock + chữa đề 45', ngủ 21:30).
 
 - **2026-11-09 (lần 18b)** — Duyên: video IB chưa viết/quay, T6 nghỉ Toán Bà, T4 nghỉ Karate. Dựng [[bit-lich-tuan-2026-11-09-v3]] + Artifact bảng dán tường https://claude.ai/artifact/XNkbCLoDjSy8P9hdhsqisA.
 

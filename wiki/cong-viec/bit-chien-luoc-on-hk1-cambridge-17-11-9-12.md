@@ -101,3 +101,36 @@ Từ 10/12 chuyển pha. Phần demo ở [[bit-lich-demo-on-toan-van-sau-hk1-cam
 6. Khung bóng rổ/MILO T11 còn không? (v6 không thấy; nếu còn thì tuần mẫu mục 5 giảm 1 khối).
 7. Kết quả PET 14/11 (ảnh hưởng nhịp Speaking/Writing của vòng 1).
 8. Muốn tớ dựng **trang lịch chi tiết từng ngày** cho 17–22/11 trước (theo skill `bit-lich-trinh`, một trang lịch riêng mỗi tuần) hay chờ Duyên trả lời 1–3?
+
+## 10. Duyên trả lời 17/11 (thay đổi so với bản đầu)
+
+1. **Thi Nói trải cả tuần từ 25/11, theo thứ tự cô gọi** → tiền đề: **ôn xong Speaking trong tuần 16–22/11** (không phải 23–24/11 như mục 4 Vòng 2 ghi). Vòng 2 chuyển trọng tâm sang giữ Speaking nhẹ + vá điểm hụt.
+2. **Present T2/T6 kết hợp ôn Speaking Cam**: đã đưa vào [[bit-lich-tuan-2026-11-16]] (T6 20/11 mock với cô Cathy).
+3. **Chưa cần quan tâm cấu trúc đề**: sẽ cập nhật từ các phiếu ôn cô giao.
+4. **Nhắc Duyên mai 18/11**: up Math 5CI8, English tuần 8–12, Science Week 11 + Enquery.
+5. **Lịch chi tiết dựng ngay**; ưu tiên **củng cố MathSpace + UP-ENG tuần này**.
+6. **Demo Toán–Văn thi T2 4/1/2027** (Tết dương lịch chỉ nghỉ 1/1): xem [[bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1]].
+
+## 11. Hệ thống game ôn tập (đề xuất 17/11, chờ Duyên duyệt thứ tự)
+
+Trang xem nhanh (Artifact, riêng tư, cần Share): https://claude.ai/artifact/BgyGVQeF6w6o7ujMJP5xiL · nguồn `production/bit-lich-tong-quan-hk1-17-11-9-12.html`. Mỗi vòng ôn dùng một loại game: **Vòng 1 Đo** (Chế độ Thi, một lần) → **Vòng 2 Vá** (Chế độ Ôn, chỉ chặng thuộc mảng hụt, 15–20'/khối) → **Vòng 3 Thi thử** (đề tổng hợp đúng giờ; dưới 65% thì thêm khối vá) → **Vòng 4** (chặng dễ ≤30', không game mới). Quy tắc chung đã có: chặng 15–20 câu, Chế độ Thi + Ôn, đồng hồ, "Sao chép kết quả" → sổ lỗi; phần mới là chặng/cửa mới cùng link, không sửa game cũ.
+
+| Game | Môn | Trạng thái | Dùng |
+|---|---|---|---|
+| Trạm Thí Nghiệm Quark | Science | Có (10 chặng) | đo T3 17/11, vá, thi thử |
+| **Quark: Đá, Đất, Chuỗi thức ăn** | Science mảng 3+4 | **Dựng**, trước 25/11 | Vòng 2 |
+| **Phòng Nói Cambridge** (thẻ 4 phần + khung câu Unit 5 + hẹn giờ + tự chấm kiểu Ki Meter) | Speaking | **Dựng**, trước T6 20/11 | mock Present |
+| Ki Meter | Speaking | Có | khung tự chấm |
+| **Từ vựng Unit 4–7** (gõ nghĩa + chính tả, từ nguyên văn thông báo) | English | **Dựng**, Unit 4–5 trước 19/11, Unit 6–7 trước 24/11 | Vòng 1–2 |
+| **Ngữ pháp Cam** (conditionals 1/2, past perfect, past simple/-ed) | English | **Dựng**, trước 25/11 | Vòng 2–3 |
+| Sao Băng Ước Nguyện | English (wish) | Có | Vòng 1–2 |
+| **Xưởng Viết Cam** (dàn ý + checklist: celebration, story qua tranh) | English viết | **Dựng**, trước 27/11 | Vòng 2 |
+| Đạo Tràng Ninja | UP-ENG | Có | T6, T7 tuần này |
+| Tinh Vân Tam Giác | MathSpace | Có (9 chặng) | T5 19/11, CN 22/11 |
+| **Math Cambridge: thuật ngữ + mảng hụt** (6 chặng theo thông báo) | Math Cam | **Dựng, cần phiếu Math 5CI8**, trước 30/11 | Vòng 2 |
+| Trạm Vũ Trụ Toán, Ngân Hàng Vũ Trụ | Math | Có | vá %, số thập phân |
+| **Phòng Thi Cambridge** (thi thử 3 môn đúng giờ, Chế độ Thi) | 3 môn | **Dựng**, trước T4 2/12 | Vòng 3 |
+| Phòng Thi Văn | Văn | Có | Next Nobel; sau 10/12 thêm đề Toán–Văn |
+
+Thứ tự dựng: Phòng Nói + Từ vựng U4–5 → Quark mảng 3–4 + Ngữ pháp Cam → Xưởng Viết → Math Cam → Phòng Thi Cambridge. Đáp án game mới lấy từ nguồn thật (thông báo, SGK Cambridge LB6, phiếu cô chấm); chỗ vault tự suy phải ghi nhãn như các game trước. Lịch Duyên làm game: [[bit-lich-duyen-lam-game]].
+

@@ -1,0 +1,291 @@
+<title>Lịch Ôn Thi HK1 Của Bit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Sora:wght@600;700&display=swap">
+<style>
+/* Layout: dải đếm ngược mốc thi → 4 vòng ôn (tuần) dạng lịch 7 cột, thu thành danh sách ở màn hình hẹp → ghi chú nhịp ngày + nối kỳ Toán–Văn. */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --ink:#18202c; --muted:#5b6678; --line:#dbe1ea;
+  --accent:#1f5fbf; --accent-soft:#e3edfb;
+  --exam:#b3261e; --exam-soft:#fde8e6;
+  --speak:#7b3fb0; --speak-soft:#f0e6f8;
+  --sci:#16794f; --sci-soft:#dff3e8;
+  --math:#b25a00; --math-soft:#fdeed9;
+  --eng:#0b6e7e; --eng-soft:#dcf1f4;
+  --fixed:#4a5568; --fixed-soft:#e9edf3;
+  --rest:#8a94a5; --today:#1f5fbf;
+  --font-body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-head:"Sora","Be Vietnam Pro",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10151d; --surface:#171e29; --ink:#e8edf5; --muted:#9aa6ba; --line:#2a3445;
+  --accent:#6aa3f2; --accent-soft:#1c2c47;
+  --exam:#ff8a80; --exam-soft:#3d1c1a;
+  --speak:#c9a2ee; --speak-soft:#2e2140;
+  --sci:#6fd3a0; --sci-soft:#173226;
+  --math:#f0b366; --math-soft:#3a2a12;
+  --eng:#6dcdda; --eng-soft:#14303a;
+  --fixed:#b3bdcc; --fixed-soft:#222c3b;
+  --rest:#7a8598; --today:#6aa3f2; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10151d; --surface:#171e29; --ink:#e8edf5; --muted:#9aa6ba; --line:#2a3445;
+  --accent:#6aa3f2; --accent-soft:#1c2c47;
+  --exam:#ff8a80; --exam-soft:#3d1c1a;
+  --speak:#c9a2ee; --speak-soft:#2e2140;
+  --sci:#6fd3a0; --sci-soft:#173226;
+  --math:#f0b366; --math-soft:#3a2a12;
+  --eng:#6dcdda; --eng-soft:#14303a;
+  --fixed:#b3bdcc; --fixed-soft:#222c3b;
+  --rest:#7a8598; --today:#6aa3f2; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.5;
+  padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2,h3{font-family:var(--font-head);margin:0;text-wrap:balance;line-height:1.2}
+h1{font-size:clamp(24px,4.5vw,34px)}
+h2{font-size:19px}
+.sub{color:var(--muted);margin:6px 0 0;max-width:68ch}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:6px}
+
+/* countdown */
+.mocs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.moc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.moc b{display:block;font-family:var(--font-head);font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}
+.moc span{display:block;font-size:13px;color:var(--muted)}
+.moc em{font-style:normal;font-size:12px;font-weight:600}
+.moc.exam{border-color:var(--exam)} .moc.exam b{color:var(--exam)}
+.moc.speak b{color:var(--speak)}
+.moc.ev b{color:var(--accent)}
+
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:6px;padding:2px 8px;font-size:12px;line-height:1.5;font-weight:500}
+.c-exam{background:var(--exam-soft);color:var(--exam);font-weight:700}
+.c-speak{background:var(--speak-soft);color:var(--speak)}
+.c-sci{background:var(--sci-soft);color:var(--sci)}
+.c-math{background:var(--math-soft);color:var(--math)}
+.c-eng{background:var(--eng-soft);color:var(--eng)}
+.c-fixed{background:var(--fixed-soft);color:var(--fixed)}
+.c-ev{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.c-rest{background:transparent;color:var(--rest);border:1px dashed var(--line)}
+
+/* weeks */
+.week{display:flex;flex-direction:column;gap:10px}
+.whead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;border-bottom:2px solid var(--accent);padding-bottom:6px}
+.whead h2{color:var(--ink)}
+.whead .range{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.whead p{flex-basis:100%;margin:0;font-size:14px;color:var(--muted)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 8px 10px;display:flex;flex-direction:column;gap:5px;min-width:0}
+.day.exam{border-color:var(--exam);box-shadow:inset 0 3px 0 var(--exam)}
+.day.past{opacity:.62}
+.day.today{outline:2px solid var(--today);outline-offset:1px}
+.dh{display:flex;align-items:baseline;gap:6px}
+.dh .n{font-family:var(--font-head);font-weight:700;font-size:20px;font-variant-numeric:tabular-nums;line-height:1}
+.dh .w{font-size:12px;color:var(--muted);font-weight:600}
+.dh .tag{margin-left:auto;font-size:11px;font-weight:700;color:var(--today)}
+.day .chip{white-space:normal;align-items:flex-start;border-radius:5px;padding:2px 6px;font-size:11.5px;line-height:1.4}
+.day .it{display:flex;flex-direction:column;gap:4px}
+
+@media (max-width:860px){
+  .days{grid-template-columns:1fr}
+  .day{flex-direction:row;gap:12px;align-items:flex-start}
+  .dh{flex:0 0 76px;flex-direction:column;gap:2px}
+  .dh .tag{margin-left:0}
+  .day .it{flex:1;min-width:0}
+  .day .chip{font-size:13px}
+}
+
+/* rhythm + after */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}
+.box h3{font-size:16px;margin-bottom:10px}
+.box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.box li{font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+td.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.tscroll{overflow-x:auto}
+.foot{font-size:12.5px;color:var(--muted)}
+a{color:var(--accent)}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Bit · 5CI8 · Học kỳ I Cambridge</div>
+    <h1>Lịch ôn thi HK1: 17/11 đến 9/12/2026</h1>
+    <p class="sub">Tổng quan 3 tuần rưỡi trước kỳ thi Nói, Toán, Science, Tiếng Anh. Các lớp cố định (UP-ENG, MathSpace, Toán Bà, Present, Karate, Next Nobel) giữ nguyên; khối ôn Cambridge nằm ở chỗ trống. Hằng ngày có 30' game hoặc hoạt hình cùng bố mẹ, 15' Memohack và nhìn nến trước khi ngủ.</p>
+  </header>
+
+  <section aria-label="Đếm ngược" class="mocs" id="mocs"></section>
+
+  <section aria-label="Chú giải" class="legend">
+    <span class="chip c-exam">Thi</span>
+    <span class="chip c-speak">Speaking Cam</span>
+    <span class="chip c-sci">Science</span>
+    <span class="chip c-math">Math (Cam / MathSpace)</span>
+    <span class="chip c-eng">English / UP-ENG</span>
+    <span class="chip c-fixed">Lớp cố định</span>
+    <span class="chip c-ev">Sự kiện</span>
+    <span class="chip c-rest">Nghỉ / nhẹ</span>
+  </section>
+
+  <div id="weeks" class="wrap" style="gap:28px"></div>
+
+  <section class="week" aria-label="Hệ thống game ôn tập">
+    <div class="whead"><h2>Hệ thống game ôn tập</h2><span class="range">đề xuất, chờ Duyên duyệt thứ tự</span>
+      <p>Mỗi vòng ôn dùng đúng một loại game. Mọi game theo quy tắc đã có: chặng 15–20 câu, Chế độ Thi (nộp bài mới chấm) và Chế độ Ôn, đồng hồ từng chặng, nút "Sao chép kết quả" để Duyên dán lỗi vào chat và ghi vào sổ lỗi. Phần mới được thêm thành chặng/cửa mới trong cùng link, không sửa game đang chạy.</p></div>
+    <div class="cols">
+      <div class="box"><h3>Vòng 1 · Đo</h3><p class="foot" style="margin:0">Chế độ Thi, một lần, lấy mốc từng môn. Không chơi lại ngay.</p></div>
+      <div class="box"><h3>Vòng 2 · Vá</h3><p class="foot" style="margin:0">Chế độ Ôn, chỉ chặng thuộc mảng hụt. 15–20' mỗi khối, câu sai vào sổ lỗi.</p></div>
+      <div class="box"><h3>Vòng 3 · Thi thử</h3><p class="foot" style="margin:0">Đề tổng hợp đúng giờ, Chế độ Thi. Điểm dưới 65% thì thêm một khối vá cho môn đó.</p></div>
+      <div class="box"><h3>Vòng 4 · Giảm tải</h3><p class="foot" style="margin:0">Chỉ chặng dễ ≤30' cho môn thi kế tiếp. Không game mới.</p></div>
+    </div>
+    <div class="tscroll"><table style="min-width:720px">
+      <thead><tr><th>Game</th><th>Môn</th><th>Trạng thái</th><th>Dùng vào</th><th>Nội dung</th></tr></thead>
+      <tbody>
+        <tr><td><b>Trạm Thí Nghiệm Quark</b></td><td><span class="chip c-sci">Science</span></td><td><span class="chip c-fixed">Có sẵn</span></td><td>T3 17/11 đo · Vòng 2 vá · Vòng 3 chặng phiếu</td><td>10 chặng, 186 câu: Unit 1 (cơ thể người) + Unit 2 (vật liệu), đồng hồ, Chế độ Thi</td></tr>
+        <tr><td><b>Quark: Đá, Đất và Chuỗi thức ăn</b></td><td><span class="chip c-sci">Science</span></td><td><span class="chip c-ev">Đề xuất dựng</span></td><td>Xong trước T4 25/11; chơi Vòng 2</td><td>Thêm chặng vào cùng link theo SGK Cambridge Level 6: đá mácma/trầm tích/biến chất + chu trình đá, thành phần và loại đất, chuỗi và lưới thức ăn</td></tr>
+        <tr><td><b>Phòng Nói Cambridge</b></td><td><span class="chip c-speak">Speaking</span></td><td><span class="chip c-ev">Đề xuất dựng</span></td><td>Trước T6 20/11 (mock với cô Cathy)</td><td>Thẻ câu hỏi 4 phần theo thông báo, khung câu Unit 5, hẹn giờ, tự chấm kiểu Ki Meter, ba mẹ ghi âm</td></tr>
+        <tr><td><b>Ki Meter</b></td><td><span class="chip c-speak">Speaking</span></td><td><span class="chip c-fixed">Có sẵn</span></td><td>Khung tự chấm cho Phòng Nói</td><td>Mini Speak 5' đã dùng cho PET</td></tr>
+        <tr><td><b>Từ vựng Unit 4–7</b></td><td><span class="chip c-eng">English</span></td><td><span class="chip c-ev">Đề xuất dựng</span></td><td>Unit 4–5 trước T4 18–19/11; Unit 6–7 trước 24/11</td><td>Gõ nghĩa và chính tả theo từng Unit; từ lấy nguyên văn từ thông báo của cô; có cụm nêu ý kiến</td></tr>
+        <tr><td><b>Ngữ pháp Cam</b></td><td><span class="chip c-eng">English</span></td><td><span class="chip c-ev">Đề xuất dựng</span></td><td>Trước 25/11; Vòng 2–3</td><td>Conditionals 1 và 2 (if/unless), past perfect, past simple + đuôi -ed; chọn, điền, sửa lỗi. Nối với Sao Băng Ước Nguyện</td></tr>
+        <tr><td><b>Sao Băng Ước Nguyện</b></td><td><span class="chip c-eng">English</span></td><td><span class="chip c-fixed">Có sẵn</span></td><td>Vòng 1–2</td><td>Câu ước (wish): 9 chặng, 162 câu</td></tr>
+        <tr><td><b>Xưởng Viết Cam</b></td><td><span class="chip c-eng">English</span></td><td><span class="chip c-ev">Đề xuất dựng</span></td><td>Trước 27/11; Vòng 2</td><td>Dàn ý + checklist tự soát cho "favourite celebration" và "story qua tranh"; đoạn mẫu</td></tr>
+        <tr><td><b>Đạo Tràng Ninja</b></td><td><span class="chip c-eng">UP-ENG</span></td><td><span class="chip c-fixed">Có sẵn</span></td><td>Tuần này: T6, T7</td><td>Day 15–16: Notes, Lý thuyết, mini test giới từ</td></tr>
+        <tr><td><b>Tinh Vân Tam Giác</b></td><td><span class="chip c-math">MathSpace</span></td><td><span class="chip c-fixed">Có sẵn</span></td><td>T5 19/11 và CN 22/11</td><td>9 chặng: diện tích tam giác, hình thang, tăng cường, đề cũ y hệt rồi đề mới</td></tr>
+        <tr><td><b>Math Cambridge: thuật ngữ và mảng hụt</b></td><td><span class="chip c-math">Math Cam</span></td><td><span class="chip c-ev">Đề xuất dựng, cần phiếu</span></td><td>Sau khi Duyên up Math 5CI8; xong trước 30/11</td><td>6 chặng theo thông báo: số thập phân và làm tròn, dãy số, ước-bội, số nguyên và phân số-%, hình học (hình tròn, tứ giác, đối xứng quay, múi giờ), thống kê</td></tr>
+        <tr><td><b>Trạm Vũ Trụ Toán, Ngân Hàng Vũ Trụ</b></td><td><span class="chip c-math">Math</span></td><td><span class="chip c-fixed">Có sẵn</span></td><td>Vá phần trăm, số thập phân</td><td>Trùng một phần với Number trong Math Cam</td></tr>
+        <tr><td><b>Phòng Thi Cambridge</b></td><td><span class="chip c-exam">3 môn</span></td><td><span class="chip c-ev">Đề xuất dựng</span></td><td>Xong trước T4 2/12; Vòng 3</td><td>Đề thi thử Math, Science, English đúng giờ, Chế độ Thi bắt buộc; cấu trúc cập nhật khi cô giao phiếu ôn</td></tr>
+        <tr><td><b>Phòng Thi Văn</b></td><td><span class="chip c-fixed">Văn</span></td><td><span class="chip c-fixed">Có sẵn</span></td><td>Next Nobel mỗi CN; sau 10/12 thêm đề Toán–Văn</td><td>5 đề: buổi 15, 16, tăng cường</td></tr>
+      </tbody>
+    </table></div>
+    <p class="foot" style="margin:0">Thứ tự dựng đề xuất: Phòng Nói và Từ vựng Unit 4–5 trước (cần tuần này), Quark mảng 3–4 và Ngữ pháp Cam, rồi Xưởng Viết, Math Cam (chờ phiếu), cuối cùng Phòng Thi Cambridge. Mỗi tối chơi không quá một chặng 15–20'.</p>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <h3>Nhịp mỗi ngày</h3>
+      <ul>
+        <li>6:00–7:00 tắm nắng, luyện não.</li>
+        <li>Sau BTVN: 15' <b>Xem lại và tự kiểm tra</b> (vở/phiếu của chính ngày đó).</li>
+        <li>Khối Cam 40–45' + nghỉ 5', khoảng 8 khối mỗi tuần, đóng trước 21:00.</li>
+        <li>21:00–21:30 game hoặc hoạt hình cùng bố mẹ.</li>
+        <li>21:30 Memohack 15', rồi nhìn nến, 22:00 lên giường.</li>
+        <li>Không có nội dung mới trong 36 giờ trước mỗi môn.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Phân bổ khối ôn mỗi tuần</h3>
+      <div class="tscroll"><table>
+        <thead><tr><th>Môn</th><th class="num">Tuần 1</th><th class="num">Tuần 2</th><th class="num">Tuần 3</th></tr></thead>
+        <tbody>
+          <tr><td>Science</td><td class="num">2</td><td class="num">2</td><td class="num">1,5</td></tr>
+          <tr><td>Math Cam</td><td class="num">2</td><td class="num">2,5</td><td class="num">3</td></tr>
+          <tr><td>English</td><td class="num">2</td><td class="num">2,5</td><td class="num">3</td></tr>
+          <tr><td>Speaking</td><td class="num">5 lần</td><td class="num">nhẹ</td><td class="num">nhẹ</td></tr>
+        </tbody>
+      </table></div>
+      <p class="foot" style="margin:8px 0 0">Tuần 1 thêm củng cố MathSpace và UP-ENG theo yêu cầu. Tỉ lệ đổi sau vòng đo; thứ tự thi giữ nguyên.</p>
+    </div>
+    <div class="box">
+      <h3>Sau kỳ thi Cambridge</h3>
+      <div class="tscroll"><table>
+        <tbody>
+          <tr><td class="num">10–13/12</td><td>Hạ nhịp, phỏng vấn IB T7 12/12</td></tr>
+          <tr><td class="num">14–20/12</td><td>Quét và đo Toán–Văn (đề chung)</td></tr>
+          <tr><td class="num">21–27/12</td><td>Vá lỗi, đề tổng hợp; Noel nghỉ nhẹ</td></tr>
+          <tr><td class="num">28/12–3/1</td><td>Thi thử đúng giờ; nghỉ T6 1/1</td></tr>
+          <tr><td class="num"><b>T2 4/1</b></td><td><b>Thi Toán–Văn</b> (dự đoán, đề chung)</td></tr>
+          <tr><td class="num">18/1</td><td>Kết quả học bổng IB</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <p class="foot">Cập nhật 17/11/2026. Ngày thi Nói cụ thể chưa có (cô gọi theo danh sách, cả tuần từ 25/11), nên Speaking phải xong trong tuần 16–22/11. Bóng rổ tháng 11 chưa rõ, tạm coi là không có. Chi tiết từng ngày của tuần này nằm trong lịch tuần 16–22/11 trong vault.</p>
+</div>
+
+<script>
+(function(){
+  var Y=2026;
+  // [ngày, tháng, thứ, trạng thái, [[loại, chữ], ...]]
+  var W=[
+    {t:"Tuần 1 · Vòng 1: đo và vá lõi",r:"16–22/11",p:"Speaking phải ôn xong trong tuần này. Củng cố MathSpace và UP-ENG. Science đo bằng Quark ở Chế độ Thi.",
+     d:[
+      [16,11,"T2","past",[["fixed","Present"]]],
+      [17,11,"T3","",[["sci","Quark Chế độ Thi (Unit 1)"],["speak","Speaking #1"],["fixed","Toán Bà 1"]]],
+      [18,11,"T4","",[["eng","Từ vựng Unit 4–5, cụm nêu ý kiến"],["speak","Speaking #2"],["fixed","Karate"],["ev","Nhắc Duyên: up folder Math, English, Science"]]],
+      [19,11,"T5","",[["math","Tinh Vân Tam Giác: hình thang"],["fixed","MathSpace 17:30"]]],
+      [20,11,"T6","",[["speak","Present = mock Speaking Cam"],["eng","UP-ENG: chặng Lý thuyết"],["fixed","Toán Bà 2"]]],
+      [21,11,"T7","",[["eng","UP-ENG 7:45 + BTVN ngay"],["sci","Đọc mảng 3: đá, đất"],["speak","Speaking #4"],["fixed","Karate"]]],
+      [22,11,"CN","",[["speak","Mock Speaking trọn, ghi âm"],["math","Tinh Vân: đề mới"],["fixed","Next Nobel 16:45"],["rest","Chiều nghỉ thật"]]]
+     ]},
+    {t:"Tuần 2 · Vòng 2: giữ Speaking, vá điểm hụt",r:"23–29/11",p:"Thi Nói có thể gọi Bit bất kỳ lúc nào từ T4 25/11. Nội dung còn lại: Science mảng 3 và 4, Math Cam theo kết quả đo, viết tiếng Anh.",
+     d:[
+      [23,11,"T2","",[["fixed","Present (Speaking)"],["sci","Mảng 3: đá, đất"]]],
+      [24,11,"T3","",[["eng","Từ vựng Unit 6–7, viết Celebration"],["fixed","Toán Bà 1"]]],
+      [25,11,"T4","",[["exam","Thi Nói bắt đầu"],["sci","Mảng 4: chuỗi thức ăn"],["fixed","Karate"]]],
+      [26,11,"T5","",[["math","Math Cam: vá mảng hụt"],["fixed","MathSpace"]]],
+      [27,11,"T6","",[["eng","Viết: story qua tranh"],["fixed","Present · Toán Bà 2"]]],
+      [28,11,"T7","",[["eng","UP-ENG"],["ev","Ôn tuần cả 3 môn"],["fixed","Karate"]]],
+      [29,11,"CN","",[["math","Khối nhẹ Math"],["fixed","Next Nobel"],["rest","Chiều nghỉ thật"]]]
+     ]},
+    {t:"Tuần 3 · Vòng 3: thi thử đúng giờ",r:"30/11–6/12",p:"Mỗi môn một đề thi thử đúng giờ theo thứ tự thi, rồi vá lỗi lặp bằng sổ lỗi 3 dòng.",
+     d:[
+      [30,11,"T2","",[["math","Vá Math theo sổ lỗi"],["fixed","Present"]]],
+      [1,12,"T3","",[["sci","Vá Science"],["fixed","Toán Bà 1"]]],
+      [2,12,"T4","",[["math","Thi thử Toán đúng giờ"],["fixed","Karate"]]],
+      [3,12,"T5","",[["eng","Vá conditionals, past perfect, wish"],["fixed","MathSpace"]]],
+      [4,12,"T6","",[["sci","Thi thử Science"],["fixed","Present · Toán Bà 2"]]],
+      [5,12,"T7","",[["eng","Thi thử Nghe–Đọc–Viết"],["fixed","UP-ENG · Karate"]]],
+      [6,12,"CN","",[["ev","TIMO quốc gia"],["math","Chỉ đọc bảng công thức, thuật ngữ"],["rest","Tối nghỉ"]]]
+     ]},
+    {t:"Tuần 4 · Vòng 4: giảm tải và thi",r:"7–13/12",p:"Tối trước mỗi môn chỉ ôn nhẹ môn kế tiếp. 10/12 bắt đầu chuyển sang Toán–Văn.",
+     d:[
+      [7,12,"T2","exam",[["exam","THI TOÁN"],["sci","Tối: ôn nhẹ Science ≤30'"]]],
+      [8,12,"T3","exam",[["exam","THI SCIENCE"],["eng","Tối: ôn nhẹ English"]]],
+      [9,12,"T4","exam",[["exam","THI ANH: Nghe–Đọc–Viết"],["rest","Tối nghỉ hẳn"]]],
+      [10,12,"T5","",[["rest","Hạ nhịp, hồi sức"]]],
+      [11,12,"T6","",[["rest","Nhẹ"],["fixed","Toán Bà 2"]]],
+      [12,12,"T7","",[["ev","Phỏng vấn IB (Dewey)"],["fixed","Karate"]]],
+      [13,12,"CN","",[["fixed","Next Nobel"],["rest","Chiều nghỉ"]]]
+     ]}
+  ];
+  var now=new Date(); now.setHours(0,0,0,0);
+  function dt(d,m){return new Date(Y,m-1,d);}
+  var host=document.getElementById("weeks");
+  W.forEach(function(w){
+    var s=document.createElement("section");s.className="week";
+    var h='<div class="whead"><h2>'+w.t+'</h2><span class="range">'+w.r+'</span><p>'+w.p+'</p></div><div class="days">';
+    w.d.forEach(function(x){
+      var d=dt(x[0],x[1]); var cls="day"; var tag="";
+      if(x[3]==="exam")cls+=" exam";
+      if(d.getTime()<now.getTime())cls+=" past";
+      if(d.getTime()===now.getTime()){cls+=" today";tag='<span class="tag">hôm nay</span>';}
+      h+='<div class="'+cls+'"><div class="dh"><span class="n">'+x[0]+'/'+x[1]+'</span><span class="w">'+x[2]+'</span>'+tag+'</div><div class="it">';
+      x[4].forEach(function(c){h+='<span class="chip c-'+c[0]+'">'+c[1]+'</span>';});
+      h+='</div></div>';
+    });
+    h+='</div>';
+    s.innerHTML=h;host.appendChild(s);
+  });
+  var M=[
+    ["speak","Thi Nói bắt đầu",25,11,"Từ T4 25/11, thứ tự theo danh sách"],
+    ["exam","Toán",7,12,"T2 7/12"],
+    ["exam","Science",8,12,"T3 8/12"],
+    ["exam","Anh Nghe–Đọc–Viết",9,12,"T4 9/12"],
+    ["ev","TIMO quốc gia",6,12,"CN 6/12"],
+    ["ev","Toán–Văn đề chung (dự đoán)",4,1,"T2 4/1/2027"]
+  ];
+  var mh="";
+  M.forEach(function(m){
+    var yr=(m[3]===1)?Y+1:Y; var d=new Date(yr,m[3]-1,m[2]);
+    var n=Math.round((d.getTime()-now.getTime())/86400000);
+    var big=n>0?n:(n===0?"hôm nay":"đã qua");
+    var unit=n>0?"ngày nữa":"";
+    mh+='<div class="moc '+(m[0]==="exam"?"exam":m[0]==="speak"?"speak":"ev")+'"><b>'+big+'</b><em>'+unit+'</em><span>'+m[1]+'</span><span>'+m[4]+'</span></div>';
+  });
+  document.getElementById("mocs").innerHTML=mh;
+})();
+</script>

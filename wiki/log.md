@@ -1992,3 +1992,11 @@ Duyên đề xuất chấm sau khi làm hết chặng và đồng hồ nổi b�
 ## [2026-11-17] ingest | Cambridge HK1 5CI: thông báo nội dung ôn + lịch thi, chiến lược 17/11–9/12, demo Toán–Văn
 
 Duyên up `5CI8_chung/Bit_Ôn Tập Học Kì 1_Cam` (PDF 7 trang, thông báo 13/11). Raw: `raw/bit/2026-11-17-cambridge-hk1-thong-bao-noi-dung-on-tap-drive-snapshot.md`. Wiki: [[bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi]] (Nói từ 25/11 · Toán 7/12 · Science 8/12 · Anh LRW 9/12; từ vựng, ngữ pháp, chủ đề 3 môn; vault đã có/thiếu gì), [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]] (4 vòng đo → Speaking → thi thử → taper, khối tuần mẫu giữ UP-ENG/MathSpace/Next Nobel, Memohack 15' + nến + 30' game/hoạt hình mỗi ngày), [[bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1]] (demo, thi đề chung dự đoán sau Tết dương lịch). Đính chính mốc Speaking 23–28/11 / Written 30/11–5/12 ở [[bit-moc-chay-den-het-thang-11-2026]]. Lỗ hổng: Science mảng 3+4 (đá, đất, chuỗi thức ăn) chưa chạm, chưa có dữ liệu Math Cam 5CI8, English tuần 8–12. Chưa dựng lịch chi tiết từng ngày: chờ Duyên trả lời 8 câu ở mục 9 trang chiến lược.
+
+## [2026-11-17] production | Lịch tuần 16–22/11 (v1) cho Bit, vòng 1 ôn HK1 Cam
+
+Duyên trả lời 5 câu: Nói thi cả tuần từ 25/11 theo thứ tự danh sách → Speaking phải xong trong tuần này; Present kết hợp Speaking Cam; chưa cần cấu trúc đề; nhắc mai 18/11 up folder; Tết dương chỉ nghỉ 1/1 → demo Toán–Văn thi 4/1. Dựng [[bit-lich-tuan-2026-11-16]] (S: Speaking 5 lần + mock T6/CN · M: Tinh Vân Tam Giác · U: Đạo Tràng Ninja · Quark Thi T3), cập nhật [[bit-thoi-gian-bieu-hien-tai]], [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]] mục 10, demo Toán–Văn.
+
+## [2026-11-17] production | Artifact lịch tổng quan HK1 + hệ thống game ôn tập
+
+Duyên nhờ Artifact lịch tổng quan đến hết kỳ thi và đề xuất game có hệ thống. Artifact https://claude.ai/artifact/BgyGVQeF6w6o7ujMJP5xiL (4 tuần dạng lịch, đếm ngược mốc thi, nhịp ngày, bảng 14 game: 7 có sẵn, 7 đề xuất dựng theo 4 vòng Đo/Vá/Thi thử/Giảm tải). Nguồn `production/bit-lich-tong-quan-hk1-17-11-9-12.html`; chi tiết [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]] mục 11.
