@@ -34,3 +34,10 @@ Theo `game-hoa-bai-hoc` + BitKit. Yêu cầu Duyên đã chốt cho dòng MathSp
 - Tổng barem mỗi tự luận = điểm tối đa (script kiểm trong phiên 28/10: lệnh node ở log), mọi điểm trong `L/D/S` của hình tồn tại.
 - `Artifact list` scope files: đủ `index.html`, `data-cd3.js`, `bit-game-kit.js`.
 - Cập nhật hash commit vào `ban-giao.md` bằng skill `dong-phien-ban-giao`.
+
+## 6. Bổ sung 17/11/2026 (buổi 3–4 + tăng cường) — vì sao và làm gì
+- **Folder có thể lệch hơn lần đầu**: 2 folder `Buổi 3_Tăng Cường_…`, `Buổi 4_…` là *phẳng*, không có Doc nhận xét cô, buổi 4 chỉ có ảnh vở iPad của Bit (không ảnh bảng). Đừng giả định "9 ảnh" = bảng cô: mở ảnh, xem tiêu đề/ngày máy rồi phân loại; ghi lệch vào raw + báo Duyên. Bài Bit chép theo cô online ≠ bài Bit tự giải — ghi «khả năng chép», đừng khẳng định.
+- **Thêm buổi vào game cũ = module dữ liệu mới** (`data-cd3-b34.js` nạp sau `data-cd3.js`, `CHANGS.push` + tự gán id) — không đụng 4 chặng đã chạy. Sau đó: `tools/check-data.js` (đã gom cả 2 file), thêm id chặng vào danh sách vòng lặp + số cổng ở `tools/real-test.js`, rồi publish **cùng URL** (đọc artifact trước; `files` chỉ gửi file mới).
+- **Cấu trúc chặng Duyên chốt 17/11**: chặng đầu mỗi mảng = *làm lại y hệt đề cũ* (nguồn MathX, nhãn xanh); chặng sau = *đề mới cùng dạng* (nhãn cam «AI», kiểm bằng `tools/verify-b34.js` — tính diện tích bằng tọa độ cho bài hình, không chỉ tin phép chia phân số). Mỗi chặng ≤ 20 câu.
+- Đề chữ dựng lại từ lời giải (hình gốc không đọc được) → ghi rõ trong `why`/`ref` và trang tiến độ.
+

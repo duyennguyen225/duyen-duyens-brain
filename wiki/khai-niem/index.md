@@ -4,6 +4,7 @@
 
 - [bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md](bit-mathspace-toan-lop-5-dang-bai-va-phuong-phap.md) — Toán MathSpace lớp 5: 2 chuyên đề, chìa khoá từng dạng bài, nguồn đề thi thật (Ams, NTT, LTV, Cầu Giấy…). Xem thêm: [hub Bit](../bit.md).
 - [bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc.md](bit-mathspace-cd3-dien-tich-tam-giac-kien-thuc.md) — **MathSpace CĐ3** (28/10): diện tích + tỉ số diện tích tam giác — công thức, mẫu bài, kỹ thuật nối thêm đường, lỗi thật của Bit (đơn vị, quên ×2, tỉ lệ đáy, dấu phẩy). Xem thêm: [hub Bit](../bit.md)
+- [bit-mathspace-cd3-hinh-thang-va-on-ti-so-kien-thuc.md](bit-mathspace-cd3-hinh-thang-va-on-ti-so-kien-thuc.md) — **MathSpace CĐ3** (17/11): hình thang, 3 tính chất hai đường chéo, mẫu tăng/giảm diện tích, ôn tỉ số kép.
 - [bit-ngu-phap-ngu-am-tieng-anh.md](bit-ngu-phap-ngu-am-tieng-anh.md) — Ngữ âm (IPA), bảng các thì động từ, câu bị động, cấu trúc viết lại câu — tổng hợp từ giáo trình Up English của Bit. Xem thêm: [hub Bit](../bit.md).
 - [bit-gioi-tu-cum-dong-tu-day15.md](bit-gioi-tu-cum-dong-tu-day15.md) — Giới từ & cụm động từ Day 15 (mini test 35 câu + WSC trang 59-63, 111).
 - [bit-hoa-hop-chu-ngu-dong-tu.md](bit-hoa-hop-chu-ngu-dong-tu.md) — Hòa hợp chủ ngữ – động từ: 11 quy tắc Day 16 + cách làm nhanh.

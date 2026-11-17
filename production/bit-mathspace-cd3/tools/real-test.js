@@ -4,7 +4,7 @@
 const { spawn } = require('child_process'); const fs = require('fs'); const path = require('path'); const os = require('os');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'cd3-'));
 const here = path.resolve(__dirname, '..');
-['index.html', 'data-cd3.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
+['index.html', 'data-cd3.js', 'data-cd3-b34.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
 fs.copyFileSync(path.join(here, '..', 'bit-game-kit.js'), path.join(tmp, 'bit-game-kit.js'));
 const chrome = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const url = 'file:///' + path.join(tmp, 'index.html').replace(/\\/g, '/');
@@ -25,7 +25,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const load = async () => { await send('Page.navigate', { url }); await sleep(900); };
   await load(); await ev('localStorage.clear()'); await load();
   const out = []; const ok = (name, cond, extra) => { out.push((cond ? 'OK   ' : 'FAIL ') + name + (extra ? ' — ' + extra : '')); };
-  ok('home: 4 cổng', (await ev(`document.querySelectorAll('.gate').length`)) === 4);
+  ok('home: 9 cổng', (await ev(`document.querySelectorAll('.gate').length`)) === 9);
   ok('home: 7 Châu Ngọc', (await ev(`document.querySelectorAll('.gem').length`)) === 7);
   ok('không tràn ngang', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
   await shot('cd3-home.png');
@@ -43,7 +43,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   ok('fill: sai đơn vị cm vs cm²', await ev(`(()=>{const ch=chOf('b1'),i=ch.items.findIndex(x=>x.k==='fill'&&x.u==='cm2');S.ch={};view={v:'item',id:'b1',i};render();document.getElementById('fi').value='270 cm';answerFill();return chState('b1').cur.items[ch.items[i].id].e===0})()`));
   // chạy trọn từng chặng
   await load(); await ev('localStorage.clear()'); await load();
-  for (const cid of ['b1', 'b1k', 'b2', 'b3']) {
+  for (const cid of ['b1', 'b1k', 'b2', 'b3', 'tc1', 'tc2', 'ht1', 'ht2', 'ht3']) {
     const info = await ev(`(()=>{const ch=chOf('${cid}');let nMC=0,nF=0,nE=0;
       ch.items.forEach((it,i)=>{view={v:'item',id:ch.id,i};render();
         if(it.k==='mc'){answerMC(i%2?it.c:(it.c+1)%it.o.length);nMC++;}
@@ -73,7 +73,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   await ev(`go('home')`); await shot('cd3-home2.png');
   await ev(`view={v:'item',id:'b3',i:7};render(true)`); await shot('cd3-b3-essay.png');
   await ev(`view={v:'item',id:'b2',i:19};render(true);showAns();tick(0,true);tick(1,true);window.scrollTo(0,document.body.scrollHeight)`); await sleep(300); await shot('cd3-essay-b2.png');
-  for (const i of [5, 8, 11]) { await ev(`view={v:'item',id:'b1k',i:${i}};render(true)`); await shot('cd3-b1k-' + (i + 1) + '.png'); }
+  for (const [c, i] of [['b1k', 5], ['tc1', 4], ['tc1', 12], ['ht1', 10], ['ht2', 14], ['ht3', 8]]) { await ev(`view={v:'item',id:'${c}',i:${i}};render(true)`); await shot('cd3-' + c + '-' + (i + 1) + '.png'); }
   ok('nhạc: track quest', (await ev(`Snd.track`)) === 'quest');
   await ev(`Snd.toggleMusic()`); await sleep(2500);
   ok('nhạc: chạy 2,5s không lỗi', await ev(`Snd.musicOn`));

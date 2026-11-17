@@ -7,7 +7,7 @@ Ingest ngày 28/10/2026 từ folder `Toán_MathSpace/3. CHUYÊN ĐỀ 3_DIỆN T
 |---|---|---|
 | 15/10/2026 (T5) | CĐ3 B1 | Trả + nhận xét bài kiểm tra hết CĐ2; phát sách GT Quyển 3; phiếu khởi động; học diện tích tam giác, tự luyện bài 1–10, cô chữa bài 11 (tỉ lệ diện tích) |
 | 22/10/2026 (T5) | CĐ3 B2 | Nhắc lại diện tích tam giác; **tỉ số diện tích** (cô chữa nhiều bài liên tiếp); luyện bài 3-4-5 + phiếu thực hành (cô thu, chấm buổi sau) |
-| 29/10/2026 | CĐ3 B3 (dự kiến, theo nhịp 7 ngày) | Chưa có tài liệu |
+| 29/10/2026 | CĐ3 B3 (dự kiến, theo nhịp 7 ngày) | Folder `Buổi 3_29102026` đã có nhưng **chưa ingest**; buổi 5/11 (hình thang) và 12/11 đã ingest 17/11 → [[bit-mathspace-cd3-buoi-3-4-tang-cuong-tien-do]] |
 
 Điểm kiểm tra hết CĐ2 cô trả 15/10: **chưa có số liệu trong vault** — hỏi Duyên khi tiện.
 

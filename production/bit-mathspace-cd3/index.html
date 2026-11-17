@@ -99,6 +99,7 @@ sub{font-size:.7em}
 <div class="wrap" id="app"></div>
 <script src="bit-game-kit.js"></script>
 <script src="data-cd3.js"></script>
+<script src="data-cd3-b34.js"></script>
 <script>
 "use strict";
 // ============================================================
@@ -158,7 +159,7 @@ function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = 
 // ---------- điều hướng ----------
 function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
 function render(top) { app.innerHTML = view.v === "home" ? vHome() : view.v === "ch" ? vCh() : view.v === "item" ? vItem() : vRes(); if (top) window.scrollTo(0, 0); }
-const hdr = (right) => `<div class="top"><div><div class="title">Tinh Vân Tam Giác</div><div class="sub">MathSpace · Chuyên đề 3 · Diện tích tam giác (buổi 1 + buổi 2)</div></div><div class="tools">${right || ""}<button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+const hdr = (right) => `<div class="top"><div><div class="title">Tinh Vân Tam Giác</div><div class="sub">MathSpace · Chuyên đề 3 · Diện tích tam giác &amp; hình thang (buổi 1–4 + tăng cường)</div></div><div class="tools">${right || ""}<button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
 
 // ---------- Trang chủ ----------
 function vHome() {

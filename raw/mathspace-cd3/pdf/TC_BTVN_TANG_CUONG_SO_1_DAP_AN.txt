@@ -1,0 +1,298 @@
+MathX – Trung tâm Toán học & Phát triển tư duy     BTVN - Quyển 3 – 5G
+
+     BUỔI TĂNG CƯỜNG. (Ngày …… tháng …… năm ………)
+
+     ÔN TẬP: DIỆN TÍCH – TỈ SỐ DIỆN TÍCH TAM GIÁC
+
+I. Điền đáp án
+
+STT              Đề bài                                             Đáp số
+
+     Cho tam giác ABC có đường cao AH, HB = 1 HC. Tính
+                                                                 2
+
+     diện tích tam giác ABC biết tam giác AHB có diện tích
+
+     là 27m2.
+
+     Hướng dẫn:
+
+1                                                                   81 m2
+
+     Ta có:
+
+     SAHB = BH = 1 (chung chiều cao AH và đáy BH = 1 BC)
+     SABC BC 3                                  3
+
+     Suy ra: SABC = 3 SAHB = 3  27 = 81(m2 )
+
+     Cho tam giác ABC có diện tích 270cm2. Trên BC lấy điểm
+     D sao cho BD = 4 BC . Tính diện tích tam giác ABD.
+
+                          9
+     Hướng dẫn:
+
+2                                                                   120 cm2
+
+          Ta có: SABD = BD = 4 (Hai tam giác có chung chiều cao     Trang 1
+                   SABC BC 9
+
+          hạ từ A xuống đáy BC)
+
+     Suy ra: SABD = 49  270 = 120(cm2 )
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+   Cho tam giác ABC có diện tích là 180dm2. Điểm D là
+   trung điểm của AB. Trên AC lấy điểm E sao cho
+   AE = 1 AC . Tính diện tích tam giác ADE.
+
+           3
+   Hướng dẫn:
+
+3                                                             30 dm2
+
+   Ta có: SADE = AD  AE = 1  1 = 1
+            SABC AB AC 2 3 6
+
+   Suy ra: SADE = 1  180 = 30 (dm2)
+
+                      6
+
+   Cho diện tích tam giác ABC là 50cm2. Tính diện tích tam
+   giác CDE.
+
+   4                                                          25 cm2
+
+          Hướng dẫn:                                          10 cm2
+          Ta có: SCDE = CD  CE = 3  2 = 1
+                                                                     Trang 2
+                   SABC CB CA 4 3 2
+          Suy ra: SCDE = 1  50 = 25 (cm2)
+
+                             2
+          (LTV 2013-2014)
+          Bốn hình vuông được xếp
+          thành hình chữ T như hình
+   5
+          vẽ. Mỗi hình vuông có cạnh
+          2cm. Tính diện tích tam giác
+          ABC?
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+          Hướng dẫn:
+
+   AM = PN = 6cm, AP = MN = 4cm
+   SAMNP = 6  4 = 24 cm2
+   SAMC = 1  6  2 = 6 cm2
+
+            2
+   SCNB = 1  4  2 = 4 cm2
+
+            2
+   SAPB = 1  4  2 = 4 cm2
+
+            2
+   SABC = SAMNP − SAMC − SCNB − SAPB
+
+         = 24 − 6 − 4 − 4 = 10cm2
+   Cho tam giác ABC có diện tích là 180dm2. Điểm M là
+   trung điểm của AB, điểm N là trung điểm của BC. Trên
+   AC lấy điểm P sao cho AP = 1 PC . Tính diện tích tứ giác
+
+                                         2
+   MPCN.
+
+6                                                              105 dm2
+
+   Hướng dẫn:
+
+   SAMP = AM  AP = 1  1 = 1
+   SABC AB AC 2 3 6
+
+    SAMP = 16  180 = 30 (dm2 )
+
+ mathx.vn  0984 886 277                                      Trang 3
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+      SBMN = BN  BM = 1  1 = 1                                  300 cm2
+       SABC BC BA 2 2 4
+
+    SBMN = 14  180 = 45(dm2 )
+
+      Vậy SMNCP = 180 – 45 – 30 = 105 (dm2)
+
+      Cho tam giác ABC có BC = 60 cm, chiều cao AH = 30 cm.
+      Trên AB lấy 2 điểm E, D sao cho AE = ED = DB. Trên AC
+      lấy 2 điểm G, K sao cho AG = GK = KC. Tính diện tích tứ
+      giác DEGK.
+      Hướng dẫn:
+      SABC = 60 × 30 : 2 = 900 (cm2)
+7 SAEG = AE  AG = 1  1 = 1
+       SABC AB AC 3 3 9
+
+    SAEG = 19  900 = 100(cm2 )
+
+      SADK = AD  AK = 2  2 = 4
+       SABC AB AC 3 3 9
+
+     => SADK = 4  900 = 400 (cm2)
+
+                   9
+      SDEGK = 400 – 100 = 300 (cm2)
+
+      (AMS 1999- 2000) Cho hình chữ nhật ABCD và các điểm
+      M, O, I sao cho MI = ID và AO = OI. Biết diện tích tam
+      giác MOI bằng 25m2. Hỏi diện tích hình chữ nhật ABCD
+      bằng bao nhiêu ha?
+
+8                                                                 0,02 ha
+
+          Hướng dẫn:                                              Trang 4
+          SMAI = 2  SMOI (hai tam giác chung chiều cao hạ từ M
+          xuống AI và đáy AI = 2 x OI)
+          Suy ra: SMAI = 2 × 25 = 50 (m2)
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+SMAD = 2 × SMAI (hai tam giác chung chiều cao hạ từ A
+
+xuống MD và đáy MD = 2 × MI)
+
+Suy ra: SMAD = 2 × 50 = 100 (m2)
+
+Xét tam giác MAD: Chiều cao hạ từ M xuống AD =
+
+Chiều rộng hình chữ nhật nên:
+
+SMAD = 1  AD  AB = 1  SABCD
+            2  2
+
+SABCD = 100 × 2 = 200 (m2) = 0,02 ha
+
+II. Trình bày lời giải (Chú ý: Các bài các con cần vẽ hình nhé)
+
+Bài 9. Cho tam giác ABC có diện tích 360cm2. Điểm D trên AB sao cho AD = 3  DB
+
+và điểm E trên AC sao cho 3  AE = 2  EC . Tính diện tích tam giác ADE.
+
+Hướng dẫn:
+
+Nối D với C, ta có:                                                           Trang 5
+SADC = AD (chung chiều cao hạ từ C xuống AB)
+SABC AB
+SADE = AE (chung chiều cao hạ từ D xuống AC)
+SADC AC
+Suy ra: SADC  SADE = AD  AE
+
+          SABC SADC AB AC
+      → SADE = AD  AE = 3  2 = 3
+
+          SABC AB AC 4 5 10
+
+     → SADE = 3  360 = 108 (cm2)
+
+                  10
+Đáp số: 108cm2
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+Bài 10. Cho tam giác ABC và các điểm D, E, G, H sao cho BD = 1 AB ,
+                                                                                                     3
+
+AE = CG = 1 AC , CH = 1 BC . Tính diện tích hình BDEGH biết rằng diện tích của
+3  3
+
+tam giác ABC là 180 cm2.
+
+Hướng dẫn:
+SADE = AD  AE = 2  1 = 2
+SABC AB AC 3 3 9
+
+ SADE = 29  180 = 40 (cm2 )
+
+SCGH = CH  CG = 1  1 = 1
+SABC CB CA 3 3 9
+
+ SCGH = 19  180 = 20 (cm2 )
+
+Vậy SBDEGH = 180 – 40 – 20 = 120 (cm2)
+
+Bài 11. Cho tam giác ABC có diện tích là 180cm2. Biết AB = 3 x BD; EB = EC; AG =
+
+GF = FC. Tính diện tích hình DGFE.
+
+Hướng dẫn:                                      Trang 6
+SADG = AD  AG = 2  1 = 2
+SABC AB AC 3 3 9
+
+ SADG = 29  180 = 40 (cm2 )
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy              BTVN - Quyển 3 – 5G
+
+SCEF = CE  CF = 1  1 = 1
+SABC CB CA 2 3 6
+
+ SCEF = 16  180 = 30 (cm2 )
+
+SBDE = BD  BE = 1  1 = 1
+SABC BA BC 3 2 6
+
+ SBDE = 16  180 = 30 (cm2 )
+
+Vậy SDGFE = 180 – 40 – 30 x 2 = 80 (cm2)
+
+Bài 12. Cho tam giác ABC có diện tích 1440cm2.
+
+Trên các cạnh AB, BC, CA lần lượt lấy các điểm M, N, P sao cho:
+
+AM = 1 AB; BN = 1 BC; CP = 1 CA .
+3                3         3
+
+a) Tính diện tích các tam giác AMP, BMN, CNP.
+
+b) Tính diện tích tam giác MNP.
+
+Hướng dẫn:
+
+a) Nối M với C.
+
+Ta có: SAMC = AM (chung chiều cao hạ từ C xuống AB)
+         SABC AB
+
+SAMP = AP (chung chiều cao hạ từ M xuống AC)
+SAMC AC
+
+Suy ra: SAMC  SAMP = SAMP = AM  AP = 1  2 = 2
+          SABC SAMC SABC AB AC 3 3 9
+
+→ SAMP = 2  SABC = 2  1440 = 320(cm2 )
+   9                9
+
+Chứng minh tương tự ta được: SBMN = BM  BN = 2  1 = 2
+                                          SABC BA BC 3 3 9
+
+ mathx.vn  0984 886 277                                   Trang 7
+MathX – Trung tâm Toán học & Phát triển tư duy                 BTVN - Quyển 3 – 5G
+
+→ SBMN = 29 SABC = 29 1440 = 320(cm2 )
+
+SCNP = CP  CN = 1  2 = 2
+SABC CA CB 3 3 9
+
+→ SCNP = 29 SABC = 29  1440 = 320(cm2 )
+
+Vậy SAMP = SBMN = SCNP = 320 cm2
+b) SMNP = SABC − SAMP − SBMN − SCNP = 1440 − 320  3 = 480cm2
+
+Đáp số: a) SAMP = SBMN = SCNP = 320 cm2
+
+           b) 480cm2
+
+ mathx.vn  0984 886 277                                      Trang 8
+

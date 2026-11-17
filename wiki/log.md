@@ -1968,3 +1968,12 @@ Duyên/Bit tự sửa Doc sau lần ingest đầu (15:12) và hỏi vì sao khô
 ## [2026-11-13] production | Bool: ingest thông báo thi học kỳ I + TKB tay, lịch tuần 16–22/11
 
 Duyên up thông báo ôn tập và lịch thi học kỳ I lớp 2CI3 (Nói từ 25/11, Toán 7/12, Science 8/12, Anh 9/12), báo TIMO vòng quốc gia CN 6/12 và gửi ảnh TKB tay của Bool (tuần 2–8/11). Raw: `raw/bool/2026-11-13-thong-bao-on-thi-hoc-ky-1-2ci3-drive-snapshot.md`, `2026-11-13-bool-tkb-tuan-2-8-11-chup-tay-drive-snapshot.md` (+ ảnh trong `raw/bool/assets/`). Trang [[bool-lich-tuan-2026-11-16]] và trang xem nhanh https://claude.ai/artifact/Q5ATd1AYvKo4hPBMpBpTKq (khuôn lịch Bit 9/11, màu Bool). Đọc ảnh HEIC bằng codec Windows (pip bị chặn). Chờ Duyên: lớp Speaking cô Cathy, kênh Speaking, giờ ngủ, TIMO online hay không, phiếu Science. Chưa dựng chiến lược chi tiết từng môn và game Science.
+
+## [2026-11-13] production | Bit: lich tuan 9-15/11 v6 (T6 tong duyet PET + chua de)
+
+Duyen bao toi T4 11/11 va T5 12/11 Bit chua lam PET, toi T6 13/11 nghi Toan Ba, nho de xuat full skill + chua de. Dung [[bit-lich-tuan-2026-11-09-v6]] (thay v5, v5 chi them dong "Thuc te"): T6 Test 3 full Doc 16:30 / Viet 17:25 / Nghe 18:25, Speaking mock Test 1 luc 19:00 (thay Present), chua de 20:15-21:00 (rut so loi <=3 dong, Writing Duyen chup gui toi cham), ngu 21:30. Bo Viet/Nghe Test 2 (thay bang Test 3). Cho Duyen: gio Bit ve, ai dong giam khao Speaking, anh bai Viet Test 3. Mai thi PET 14/11.
+
+## [2026-11-17] ingest | MathSpace CĐ3: Buổi 3 Tăng cường 5/11 + Buổi 4 12/11 (hình thang) + game thêm 5 chặng
+
+Duyên up 2 folder mới. Raw: `raw/mathspace-cd3/2026-11-17-nguon-tang-cuong-5-11-va-buoi-4-12-11.md` + `assets/b3tc/` (3 ảnh bảng) + `assets/b4/` (9 ảnh vở iPad của Bit 16/11) + 4 PDF MathX (BTVN Tăng cường số 1, GT B3&4, BTVN B3). Folder **lệch quy ước 2 thư mục** (phẳng, không Doc nhận xét cô, buổi 4 không có ảnh bảng); `Buổi 3_29102026` chưa ingest. Wiki: [[bit-mathspace-cd3-hinh-thang-va-on-ti-so-kien-thuc]] + [[bit-mathspace-cd3-buoi-3-4-tang-cuong-tien-do]]. Bài làm thật: BTVN B3 12/12 đúng (tự sửa 80→50, 644→322 quên chia 2; bỏ trống Đáp số bài 10, 12); bài 7–12 buổi 4 khớp MathX (nhiều khả năng chép theo cô). Game "Tinh Vân Tam Giác" version 3, cùng link: thêm 5 chặng (tc1, tc2, ht1, ht2, ht3 — chặng đầu y hệt đề cũ, chặng sau đề mới) bằng module `data-cd3-b34.js`; check-data + verify-b34 (tọa độ) + real-test 9 chặng OK. Chưa thử trên máy Bit.
+

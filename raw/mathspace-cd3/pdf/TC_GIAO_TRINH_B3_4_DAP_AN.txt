@@ -1,0 +1,212 @@
+MathX – Trung tâm Toán học & Phát triển tư duy                Quyển 3 – 5G
+
+                      BUỔI 3 & 4. (Ngày …… tháng …… năm ………)
+                             CÁC BÀI TOÁN VỀ HÌNH THANG
+
+     A. TÓM TẮT LÝ THUYẾT
+1. Hình thang
+
+     ✓ Hình thang ABCD có:
+             + Cạnh đáy AB và cạnh đáy CD. Cạnh bên AD và cạnh bên BC
+             + Hai cạnh đáy là hai cạnh đối diện song song
+
+     ✓ Hình thang có một cặp cạnh đối diện song song
+     ✓ Các loại hình thang:
+
+             + Hình thang vuông là hình thang có một cạnh bên vuông góc với
+     hai đáy của hình thang. Hình thang vuông có hai góc vuông.
+
+             + Hình thang cân là hình thang có 2 cạnh bên bằng nhau.
+
+2. Chu vi và diện tích của hình thang
+
+                           c                          d
+
+✓ Chu vi hình thang bằng tổng độ dài bốn cạnh của hình thang (cùng
+
+đơn vị đo): P = a + b + c + d
+
+✓ Diện tích hình thang: S = (a + b) h
+                                             2
+
+✓ Chiều cao hình thang:     h = S2
+                                   a+b
+
+✓ Tổng hai đáy hình thang: a + b = S  2
+                                                   h
+
+ mathx.vn  0984 886 277                                           Trang 1
+MathX – Trung tâm Toán học & Phát triển tư duy  Quyển 3 – 5G
+
+     B. BÀI TẬP VÍ DỤ
+Ví dụ 1. Một mảnh đất hình thang có đáy nhỏ 30m, đáy lớn bằng 5 đáy nhỏ. Chiều
+
+                                                                                      3
+cao bằng trung bình cộng của hai đáy.
+a) Tính diện tích mảnh đất đó.
+b) Người ta sử dụng 30% diện tích để trồng ngô, 50% diện tích để trồng khoai,
+diện tích còn lại trồng rau. Tính diện tích trồng ngô, diện tích trồng khoai, diện
+tích trồng rau.
+Hướng dẫn
+Đáy lớn của hình thang là: 5 x 30 = 50 (m)
+
+                                     3
+Chiều cao của hình thang là: (30 + 50) : 2 = 40 (m)
+a) Diện tích mảnh đất là: (30 + 50) x 40 : 2 = 1600 (m2)
+b) Diện tích trồng ngô là: 1600 : 100 x 30 = 480 (m2)
+Diện tích trồng khoai là: 1600 : 100 x 50 = 800 (m2)
+Diện tích trồng rau là: 1600 – 480 – 800 = 320 (m2)
+Đáp số: a) 1600 m2
+
+           b) Sngô: 480m2;
+                Skhoa: 800m2;
+                Srau: 320m2
+
+Ví dụ 2. Một mảnh đất hình thang có diện tích là 357m2. Sau khi mở rộng đáy
+nhỏ thêm 3m và đáy lớn thêm 5m thì diện tích tăng thêm 48m2. Tính độ dài mỗi
+đáy của mảnh đất biết ban đầu đáy lớn hơn đáy nhỏ 8,8m.
+Hướng dẫn
+Chiều cao của hình thang là: 48 x 2 : (3 + 5) = 12 (m)
+Tổng đáy nhỏ và đáy lớn ban đầu là: 357 x 2 : 12 = 59,5 (m)
+Độ dài đáy lớn là: (59,5 + 8,8) : 2 = 34,15 (m)
+Độ dài đáy nhỏ là: 34,15 – 8,8 = 25,35 (m)
+Đáp số: đáy lớn 34,15 m;
+
+                đáy nhỏ 25,35 m
+
+ mathx.vn  0984 886 277                       Trang 2
+MathX – Trung tâm Toán học & Phát triển tư duy                     Quyển 3 – 5G
+
+    C. BÀI TẬP VẬN DỤNG
+Bài 1. Một thửa ruộng hình thang có đáy lớn 42m, đáy nhỏ 36m, chiều cao bằng
+trung bình cộng của hai đáy. Tính diện tích hình thang.
+Hướng dẫn:
+Chiều cao hình thang là: (42 + 36) : 2 = 39 (m)
+Diện tích thửa ruộng là: (42 + 36) x 39 : 2 = 1521 (m2)
+Đáp số: 1521m2
+Bài 2. Cho hình thang ABCD có đáy nhỏ AB là 27cm, đáy lớn CD là 48cm. Nếu
+kéo dài đáy nhỏ thêm 5cm thì diện tích của hình thang tăng 40cm2. Tính diện tích
+hình thang đã cho.
+Hướng dẫn:
+
+                                                        Chiều cao hình thang đã cho là:
+                                                        40 x 2 : 5 = 16 (cm)
+                                                        Diện tích hình thang đã cho là:
+                                                        (27 + 48) x 16 : 2 = 600 (cm2)
+                                                        Đáp số: 600cm2
+Bài 3. Một mảnh đất hình thang có tổng hai đáy là 50m. Nếu tăng chiều dài đáy
+bé thêm 4,5m và tăng chiều dài đáy lớn thêm 12,5m (về cùng một phía) thì diện
+tích mảnh đất hình thang sẽ tăng thêm 144,5m2. Tính diện tích mảnh đất hình
+thang lúc đầu.
+Hướng dẫn:
+
+Chiều cao hình thang là: 144,5 x 2 : (4,5 + 12,5) = 17 (m)        Trang 3
+Diện tích mảnh đất hình thang ban đầu là: 50 x 17 : 2 = 425 (m2)
+Đáp số: 425m2
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy                     Quyển 3 – 5G
+
+Bài 4. Cho hình thang ABCD có đáy lớn CD là 20cm, đáy nhỏ AB là 15 cm. M là
+một điểm trên cạnh AB cách B là 5 cm. Nối M với C. Tính diện tích hình thang
+AMCD. Biết diện tích tam giác MBC là 40 cm2.
+Hướng dẫn:
+
+Chiều cao hình thang là: 40 x 2 : 5 = 16 (cm)
+Độ dài đoạn AM là: 15 – 5 = 10 (cm)
+Diện tích hình thang AMCD là: (10 + 20) x 16 : 2 = 240 (cm2)
+Đáp số: 240cm2
+Bài 5. Một thửa ruộng hình thang có diện tích là 361,8 m2. Đáy lớn hơn đáy bé là
+13,5 m. Hãy tính độ dài của mỗi đáy, biết rằng nếu tăng đáy lớn thêm 3,6 m và
+đáy bé tăng 2 m thì diện tích thửa ruộng sẽ tăng thêm 33,6 m2.
+Hướng dẫn:
+
+Chiều cao hình thang có độ dài là: 33,6 x 2 : (2+ 3,6) = 12 (m)  Trang 4
+Tổng đáy lớn và đáy bé là: 361,8 x 2 : 12 = 60,3 (m)
+Đáy lớn có độ dài là: (60,3 + 13,5) : 2 = 36,9 (m)
+Đáy bé có độ dài là: 36,9 – 13,5 = 23,4 (m)
+Đáp số: Đáy lớn: 36,9m
+
+           Đáy nhỏ: 23,4m
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy                  Quyển 3 – 5G
+
+Bài 6. (Tính chất quan trọng của hình thang)
+Cho hình thang ABCD. Hai đường chéo AC và BD cắt nhau tại I. Biết diện tích
+tam giác AIB là 4 cm2, diện tích tam giác CID là 9 cm2.
+a) Tìm các cặp tam giác có diện tích bằng nhau.
+b) Tính diện tích tam giác AID và tam giác BIC.
+c) Tính tỉ số AI và AB .
+
+                 IC CD
+Hướng dẫn:
+
+a) +) SACD = SBCD (chiều cao hạ xuống đáy CD bằng nhau, cạnh CD chung)
+
++) SACD = SAID + SCID; SBCD = SBIC + SCID
+
+Suy ra: SAID = SBIC
+
++) SABD = SAID + SAIB; SABC = SBIC + SAIB
+
+Suy ra: SABD = SABC
+
+b) Gọi diện tích tam giác AID và BIC là n.
+
+Xét tam giác AIB và AID chung đường cao hạ từ A xuống BD
+
+Nên SAIB = IB hay SAIB = IB (1)
+SAID ID              n ID
+
+Tương tự: tam giác BIC và CID chung đường cao hạ từ C xuống BD
+
+Nên SBIC = IB hay n = IB (2)
+SCID ID              SCID ID
+
+Từ (1), (2) => SAIB = n => 4 = n
+                    n SCID n 9
+
+=> n x n = 4 x 9 = 36
+
+=> n = 6
+
+Vậy SADI = SBIC = 6 (cm2)
+
+ mathx.vn  0984 886 277                                                Trang 5
+MathX – Trung tâm Toán học & Phát triển tư duy  Quyển 3 – 5G
+
+c) Ta có: SAID = AI = 6 = 2 (chung chiều cao hạ từ D xuống AC)
+            SDIC IC 9 3
+           SABC = AB = SAIB + SBIC = 4 + 6 = 10 = 2 (chiều cao hạ từ A xuống đáy CD
+           SADC CD SAID + SDIC 6 + 9 15 3
+
+bằng chiều cao hạ từ C xuống đáy AB)
+
+Đáp số: a) SACD = SBCD; SAID = SBIC; SABD = SABC
+           b) 6cm2
+           c) AI = 2 ; AB = 2
+               IC 3 CD 3
+
+Bài 7. Cho hình thang ABCD có đáy nhỏ AB. Hai đường chéo AC, BD cắt nhau tại
+O. Biết diện tích tam giác AOB là 15 cm2, diện tích tam giác BOC là 30 cm2.
+a) Tính diện tích tam giác AOD và DOC.
+b) Tính diện tích hình thang ABCD.
+c) Tính tỉ số AB .
+
+                 CD
+Hướng dẫn:
+
+a) SACD = SBCD (chiều cao hạ xuống đáy CD bằng nhau, cạnh CD chung)  Trang 6
+SACD = SAOD + SDOC
+SBCD = SBOC + SDOC
+Suy ra: SAOD = SBOC = 30cm2
+Lại có: SAOB = OA = 15 = 1 (chung chiều cao kẻ từ B xuống AC)
+
+         SBOC OC 30 2
+         SAOD = OA = 1 (chung chiều cao kẻ từ D xuống AC)
+         SDOC OC 2
+Suy ra: SDOC = 2 x SAOD = 2 x 30 = 60 (cm2)
+
+ mathx.vn  0984 886 277
+

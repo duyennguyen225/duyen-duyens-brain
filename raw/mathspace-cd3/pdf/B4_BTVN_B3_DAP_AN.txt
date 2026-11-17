@@ -1,0 +1,200 @@
+MathX – Trung tâm Toán học & Phát triển tư duy                BTVN - Quyển 3 – 5G
+
+                BUỔI 3. (Ngày …… tháng …… năm ………)
+
+                CÁC BÀI TOÁN VỀ HÌNH THANG (PHẦN 1)
+
+I. Điền đáp án
+
+STT                        Đề bài                                   Đáp số
+                                                                   a) 50 cm2
+     Tính diện tích hình thang, biết:                              b) 84 m2
+
+     a) Độ dài hai đáy lần lượt là 12cm và 8cm; chiều cao là        B. 18cm
+
+     5cm.                                                          10 000 m2
+
+      b) Độ dài hai đáy lần lượt là 9,4m và 6,6m; chiều cao là      30 cm2
+1
+
+      10,5m.
+
+     Hướng dẫn:
+
+     a) Diện tích hình thang là: (12 + 8) × 5 : 2 = 50 (cm2)
+
+     b) Diện tích hình thang là: (9,4 + 6,6) x 10,5 : 2 = 84 (m2)
+
+     (Marie Curie 2019 – 2020)
+
+     Một hình thang có đáy lớn dài 14cm, đáy bé dài 11cm,
+
+     diện tích bằng 225cm2. Chiều cao của hình thang đó là:
+
+2 A. 16cm        B. 18cm            C. 10cm D. 9cm
+
+     Hướng dẫn:
+
+     Chiều cao của hình thang đó là:
+
+     225 × 2 : (14 + 11) = 18 (cm)
+
+     Một thửa ruộng hình thang có độ dài hai đáy lần lượt
+
+     là 110m và 90m. Chiều cao bằng trung bình cộng của
+
+      hai đáy. Tính diện tích thửa ruộng đó.
+3
+
+      Hướng dẫn:
+
+     Chiều cao hình thang là: (110 + 90) : 2 = 100 (m)
+
+     Diện tích hình thang là: (110 + 90) × 100 : 2 = 10 000 (m2)
+
+     Một hình thang có tổng độ dài hai đáy là 40cm và diện
+
+     tích là 200cm2. Người ta kéo dài đáy lớn thêm 6cm. Hỏi
+
+      diện tích tăng thêm bao nhiêu?
+4
+
+      Hướng dẫn:
+
+     Chiều cao hình thang là: 200 × 2 : 40 = 10 (cm)
+
+     Diện tích phần tăng thêm là: 6 × 10 : 2 = 30 (cm2)
+
+ mathx.vn  0984 886 277                                          Trang 1
+MathX – Trung tâm Toán học & Phát triển tư duy              BTVN - Quyển 3 – 5G
+
+   (LTV 2013-2014)
+
+   Một hình thang có diện tích 50m2, có đáy lớn bằng 13m
+
+5  và có chiều cao bằng 5m. Hãy tính độ dài đáy nhỏ?          7 m
+
+   Hướng dẫn:
+
+   Tổng hai đáy của hình thang là: (50 × 2) : 5 = 20 (m)
+
+   Độ dài đáy bé là: 20 – 13 = 7 (m)
+
+   Cho hình thang ABCD có đáy nhỏ AB là 18cm, đáy lớn
+
+   CD là 28cm. Nếu kéo dài đáy lớn thêm 6cm thì diện tích
+
+      của hình tăng 42cm2. Tính diện tích hình thang đã cho.  322 cm2
+6
+
+      Hướng dẫn:
+
+   Chiều cao hình thang là: 42 × 2 : 6 = 14 (cm)
+
+   Diện tích hình thang là: (18 + 28) × 14 : 2 = 322 (cm2)
+
+   Một hình thang có diện tích 60m2, hiệu của hai đáy bằng
+
+   4m. Hãy tính độ dài mỗi đáy, biết rằng nếu đáy lớn tăng
+
+   thêm 2m thì diện tích hình thang sẽ tăng thêm 6m2.
+
+      Hướng dẫn:                                              Đáy lớn: 12m
+7                                                              Đáy bé: 8m
+
+      Chiều cao hình thang là: 6 × 2 : 2 = 6 (m)
+
+   Tổng độ dài 2 đáy là: 60 × 2 : 6 = 20 (m)
+
+   Độ dài đáy lớn là: (20 + 4) : 2 = 12 (m)
+
+   Độ dài đáy bé là: 20 – 12 = 8 (m)
+
+   (LTV 2011-2012)
+
+   Cho hình thang ABCD có đáy lớn CD dài gấp hai lần
+
+   đáy nhỏ AB. Nếu hình thang đó có diện tích bằng 63 m2
+
+   thì diện tích tam giác ABC bằng bao nhiêu?
+
+   Hướng dẫn:
+
+8                                                             21 m2
+
+          Gọi E là trung điểm của DC.                              Trang 2
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+          SADE = SAEC = SABC = 1 SABCD (vì 3 tam giác có chiều cao
+                                     3
+
+          bằng nhau và độ dài đáy bằng nhau)
+          Suy ra: SADE = SAEC = SABC = 63 : 3 = 21 (m2)
+II. Trình bày chi tiết lời giải
+Bài 9. Bác An có mảnh đất hình thang, đáy lớn dài 42m, đáy bé bằng 2 đáy lớn,
+
+                                                                                               3
+chiều cao bằng trung bình cộng hai đáy. Tính diện tích mảnh đất.
+Hướng dẫn:
+Đáy bé của mảnh đất là:
+
+     42  2 = 28(m)
+
+              3
+Chiều cao mảnh đất là:
+
+         (42 + 28) : 2 = 35 (m)
+Diện tích mảnh đất là:
+
+         (42 + 28) x 35 : 2 = 1225 (m2)
+Đáp số: 1225m2
+Bài 10. (Thanh Xuân 2023 – 2024)
+Một mảnh vườn hình thang vuông có đáy bé bằng 3 đáy lớn. Nếu tăng đáy bé
+
+                                                                       5
+lên 6m thì mảnh vườn đó thành hình vuông. Tính diện tích mảnh vườn ban đầu.
+Hướng dẫn:
+Tăng đáy bé lên 6m thì được hình vuông suy ra đáy lớn hơn đáy bé 6m và đáy lớn
+bằng chiều cao.
+Độ dài đáy bé là:
+
+        6 : (5 – 3) × 3 = 9 (m)
+Đáy lớn hay chiều cao hình thang là:
+
+        9 + 6 = 15 (m)
+Diện tích mảnh vườn ban đầu là:
+
+        (9 + 15) × 15 : 2 = 180 (m2)
+Đáp số: 180m2
+
+ mathx.vn  0984 886 277                       Trang 3
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+Bài 11. Một thửa ruộng hình thang có trung bình cộng 2 đáy là 32m. Nếu đáy lớn
+tăng 16m, đáy nhỏ tăng 10m thì diện tích thửa ruộng sẽ tăng thêm 130m2. Tính
+diện tích thửa ruộng đó.
+Hướng dẫn:
+
+Chiều cao của thửa ruộng hình thang là: 130 × 2 : (10 + 16) = 10 (m)
+Diện tích của thửa ruộng khi không mở rộng là: 32 × 10 = 320 (m2)
+Đáp số: 320 m2
+Bài 12. Cho hình thang ABCD có đáy lớn CD là 28cm, đáy nhỏ AB là 16cm. M là
+một điểm trên cạnh AB cách B là 8cm. Nối M với C. Tính diện tích hình thang
+AMCD. Biết diện tích tam giác MBC là 48cm2.
+
+Hướng dẫn:                                      Trang 4
+Chiều cao hình thang là:
+
+        48 × 2 : 8 = 12 (cm)
+Độ dài AM là:
+
+        16 – 8 = 8 (cm)
+Diện tích hình thang AMCD là:
+
+        (8 + 28) × 12 : 2 = 216 (cm2)
+Đáp số: 216cm2
+
+ mathx.vn  0984 886 277
+
