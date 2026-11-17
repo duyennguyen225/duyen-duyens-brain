@@ -2007,3 +2007,7 @@ Môn Science của Bool chưa từng ingest dù dữ liệu có trên Drive từ
 
 ## [2026-11-17] production | Bool: chiến lược ôn HK1 Cam + lịch tuần 16/11 bản 2 + đề xuất hệ thống game
 Theo yêu cầu Duyên (focus 3 môn Cam, TIMO trùng, giữ Toán–Văn, đích TOP 1% NSS). Duyên chốt: TIMO offline sáng CN 6/12; ngủ 22h; Tết DL chỉ nghỉ 1/1 nên Toán–Văn thi sớm nhất T2 4/1/2027 (sửa luôn demo của Bit). Trang [[bool-chien-luoc-on-hk1-cam-17-11-9-12]] (5 pha, phân bổ khối, Sổ lỗi ngớ ngẩn, phân vai agent, mục 10b đề xuất game chờ duyệt) + [[bool-lich-tuan-2026-11-16-v2]] (bản 1 giữ nguyên), Artifact https://claude.ai/artifact/EUp5JQsc6jFz52gJT9RJM6 (Sonnet dựng, chưa thử 400px/dark). Phát hiện Science bị bỏ sót qua 3 phiên → tầng 3: skill `bool-ingest-tuan` mục 1 bắt buộc liệt kê mọi folder môn trước khi kết luận thiếu dữ liệu. Opus soát ingest Science: tổng điểm khớp 169/194, sửa câu mơ hồ về kẹp giấy trong snapshot.
+
+## [2026-11-17] production | Chiến lược sử dụng game ôn HK1 (lộ trình dựng, người làm, giờ chơi)
+
+Duyên nhờ chiến lược dùng game hiệu quả. Trang [[bit-chien-luoc-su-dung-game-on-hk1]]: 7 nguyên tắc (1 chặng 15–20'/khối, đúng vòng/chế độ, lặp sau 2 và 6 ngày, ngưỡng 80%/65%, game giải trí tách khỏi game ôn), bảng ai làm gì, lộ trình dựng 10 mốc, giờ chơi từng ngày trên lịch Bit; Artifact lịch tổng quan cập nhật version 2.
