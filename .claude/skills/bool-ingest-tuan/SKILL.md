@@ -15,6 +15,10 @@ Bool (Nhật Linh, 7 tuổi, lớp 2CI3 Nguyễn Siêu, Cambridge Stage 2). Dùn
 - `Nội dung, Kiến thức\Kiến Thức Tuần\Tuần N_<ngày>\` — 4 ảnh `W<N>_1..4.jpg` chụp màn hình Excel của trường (cột: Môn · Từ vựng/Ngữ pháp · Sách · Yêu cầu giáo viên · Kế hoạch tuần tiếp theo). Đây là **nguồn quyết định phạm vi ôn**, luôn ingest đầu tiên.
 - `English\`, `Science\Sách Science\`, `Đạo Đức_…` — các môn khác (chưa có quy trình riêng; dùng cùng khung).
 
+**Bắt buộc mỗi lần ingest HOẶC dựng lịch/chiến lược cho Bool (chốt 17/11/2026)**: liệt kê **mọi folder môn** dưới `Bool/2CI3` (`find "G:/My Drive/Bool/2CI3" -maxdepth 2 -type d`) và đối chiếu với `raw/bool/` + `git log --grep`. Môn/folder nào có file trên Drive mà vault chưa có snapshot thì ghi rõ "chưa ingest" và đề xuất ingest. **Không được kết luận "chưa có dữ liệu" nếu chưa mở folder.**
+Lý do: Science (sách từ 1/11, phiếu W8–9 từ 8/11) bị bỏ sót qua 3 phiên. Phiên 13/11 còn hỏi Duyên xin phiếu Science trong khi phiếu đã nằm sẵn trên Drive; Duyên phải tự chỉ ra.
+Verify: báo cáo đầu phiên có bảng "folder → đã ingest đến ngày nào".
+
 Hỏi/ghi mỗi lần: file nào mới (so `modifiedTime`, quét đệ quy)? Phiếu nào chưa chấm (ô điểm trống)? Phiếu thiếu trang? Bảng tuần có mâu thuẫn với sách không (tuần 8: bảng ghi "Unit 6 Time + Unit 7 Money", sách/phiếu là Unit 6 Money, Unit 7 Time → coi là nhầm thứ tự, ghi vào wiki)?
 
 ## 2. Cách đọc (chi tiết kỹ thuật ở skill `drive-doc-ghi-nguon`)
