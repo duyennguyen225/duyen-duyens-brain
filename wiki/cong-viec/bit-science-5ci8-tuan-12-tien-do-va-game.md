@@ -35,6 +35,12 @@ Cô đang test tốc độ lớp Bit: **phiếu Unit 1 = 58 điểm trong 15 ph�
 | 4 chặng Level Up (20 câu) | — | 10' mỗi chặng (30 giây/câu: câu nghĩ + đọc bảng) |
 Cách hoạt động: đồng hồ đếm ngược ở thanh trên màn một câu (vàng khi còn ≤1', đỏ "Quá giờ +" khi hết); **giờ mềm** — hết giờ vẫn làm tiếp (không khoá Next), nhưng kết quả ghi **"đúng trong giờ"** (chỉ các câu đúng được trả lời trước giờ) bên cạnh điểm thường; chỉ chạy khi đang ở màn một câu và tạm dừng khi rời tab; nút **"Tính giờ"** bật/tắt (tắt để ôn thoải mái). Giờ + dùng bao nhiêu + đúng trong giờ nằm trong lịch sử và bản "Sao chép kết quả". Để đo "đạt nhịp cô thử" nên chơi 3 chặng U1 liền nhau, bật giờ. Kiểm: check-data (tổng 3 chặng U1 = 15'), real-test (đếm ngược, quá giờ, chốt lượt chỉ tính câu trước giờ, tắt giờ). Link cùng, version 2.
 
+## Chế độ Thi vs Ôn + đồng hồ góc phải (v3, 17/11 theo Duyên)
+- Duyên hỏi: đã chia nhỏ chặng thì nên **làm hết rồi mới chấm** → đồng ý. Mặc định **Chế độ Thi**: trả lời chỉ được lưu (đổi được tới khi nộp), không hiện đúng/sai, không ngọc, không lời giải giữa chừng; ô gõ tự lưu khi gõ, Enter = lưu + câu kế. **"Nộp bài & chấm"** (ở danh sách chặng, bấm 2 lần) chấm cả chặng một lượt rồi mở màn kết quả có **"Chấm từng câu"**: câu sai/chưa làm mở sẵn (Bit chọn/gõ gì, đáp án, lời giải, nguồn), câu đúng thu gọn; ngọc cộng lúc nộp.
+- Nút **"Chế độ: Thi/Ôn"** ở thanh trên: Ôn = kiểu cũ (chấm + giải thích từng câu, hợp khi học lại chỗ sai). Nên: làm Thi để đo nhịp, rồi xem "Chấm từng câu", câu sai làm lại ở chế độ Ôn.
+- **Đồng hồ** to (icon + 28px, viền vàng phát sáng) cố định **góc trên bên phải**, vàng nhấp nháy khi còn ≤1', đỏ "+mm:ss" khi quá giờ; dừng đếm khi đã làm hết câu của chặng.
+- Verify (real-test): đồng hồ nổi đúng góc, thi không lộ đúng/sai, điểm/ngọc = 0 trước nộp, đổi đáp án được, nộp → điểm = số câu đúng, đủ mục chấm từng câu, không tràn ngang ở 400px. Link cùng, version 3.
+
 ## Verify
 `node tools/check-data.js` → **khớp 100%** khoá phiếu (53 + 51 pid), số câu Unit 1/Unit 2 đủ, tính lại bằng máy 6 câu đọc bảng (tăng nhịp tim, thứ tự nóng chảy, dẫn nhiệt/điện, khảo sát, hoà tan, bảng trà), đáp án mc phân bố 33/34/23/24 (đã xáo cố định để không dồn ở A — lỗi lần đầu chạy). `node tools/real-test.js 400` (headless Chrome): mọi câu đúng/sai, gõ HOA + dấu chấm, Next không khoá, ngọc = số câu đúng, lịch sử không ghi đè, reload, không lỗi JS; ảnh chụp bảng số liệu và trang chủ đã xem. **Chưa nghe nhạc bằng tai, chưa thử trên máy Bit.**
 

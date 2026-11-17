@@ -1984,3 +1984,7 @@ Duyên up folder `Bit/5CI8_Science/Week 12` (13 ảnh phiếu ôn HK1) + chỉ S
 ## [2026-11-17] production | Game Science Quark: thêm đồng hồ từng chặng (v2)
 
 Duyên nhắc game chưa setup time; cô test tốc độ Unit 1 (58 điểm/15'). Giờ chia theo điểm phiếu: U1 5'+4'+6' = 15'; U2 4'+4,5'+3'; level up 10'. Giờ mềm + 'đúng trong giờ' + nút Tính giờ; chi tiết ở [[bit-science-5ci8-tuan-12-tien-do-va-game]].
+
+## [2026-11-17] production | Game Science Quark v3: Chế độ Thi (nộp bài mới chấm) + đồng hồ góc phải
+
+Duyên đề xuất chấm sau khi làm hết chặng và đồng hồ nổi bật hơn. Thêm Chế độ Thi/Ôn, màn 'Chấm từng câu', đồng hồ cố định góc trên phải; chi tiết ở [[bit-science-5ci8-tuan-12-tien-do-va-game]].

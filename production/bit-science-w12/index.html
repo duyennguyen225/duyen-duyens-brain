@@ -31,10 +31,21 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .btn.big{width:100%;font-size:19px;min-height:56px;margin-top:10px}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
 .tog{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px;min-height:40px;color:var(--muted)}
-.clk{display:inline-flex;align-items:baseline;gap:6px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;color:var(--ink);min-height:40px}
-.clk small{font-weight:500;font-size:12px;color:var(--muted)}
-.clk.low{color:var(--gold);border-color:var(--gold)}
-.clk.over{color:#fff;background:var(--red);border-color:var(--red)}
+.clk{position:fixed;top:max(8px,env(safe-area-inset-top,0px));right:max(10px,env(safe-area-inset-right,0px));z-index:40;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:16px;border:2px solid var(--gold);background:var(--surface);font-weight:800;font-size:28px;line-height:1;font-variant-numeric:tabular-nums;color:var(--ink);box-shadow:0 0 22px -2px rgba(255,201,64,.65),0 6px 18px rgba(0,0,0,.45)}
+.clk svg{width:30px;height:30px;color:var(--gold)}
+.clk small{font-weight:600;font-size:12px;color:var(--muted)}
+.clk.low{color:var(--gold);animation:clkp 1s ease-in-out infinite}
+.clk.over{color:#fff;background:var(--red);border-color:#fff;box-shadow:0 0 24px rgba(255,90,95,.8)}
+.clk.over svg,.clk.over small{color:#fff}
+@keyframes clkp{50%{box-shadow:0 0 30px 2px rgba(255,201,64,.95)}}
+@media (prefers-reduced-motion:reduce){.clk.low{animation:none}}
+@media (max-width:520px){.clk{font-size:25px;padding:7px 11px 7px 8px}.clk svg{width:26px;height:26px}.clk small{display:none}.top.hasclk{padding-right:150px}.tog{padding:6px 9px;font-size:13px;min-height:34px}}
+.top.hasclk{padding-right:175px}
+.opt.sel{border-color:var(--ac);background:rgba(255,255,255,.08);box-shadow:0 0 0 2px var(--ac) inset}
+.tile.pend{border-color:var(--ac);color:var(--ac)}
+details.rv{background:var(--ground);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+details.rv.ok{border-color:var(--green)}details.rv.no{border-color:var(--red)}
+details.rv summary{cursor:pointer;padding:4px 0}
 .tog.on{color:var(--gold);border-color:var(--gold);box-shadow:0 0 14px -4px rgba(255,201,64,.6)}
 .panel{background:linear-gradient(160deg,var(--surface),var(--ground2));border:1px solid var(--line);border-radius:20px;padding:16px;margin:14px 0}
 .panel.glow{border-color:var(--ac);box-shadow:var(--gs)}
@@ -114,7 +125,7 @@ const KEY = "bit.science.w12.v1";
 const app = document.getElementById("app");
 const K = window.BitKit, Snd = K.Sound, burst = K.makeBurst("fx");
 if (Snd.setTrack) Snd.setTrack("quest");
-const blank = () => ({ gems: {}, ch: {}, timer: true });
+const blank = () => ({ gems: {}, ch: {}, timer: true, mode: "exam" });
 let S = (() => { try { const r = localStorage.getItem(KEY); if (r) { const o = JSON.parse(r); if (o && typeof o === "object") return Object.assign(blank(), o); } } catch (e) {} return blank(); })();
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
 function chState(id) { const c = (S.ch[id] = S.ch[id] || { hist: [], cur: null }); if (!c.cur) c.cur = { t: Date.now(), items: {}, used: 0 }; if (!c.hist) c.hist = []; return c; }
@@ -138,9 +149,18 @@ const answerOf = it => it.k === "mc" ? "ABCDEF"[it.c] + ". " + optTxt(it.o[it.c]
 // ---------- điểm số ----------
 function totals(ch, cur) {
   let e = 0, max = 0, done = 0;
-  ch.items.forEach(it => { max += it.max; const r = cur.items[it.id]; if (r && r.done) { e += r.e; done++; } });
+  ch.items.forEach(it => { max += it.max; const r = cur.items[it.id]; if (r && (r.done || r.pend)) done++; if (r && r.done) e += r.e; });
   return { e, max, done, n: ch.items.length, s10: max ? Math.round(e / max * 1000) / 100 : 0 };
 }
+// Chế độ THI: trả lời chỉ được ghi lại (đổi được), chưa chấm; "Nộp bài" chấm cả chặng một lượt.
+function gradeAll(ch, cur) {
+  let n = 0;
+  ch.items.forEach(it => { const r = cur.items[it.id]; if (!r || r.done || !r.pend) return;
+    r.e = it.k === "mc" ? (r.pick === it.c ? 1 : 0) : (it.accept.some(a => norm(a) === norm(r.val || "")) ? 1 : 0);
+    r.done = true; if (r.e) { r.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1; n++; } });
+  return n;
+}
+function saveFill(v) { const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return; const raw = String(v).trim(); if (raw) { rec.pend = true; rec.val = raw; rec.at = usedOf(chState(ch.id)); } else { rec.pend = false; rec.val = ""; } save(); }
 function award(it, rec) {
   if (rec.gem || !rec.e) return;
   rec.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1;
@@ -158,7 +178,7 @@ const usedOf = c => (c.cur && c.cur.used) || 0;
 function clockHtml() {
   if (!S.timer || view.v !== "item") return "";
   const ch = chOf(view.id), c = chState(ch.id), left = limitOf(ch) - usedOf(c), over = left < 0;
-  return `<span class="clk ${over ? "over" : left <= 60 ? "low" : ""}" id="clk">${over ? "Quá giờ +" + mmss(left) : "⏱ " + mmss(left)} <small>/ ${mmss(limitOf(ch))}</small></span>`;
+  return `<span class="clk ${over ? "over" : left <= 60 ? "low" : ""}" id="clk">${K.icon("clock", 2.4)}<span class="t">${over ? "+" + mmss(left) : mmss(left)}</span><small>${over ? "quá giờ" : "/ " + mmss(limitOf(ch))}</small></span>`;
 }
 let warned = {};
 function tickTimer() {
@@ -172,7 +192,7 @@ function tickTimer() {
   if (c.cur.used % 5 === 0) save();
 }
 setInterval(tickTimer, 1000);
-const hdr = (right) => `<div class="top"><div><div class="title">Trạm Thí Nghiệm Quark</div><div class="sub">Science lớp 5CI8 · ôn thi học kỳ I · Unit 1 + Unit 2 · phiếu Week 12</div></div><div class="tools">${right || ""}${clockHtml()}<button class="tog ${S.timer ? "on" : ""}" onclick="S.timer=!S.timer;save();render()">Tính giờ</button><button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+const hdr = (right) => `<div class="top ${view.v === "item" && S.timer ? "hasclk" : ""}">${clockHtml()}<div><div class="title">Trạm Thí Nghiệm Quark</div><div class="sub">Science lớp 5CI8 · ôn thi học kỳ I · Unit 1 + Unit 2 · phiếu Week 12</div></div><div class="tools">${right || ""}<button class="tog ${S.timer ? "on" : ""}" onclick="S.timer=!S.timer;save();render()">Tính giờ</button><button class="tog on" onclick="S.mode=S.mode==='exam'?'learn':'exam';save();armed=false;render()">${S.mode === "exam" ? "Chế độ: Thi" : "Chế độ: Ôn"}</button><button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
 
 // ---------- Trang chủ ----------
 function vHome() {
@@ -198,13 +218,13 @@ function vHome() {
 // ---------- Danh sách câu trong chặng ----------
 function vCh() {
   const ch = chOf(view.id), c = chState(ch.id), t = totals(ch, c.cur);
-  const secs = ch.sections.map(([name, a, b]) => `<div class="sec">${esc(name)}</div><div class="tiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; return `<button class="tile ${d ? (r.e ? "done" : "bad") : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (r.e ? "đúng" : "sai") : it.k === "mc" ? "chọn" : "gõ"}</small></button>`; }).join("")}</div>`).join("");
+  const secs = ch.sections.map(([name, a, b]) => `<div class="sec">${esc(name)}</div><div class="tiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; const pd = !d && r && r.pend; return `<button class="tile ${d ? (r.e ? "done" : "bad") : pd ? "pend" : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (r.e ? "đúng" : "sai") : pd ? "đã làm" : it.k === "mc" ? "chọn" : "gõ"}</small></button>`; }).join("")}</div>`).join("");
   const hist = c.hist.length ? `<div class="hist">${c.hist.map((h, i) => `<div>Lần ${i + 1} · ${dstr(h.ts)} · đúng ${fmt(h.e)}/${h.max} = <b>${fmt(h.s10)}/10</b> (${h.done}/${h.total} câu)</div>`).join("")}</div>` : `<div class="meta">Chưa có lượt nào được chốt.</div>`;
   return hdr(`<button class="tog" onclick="go('home')">← Trang chủ</button>`) + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac);font-size:24px">${esc(ch.name)}</h2><div class="meta">${esc(ch.date)}</div><p>${esc(ch.blurb)}</p>${S.timer ? `<div class="meta">⏱ Giờ quy định: <b>${mmss(limitOf(ch))}</b> (${ch.items.length} câu) · đã dùng lượt này: ${mmss(usedOf(c))}. Giờ chỉ chạy khi đang ở màn một câu; hết giờ vẫn làm tiếp được.</div>` : ""}
-    <div class="bar"><i style="width:${t.done / t.n * 100}%"></i></div><div style="margin-top:6px">Lượt này: <b>${t.done}/${t.n}</b> câu · đúng <b>${fmt(t.e)}</b>${t.done ? ` = <b>${fmt(t.s10)}/10</b>` : ""}</div>${hist}</div>
+    <div class="bar"><i style="width:${t.done / t.n * 100}%"></i></div><div style="margin-top:6px">Lượt này: đã làm <b>${t.done}/${t.n}</b> câu${S.mode === "exam" ? " · <span class='meta'>Chế độ Thi: chưa chấm cho tới khi nộp bài</span>" : ` · đúng <b>${fmt(t.e)}</b>${t.done ? ` = <b>${fmt(t.s10)}/10</b>` : ""}`}</div>${hist}</div>
     ${secs}
-    <div class="panel" style="margin-top:18px"><div class="meta">Chốt lượt = ghi lại điểm lượt này vào lịch sử rồi mở lượt mới (lịch sử không bị ghi đè). Câu chưa làm tính 0 điểm.</div>
-    <button class="btn big" onclick="finishAttempt('${ch.id}')">${armed ? "Chắc chắn? Bấm lần nữa để chốt" + (t.done < t.n ? " (còn " + (t.n - t.done) + " câu chưa làm)" : "") : "Chốt điểm lượt này"}</button></div></div>`;
+    <div class="panel" style="margin-top:18px"><div class="meta">Nộp bài = chấm cả chặng một lượt (hiện đúng/sai + đáp án từng câu), ghi vào lịch sử rồi mở lượt mới (lịch sử không bị ghi đè). Câu chưa làm tính 0 điểm.</div>
+    <button class="btn big" onclick="finishAttempt('${ch.id}')">${armed ? "Chắc chắn? Bấm lần nữa để nộp" + (t.done < t.n ? " (còn " + (t.n - t.done) + " câu chưa làm)" : "") : "Nộp bài & chấm"}</button></div></div>`;
 }
 
 // ---------- Màn một câu ----------
@@ -213,41 +233,45 @@ function vItem() {
   const src = it.src === "own" ? `<span class="badge ai">Câu mới (vault soạn từ SGK Cambridge LB6 + khung chương trình)</span>` : it.src === "sug" ? `<span class="badge ai">Đề của phiếu · đáp án vault suy (cô chưa có dấu)</span>` : `<span class="badge ok">Giống hệt phiếu · đáp án theo phiếu cô chấm</span>`;
   const G = GEMS[it.g];
   const gemBox = rec.done && rec.e ? `<div class="gemget" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">Nhận Châu Ngọc ${esc(G.name)}</b><div class="meta">${esc(G.why)}</div></div></div>` : `<div class="gemget pending" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">${rec.done ? "Câu này chưa được ngọc — làm lại ở lượt sau nhé" : "Trả lời đúng → Châu Ngọc " + esc(G.name)}</b><div class="meta">${esc(G.why)}</div></div></div>`;
+  const EX = S.mode === "exam" && !rec.done, gemShow = EX ? "" : gemBox;
   let body = "";
   if (it.k === "mc") {
-    body = it.o.map((o, i) => { let cl = ""; if (rec.done) cl = i === it.c ? "right" : i === rec.pick ? "wrong" : ""; return `<button class="opt ${cl}" ${rec.done ? "disabled" : ""} onclick="answerMC(${i})"><b>${"ABCDEF"[i]}</b>${T(optTxt(o))}</button>`; }).join("");
+    body = it.o.map((o, i) => { let cl = ""; if (rec.done) cl = i === it.c ? "right" : i === rec.pick ? "wrong" : ""; else if (rec.pend && rec.pick === i) cl = "sel"; return `<button class="opt ${cl}" ${rec.done ? "disabled" : ""} onclick="answerMC(${i})"><b>${"ABCDEF"[i]}</b>${T(optTxt(o))}</button>`; }).join("");
     if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng — đáp án là " + "ABCDEF"[it.c] + "."}</b><br>${T(it.why)}</div>`;
   } else {
     const cl = rec.done ? (rec.e ? "right" : "wrong") : "";
-    body = `${it.hint ? `<div class="meta">${esc(it.hint)}</div>` : ""}<input type="text" id="fi" class="${cl}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ đáp án bằng tiếng Anh" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} onkeydown="if(event.key==='Enter')answerFill()">
-      ${rec.done ? "" : `<button class="btn big" onclick="answerFill()">Kiểm tra</button>`}`;
+    body = `${it.hint ? `<div class="meta">${esc(it.hint)}</div>` : ""}<input type="text" id="fi" class="${cl}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ đáp án bằng tiếng Anh" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} oninput="saveFill(this.value)" onkeydown="if(event.key==='Enter')answerFill()">
+      ${rec.done ? "" : `<button class="btn big" onclick="answerFill()">${EX ? "Lưu & câu tiếp" : "Kiểm tra"}</button>`}`;
     if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng."}</b> Đáp án: <b>${esc(it.accept[0])}</b>${altHtml(it)}<br>${T(it.why)}</div>`;
   }
   const last = view.i === ch.items.length - 1;
   return hdr(`<button class="tog" onclick="go('ch','${ch.id}')">← Danh sách</button>`) + `<div style="${theme(ch.color)}"><div class="panel glow">
     <div class="qhead"><b style="color:var(--ac)">${esc(ch.short)} · câu ${it.n}/${ch.items.length}</b><span class="meta">${esc(sec ? sec[0] : "")}</span></div>
-    ${it.ref ? `<div class="meta">${esc(it.ref)}</div>` : ""}<div style="margin-top:4px">${src}</div>
-    ${it.ctx ? `<div class="ctx">${T(it.ctx)}</div>` : ""}<div class="qtxt">${T(it.q)}</div>${it.svg ? `<div class="fig">${it.svg}</div>` : ""}${body}${gemBox}</div></div>
-    <div class="nav" style="${theme(ch.color)}"><div class="in"><button class="btn ghost" ${view.i ? "" : "disabled"} onclick="go('item','${ch.id}',${view.i - 1})">← Câu trước</button><button class="btn" onclick="${last ? `go('ch','${ch.id}')` : `go('item','${ch.id}',${view.i + 1})`}">${last ? "Về danh sách" : "Câu tiếp →"}</button></div></div>`;
+    ${it.ref && !EX ? `<div class="meta">${esc(it.ref)}</div>` : ""}${EX ? `<div class="meta">${rec.pend ? "✔ Đã lưu đáp án — chưa chấm, đổi được tới khi nộp bài." : "Chế độ Thi: làm hết rồi nộp bài mới chấm."}</div>` : ""}<div style="margin-top:4px">${src}</div>
+    ${it.ctx ? `<div class="ctx">${T(it.ctx)}</div>` : ""}<div class="qtxt">${T(it.q)}</div>${it.svg ? `<div class="fig">${it.svg}</div>` : ""}${body}${gemShow}</div></div>
+    <div class="nav" style="${theme(ch.color)}"><div class="in"><button class="btn ghost" ${view.i ? "" : "disabled"} onclick="go('item','${ch.id}',${view.i - 1})">← Câu trước</button><button class="btn" onclick="${last ? `go('ch','${ch.id}')` : `go('item','${ch.id}',${view.i + 1})`}">${last ? (EX ? "Danh sách & nộp bài" : "Về danh sách") : "Câu tiếp →"}</button></div></div>`;
 }
 
 // ---------- hành động trong một câu ----------
 function cur() { const ch = chOf(view.id); return [ch, ch.items[view.i]]; }
 function answerMC(i) {
   const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  if (S.mode === "exam") { rec.pend = true; rec.pick = i; rec.at = usedOf(chState(ch.id)); save(); render(); return; }
   rec.done = true; rec.at = usedOf(chState(ch.id)); rec.pick = i; rec.e = i === it.c ? 1 : 0; Snd.play(rec.e ? "right" : "wrong"); award(it, rec); save(); render();
 }
 function answerFill() {
   const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
   const raw = (document.getElementById("fi").value || "").trim(); if (!raw) { toast("Gõ đáp án trước đã nhé"); return; }
+  if (S.mode === "exam") { rec.pend = true; rec.val = raw; rec.at = usedOf(chState(ch.id)); save(); if (view.i < ch.items.length - 1) go("item", ch.id, view.i + 1); else render(); return; }
   const ok = it.accept.some(a => norm(a) === norm(raw));
   rec.done = true; rec.at = usedOf(chState(ch.id)); rec.val = raw; rec.e = ok ? 1 : 0; Snd.play(ok ? "right" : "wrong"); award(it, rec); save(); render();
 }
 
 // ---------- chốt lượt ----------
 function finishAttempt(id) {
-  const ch = chOf(id), c = chState(id), t = totals(ch, c.cur);
+  const ch = chOf(id), c = chState(id);
   if (!armed) { armed = true; render(); return; }
+  gradeAll(ch, c.cur); const t = totals(ch, c.cur);
   const s10all = t.n ? Math.round(t.e / t.n * 1000) / 100 : 0;   // chấm trên TOÀN BỘ câu của chặng (câu chưa làm = 0)
   const rec = { ts: Date.now(), e: Math.round(t.e * 100) / 100, max: t.n, s10: s10all, done: t.done, total: t.n, items: {} };
   if (S.timer) { const lim = limitOf(ch); let eIn = 0; ch.items.forEach(it => { const r = c.cur.items[it.id]; if (r && r.done && r.e && (r.at || 0) <= lim) eIn += r.e; }); Object.assign(rec, { used: usedOf(c), limit: lim, eIn, s10In: t.n ? Math.round(eIn / t.n * 1000) / 100 : 0 }); }
@@ -265,6 +289,7 @@ function vRes() {
     <div style="font-size:30px;font-weight:800;margin:6px 0">đúng ${fmt(rec.e)}/${rec.max} = <span style="color:var(--gold)">${fmt(rec.s10)}/10</span></div><div class="meta">Làm ${rec.done}/${rec.total} câu</div>${rec.limit ? `<div style="margin-top:6px">⏱ Dùng <b>${mmss(rec.used)}</b> / ${mmss(rec.limit)} · <b>đúng trong giờ: ${fmt(rec.eIn)}/${rec.max} = <span style="color:var(--gold)">${fmt(rec.s10In)}/10</span></b>${rec.used > rec.limit ? " <span class='meta'>(quá giờ " + mmss(rec.used - rec.limit) + ")</span>" : ""}</div>` : ""}
     <table class="tbl" style="margin-top:8px">${rows}</table>
     <div class="sec">Châu Ngọc lượt này</div><div class="gems">${Object.keys(gemsGot).map(g => `<div class="gem" style="--gc:${GEMS[g].color}">${stone(g)}<b>${esc(GEMS[g].name)}</b><span class="meta">× ${gemsGot[g]}</span></div>`).join("") || '<div class="meta">Chưa có</div>'}</div>
+    <div class="sec">Chấm từng câu (bấm để mở)</div>${ch.items.map(it => { const r = old.items[it.id], st = !r || !r.done ? "chưa làm" : r.e ? "đúng" : "sai", mine = !r || !r.done ? "—" : it.k === "mc" ? (it.o[r.pick] !== undefined ? optTxt(it.o[r.pick]) : "—") : (r.val || "—"); return `<details class="rv ${st === "đúng" ? "ok" : "no"}" ${st === "đúng" ? "" : "open"}><summary>Câu ${it.n} · <b>${st}</b></summary><div class="qtxt" style="font-size:15px">${T(it.q)}</div>${it.svg ? `<div class="fig">${it.svg}</div>` : ""}<div>Bit chọn/gõ: <b>${esc(mine)}</b></div><div>Đáp án: <b>${esc(it.k === "mc" ? optTxt(it.o[it.c]) : it.accept[0])}</b></div><div class="expl ${st === "đúng" ? "good" : "bad"}">${T(it.why)}</div><div class="meta">${esc(it.ref || "")}</div></details>`; }).join("")}
     <div class="sec">Nên làm lại / xem lại</div>${redo.length ? `<div class="meta">${redo.map(it => `Câu ${it.n}`).join(" · ")}</div>` : "<div>Không có — đúng hết cả chặng!</div>"}
     <div class="row" style="margin-top:14px"><button class="btn" onclick="copyAttempt('${ch.id}')">Sao chép kết quả</button><button class="btn ghost" onclick="go('ch','${ch.id}')">Làm lượt mới</button><button class="btn ghost" onclick="go('home')">Trang chủ</button></div></div></div>`;
 }
