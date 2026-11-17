@@ -117,6 +117,7 @@ Duyên chọn **game riêng cho HK1** (không thêm cửa vào game cũ) và ch�
 - **Giờ dùng**: ô 20h (≤2 chặng ≈25' + mẹ xem câu sai 5'). Từ 21h không màn hình. Tối đa 45' game/ngày. Chặng sai ≥2 câu chơi lại sau 2 ngày, rồi sau 5 ngày.
 - **Speaking**: ghi âm trong trình duyệt, nghe lại ngay, không lưu, mẹ chấm 3 ô. AI không nghe được file âm thanh nên không cần up file.
 - Science ưu tiên cửa: natural/made, property, reversible, sensible/silly, Keeping healthy, Teeth.
+- **Duyên chốt 17/11**: game Science của Bool sẽ dựng/cập nhật **khi Duyên up phiếu mới**, chưa dựng trước. Từ giờ đến lúc đó Science ôn bằng đồ vật thật + thẻ giấy theo lịch tuần.
 
 ## 11. Còn chờ
 
