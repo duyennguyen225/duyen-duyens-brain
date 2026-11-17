@@ -119,3 +119,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-diem-chuan-3-nam-va-de-thi.md](san-pham/bit-diem-chuan-3-nam-va-de-thi.md) — Điểm chuẩn 3 năm gần nhất + link đề thi từng năm (NTT, Cầu Giấy, NKSP, Ams).
 - [bit-master-info-truong-clc.md](san-pham/bit-master-info-truong-clc.md) — **Trang tham chiếu chính**: hồ sơ đầy đủ 5 trường mục tiêu (điều kiện dự thi, cấu trúc thi, điểm chuẩn, điểm ưu tiên, ưu điểm, đề thi).
 - [bit-tai-nguyen-luyen-thi-up-english.md](san-pham/bit-tai-nguyen-luyen-thi-up-english.md) — 9 đề luyện online (Google Form) + bài tập bổ trợ ngữ pháp (test-english.com) đi kèm khoá Up English.
+
+- [bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi.md](cong-viec/bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi.md) — **Cambridge HK1 5CI: nội dung ôn + lịch thi (17/11)**: Nói từ 25/11 · Toán 7/12 · Science 8/12 · Anh LRW 9/12; từ vựng/ngữ pháp/chủ đề 3 môn; vault đã có gì, thiếu gì.
+- [bit-chien-luoc-on-hk1-cambridge-17-11-9-12.md](cong-viec/bit-chien-luoc-on-hk1-cambridge-17-11-9-12.md) — **Chiến lược ôn HK1 Cam 17/11→9/12**: 4 vòng (đo → Speaking → thi thử → taper), khối tuần mẫu giữ UP-ENG/MathSpace/Next Nobel, Memohack + nến + 30' game mỗi ngày; câu hỏi chờ Duyên.
+- [bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1.md](cong-viec/bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1.md) — **Demo lịch ôn Toán–Văn 10/12→3/1** (thi đề chung dự đoán sau Tết dương lịch): 4 pha, khung tuần, nội dung ưu tiên; chờ phạm vi + ngày thi.

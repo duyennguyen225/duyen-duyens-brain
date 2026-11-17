@@ -69,3 +69,5 @@ Gộp, không thêm giờ (slot Chia sẻ gia đình + Present T2/T6 + Next Nobe
 3. Phạm vi giữa kì Toán/TV; ngày kiểm tra từng môn.
 4. Nguồn ôn PET (Duyên sẽ bổ sung).
 5. Robotics (vai trò Bit, lúc vấp) và kết quả giữa kì Cambridge: ở phiên chi tiết.
+
+> **Đính chính 17/11/2026**: thông báo thật của trường (13/11) cho lịch HK1 Cambridge: **Nói từ tuần 25/11, Toán 7/12, Science 8/12, Anh Nghe–Đọc–Viết 9/12**. Hai dòng "23–28/11 Speaking" và "30/11–5/12 Written" ở bảng trên là dự kiến cũ, thay bằng lịch này; xem [[bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi]] và [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]].

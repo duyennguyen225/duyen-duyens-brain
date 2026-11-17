@@ -1988,3 +1988,7 @@ Duyên nhắc game chưa setup time; cô test tốc độ Unit 1 (58 điểm/15'
 ## [2026-11-17] production | Game Science Quark v3: Chế độ Thi (nộp bài mới chấm) + đồng hồ góc phải
 
 Duyên đề xuất chấm sau khi làm hết chặng và đồng hồ nổi bật hơn. Thêm Chế độ Thi/Ôn, màn 'Chấm từng câu', đồng hồ cố định góc trên phải; chi tiết ở [[bit-science-5ci8-tuan-12-tien-do-va-game]].
+
+## [2026-11-17] ingest | Cambridge HK1 5CI: thông báo nội dung ôn + lịch thi, chiến lược 17/11–9/12, demo Toán–Văn
+
+Duyên up `5CI8_chung/Bit_Ôn Tập Học Kì 1_Cam` (PDF 7 trang, thông báo 13/11). Raw: `raw/bit/2026-11-17-cambridge-hk1-thong-bao-noi-dung-on-tap-drive-snapshot.md`. Wiki: [[bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi]] (Nói từ 25/11 · Toán 7/12 · Science 8/12 · Anh LRW 9/12; từ vựng, ngữ pháp, chủ đề 3 môn; vault đã có/thiếu gì), [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]] (4 vòng đo → Speaking → thi thử → taper, khối tuần mẫu giữ UP-ENG/MathSpace/Next Nobel, Memohack 15' + nến + 30' game/hoạt hình mỗi ngày), [[bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1]] (demo, thi đề chung dự đoán sau Tết dương lịch). Đính chính mốc Speaking 23–28/11 / Written 30/11–5/12 ở [[bit-moc-chay-den-het-thang-11-2026]]. Lỗ hổng: Science mảng 3+4 (đá, đất, chuỗi thức ăn) chưa chạm, chưa có dữ liệu Math Cam 5CI8, English tuần 8–12. Chưa dựng lịch chi tiết từng ngày: chờ Duyên trả lời 8 câu ở mục 9 trang chiến lược.
