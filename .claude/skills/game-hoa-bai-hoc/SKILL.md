@@ -347,6 +347,18 @@ khác). Trước khi kết phiên hoặc khi Duyên nói "tạm dừng ở đây
   gian làm hết (ưu tiên mảng nặng nhất hoặc mới học nhất tuỳ tình huống — hỏi Duyên nếu không rõ
   đâu là trọng tâm).
 
+## Dùng game theo vòng ôn kỳ thi (chốt 17/11/2026)
+
+Khi game phục vụ một kỳ thi lớn (HK1 Cambridge…), không để Bit "chơi tuỳ thích". *Lý do*: ba tuần đầu HK1 vault đã có 3 game Cam nhưng chưa có quy tắc khi nào chơi chế độ nào, dễ chơi dồn rồi quên. Quy tắc:
+
+- **Vòng Đo** = Chế độ Thi, một lần, lấy mốc. **Vòng Vá** = Chế độ Ôn, chỉ chặng thuộc mảng hụt, 15–20'/khối. **Vòng Thi thử** = đề tổng hợp đúng giờ, Chế độ Thi. **Vòng Giảm tải** = chặng dễ ≤30', không game mới 36 giờ trước mỗi môn.
+- Câu sai ghi vào sổ lỗi (≤3 dòng/khối), chơi lại chặng sau **2 ngày**, rồi **6 ngày**. Chặng ≥80% thì chuyển mảng; <65% thì thêm 1 khối vá, rút từ môn đang ≥80%.
+- **Giờ chơi cụ thể ghi trên trang lịch tuần** (ngày, giờ, game, chế độ, phút); game giải trí 21:00 tách riêng, không tính là ôn.
+- **Speaking không có game chấm máy**: thẻ + hẹn giờ + khung tự chấm kiểu Ki Meter; người chấm là Bit và ba mẹ/cô.
+- Mỗi ngày tối đa **1 game mới** (người dựng: Claude, tầng Opus kiểm/Sonnet dựng/Haiku soạn từ; chỉ spawn agent khi Duyên đồng ý); phần mới thêm thành chặng/cửa mới cùng link.
+- Game chưa kịp → phương án dự phòng ghi sẵn (thẻ giấy, game cũ cùng chủ đề).
+*Verify*: trang chiến lược dùng game có bảng "Dựng xong trước / Bit dùng đầu tiên" và bảng giờ chơi; mẫu [[bit-chien-luoc-su-dung-game-on-hk1]]. Trọn quy trình ôn kỳ: skill `bit-chien-luoc-on-thi-ky`.
+
 ## Nguyên tắc quan trọng
 
 - **Mỗi game một TÊN RIÊNG, không dùng lại tên game trước** (Duyên 7/11/2026: ba game Toán Bool đều "Kho Báu Hoàng Gia" nên lẫn nhau). Đặt tên theo chủ đề tuần/bài (vd tuần 9 có thuyền giấy + tiền + số → "Đảo Ngọc Thuyền Giấy"); tên chặng cũng đừng lặp ("Ngai Vàng Hoàng Gia" đã dùng 2 lần). Trước khi đặt, đọc bảng tên đã dùng ở `wiki/cong-viec/bool-ket-qua-kiem-tra.md` và `wiki/ban-giao.md` mục "Sản phẩm đang dùng". **Verify**: sau khi dựng, grep `<title>`, `.mtitle`, chuỗi "Sao chép kết quả" trong index.html — tên mới phải khớp ở cả 3 chỗ và không trùng game cũ. Tên đã dùng — Bool: Nữ Hoàng Unit 2 · Người Bạn Bí Ẩn · Kho Báu Hoàng Gia (T6-8) · Kho Báu Hoàng Gia Toán (T5-8) · Lâu Đài Tiếng Anh · Vương Miện Giữa Kì · Đảo Ngọc Thuyền Giấy (T9). Bit: Trạm Kiểm Soát Anh Ngữ · Trạm Chinh Phục · Trạm Vũ Trụ Toán · Ngân Hàng Vũ Trụ · Phòng Thi DGS · Phòng Thi Văn · Tinh Vân Tam Giác · Đạo Tràng Ninja · Sao Băng Ước Nguyện · Trạm Thí Nghiệm Quark.

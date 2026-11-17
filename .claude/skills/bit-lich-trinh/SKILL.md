@@ -128,6 +128,8 @@ trang đã cập nhật.
 
 ## Nguyên tắc quan trọng
 
+- **Mỗi ngày trong giai đoạn thi kỳ có 3 khối cố định (Duyên chốt 17/11/2026, bắt buộc trong mọi trang lịch tuần):** 30' chơi game/xem hoạt hình cùng bố mẹ (giải trí, không dùng để ôn; có thể kiêm Chia sẻ nếu Duyên xác nhận) · 15' Memohack · nhìn nến vài phút trước ngủ. *Lý do*: Duyên muốn não thư giãn trước ngủ và có thời gian chung cả nhà dù lịch ôn dày. Cách xếp: đóng mọi khối học **trước 21:00**; 21:00–21:30 game/hoạt hình, 21:30 Memohack, 21:45 nến, 22:00 giường; ngày Toán Bà T6 kết thúc 21:30 thì dời 30' game/hoạt hình lên buổi chiều, **không bỏ Memohack**. *Verify*: mở trang tuần, đếm đủ 7 ngày có dòng "Đóng ngày" với 3 khối này.
+- **Khi thi Nói (Speaking) rơi trong tuần sắp tới và thứ tự gọi chưa biết**: coi như phải ôn xong từ tuần trước; xếp ≥5 lần Speaking (có ghi âm) và 1–2 mock đúng giờ trong tuần đó (17/11/2026: Duyên chốt). Present với cô Cathy có thể đóng vai mock Speaking Cam. Chiến lược trọn kỳ: skill `bit-chien-luoc-on-thi-ky`.
 - **Mỗi ngày học có khối "Xem lại & tự kiểm tra" 15–20' (Duyên chốt 8/11/2026, bắt buộc trong mọi
   trang lịch tuần).** *Lý do*: các môn trên lớp (Cambridge Eng/Sci/Math, Toán VN, Tiếng Việt) rất dễ
   trôi khi tuần dồn PET/phỏng vấn/thi — giữ nhịp hằng ngày rẻ hơn học bù cuối tuần. Cách xếp: sau BTVN
