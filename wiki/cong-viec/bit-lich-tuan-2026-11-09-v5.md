@@ -39,6 +39,9 @@
 4. Hỏi trường: bút, giấy tờ, cách tô đáp án PET.
 5. Tối T3: chụp bài Viết P1 gửi tớ chấm.
 
+## Thực tế (thêm 13/11)
+- Tối T4 11/11 và tối T5 12/11: **Bit chưa làm PET** (Duyên báo). T6 13/11 đã được [[bit-lich-tuan-2026-11-09-v6]] thay.
+
 ## Lịch sử bản này
 - **v5, 9/11/2026**: thay v4 — T6 làm full Test 3 từ 16:30, nghỉ Toán. v1–v4 giữ nguyên.
 - **v4, 9/11/2026**: thay v3 — T4 xếp lại (Karate nghỉ), ghi trang sách cho từng ô PET, thêm Mini Speak. v1–v3 giữ nguyên.

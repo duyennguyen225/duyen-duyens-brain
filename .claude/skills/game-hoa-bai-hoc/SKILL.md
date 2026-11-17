@@ -341,6 +341,15 @@ khác). Trước khi kết phiên hoặc khi Duyên nói "tạm dừng ở đây
     Artifact) **không ghi được vào `db` dù được cấp quyền tương tác cao đến đâu** — không dùng
     được cho việc gom điểm bạn bè của trẻ; (2) đưa dữ liệu vào vault vẫn cần một lượt đọc+ghi thủ
     công hoặc theo lịch, không phải kết nối sống.
+- **9b. Danh sách link Artifact = sinh từ 1 nguồn, không gõ tay** (đúc 18/11/2026): mọi link
+  Artifact của Bit + Bool (game lẫn trang không phải game) nằm trong
+  `production/danh-sach-artifact/artifacts.json` (nguồn sự thật). Mỗi lần publish/đổi/xoá một
+  Artifact: thêm/sửa dòng ở đó (id = phần sau `claude.ai/artifact/`, `sort` = ngày ISO) → chạy
+  `python -I production/danh-sach-artifact/gen.py <thư-mục-tạm>` (xuất `bit/bool .csv` để dán
+  Sheet Drive theo mục "Tách 2 nơi" ở trên, `.md` để dán vào `bit-ket-qua-kiem-tra` /
+  `bool-ket-qua-kiem-tra`). *Lý do*: danh sách gõ tay ở 3 nơi (Sheet, 2 trang wiki) từng lệch nhau
+  và thiếu game. *Verify*: gen.py in số dòng, không có cảnh báo "id trùng"; số dòng khớp số game
+  thật; mở 1-2 link ngẫu nhiên.
 - Ghi 1 mục vào `wiki/log.md` (loại `production`) theo đúng bài học ở bước 8 — kể cả khi lười, mục
   log này giúp lần sau không phải dò lại từ đầu.
 - Trả lời Duyên ngắn gọn: link game, danh sách đề, gợi ý thời lượng/thứ tự làm nếu không đủ thời
