@@ -1980,3 +1980,7 @@ Duyên up 2 folder mới. Raw: `raw/mathspace-cd3/2026-11-17-nguon-tang-cuong-5-
 ## [2026-11-17] ingest | Bit Science 5CI8 Week 12 (Unit 1 + Unit 2) + game Trạm Thí Nghiệm Quark
 
 Duyên up folder `Bit/5CI8_Science/Week 12` (13 ảnh phiếu ôn HK1) + chỉ SGK Cambridge Level 6. Raw: snapshot `raw/bit/2026-11-17-science-5ci8-tuan12-...-drive-snapshot.md` + ảnh `assets/2026-11-17-science-w12/`. Wiki: [[bit-science-unit-1-co-the-nguoi-unit-2-vat-chat-kien-thuc-on-hk1]], [[bit-science-5ci8-tuan-12-tien-do-va-game]]. Unit 1 cô chấm 45,5/58 (lỗi: pulse/circulation, diaphragm, virus↔bacteria, tears); Unit 2 chưa chấm → 7 câu "vault suy" cần đối chiếu (Ex.5c, 8-C, 9…). Game `production/bit-science-w12/`: 10 chặng 186 câu (3 chặng/Unit giống hệt phiếu + 2 level up/Unit theo SGK LB6 + nhánh TWS khung 0097); check-data khớp 100% + real-test OK; lần đầu check-data bắt lỗi đáp án dồn ở vị trí A (97/114) → xáo cố định. Khung CT 0097: chưa tra được mã mục tiêu chi tiết. Folder `Enquery` (~50 ảnh) + `Week 11` chưa ingest.
+
+## [2026-11-17] production | Game Science Quark: thêm đồng hồ từng chặng (v2)
+
+Duyên nhắc game chưa setup time; cô test tốc độ Unit 1 (58 điểm/15'). Giờ chia theo điểm phiếu: U1 5'+4'+6' = 15'; U2 4'+4,5'+3'; level up 10'. Giờ mềm + 'đúng trong giờ' + nút Tính giờ; chi tiết ở [[bit-science-5ci8-tuan-12-tien-do-va-game]].

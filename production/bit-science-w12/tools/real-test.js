@@ -72,6 +72,24 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   ok('bản sao chép nêu câu sai kèm đáp án', /SAI — đáp án/.test(txt), txt.split(String.fromCharCode(10)).slice(0, 3).join(' | '));
   await load();
   ok('reload giữ lịch sử + ngọc', await ev(`chState('u1a').hist.length===2 && Object.keys(S.gems).length>0`));
+  // ---- đồng hồ ----
+  await ev(`S.ch={};S.timer=true;view={v:'item',id:'u1a',i:0};render(true)`);
+  ok('đồng hồ: hiện 05:00 / 05:00 ở câu đầu u1a', /05:00/.test(await ev(`document.getElementById('clk').innerText`)));
+  await ev(`tickTimer();tickTimer();tickTimer()`);
+  ok('đồng hồ: sau 3 giây còn 04:57', /04:57/.test(await ev(`document.getElementById('clk').innerText`)));
+  await ev(`chState('u1a').cur.used=299;tickTimer();tickTimer()`);
+  ok('đồng hồ: quá giờ hiện đỏ "Quá giờ +"', await ev(`document.getElementById('clk').classList.contains('over') && document.getElementById('clk').innerText.includes('Quá giờ')`));
+  await ev(`view={v:'item',id:'u1a',i:0};render();answerFill()`); // rỗng, không tính
+  await ev(`document.getElementById('fi').value=chOf('u1a').items[0].accept[0];answerFill()`);
+  await ev(`view={v:'item',id:'u1a',i:1};render();document.getElementById('fi').value=chOf('u1a').items[1].accept[0];answerFill()`);
+  await ev(`chState('u1a').cur.items['u1a-1'].at=10;view={v:'ch',id:'u1a'};render();finishAttempt('u1a');finishAttempt('u1a')`);
+  const hh = JSON.parse(await ev(`JSON.stringify(chState('u1a').hist.at(-1))`));
+  ok('chốt lượt có used/limit và "đúng trong giờ" chỉ tính câu trước giờ', hh.limit === 300 && hh.used >= 301 && hh.e === 2 && hh.eIn === 1, JSON.stringify({ used: hh.used, limit: hh.limit, e: hh.e, eIn: hh.eIn }));
+  ok('màn kết quả nêu giờ + đúng trong giờ', await ev(`document.body.innerText.includes('đúng trong giờ')`));
+  await ev(`S.timer=false;S.ch={};view={v:'item',id:'u1a',i:0};render()`);
+  ok('tắt "Tính giờ": không còn đồng hồ', await ev(`!document.getElementById('clk')`));
+  await ev(`S.timer=true;view={v:'item',id:'u1a',i:0};render(true)`); await shot('sci12-clock.png');
+  ok('không tràn ngang khi có đồng hồ', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
   await ev(`go('home')`); await shot('sci12-home2.png');
   await ev(`S.ch={};view={v:'item',id:'u1c',i:6};render(true)`); await shot('sci12-u1c-q7.png');
   await ev(`view={v:'item',id:'u2b',i:12};render(true)`); await shot('sci12-u2b-table.png');

@@ -24,6 +24,17 @@ Ingest 17/11/2026 theo yêu cầu Duyên: folder Drive `Bit/5CI8_Science/Week 12
 
 Mỗi câu hiện nhãn nguồn: **"giống hệt phiếu, đáp án theo cô chấm"** (Unit 1, 53 câu) · **"đề của phiếu, đáp án vault suy (cô chưa có dấu)"** (Unit 2, 51 câu) · **"câu mới"** (82). Câu có hình/bảng: bảng số liệu vẽ lại bằng HTML (không nhúng ảnh có chữ viết tay của Bit); câu "vẽ hình" (Ex.2c) đổi thành chọn mô tả. Câu viết tự do (Ex.1, Ex.5b, Ex.9…) đổi thành gõ từ khoá hoặc chọn đáp án (engine chỉ có chọn + gõ ngắn).
 
+## Giờ làm bài (thêm 17/11 theo Duyên: "nhớ setup time")
+Cô đang test tốc độ lớp Bit: **phiếu Unit 1 = 58 điểm trong 15 phút ≈ 15,5 giây/điểm**. Chia giờ theo điểm của phần phiếu tương ứng:
+| Chặng | Điểm phiếu | Giờ |
+|---|---|---|
+| U1·1 (A+B) | 19 | **5'** |
+| U1·2 (C+D, +2 câu mới) | 16 | **4'** |
+| U1·3 (Ex.1–4) | 23 | **6'** (cộng 3 chặng = đúng 15') |
+| U2·1 / U2·2 / U2·3 | 15 / 17 / 12 | 4' / 4,5' / 3' (≈11,5' — **Duyên chưa báo giờ Unit 2, tớ giữ cùng nhịp**) |
+| 4 chặng Level Up (20 câu) | — | 10' mỗi chặng (30 giây/câu: câu nghĩ + đọc bảng) |
+Cách hoạt động: đồng hồ đếm ngược ở thanh trên màn một câu (vàng khi còn ≤1', đỏ "Quá giờ +" khi hết); **giờ mềm** — hết giờ vẫn làm tiếp (không khoá Next), nhưng kết quả ghi **"đúng trong giờ"** (chỉ các câu đúng được trả lời trước giờ) bên cạnh điểm thường; chỉ chạy khi đang ở màn một câu và tạm dừng khi rời tab; nút **"Tính giờ"** bật/tắt (tắt để ôn thoải mái). Giờ + dùng bao nhiêu + đúng trong giờ nằm trong lịch sử và bản "Sao chép kết quả". Để đo "đạt nhịp cô thử" nên chơi 3 chặng U1 liền nhau, bật giờ. Kiểm: check-data (tổng 3 chặng U1 = 15'), real-test (đếm ngược, quá giờ, chốt lượt chỉ tính câu trước giờ, tắt giờ). Link cùng, version 2.
+
 ## Verify
 `node tools/check-data.js` → **khớp 100%** khoá phiếu (53 + 51 pid), số câu Unit 1/Unit 2 đủ, tính lại bằng máy 6 câu đọc bảng (tăng nhịp tim, thứ tự nóng chảy, dẫn nhiệt/điện, khảo sát, hoà tan, bảng trà), đáp án mc phân bố 33/34/23/24 (đã xáo cố định để không dồn ở A — lỗi lần đầu chạy). `node tools/real-test.js 400` (headless Chrome): mọi câu đúng/sai, gõ HOA + dấu chấm, Next không khoá, ngọc = số câu đúng, lịch sử không ghi đè, reload, không lỗi JS; ảnh chụp bảng số liệu và trang chủ đã xem. **Chưa nghe nhạc bằng tai, chưa thử trên máy Bit.**
 

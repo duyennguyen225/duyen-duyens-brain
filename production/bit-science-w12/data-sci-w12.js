@@ -305,25 +305,25 @@ const L4 = [
 // =====================================================================
 const part = (name, items) => ({ name, items });
 const CHANGS = [
-  { id: "u1a", name: "Unit 1 · Chặng 1 — Hệ tuần hoàn & hô hấp", short: "U1 · Tuần hoàn + hô hấp", date: "Phiếu Unit 1 · giống hệt (17 câu: mục A + B)", color: "#ff5a5f", icon: "heart",
+  { id: "u1a", mins: 5, name: "Unit 1 · Chặng 1 — Hệ tuần hoàn & hô hấp", short: "U1 · Tuần hoàn + hô hấp", date: "Phiếu Unit 1 · giống hệt (17 câu: mục A + B)", color: "#ff5a5f", icon: "heart",
     blurb: "Gõ đúng 17 khái niệm của phiếu A–B, đúng như cô chấm: circulation, pulse, diaphragm, alveoli…", parts: [part("Language practice A — Circulatory · B — Respiratory", C1)] },
-  { id: "u1b", name: "Unit 1 · Chặng 2 — Sinh sản & bệnh tật: từ vựng", short: "U1 · Sinh sản + bệnh tật (từ)", date: "Phiếu Unit 1 · giống hệt (14 câu mục C + D) + 2 câu mới", color: "#ff7a45", icon: "shield",
+  { id: "u1b", mins: 4, name: "Unit 1 · Chặng 2 — Sinh sản & bệnh tật: từ vựng", short: "U1 · Sinh sản + bệnh tật (từ)", date: "Phiếu Unit 1 · giống hệt (14 câu mục C + D) + 2 câu mới", color: "#ff7a45", icon: "shield",
     blurb: "Puberty, fertilisation, hormones… rồi virus, host, vector, repellent, mucus. Bit để trống 2 ô — làm lại cho chắc.", parts: [part("Language practice C — Reproductive · D — Diseases", C2)] },
-  { id: "u1c", name: "Unit 1 · Chặng 3 — Bài tập Diseases", short: "U1 · Bài tập Ex.1–4", date: "Phiếu Unit 1 · giống hệt (22 câu: Ex.1–4)", color: "#41d99b", icon: "compass",
+  { id: "u1c", mins: 6, name: "Unit 1 · Chặng 3 — Bài tập Diseases", short: "U1 · Bài tập Ex.1–4", date: "Phiếu Unit 1 · giống hệt (22 câu: Ex.1–4)", color: "#41d99b", icon: "compass",
     blurb: "Tránh muỗi đốt, ai gây bệnh gì (3 lỗi: pneumonia, chicken pox, measles), 4 hàng rào cơ thể, 6 câu đúng/sai.", parts: [part("Exercises 1 · 2 · 3 · 4", C3)] },
-  { id: "u1x", name: "Unit 1 · Level Up A — Cơ thể vận hành", short: "U1 · Level Up A", date: "Nâng cấp: SGK LB6 1.1–1.3 + khung 0097 (20 câu)", color: "#a58bff", icon: "galaxy",
+  { id: "u1x", mins: 10, name: "Unit 1 · Level Up A — Cơ thể vận hành", short: "U1 · Level Up A", date: "Nâng cấp: SGK LB6 1.1–1.3 + khung 0097 (20 câu)", color: "#a58bff", icon: "galaxy",
     blurb: "Heartbeat ≠ pulse, tim bơm lên phổi trước, đọc bảng nhịp tim/nhịp thở, biến độc lập/phụ thuộc, thụ tinh ở đâu.", parts: [part("Tuần hoàn · hô hấp · sinh sản · kỹ năng điều tra", L1)] },
-  { id: "u1y", name: "Unit 1 · Level Up B — Bệnh tật & phòng bệnh", short: "U1 · Level Up B", date: "Nâng cấp: SGK LB6 1.4 + đọc số liệu (20 câu)", color: "#3fa7f5", icon: "telescope",
+  { id: "u1y", mins: 10, name: "Unit 1 · Level Up B — Bệnh tật & phòng bệnh", short: "U1 · Level Up B", date: "Nâng cấp: SGK LB6 1.4 + đọc số liệu (20 câu)", color: "#3fa7f5", icon: "telescope",
     blurb: "Nhóm virus / bacteria / fungi, vector, 4 hàng rào, vì sao rửa tay bằng xà phòng, đọc khảo sát vệ sinh.", parts: [part("Bệnh tật · hàng rào cơ thể · phòng bệnh", L2)] },
-  { id: "u2a", name: "Unit 2 · Chặng 1 — Từ vựng vật chất", short: "U2 · Từ vựng", date: "Phiếu Unit 2 · giống hệt (15 câu) — đáp án vault suy", color: "#f5c542", icon: "orb",
+  { id: "u2a", mins: 4, name: "Unit 2 · Chặng 1 — Từ vựng vật chất", short: "U2 · Từ vựng", date: "Phiếu Unit 2 · giống hệt (15 câu) — đáp án vault suy", color: "#f5c542", icon: "orb",
     blurb: "Melting point → kinetics/rate. Chú ý: solute (không phải 'solude'). Cô CHƯA chấm phiếu này nên đáp án theo SGK.", parts: [part("Language practice (I)", C6)] },
-  { id: "u2b", name: "Unit 2 · Chặng 2 — Bài tập 1–6", short: "U2 · Ex.1–6", date: "Phiếu Unit 2 · giống hệt (22 câu) — đáp án vault suy", color: "#ff9147", icon: "bolt",
+  { id: "u2b", mins: 4.5, name: "Unit 2 · Chặng 2 — Bài tập 1–6", short: "U2 · Ex.1–6", date: "Phiếu Unit 2 · giống hệt (22 câu) — đáp án vault suy", color: "#ff9147", icon: "bolt",
     blurb: "Sôi vs bay hơi, hoà tan nhanh chậm, bảng nhiệt độ trà (câu 5c đáng xem lại!), 7 biến đổi reversible/irreversible.", parts: [part("Exercises 1 · 2 · 3 · 4 · 5 · 6", C7)] },
-  { id: "u2c", name: "Unit 2 · Chặng 3 — Bài tập 7–10", short: "U2 · Ex.7–10", date: "Phiếu Unit 2 · giống hệt (14 câu) — đáp án vault suy", color: "#41d99b", icon: "puzzle",
+  { id: "u2c", mins: 3, name: "Unit 2 · Chặng 3 — Bài tập 7–10", short: "U2 · Ex.7–10", date: "Phiếu Unit 2 · giống hệt (14 câu) — đáp án vault suy", color: "#41d99b", icon: "puzzle",
     blurb: "Rỉ sét, bằng chứng phản ứng, 6 biến đổi vật lý/hoá học (câu C!), vì sao nồi bằng kim loại, dây điện.", parts: [part("Exercises 7 · 8 · 9 · 10", C8)] },
-  { id: "u2x", name: "Unit 2 · Level Up A — Tính chất & hoà tan", short: "U2 · Level Up A", date: "Nâng cấp: SGK LB6 2.1–2.3 + khung 0097 (20 câu)", color: "#a58bff", icon: "planet",
+  { id: "u2x", mins: 10, name: "Unit 2 · Level Up A — Tính chất & hoà tan", short: "U2 · Level Up A", date: "Nâng cấp: SGK LB6 2.1–2.3 + khung 0097 (20 câu)", color: "#a58bff", icon: "planet",
     blurb: "Điểm nóng chảy/sôi, đọc bảng số, fair test về hoà tan, particle model, dẫn nhiệt, dẫn điện.", parts: [part("Properties · hoà tan · dẫn nhiệt/điện", L3)] },
-  { id: "u2y", name: "Unit 2 · Level Up B — Biến đổi & phản ứng hoá học", short: "U2 · Level Up B", date: "Nâng cấp: SGK LB6 2.3–2.4 + khung 0097 (20 câu)", color: "#3fa7f5", icon: "star",
+  { id: "u2y", mins: 10, name: "Unit 2 · Level Up B — Biến đổi & phản ứng hoá học", short: "U2 · Level Up B", date: "Nâng cấp: SGK LB6 2.3–2.4 + khung 0097 (20 câu)", color: "#3fa7f5", icon: "star",
     blurb: "Reversible/irreversible, reactant/product, bằng chứng phản ứng, đọc kết quả thí nghiệm, vật cách điện.", parts: [part("Biến đổi · phản ứng hoá học · kỹ năng điều tra", L4)] }
 ];
 // xáo vị trí đáp án đúng của câu chọn (cố định, không random mỗi lần mở) — để đáp án không dồn ở A. Bỏ qua các bộ phương án có thứ tự cố định (True/False, tác nhân gây bệnh, reversible, physical).
@@ -333,5 +333,10 @@ const FIXED_OPTS = [TF, MICRO, RV, PC];
   const n = it.o.length, right = it.o[it.c], rest = it.o.filter((_, i) => i !== it.c), r = k % rest.length, rot = rest.slice(r).concat(rest.slice(0, r)), target = (k * 3 + 1) % n;
   rot.splice(target, 0, right); it.o = rot; it.c = target; k++;
 }))); })();
+// GIỜ LÀM BÀI (`mins`, phút). Cô đang test tốc độ Unit 1: 58 điểm trong 15' ≈ 15,5 giây/điểm. Chặng phiếu chia theo ĐIỂM của phần phiếu tương ứng:
+//   U1: A+B = 19 điểm → 5' · C+D = 16 điểm → 4' · Ex.1–4 = 23 điểm → 6'   (cộng đúng 15').
+//   U2 (44 điểm; Duyên chưa báo giờ → giữ cùng nhịp 15,5 s/điểm): I = 15 điểm → 4' · Ex.1–6 = 17 điểm → 4,5' · Ex.7–10 = 12 điểm → 3'   (≈11,5').
+//   Level up (đề nghĩ + đọc bảng): 20 câu × 30 giây = 10'.
+const PACE = "Nhịp thi của cô (Unit 1): 58 điểm / 15 phút ≈ 15,5 giây mỗi điểm.";
 // làm phẳng: items có n, id; sections = [tên, từ, đến)
 CHANGS.forEach(ch => { ch.items = []; ch.sections = []; ch.parts.forEach(p => { const a = ch.items.length; p.items.forEach(it => ch.items.push(it)); ch.sections.push([p.name, a, ch.items.length]); }); ch.items.forEach((it, i) => { it.n = i + 1; it.id = ch.id + "-" + (i + 1); }); });

@@ -114,6 +114,12 @@ if (keep !== "A" || lose !== "B") fail("bảng trà: A giữ nhiệt tốt nhấ
 // Ex.2d: 38 s ở 20 °C, tiên đoán 19 s ở 40 °C (một nửa, <38)
 if (!(19 < 38 && 19 * 2 === 38)) fail("2d");
 
+// ---- giờ làm bài: Unit 1 phiếu (58 điểm) phải cộng đúng 15 phút theo yêu cầu của cô; mọi chặng có mins ----
+CH.forEach(ch => { if (!(ch.mins > 0)) fail("chặng thiếu mins", ch.id); });
+const sumU1 = CH.filter(c => /^u1[abc]$/.test(c.id)).reduce((a, c) => a + c.mins, 0);
+console.log("giờ Unit 1 phiếu (3 chặng) =", sumU1, "phút (mong 15) · Unit 2 phiếu =", CH.filter(c => /^u2[abc]$/.test(c.id)).reduce((a, c) => a + c.mins, 0), "phút · level up:", CH.filter(c => /x$|y$/.test(c.id)).map(c => c.mins).join("/"));
+if (sumU1 !== 15) fail("tổng giờ 3 chặng phiếu Unit 1 phải = 15 phút");
+
 // ---- vị trí đáp án đúng của mc: không dồn 1 chỗ ----
 const pos = [0, 0, 0, 0, 0, 0]; CH.forEach(c => c.items.forEach(it => { if (it.k === "mc") pos[it.c]++; }));
 console.log("phân bố vị trí đáp án mc (A,B,C,D):", pos.slice(0, 4).join(", "));
