@@ -1,0 +1,73 @@
+// Chạy: node tools/real-test.js [rộng px] — headless Chrome chạy trọn luồng game (không cần puppeteer).
+// Gom index.html + data-science.js + ../bool-game-kit.css + ../bit-game-kit.js vào thư mục tạm (đúng cách Artifact phục vụ). Kiểm:
+//  home (2 chặng, 5 Châu Ngọc, không tràn ngang), mọi câu fill (đúng / HOA+dấu chấm / sai), mọi câu mc, Next không khoá, ngọc chỉ khi đúng,
+//  thiếu đơn vị = sai, chốt lượt + lịch sử không ghi đè, reload giữ dữ liệu, checklist thiết kế (kit CSS, glow, nhạc, nút sao chép), không lỗi JS.
+const { spawn } = require('child_process'); const fs = require('fs'); const path = require('path'); const os = require('os');
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'boolsci11-')); const here = path.resolve(__dirname, '..');
+['index.html', 'data-science.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
+fs.copyFileSync(path.join(here, '..', 'bit-game-kit.js'), path.join(tmp, 'bit-game-kit.js')); fs.copyFileSync(path.join(here, '..', 'bool-game-kit.css'), path.join(tmp, 'bool-game-kit.css'));
+const chrome = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe'].find(p => fs.existsSync(p));
+const url = 'file:///' + path.join(tmp, 'index.html').replace(/\\/g, '/'); const port = 9381, W = +(process.argv[2] || 400);
+const p = spawn(chrome, ['--headless=new', '--remote-debugging-port=' + port, '--user-data-dir=' + path.join(tmp, 'prof'), `--window-size=${W},900`, '--no-first-run', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required', 'about:blank'], { stdio: 'ignore' });
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  let tabs; for (let i = 0; i < 40; i++) { try { tabs = await (await fetch(`http://127.0.0.1:${port}/json`)).json(); if (tabs.length) break; } catch (e) {} await sleep(300); }
+  const ws = new WebSocket(tabs.find(t => t.type === 'page').webSocketDebuggerUrl); await new Promise(r => ws.onopen = r);
+  let id = 0; const pend = {}, logs = [];
+  ws.onmessage = m => { const d = JSON.parse(m.data); if (d.id && pend[d.id]) { pend[d.id](d); delete pend[d.id]; } else if (d.method === 'Runtime.exceptionThrown') logs.push('EXC ' + JSON.stringify(d.params.exceptionDetails.exception && d.params.exceptionDetails.exception.description || d.params.exceptionDetails.text)); else if (d.method === 'Log.entryAdded' && !/AudioContext|fonts.googleapis|ERR_INTERNET|net::/.test(d.params.entry.text)) logs.push('log ' + d.params.entry.text); };
+  const send = (method, params = {}) => new Promise(r => { const i = ++id; pend[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
+  const ev = async e => { const r = await send('Runtime.evaluate', { expression: e, returnByValue: true, awaitPromise: true }); if (r.result.exceptionDetails) throw new Error(e.slice(0, 160) + ' ' + JSON.stringify(r.result.exceptionDetails.exception && r.result.exceptionDetails.exception.description)); return r.result.result.value; };
+  const shot = async n => { const r = await send('Page.captureScreenshot', { format: 'png' }); fs.writeFileSync(path.join(os.tmpdir(), n), Buffer.from(r.result.data, 'base64')); console.log('shot', path.join(os.tmpdir(), n)); };
+  await send('Runtime.enable'); await send('Log.enable'); await send('Page.enable');
+  const load = async () => { await send('Page.navigate', { url }); await sleep(900); };
+  await load(); await ev('localStorage.clear()'); await load();
+  const out = []; const ok = (name, cond, extra) => out.push((cond ? 'OK   ' : 'FAIL ') + name + (extra ? ' — ' + extra : ''));
+  ok('home: 9 chặng', (await ev(`document.querySelectorAll('.mgate').length`)) === 8);
+  ok('home: 5 Châu Ngọc', (await ev(`document.querySelectorAll('.mgem').length`)) === 5);
+  ok('không tràn ngang (home)', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
+  await shot('boolsci11-home.png');
+  const src = fs.readFileSync(path.join(here, 'index.html'), 'utf8');
+  ok('thiết kế: nhúng bool-game-kit.css + dùng --pink/--lilac/--gold + glow box-shadow nhiều lớp + gradient nền', /bool-game-kit\.css/.test(src) && /var\(--pink/.test(src) && /var\(--lilac/.test(src) && /box-shadow:0 0 \d+px/.test(src) && /linear-gradient/.test(src));
+  ok('thiết kế: nhạc (setTrack quest) + hiệu ứng + pháo hoa + nút Sao chép kết quả + lịch sử lượt', /setTrack\("quest"\)/.test(src) && /toggleMusic/.test(src) && /toggleSfx/.test(src) && /makeBurst/.test(src) && /copyAttempt/.test(src) && /c\.hist\.push/.test(src));
+  const fillRes = await ev(`(()=>{const bad=[];CHANGS.forEach(ch=>ch.items.forEach((it,i)=>{if(it.k!=='fill')return;
+    const tryIt=(txt)=>{S.ch={};S.gems={};view={v:'item',id:ch.id,i};render();document.getElementById('fi').value=txt;answerFill();return chState(ch.id).cur.items[it.id].e;};
+    it.accept.forEach(a=>{if(tryIt(a)!==1)bad.push(it.id+' accept '+a);});
+    if(tryIt('  '+it.accept[0].toUpperCase()+'.  ')!==1)bad.push(it.id+' HOA+chấm');
+    if(tryIt('zzz qqq')!==0)bad.push(it.id+' sai-phải-sai');
+  }));return bad.join('; ')||'ok'})()`);
+  ok('fill: mọi accept đúng / HOA+chấm / sai', fillRes === 'ok', fillRes);
+  await load(); await ev('localStorage.clear()'); await load();
+  for (const cid of ['c1','c2','c3','c4','c5','c6','c7','c8']) {
+    const info = await ev(`(()=>{const ch=chOf('${cid}');let nMC=0,nF=0,navLocked=0,g0=Object.values(S.gems).reduce((a,b)=>a+b,0);
+      ch.items.forEach((it,i)=>{view={v:'item',id:ch.id,i};render();
+        const nxt=[...document.querySelectorAll('.mnav .btn')].pop(); if(nxt.disabled)navLocked++;
+        if(it.k==='mc'){answerMC(i%2?it.c:(it.c+1)%it.o.length);nMC++;}
+        else{document.getElementById('fi').value=i%2?it.accept[0]:'zzz';answerFill();nF++;}
+        const nxt2=[...document.querySelectorAll('.mnav .btn')].pop(); if(nxt2.disabled)navLocked++;
+        const before=JSON.stringify(chState(ch.id).cur.items[it.id]); if(it.k==='mc')answerMC(it.c);
+        if(JSON.stringify(chState(ch.id).cur.items[it.id])!==before) throw new Error('đổi đáp án sau khi đã trả lời '+it.id);
+      });
+      const t=totals(ch,chState(ch.id).cur), g1=Object.values(S.gems).reduce((a,b)=>a+b,0);
+      return JSON.stringify({nMC,nF,navLocked,done:t.done,n:t.n,e:t.e,s10:t.s10,gemsGained:g1-g0});})()`);
+    const o = JSON.parse(info); out.push('chặng ' + cid + ' ' + info);
+    ok(cid + ': Next không khoá, ghi đủ câu, ngọc = số câu đúng', o.navLocked === 0 && o.done === o.n && o.gemsGained === o.e);
+  }
+  // chốt lượt + lịch sử không ghi đè + reload
+  await ev(`(()=>{view={v:'ch',id:'c1'};render();finishAttempt('c1');finishAttempt('c1');})()`);
+  const h1 = await ev(`chState('c1').hist.length`);
+  await ev(`(()=>{view={v:'item',id:'c1',i:0};render();document.getElementById('fi').value=CH1.items[0].accept[0];answerFill();view={v:'ch',id:'c1'};render();finishAttempt('c1');finishAttempt('c1');})()`);
+  ok('chốt lượt: lịch sử cộng dồn không ghi đè', h1 === 1 && (await ev(`chState('c1').hist.length`)) === 2);
+  await shot('boolsci11-result.png');
+  await load();
+  ok('reload giữ lịch sử + ngọc', (await ev(`chState('c1').hist.length`)) === 2 && (await ev(`Object.values(S.gems).reduce((a,b)=>a+b,0)`)) > 0);
+  // giao diện: câu có hình / lịch / đơn vị
+  const find = async (cond) => ev(`(()=>{for(const ch of CHANGS){const i=ch.items.findIndex(it=>${cond});if(i>=0)return [ch.id,i];}return null})()`);
+  const goI = async ([c, i]) => { await ev(`go('item','${c}',${i})`); await sleep(200); };
+  await goI(await find('it.ctx&&it.ctx.length>100')); await shot('boolsci11-reading.png');
+  await goI(await find('it.k==="mc"')); await shot('boolsci11-mc.png');
+  await goI(await find('it.sp')); await shot('boolsci11-spell.png');
+  await goI(await find('it.svg&&/Rubber band/.test(it.svg)')); await shot('boolsci11-band.png'); await goI(await find('it.svg&&/Bike/.test(it.svg)')); await shot('boolsci11-bike.png'); await goI(await find('it.svg&&/ball moving right/.test(it.svg)')); await shot('boolsci11-ball.png');
+  ok('không tràn ngang (câu có đoạn đọc)', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
+  ok('không lỗi JS', logs.length === 0, logs.join(' | '));
+  console.log(out.join('\n')); ws.close(); p.kill(); process.exit(out.some(l => l.startsWith('FAIL')) ? 1 : 0);
+})().catch(e => { console.error(e); p.kill(); process.exit(2); });

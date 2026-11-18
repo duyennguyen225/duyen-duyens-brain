@@ -83,3 +83,6 @@ Ký hiệu: **PC** = đã có phiếu cô chấm · **PN** = có phiếu nhưng 
 Game **Smile Clinic** (https://claude.ai/artifact/4N5gpV3i8mu4qN1gWxDQkv) đã dựng cho Keeping healthy (4.4) và Teeth (4.5): 9 chặng 158 câu, trong đó 3 chặng kiểm tra từ vựng phủ đủ thông báo HK1 + bảng tuần 8. Duyên báo đã cập nhật phiếu Week 8 & 9 nhưng Drive chưa có file mới (vẫn 9 ảnh 8/11), (lúc đó); tối 18/11 Week 8 đã được chấm 30/31, Week 9 vẫn chưa chấm. Chi tiết: [bool-science-tuan-8-9-tien-do-va-game](bool-science-tuan-8-9-tien-do-va-game.md); kiến thức: [bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9](../khai-niem/bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9.md). Mảng 4.1–4.3, Forces, Materials chưa có game (HK1 là game riêng, chờ Duyên).
 
 **Cập nhật tối 18/11:** phiếu Week 8 đã làm và chấm **30/31** (mất butter ở bài tháp thức ăn); Week 9 chưa chấm. Dòng "Keeping healthy" ở bản đồ phủ (mục 3) không còn "TRỐNG".
+
+
+**Cập nhật 18/11 tối**: Week 10 (Unit 4 Check Your Progress, **29/34**) và Week 11 (ôn Unit 2, chưa chấm) đã ingest, mỗi tuần một game riêng: [bool-science-tuan-10-tien-do-va-game](bool-science-tuan-10-tien-do-va-game.md), [bool-science-tuan-11-tien-do-va-game](bool-science-tuan-11-tien-do-va-game.md).
