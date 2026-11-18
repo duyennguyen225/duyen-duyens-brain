@@ -145,6 +145,8 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 
 ## Hiện hành 19/11 (lần 21) — đọc trước các mục cũ phía trên
 
+- **⏰ Nhắc Duyên sáng 20/11**: cập nhật các môn Cam tuần 11, 12 (Math 5CI8, English tuần 8–12, Science Week 11 + Enquery).
+
 - **Lịch**: tuần 16–22/11 dùng [[bit-lich-tuan-2026-11-16-v2]] (từ T5 19/11: **T7 21/11 qua ông bà nội, nghỉ Karate chiều**); tuần 23–29/11 nháp [[bit-lich-tuan-2026-11-23]] (**T2 23/11 + T3 24/11 trường nghỉ Văn hoá Việt Nam**). Present cô Cathy = Speaking Cam + giữ nhịp nói cho DGS (xem mục 12 [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]]).
 - **Chờ Duyên**: UP-ENG sáng T7 còn đi không · Present T2 23/11 còn học không · dựng ngay game Phòng Nói trước T6 20/11 không · Math 5CI8 + English tuần 8–12 + Science Week 11/Enquery đã up chưa.
 

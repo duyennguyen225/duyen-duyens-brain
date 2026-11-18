@@ -15,6 +15,8 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 ## 🕒 Cập nhật gần nhất (mới nhất trên cùng)
 
+> **⏰ NHẮC DUYÊN SÁNG 20/11 (đầu phiên, nói ngay)**: up/cập nhật dữ liệu **các môn Cambridge tuần 11 và tuần 12** (Math 5CI8, English tuần 8–12, Science Week 11 + `Enquery`) lên Drive để ingest. Duyên nhờ 19/11. Xong thì xoá dòng này.
+
 | Ngày | Việc chính | Commit |
 |---|---|---|
 | 19/11/2026 (chiều) | **Bit: game Phòng Nói Cambridge + Artifact lịch tổng quan v3**: 13 phòng Speaking HK1 + 2 mock, ba/mẹ cầm máy chấm Ki, check bằng máy đạt https://claude.ai/artifact/4K1nJG3H5oiH1SsFLANpny (riêng tư, **cần Share**), wiki [[bit-phong-noi-cambridge-game]]; Artifact lịch https://claude.ai/artifact/BgyGVQeF6w6o7ujMJP5xiL cập nhật cùng link (T7 ông bà, T2–T3 nghỉ trường, game đã dựng). **Chờ Duyên**: Share link · đọc mẫu trả lời · up Math 5CI8 + English tuần 8–12 + Science Week 11/Enquery (Duyên báo sẽ up) · UP-ENG T7 · Present T2 · ngày thi Nói. Chưa dựng: Từ vựng U4–7, Quark mảng 3–4, Ngữ pháp Cam, Xưởng Viết, Math Cam, Phòng Thi Cambridge | `7e844ae` |
