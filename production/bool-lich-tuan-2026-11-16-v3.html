@@ -1,0 +1,222 @@
+<title>Lịch Tuần Bool 16/11 bản 3</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+/* Layout: bảng lịch dán tường như tờ giấy của Bool (cột Time + 7 ngày, mỗi khối 1 giờ, 8h–23h), đêm tím than + hồng neon theo bool-game-kit. */
+:root{
+  --bg:#150b22; --paper:#1f1230; --cell:#2a1a3d; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; --today:#ffd166;
+  --h-time:#6a4aa8; --h-mon:#c2307f; --h-tue:#7d52d6; --h-wed:#d4465f; --h-thu:#5b6fd6; --h-fri:#b2459e; --h-sat:#3c9e92; --h-sun:#d4465f;
+  --c-hw:#6b3f3a; --c-sport:#1f5a45; --c-art:#7a2b66; --c-speak:#4a3a9a; --c-eng:#2c4a82; --c-math:#8a5a14; --c-sci:#1c5a78;
+  --c-review:#2d5f63; --c-read:#5a3d7a; --c-rest:#2a1e3d; --c-school:#33264d;
+  --c-mcam:#8a5a14; --c-timo:#7a3a14; --c-vn:#5a3d7a; --c-life:#2a1e3d;
+  --f-display:'Baloo 2','Trebuchet MS',sans-serif; --f-body:'Be Vietnam Pro','Segoe UI',system-ui,sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]){
+  --bg:#f6effc; --paper:#ffffff; --cell:#fcf8ff; --ink:#2a1840; --muted:#6b5a85; --line:#d8c8ee;
+  --pink:#d81b84; --lilac:#7a4fd0; --gold:#a8680a; --today:#d81b84;
+  --h-time:#6a4aa8; --h-mon:#c2307f; --h-tue:#7d52d6; --h-wed:#d4465f; --h-thu:#5b6fd6; --h-fri:#b2459e; --h-sat:#2f8a7f; --h-sun:#d4465f;
+  --c-hw:#ffd9d3; --c-sport:#c9f0dc; --c-art:#ffcfe9; --c-speak:#d9ccff; --c-eng:#cfe0ff; --c-math:#ffe3a3; --c-sci:#c4e6fa;
+  --c-review:#cdeeea; --c-read:#e8d4f7; --c-rest:#f1ebf8; --c-school:#e7def5;
+  --c-mcam:#ffe3a3; --c-timo:#ffc9a3; --c-vn:#e8d4f7; --c-life:#f1ebf8;
+  color-scheme:light } }
+:root[data-theme="light"]{
+  --bg:#f6effc; --paper:#ffffff; --cell:#fcf8ff; --ink:#2a1840; --muted:#6b5a85; --line:#d8c8ee;
+  --pink:#d81b84; --lilac:#7a4fd0; --gold:#a8680a; --today:#d81b84;
+  --h-time:#6a4aa8; --h-mon:#c2307f; --h-tue:#7d52d6; --h-wed:#d4465f; --h-thu:#5b6fd6; --h-fri:#b2459e; --h-sat:#2f8a7f; --h-sun:#d4465f;
+  --c-hw:#ffd9d3; --c-sport:#c9f0dc; --c-art:#ffcfe9; --c-speak:#d9ccff; --c-eng:#cfe0ff; --c-math:#ffe3a3; --c-sci:#c4e6fa;
+  --c-review:#cdeeea; --c-read:#e8d4f7; --c-rest:#f1ebf8; --c-school:#e7def5;
+  --c-mcam:#ffe3a3; --c-timo:#ffc9a3; --c-vn:#e8d4f7; --c-life:#f1ebf8;
+  color-scheme:light }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.35;
+  padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.title{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.title h1{font-family:var(--f-display);font-weight:700;font-size:32px;margin:0;line-height:1.1;background:linear-gradient(90deg,var(--pink),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.title .range{font-family:var(--f-display);font-size:20px;color:var(--muted)}
+.title .deadlines{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--muted)}
+.title .deadlines b{font-family:var(--f-display);font-weight:700;color:var(--gold);font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.legend span.l{color:var(--muted);margin-right:4px}
+.legend button{font:inherit;color:var(--ink);border:2px solid transparent;border-radius:999px;padding:2px 12px;cursor:pointer}
+.legend button:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.legend button[aria-pressed="true"]{border-color:var(--ink)}
+.scroller{overflow-x:auto;border-radius:14px;background:var(--paper);border:1px solid var(--line);padding:10px}
+.grid{display:grid;grid-template-columns:78px repeat(7,minmax(150px,1fr));gap:6px;min-width:1160px}
+.hd{border-radius:8px;color:#fff;text-align:center;padding:6px 4px;font-family:var(--f-display);font-weight:700;font-size:15px;position:relative}
+.hd small{display:block;font-family:var(--f-body);font-weight:400;font-size:12px;opacity:.95}
+.hd.today::after{content:"hôm nay";position:absolute;top:-9px;right:6px;background:var(--today);color:#150b22;font-family:var(--f-body);font-weight:600;font-size:11px;padding:0 8px;border-radius:999px}
+.hd .bd{display:block;margin-top:2px;background:rgba(255,255,255,.9);color:#2a1840;border-radius:999px;font-family:var(--f-body);font-weight:600;font-size:11px;padding:0 6px}
+.rl{background:var(--cell);border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px;font-size:12px;color:var(--muted)}
+.cell{background:var(--cell);border:1px solid var(--line);border-radius:8px;padding:4px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.cell.empty{background:transparent;border-style:dashed;opacity:.5}
+.col-today{outline:2px solid var(--today);outline-offset:-2px}
+.it{border-radius:6px;padding:3px 7px 4px;overflow-wrap:anywhere;color:var(--ink)}
+.it .t{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.it .x{font-size:13.5px}
+.dim{opacity:.2}
+.hw{background:var(--c-hw)} .sport{background:var(--c-sport)} .art{background:var(--c-art)} .speak{background:var(--c-speak)}
+.eng{background:var(--c-eng)} .math{background:var(--c-math)} .sci{background:var(--c-sci)} .review{background:var(--c-review)}
+.read{background:var(--c-read)} .rest{background:var(--c-rest)} .mcam{background:var(--c-mcam)} .timo{background:var(--c-timo)} .vn{background:var(--c-vn)} .life{background:var(--c-life)} .past{background:transparent;border-style:dashed;opacity:.55;align-items:center;justify-content:center;text-align:center;color:var(--muted)} .hd.pastd{opacity:.45}
+.so{font-size:20px;line-height:1.5;font-weight:600} .so li{margin-bottom:6px} .tb{width:100%;border-collapse:collapse;font-size:13px} .tb th,.tb td{border:1px solid var(--line);padding:3px 6px;text-align:left;vertical-align:top} .school{background:var(--c-school)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px;min-width:0}
+.card h2{font-family:var(--f-display);font-weight:700;font-size:19px;margin:0 0 6px;color:var(--pink)}
+.card ul,.card ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.card a{color:var(--lilac)}
+.card p{margin:0 0 6px}
+@media (prefers-reduced-motion:no-preference){.legend button{transition:border-color .15s}}
+</style>
+
+<div class="wrap">
+  <header class="title">
+    <h1>Rainbow Xinh</h1>
+    <span class="range">Weekly Calendar 16/11 ~ 22/11 · bản 3 (áp từ T5 19/11)</span>
+    <div class="deadlines"><span>Nộp phiếu Đọc mở rộng tuần 12 <b>T6 27/11</b></span><span>Nói <b>từ 25/11</b></span><span>TIMO sáng <b>CN 6/12</b> (offline)</span><span>Toán <b>7/12</b></span><span>Science <b>8/12</b></span><span>Nghe–Đọc–Viết <b>9/12</b></span></div>
+  </header>
+
+  <div class="legend" id="legend"><span class="l">Bấm để làm nổi:</span></div>
+
+  <div class="scroller"><div class="grid" id="grid"></div></div>
+
+  <div class="notes">
+    <section class="card" style="grid-column:1/-1">
+      <h2>Sổ lỗi ngớ ngẩn (đọc to 30 giây trước mỗi khối Toán, Math, TIMO)</h2>
+      <ol class="so">
+        <li>Có đơn vị chưa? (cm, m, $, ¢, đồng, giờ, ngày)</li>
+        <li>Khoanh chữ khoá: more / less / fewer, nhiều hơn / ít hơn, before / after, tuần sau / tuần trước, giờ chiều.</li>
+        <li>Đáp án nhiều chữ cái thì có dấu phẩy: D, E, C.</li>
+        <li>Bài mua hàng: đã tính giá sau giảm chưa?</li>
+        <li>Chép lại số từ đề sang bài có đúng không?</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2>Từ kế hoạch học tập tuần 11 của trường</h2>
+      <ul>
+        <li>T5: phiếu Tiếng Việt cuối tuần, phiếu Đọc mở rộng tuần 11, chữa bài sai</li>
+        <li>T6: phiếu Toán cuối tuần; luyện đọc "Thả diều" (SGK TV tr.94–95); chọn bài và làm phiếu Đọc mở rộng tuần 12, nộp T6 27/11</li>
+        <li>Các ô "English / Maths / Science" của cô để trống: bố mẹ ghi thêm vào BTVN khi Bool mang về</li>
+        <li>T6 20/11 trên lớp: Quý trọng thời gian, Biết ơn thầy cô</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>5 pha đến thi</h2>
+      <table class="tb"><tr><th>Pha</th><th>Ngày</th><th>Trọng tâm</th></tr>
+      <tr><td><b>A</b> Đo và lấp</td><td>18/11 – 22/11</td><td>Speaking mỗi ngày, Science 3 chủ đề (đã có 3 game), đo Math Cam, TIMO 2 lần</td></tr>
+      <tr><td><b>B</b> Tuần thi Nói</td><td>23/11 – 29/11</td><td>Speaking đỉnh trước 25/11; vá Math; thi thử TIMO 90' sáng CN 29/11</td></tr>
+      <tr><td><b>C</b> Thi thử</td><td>30/11 – 6/12</td><td>Math T3 1/12, Science T5 3/12, English T6 4/12; TIMO sáng CN 6/12</td></tr>
+      <tr><td><b>D</b> Thi</td><td>7/12 – 9/12</td><td>Math, Science, English; tối chỉ ôn nhẹ</td></tr>
+      <tr><td><b>E</b> Toán–Văn</td><td>10/12 – 3/1/2027</td><td>Nghỉ hồi sức, vá lỗi, thi thử; thi sớm nhất T2 4/1</td></tr></table>
+    </section>
+    <section class="card">
+      <h2>Game dùng trong tuần (từ T5)</h2>
+      <ul>
+        <li>T5 Science tuần 11: <a href="https://claude.ai/artifact/838dKSEm8rndT3ur6mqfzz">Rocket Launch Pad</a> (chặng 3, 7)</li>
+        <li>T6 Toán VN: <a href="https://claude.ai/artifact/RGDPaqwNyFB7g256R643Z3">Vương Miện Giữa Kì</a></li>
+        <li>T7 English: <a href="https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd">Nữ Hoàng Unit 2</a> (14h)</li>
+        <li>T7 Science tuần 10: <a href="https://claude.ai/artifact/HZQF1T5wwNQPYT2cAyBURL">Sprout Lab</a> (chặng 4, 6); tối thêm <a href="https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2">Cỗ Máy Thời Gian</a></li>
+        <li>CN Science ôn: Rocket Launch Pad c8 · Sprout Lab c8 · <a href="https://claude.ai/artifact/4N5gpV3i8mu4qN1gWxDQkv">Smile Clinic</a> c9</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<script>
+var TYPES=[["speak","Speaking"],["sci","Science"],["mcam","Math Cam"],["eng","English"],["timo","TIMO"],["vn","Văn / Toán VN"],["sport","Thể thao – năng khiếu"],["life","Sinh hoạt"]];
+var ROWS=[["sang",2,"Sáng 8h–12h"],["h14",3,"14h–15h"],["h15",4,"15h–16h"],["h16",5,"16h–17h"],["h17",6,"17h–18h"],["h18",7,"18h–19h"],["h19",8,"19h–20h"],["h20",9,"20h–21h"],["h21",10,"21h–22h"]];
+var RI={};ROWS.forEach(function(r){RI[r[0]]=r[1]});
+var DAYS=[
+ {k:"mon",n:"Monday",d:"T2 · 16/11",date:[2026,11,16],past:1},
+ {k:"tue",n:"Tuesday",d:"T3 · 17/11",date:[2026,11,17],past:1},
+ {k:"wed",n:"Wednesday",d:"T4 · 18/11",date:[2026,11,18],past:1,pn:"đã qua (theo bản 2)"},
+ {k:"thu",n:"Thursday",d:"T5 · 19/11",date:[2026,11,19]},
+ {k:"fri",n:"Friday",d:"T6 · 20/11",date:[2026,11,20]},
+ {k:"sat",n:"Saturday",d:"T7 · 21/11",date:[2026,11,21]},
+ {k:"sun",n:"Sunday",d:"CN · 22/11",date:[2026,11,22]}
+];
+var TAM=["19:00–20:00","Tắm / Ăn","life"];
+var END=[["21:30","Memo hack 15'","life"],["21:45","Đọc truyện / tâm sự","life"],["22:00","Lên giường","life"]];
+var BT=["16:00–17:00","BTVN","life"];
+var DATA={
+ wed:[
+  {r:"h16",i:[BT]},
+  {r:"h17",span:2,i:[["17:00–19:00","Võ","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–20:10","Speaking: giới thiệu bản thân (name, age, class, school, family, favourite colour/food/subject, after school I…)","speak"],["20:10–20:40","Đo Math Cam: Kho Báu Hoàng Gia, Week 8 Money & Time (bài từng được 4/10). Bấm \"Sao chép kết quả\" gửi mẹ","mcam"]]},
+  {r:"h21",i:[["21:00–21:30","Văn / Đọc sách (giữ nhịp tiếng Việt)","vn"]].concat(END)}
+ ],
+ thu:[
+  {r:"h16",i:[["16:00–17:00","BTVN: phiếu Tiếng Việt cuối tuần · phiếu Đọc mở rộng tuần 11 · chữa bài sai","life"]]},
+  {r:"h17",span:2,i:[["17:00–19:00","Bóng rổ","sport"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–20:20","Science 1 – Forces and movement (đồ thật trước, game sau): đẩy/kéo xe đồ chơi; thổi vào quả bóng bàn đang lăn ngược chiều (chậm lại), đẩy bóng từ trên xuống rồi từ dưới lên (đổi hướng); bóp/kéo dây chun, đất nặn. Nói to push, pull, squash, stretch, speed up, slow down, turn","sci"],["20:20–20:40","Game Science tuần 11: Rocket Launch Pad, chặng 3 (Push and Pull) rồi chặng 7 (Ball Direction, có 2 câu Bool từng nghi sai). Bấm \"Copy result\" gửi mẹ","sci"],["20:40–20:50","Speaking nhìn tranh: \"What is she doing? She is …-ing.\"","speak"]]},
+  {r:"h21",i:[["21:00–21:20","Phát âm long i (tuần 10): right, line, shine, night, kite, bite, light, sky, cry, dry, fly; đọc thêm rainy, cloudy, sunny. Nhắc lại 6 từ long a của bản 2 nếu còn thời gian","eng"]].concat(END)}
+ ],
+ fri:[
+  {r:"h16",i:[["16:00–17:00","BTVN: phiếu Toán cuối tuần · luyện đọc \"Thả diều\" (SGK TV tr.94–95) · chữa bài sai. Chọn bài + bắt đầu phiếu Đọc mở rộng tuần 12 (nộp T6 27/11)","life"]]},
+  {r:"h17",i:[["17:00–18:00","Bóng rổ tự tập","sport"]]},
+  {r:"h18",i:[["18:00–18:15","Math Cam vá theo kết quả T4 (tiền US: penny, nickel, dime, quarter; thời gian)","mcam"],["18:15–18:30","Math Cam Unit 9 Statistics (tuần 10): xếp đồ chơi/giày thành nhóm, vẽ biểu đồ Venn bằng 2 vòng dây; đếm và vẽ pictogram (more, less, fewer, most, least, altogether)","mcam"]]},
+  {r:"h19",i:[TAM]},
+  {r:"h20",i:[["20:00–20:30","Văn / Đọc sách: đọc \"Thả diều\" cho bố mẹ nghe + đọc 1 bài trong sách Đọc mở rộng","vn"],["20:30–20:55","Toán VN giữ nhịp: Vương Miện Giữa Kì, 1 chặng (giờ chiều hoặc lịch); nếu phiếu Toán cuối tuần còn dở thì làm nốt trước","vn"]]},
+  {r:"h21",i:[["21:00–21:10","Speaking: ba mẹ hỏi ngẫu nhiên 10 câu thông tin cá nhân","speak"]].concat(END)}
+ ],
+ sat:[
+  {r:"sang",i:[["8:00–9:00","Piano","sport"],["9:00–10:00","Hát","sport"],["10:00–11:00","Văn / Đọc sách","vn"],["11:00–11:30","Science 2 – Getting materials right: lục bếp/phòng, xếp đồ vào natural/made; thử rigid/flexible, waterproof, transparent, rough/smooth","sci"]]},
+  {r:"h14",i:[["14:00–14:30","KTCT Eng: Unit 1–2, game Nữ Hoàng Unit 2 (jobs, prepositions) 15' + số thứ tự 1st–31st, tháng 15'","eng"]]},
+  {r:"h15",i:[["15:00–15:30","KTCT Science 3 – Humans and animals grow: xếp ảnh gia đình theo 6 giai đoạn (baby → toddler → child → teenager → adult → old age); con non calf, chick, cub (young ≠ fully grown!); hỏi cả nhà ai thừa hưởng gì từ bố mẹ; soi gương tìm incisors, canines, molars; đặt tay lên ngực đếm nhịp tim (heartbeat) trước và sau 20 lần nhảy","sci"]]},
+  {r:"h16",i:[["16:00–16:30","KTCT Math – Hình: cầm hộp, lon, quả bóng đếm faces, edges, vertices; gấp giấy tìm trục đối xứng; tô ½ ¼ ¾","mcam"]]},
+  {r:"h17",span:2,i:[["17:00–19:00","Võ","sport"]]},
+  {r:"h19",i:[["19:00–20:00","Tắm / Ăn","life"]]},
+  {r:"h20",i:[["20:00–20:20","Game Science tuần 10: Sprout Lab, chặng 4 (True-False: young ≠ fully grown) và chặng 6 (Tooth Match). Bấm \"Copy result\"","sci"],["20:20–20:30","Game học: Cỗ Máy Thời Gian, 1 chặng chưa chơi (tổng game hôm nay ≤45')","eng"],["20:30–21:15","Board game","life"]]},
+  {r:"h21",i:[["21:15–21:25","Speaking: \"What did you do yesterday? I played football yesterday.\" (past simple -ed: studied, played, talked, watched, walked)","speak"]].concat(END)}
+ ],
+ sun:[
+  {r:"sang",i:[["8:00–9:00","Piano","sport"],["9:00–10:00","Ukulele","sport"],["10:00–12:00","Memo hack","life"]]},
+  {r:"h14",i:[["14:00–15:00","Văn / Đọc sách","vn"]]},
+  {r:"h15",i:[["15:00–15:30","TIMO: 10 câu dạng điền đáp án (bộ Fermat khối 2), đọc Sổ lỗi trước khi làm","timo"]]},
+  {r:"h16",i:[["16:00–16:30","Writing: 5 câu Unit 3 (present continuous; and/but/or) + 3 câu với compound nouns (sunrise, raincoat, rainbow…)","eng"]]},
+  {r:"h17",i:[["17:00–17:30","Reading: bài thơ \"A trip to outer space\" và \"Our Trip to the Moon\" (travelled, waved, watched, walked), trả lời câu hỏi","eng"]]},
+  {r:"h18",i:[["18:00–19:00","Thể dục","sport"]]},
+  {r:"h19",i:[["19:00–20:00","Tắm / Ăn","life"]]},
+  {r:"h20",i:[["20:00–20:30","TIMO chữa + ghi lỗi mới vào Sổ lỗi","timo"],["20:30–20:40","Speaking: tả 1 bức tranh trong sách","speak"]]},
+  {r:"h21",i:[["21:00–21:30","Science ôn 3 chủ đề (game): Rocket Launch Pad chặng 8 (Forces) · Sprout Lab chặng 8 (Humans, Teeth) · Smile Clinic chặng 9 (Keeping healthy, Teeth)","sci"],["21:30","Mẹ và Bool nhìn lại tuần 10': gửi kết quả các game cho AI để dựng tuần B (23–29/11)","life"],["21:45","Đọc truyện","life"],["22:00","Lên giường","life"]]}
+ ]
+};
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+var grid=document.getElementById("grid");
+var now=new Date(),todayIdx=-1;
+DAYS.forEach(function(d,i){var a=d.date;if(now.getFullYear()===a[0]&&now.getMonth()+1===a[1]&&now.getDate()===a[2])todayIdx=i});
+var th=el("div","hd","Time");th.style.background="var(--h-time)";th.style.gridColumn=1;th.style.gridRow=1;grid.appendChild(th);
+DAYS.forEach(function(d,i){
+  var h=el("div","hd"+(i===todayIdx?" today":"")+(d.past?" pastd":""),d.n);h.style.background="var(--h-"+d.k+")";h.style.gridColumn=i+2;h.style.gridRow=1;
+  h.appendChild(el("small",null,d.d));if(d.badge)h.appendChild(el("span","bd",d.badge));grid.appendChild(h);
+});
+ROWS.forEach(function(r){var l=el("div","rl",r[2]);l.style.gridColumn=1;l.style.gridRow=r[1];grid.appendChild(l)});
+DAYS.forEach(function(d,ci){
+  if(d.past){var p=el("div","cell past"+(ci===todayIdx?" col-today":""),(d.pn||"đã qua (theo bản 1)"));p.style.gridColumn=ci+2;p.style.gridRow="2 / span "+ROWS.length;grid.appendChild(p);return}
+  var covered={};
+  DATA[d.k].forEach(function(c){
+    var row=RI[c.r],span=c.span||1;
+    for(var s=0;s<span;s++)covered[row+s]=1;
+    var cell=el("div","cell"+(ci===todayIdx?" col-today":""));cell.style.gridColumn=ci+2;cell.style.gridRow=row+" / span "+span;
+    c.i.forEach(function(it){
+      var n=el("div","it "+it[2]);n.setAttribute("data-type",it[2]);
+      n.appendChild(el("span","t",it[0]));n.appendChild(el("span","x",it[1]));cell.appendChild(n);
+    });
+    grid.appendChild(cell);
+  });
+  ROWS.forEach(function(r){if(!covered[r[1]]){var e=el("div","cell empty"+(ci===todayIdx?" col-today":""));e.style.gridColumn=ci+2;e.style.gridRow=r[1];grid.appendChild(e)}});
+});
+var legend=document.getElementById("legend"),active=null;
+TYPES.forEach(function(t){
+  var b=el("button",t[0],t[1]);b.type="button";b.setAttribute("aria-pressed","false");
+  b.addEventListener("click",function(){
+    active=(active===t[0])?null:t[0];
+    legend.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b&&active!==null))});
+    grid.querySelectorAll(".it").forEach(function(n){n.classList.toggle("dim",active!==null&&n.getAttribute("data-type")!==active)});
+  });
+  legend.appendChild(b);
+});
+</script>

@@ -47,6 +47,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bool-lich-tuan-2026-11-16.md](bool-lich-tuan-2026-11-16.md) — Bool: lịch tuần 16–22/11 + mốc thi học kỳ I (Nói 25/11, TIMO 6/12, Toán 7/12, Science 8/12, Anh 9/12). Xem thêm: [hub Bool](../bool.md).
 - [bool-chien-luoc-on-hk1-cam-17-11-9-12.md](bool-chien-luoc-on-hk1-cam-17-11-9-12.md) — **Chiến lược ôn HK1 Cam** (17/11): mục tiêu TOP 1% = 0 lỗi ngớ ngẩn, 5 pha đến thi Toán–Văn 4/1/2027, phân bổ khối, đề xuất game (chờ duyệt).
 - [bool-lich-tuan-2026-11-16-v2.md](bool-lich-tuan-2026-11-16-v2.md) — Lịch tuần 16–22/11 **bản 2** (áp từ 18/11, ngủ 22h, Sổ lỗi ngớ ngẩn); [trang dán tường](https://claude.ai/artifact/EUp5JQsc6jFz52gJT9RJM6).
+- [bool-lich-tuan-2026-11-16-v3.md](bool-lich-tuan-2026-11-16-v3.md) — Lịch tuần 16–22/11 **bản 3** (áp từ T5 19/11): đối chiếu KHHT tuần 11 (BTVN cụ thể, hạn phiếu Đọc mở rộng 27/11), gán game Science tuần 10–11, long /i/, Statistics Math Cam.
 - [bool-math-tuan-6-7-8-tien-do-va-game.md](bool-math-tuan-6-7-8-tien-do-va-game.md) — Bool Math tuần 6–8: điểm phiếu, lỗi thật, game Kho Báu Hoàng Gia (2 chặng). Xem thêm: [hub Bool](../bool.md).
 - [bool-english-tuan-6-7-8-tien-do-va-game.md](bool-english-tuan-6-7-8-tien-do-va-game.md) — Bool English tuần 6–8: điểm phiếu, lỗi thật, game Lâu Đài Tiếng Anh (4 chặng, 300 câu).
 - [bool-english-tuan-8-9-tien-do-va-game.md](bool-english-tuan-8-9-tien-do-va-game.md) — Bool English tuần 8–9: phiếu past simple, lỗi thật, game Cỗ Máy Thời Gian (9 chặng, 176 câu).
