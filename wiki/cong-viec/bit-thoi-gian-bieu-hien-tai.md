@@ -143,7 +143,12 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 - **Mốc gần**: **T5 5/11 + T6 6/11 thi giữa kì Toán/TV** · T7 7/11 nghỉ UP-ENG, Bit xem ba Thành đá bóng ~11h; chốt bộ PV nền · CN 8/11 Scratch buổi 3 + bắt đầu task Cambridge · 9–14/11 Scratch thi + PET 14/11 sáng.
 - **Nhắc Duyên**: ngày/giờ thi từng môn · giữ hay rút MathSpace T5 và Toán BG2 T6 · bóng rổ từ T11 · giờ/địa điểm trận ba Thành · ngày thi Scratch + giờ PET.
 
-## Hiện hành 17/11 (lần 20) — đọc trước các mục cũ phía trên
+## Hiện hành 19/11 (lần 21) — đọc trước các mục cũ phía trên
+
+- **Lịch**: tuần 16–22/11 dùng [[bit-lich-tuan-2026-11-16-v2]] (từ T5 19/11: **T7 21/11 qua ông bà nội, nghỉ Karate chiều**); tuần 23–29/11 nháp [[bit-lich-tuan-2026-11-23]] (**T2 23/11 + T3 24/11 trường nghỉ Văn hoá Việt Nam**). Present cô Cathy = Speaking Cam + giữ nhịp nói cho DGS (xem mục 12 [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]]).
+- **Chờ Duyên**: UP-ENG sáng T7 còn đi không · Present T2 23/11 còn học không · dựng ngay game Phòng Nói trước T6 20/11 không · Math 5CI8 + English tuần 8–12 + Science Week 11/Enquery đã up chưa.
+
+## Hiện hành 17/11 (lần 20) — đã được 19/11 thay phần lịch tuần 16–22/11
 
 - **Lịch**: [[bit-lich-tuan-2026-11-16]] (v1, dựng T3 17/11): vòng 1 ôn HK1 Cambridge, **Speaking ôn xong trong tuần này** (thi Nói từ T4 25/11), ưu tiên **MathSpace + UP-ENG**; mỗi ngày 30' game/hoạt hình + 15' Memohack + nến. Chiến lược: [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]] · lịch thi: [[bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi]] · demo Toán–Văn thi 4/1: [[bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1]].
 - **Mốc**: Nói từ 25/11 · Toán 7/12 · Science 8/12 · Anh LRW 9/12 · TIMO 6/12 · PV IB 12/12 · Toán–Văn đề chung dự đoán T2 4/1/2027.
@@ -169,6 +174,7 @@ Các mục "Đang ở đâu / Nhắc Duyên / Lịch chi tiết / Mục tiêu / 
 
 ## Lịch sử cập nhật (append, giữ 8 lần gần nhất)
 
+- **2026-11-19 (lần 21)** — T7 21/11 qua ông bà nội + nghỉ Karate; T2–T3 23–24/11 trường nghỉ. Dựng [[bit-lich-tuan-2026-11-16-v2]] + [[bit-lich-tuan-2026-11-23]] (nháp).
 - **2026-11-17 (lần 20)** — Duyên chốt: Speaking xong trong tuần, ưu tiên MathSpace + UP-ENG. Dựng [[bit-lich-tuan-2026-11-16]] v1.
 
 - **2026-11-13 (lần 19)** — Duyên: tối T4/T5 Bit chưa làm PET, tối T6 nghỉ Toán Bà → đề xuất full skill + chữa đề. Dựng [[bit-lich-tuan-2026-11-09-v6]] (T6: Test 3 full R/W/L + Speaking mock + chữa đề 45', ngủ 21:30).

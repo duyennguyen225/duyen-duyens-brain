@@ -26,3 +26,7 @@ Duyên up `Science/Week 10` (4 ảnh, cô chấm **29/34**), `Science/Week 11` (
 ## [2026-11-19] production | Bool: lịch tuần 16/11 bản 3 (đối chiếu KHHT tuần 11)
 
 Duyên yêu cầu đối chiếu KHHT tuần 11 với bản 2 rồi ra bản 3. Tạo [[bool-lich-tuan-2026-11-16-v3]] (áp từ T5 19/11; bản 1, 2 giữ nguyên) + `production/bool-lich-tuan-2026-11-16-v3.html`, đã cập nhật Artifact cùng link https://claude.ai/artifact/EUp5JQsc6jFz52gJT9RJM6. Đổi: BTVN T5/T6 ghi đúng theo KHHT (hạn phiếu Đọc mở rộng tuần 12 là T6 27/11), gán 3 game Science mới (Rocket Launch Pad T5, Sprout Lab T7, ôn tổng CN), long /i/ theo bảng tuần 10, Statistics Math Cam, Reading/Writing theo Unit 4 (bài Moon, compound nouns), giữ trần 45' game/ngày.
+
+## [2026-11-19] production | Bit: lịch tuần 16/11 v2 + tuần 23/11 nháp (T7 ông bà, T2–T3 nghỉ trường)
+
+Duyên báo: T7 21/11 Bit + Bool qua ông bà nội, chiều nghỉ Karate; T2 23/11 + T3 24/11 trường nghỉ Văn hoá Việt Nam; Present cô Cathy kết hợp Speaking Cam và thi DGS. Tạo [[bit-lich-tuan-2026-11-16-v2]] (v1 giữ nguyên) + [[bit-lich-tuan-2026-11-23]] (nháp); thêm mục 12 vào [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]]; cập nhật [[bit-thoi-gian-bieu-hien-tai]]. Giả định chờ Duyên: UP-ENG sáng T7 vẫn đi, Present T2 vẫn học. Chưa cập nhật Artifact lịch tổng quan; chưa dựng game Phòng Nói.

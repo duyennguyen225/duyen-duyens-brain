@@ -111,6 +111,13 @@ Từ 10/12 chuyển pha. Phần demo ở [[bit-lich-demo-on-toan-van-sau-hk1-cam
 5. **Lịch chi tiết dựng ngay**; ưu tiên **củng cố MathSpace + UP-ENG tuần này**.
 6. **Demo Toán–Văn thi T2 4/1/2027** (Tết dương lịch chỉ nghỉ 1/1): xem [[bit-lich-demo-on-toan-van-sau-hk1-cam-10-12-3-1]].
 
+## 12. Duyên cập nhật 19/11
+
+1. **T7 21/11**: Bit + Bool qua ông bà nội nghỉ ngơi, **chiều nghỉ Karate** → [[bit-lich-tuan-2026-11-16-v2]] (Cam ôn tuần T7 dời sang T2 23/11; BTVN UP-ENG dời CN).
+2. **T2 23/11 và T3 24/11 trường nghỉ ngày Văn hoá Việt Nam** → [[bit-lich-tuan-2026-11-23]] (nháp). Hai ngày này là cơ hội chạm Speaking + Science mảng 3–4 + Math Cam đo, nhưng giữ nghỉ thật (≤3 khối Cam/ngày); tối T3 không nội dung mới.
+3. **Present (cô Cathy) kết hợp ba mục đích**: (a) luyện Speaking đúng thể thức thi Cambridge (T6 20/11, T2 23/11, T6 27/11); (b) giữ nhịp nói tiếng Anh cho **thi DGS** — mỗi buổi Present thêm 1 cảnh chuyện thật trong kho (Bit kể bằng lời mình, cô/ba mẹ hỏi nối, **không drill**, theo skill `bit-lich-trinh`); (c) Present nào trùng tuần thi Nói chuyển sang Speaking nhẹ. Hai mục đích dùng chung một bản ghi âm, mỗi buổi chỉ chọn **1 điều làm tốt + 1 điều đổi**.
+4. **Game**: Phòng Nói Cambridge (hạn trước T6 20/11) **chưa dựng**; T6 dùng khung giấy Ki Meter. Chờ Duyên chốt có dựng ngay hay không.
+
 ## 11. Hệ thống game ôn tập (đề xuất 17/11, chờ Duyên duyệt thứ tự)
 
 Trang xem nhanh (Artifact, riêng tư, cần Share): https://claude.ai/artifact/BgyGVQeF6w6o7ujMJP5xiL · nguồn `production/bit-lich-tong-quan-hk1-17-11-9-12.html`. Mỗi vòng ôn dùng một loại game: **Vòng 1 Đo** (Chế độ Thi, một lần) → **Vòng 2 Vá** (Chế độ Ôn, chỉ chặng thuộc mảng hụt, 15–20'/khối) → **Vòng 3 Thi thử** (đề tổng hợp đúng giờ; dưới 65% thì thêm khối vá) → **Vòng 4** (chặng dễ ≤30', không game mới). Quy tắc chung đã có: chặng 15–20 câu, Chế độ Thi + Ôn, đồng hồ, "Sao chép kết quả" → sổ lỗi; phần mới là chặng/cửa mới cùng link, không sửa game cũ.
