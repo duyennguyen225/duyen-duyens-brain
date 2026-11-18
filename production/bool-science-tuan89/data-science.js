@@ -3,12 +3,12 @@
 // SOURCES (named on every question in `ref`):
 //   (1) School "weekly knowledge" table, week 8 (26–30/10): Science = Healthy eating + Being ill, Learner's Book 2 pp.106–109, Workbook 2 pp.51–52, vocabulary + teacher requirements.
 //   (2) HK1 revision notice 13/11, section I.B.3 (Keeping healthy, Teeth) — Science exam Tuesday 8/12/2026.
-//   (3) Worksheet Week 8 (Keeping healthy, /31, BLANK — only the food-tray cut-and-stick was done) + worksheet Week 9 (Teeth, pencil, NOT yet marked by the teacher).
+//   (3) Worksheet Week 8 (Keeping healthy, /31 — done and MARKED by the teacher, uploaded 18/11: Q1 6/6, Q2 13/14, Q3 6/6, Q4 5/5; the corner score is hard to read, the parts add up to 30/31) + worksheet Week 9 (Teeth, pencil, NOT yet marked by the teacher).
 //   (4) Cambridge Science Stage 2: Learner's Book (LB) pp.106–117 (4.4, 4.5), Workbook (WB) pp.53–58 in the sample copy in the vault.
 //   Snapshots: raw/bool/2026-11-17-science-week1-5-week8-9-sach-cam-drive-snapshot.md, raw/bool/2026-11-18-science-tuan8-9-doi-chieu-bang-tuan-va-noi-dung-hk1-snapshot.md.
 // Levels 1-3 = VOCABULARY CHECK (type the word from an English clue; covers every word in the HK1 notice + week 8 table) · 4-6 = Week 8 · 7-8 = Week 9 · 9 = HK1 mixed.
 // Each level has 15-20 questions. "Same as worksheet / book" sections (real) + "New question" sections (self-written; every explanation names the book page).
-// The book has no answer key: answers follow the sentences of the Learner's Book; where an answer is only inferred from the food group, the explanation says "inferred".
+// The book has no answer key: answers follow the sentences of the Learner's Book; every Week 8 answer is confirmed by the teacher's marks; answers for new questions follow the Learner's Book.
 
 const GEMS = {
   canthan:   { name: "Careful Pink Gem",   color: "#ff3fa4", why: "typing every letter right" },
@@ -142,19 +142,19 @@ const CH3 = chang({ id: "c3", name: "Teeth Word Vault", short: "Vocab 4.5", date
 const TQ = (en, ans, why, ref, x) => M(`${en}: how much should we eat?`, ans, ["eat a little", "eat some", "eat lots"].filter(a => a !== ans), why, ref, x);
 const T8 = P8 + " · question 2 (food triangle, LB p.107)";
 const T4 = [
-  TQ("orange", "eat lots", "An orange is fruit, and fruit is at the bottom of the food triangle → eat lots. (Inferred from the food group: there is no orange picture in the triangle.)", T8, { svg: TRI }),
+  TQ("orange", "eat lots", "An orange is fruit, and fruit is at the bottom of the food triangle → eat lots. The teacher marked this correct on worksheet Week 8.", T8, { svg: TRI }),
   TQ("rice", "eat lots", "Rice is a carbohydrate → third layer of the triangle → eat lots (rice is in the picture).", T8),
   TQ("steak", "eat some", "Steak is protein → second layer → eat some (steak is in the picture).", T8),
-  TQ("butter", "eat a little", "Butter is fat → top of the triangle → eat a little (butter is in the picture).", T8),
+  TQ("butter", "eat a little", "Butter is fat → top of the triangle → eat a little (butter is in the picture). Check this one twice: it was the only picture marked wrong in question 2 of worksheet Week 8 (13/14).", T8),
   TQ("egg", "eat some", "Egg is protein → eat some (egg is in the picture).", T8),
-  TQ("lettuce", "eat lots", "Lettuce is a vegetable → bottom of the triangle → eat lots. (Inferred from the food group.)", T8),
+  TQ("lettuce", "eat lots", "Lettuce is a vegetable → bottom of the triangle → eat lots. The teacher marked this correct on worksheet Week 8.", T8),
   TQ("fish", "eat some", "Fish is protein → eat some (fish is in the picture).", T8),
   TQ("tomato", "eat lots", "Tomato is in the bottom layer with the fruit and vegetables → eat lots (LB p.107 picture).", T8),
-  TQ("cheese", "eat some", "Cheese is a dairy product → eat some. (Inferred from the food group: there is a milk carton next to it in the triangle, but no cheese picture.)", T8),
+  TQ("cheese", "eat some", "Cheese is a dairy product → eat some. The teacher marked this correct on worksheet Week 8.", T8),
   TQ("bread", "eat lots", "Bread is a carbohydrate → eat lots (bread is in the picture).", T8),
   TQ("sweet potato", "eat lots", "Sweet potato is a carbohydrate → eat lots (it is in the picture).", T8),
   TQ("candy", "eat a little", "Candy is sugar → top of the triangle → eat a little (sweets are in the picture).", T8),
-  TQ("donut", "eat a little", "A donut has lots of sugar and fat → eat a little. (Inferred from the top layer: candy, cake, ice cream.) Sweet food is always at the top.", T8),
+  TQ("donut", "eat a little", "A donut has lots of sugar and fat → eat a little. The teacher marked this correct on worksheet Week 8. Sweet food is always at the top.", T8),
   TQ("pasta", "eat lots", "Pasta is a carbohydrate → eat lots (pasta is in the picture).", T8)
 ];
 const N4 = [
@@ -209,9 +209,9 @@ const A6 = [
   sp("Which thing do we use to measure our temperature? Type the word.", ["thermometer"], "A thermometer measures temperature." + VOCNOTE, P8 + " · question 3b", { voc: "thermometer" }),
   TF("You must wash your hands before eating.", true, "LB p.109: “Wash your hands before eating.”", P4),
   TF("You don't need to wash your hands after going to the toilet.", false, "LB p.109: “Wash your hands after going to the toilet.” So this sentence is False. Read carefully.", P4),
-  TF("Headache means pain in the chest.", false, "A headache is a pain in your HEAD, not your chest. A pain in the tummy is a stomachache. (Inferred from the word.)", P4),
-  TF("Too much fat and sugar in your diet will make you unhealthy.", true, "Fat and sugar are at the top of the food triangle: eat only a little (LB p.107). Too much makes a diet unhealthy. (Inferred from the triangle.)", P4),
-  TF("A healthy diet does not give your body the nutrients it needs.", false, "A healthy diet DOES give the body what it needs (LB p.107). So this sentence is False. Read carefully. (Inferred from LB p.107.)", P4),
+  TF("Headache means pain in the chest.", false, "A headache is a pain in your HEAD, not your chest. A pain in the tummy is a stomachache.", P4),
+  TF("Too much fat and sugar in your diet will make you unhealthy.", true, "Fat and sugar are at the top of the food triangle: eat only a little (LB p.107). Too much makes a diet unhealthy.", P4),
+  TF("A healthy diet does not give your body the nutrients it needs.", false, "A healthy diet DOES give the body what it needs (LB p.107). So this sentence is False. Read carefully.", P4),
   M("When you cough or sneeze, you should…", "cover your mouth", ["touch your friend's face", "take off your shoes"], "LB p.109: “Cover your mouth when you cough or sneeze. This can stop germs getting to other people.”", "New question · LB p.109", { g: "tinhmat" }),
   M("Your heart is a ___.", "muscle", ["germ", "fever"], "LB p.110: “Your heart is a muscle. Exercise is good for your heart.”", "New question · LB p.110"),
   M("Exercising makes us…", "sweat", ["freeze", "cough"], "LB p.110: “Exercising makes us sweat.”", "New question · LB p.110"),

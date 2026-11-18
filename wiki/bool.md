@@ -17,7 +17,7 @@ số tài liệu dùng chung với anh trai Bit (vd kho sách giáo trình Cambr
 dung Drive vào `raw/bool/` (đặt tên theo ngày), không sửa file gốc trên Drive.
 
 **Ngoại lệ duy nhất** được phép ghi trực tiếp lên Drive của Bool: Sheet "Game Ôn Tập - Bool"
-(id `1bgjCNbND3moGHwOplt5yehoQDqoRiZJ7x2u1TgHHIdQ`, cùng folder gốc "Bool" — id đổi mỗi lần cập
+(id `1XA8y4jtQvy1hCNtt31Txub-9YzulSiSUps-adW00FJY`, cùng folder gốc "Bool" — id đổi mỗi lần cập
 nhật vì Drive API không sửa nội dung Sheet đã tồn tại, chỉ tạo file mới rồi trash file cũ, xem
 `game-hoa-bai-hoc/SKILL.md`) — chỉ chứa danh sách
 link game ôn tập để Bool tự mở, không chứa dữ liệu điểm số/đánh giá (phần đó nằm trong vault, xem
@@ -106,7 +106,7 @@ Quy trình đúc/vá kit này đã đóng gói thành skill
 - [bool-math-giua-ky-1-danh-gia-de-thi-va-kien-thuc.md](khai-niem/bool-math-giua-ky-1-danh-gia-de-thi-va-kien-thuc.md) — Đánh giá đề Toán giữa kì I (12 câu) + quy tắc cần chắc: giờ chiều, lịch/tuần sau, thẳng hàng, đếm hình, khuyến mại.
 - [bool-math-so-trong-pham-vi-100-nhieu-it-hon-kien-thuc-tuan-9.md](khai-niem/bool-math-so-trong-pham-vi-100-nhieu-it-hon-kien-thuc-tuan-9.md) — Toán tuần 9: các số trong phạm vi 100, nhiều hơn/ít hơn, tên gọi các số, tờ tiền, trừ liên tiếp, lập số.
 - [bool-science-cam-stage2-kien-thuc-hk1.md](khai-niem/bool-science-cam-stage2-kien-thuc-hk1.md) — Science Stage 2: Forces and movement, Getting materials right, Humans and animals grow — định nghĩa kiểu lớp 2, từ vựng Anh–Việt, bảng property/natural–made/reversible/tháp thực phẩm/3 loại răng, đáp án suy từ sách + phiếu.
-- [bool-science-tuan-8-9-tien-do-va-game.md](cong-viec/bool-science-tuan-8-9-tien-do-va-game.md) — Science tuần 8–9 (Keeping healthy + Teeth, thi 8/12): game **Smile Clinic** (18/11) 9 chặng 158 câu, trong đó 3 chặng kiểm tra từ vựng phủ đủ thông báo HK1 + bảng tuần 8; phiếu Week 8 trống, Week 9 chưa chấm. Link https://claude.ai/artifact/4N5gpV3i8mu4qN1gWxDQkv.
+- [bool-science-tuan-8-9-tien-do-va-game.md](cong-viec/bool-science-tuan-8-9-tien-do-va-game.md) — Science tuần 8–9 (Keeping healthy + Teeth, thi 8/12): game **Smile Clinic** (18/11) 9 chặng 158 câu, trong đó 3 chặng kiểm tra từ vựng phủ đủ thông báo HK1 + bảng tuần 8; phiếu Week 8 cô chấm 30/31 (mất butter), Week 9 chưa chấm. Link https://claude.ai/artifact/4N5gpV3i8mu4qN1gWxDQkv.
 - [bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9.md](khai-niem/bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9.md) — Kiến thức chuẩn 4.4 + 4.5: tháp thức ăn, ốm đau/giữ sạch, 3 loại răng, danh sách từ vựng HK1.
 - [bool-math-phep-chia-tien-viet-thoi-gian-kien-thuc-tuan-5-8.md](khai-niem/bool-math-phep-chia-tien-viet-thoi-gian-kien-thuc-tuan-5-8.md) — Toán lớp 2 tuần 5–8: phép chia, thứ tự phép tính, tiền Việt Nam (100–1000 đồng), thời gian/lịch, cộng trừ.
 - [gen-bool.md](khai-niem/gen-bool.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bool](../bool.md).

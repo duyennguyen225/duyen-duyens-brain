@@ -1,6 +1,6 @@
 # Bool Science tuần 8–9: Keeping healthy + Teeth — kiến thức chuẩn và từ vựng thi HK1
 
-Phạm vi: Cambridge Primary Science Stage 2, **Unit 4.4 Keeping healthy** (tuần 8) và **4.5 Teeth** (tuần 9). Thi Science HK1: **Thứ Ba 8/12/2026**. Căn cứ: bảng "Nội dung kiến thức tuần 8" của trường, thông báo ôn thi HK1 13/11 (mục I.B.3), Learner's Book (LB) tr.106–117, Workbook (WB) tr.53–58 bản sample. Nguồn thô: [snapshot 18/11](../../raw/bool/2026-11-18-science-tuan8-9-doi-chieu-bang-tuan-va-noi-dung-hk1-snapshot.md) và [snapshot 17/11](../../raw/bool/2026-11-17-science-week1-5-week8-9-sach-cam-drive-snapshot.md). Phần tổng quan các unit khác: [bool-science-cam-stage2-kien-thuc-hk1](bool-science-cam-stage2-kien-thuc-hk1.md). Sách **không in đáp án**; mọi điều dưới đây là câu chữ sách nói thẳng, trừ chỗ ghi "vault suy".
+Phạm vi: Cambridge Primary Science Stage 2, **Unit 4.4 Keeping healthy** (tuần 8) và **4.5 Teeth** (tuần 9). Thi Science HK1: **Thứ Ba 8/12/2026**. Căn cứ: bảng "Nội dung kiến thức tuần 8" của trường, thông báo ôn thi HK1 13/11 (mục I.B.3), Learner's Book (LB) tr.106–117, Workbook (WB) tr.53–58 bản sample. Nguồn thô: [snapshot 18/11](../../raw/bool/2026-11-18-science-tuan8-9-doi-chieu-bang-tuan-va-noi-dung-hk1-snapshot.md) và [snapshot 17/11](../../raw/bool/2026-11-17-science-week1-5-week8-9-sach-cam-drive-snapshot.md). Phiếu Week 8 đã làm và chấm 30/31 (xem phụ lục [snapshot 18/11](../../raw/bool/2026-11-18-science-tuan8-9-doi-chieu-bang-tuan-va-noi-dung-hk1-snapshot.md)). Phần tổng quan các unit khác: [bool-science-cam-stage2-kien-thuc-hk1](bool-science-cam-stage2-kien-thuc-hk1.md). Sách **không in đáp án**; mọi điều dưới đây là câu chữ sách nói thẳng, trừ chỗ ghi "vault suy".
 
 ## 1. Healthy eating (LB tr.106–108, WB tr.53–55)
 - **Diet** = thức ăn mình ăn hằng ngày (LB tr.107). **Healthy food** = thức ăn tốt cho mình. Cần ăn **nhiều loại thức ăn khác nhau** để khoẻ.
@@ -14,7 +14,7 @@ Phạm vi: Cambridge Primary Science Stage 2, **Unit 4.4 Keeping healthy** (tu�
 | Dưới | **eat lots** (ăn nhiều) | carbohydrates | pasta, khoai tây, yến mạch, khoai lang, bánh mì, bánh tortilla, cơm |
 | Đáy | **eat lots** | fruit + vegetable | dứa, lê, cà rốt, ớt chuông, cà chua, dưa leo, bí, xà lách, bông cải, táo, chuối, nho |
 
-- Phiếu Week 8 có **6 nhóm**: Protein · Fruit · Vegetable · Sugar · Dairy product · Carbohydrate, và bài 2 xếp 14 món vào a little/some/lots. Món không có hình riêng trong tháp (cam, phô mai, xà lách, donut) được **vault suy theo nhóm**: cam, xà lách → lots; phô mai → some (dairy, cạnh hộp sữa); donut → a little (đường + béo).
+- Phiếu Week 8 có **6 nhóm**: Protein · Fruit · Vegetable · Sugar · Dairy product · Carbohydrate. **Bố cục tháp trên phiếu (cô đã chấm đúng, 18/11)**: đỉnh Sugar; tầng 2 Dairy product + Protein; tầng 3 Vegetable + Fruit; đáy Carbohydrate. Bài 2 xếp 14 món vào a little/some/lots, cô chấm **13/14** (mất butter). Các món từng chỉ "vault suy" (cam, phô mai, xà lách, donut) **cô đã chấm đúng**: cam, xà lách → lots; phô mai → some; donut → a little.
 - Bảng tuần 8 còn có từ **energy, nutrients** (không có định nghĩa trong LB sample).
 
 ## 2. Being ill và giữ khoẻ (LB tr.108–111, WB tr.56)

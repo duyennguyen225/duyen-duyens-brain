@@ -33,3 +33,17 @@ Chỉ tới tuần 2 tháng 9 (Science: Using the right material, Testing materi
 ## Chưa ingest / lỗ hổng
 - Phiếu Week 8 đã làm, phiếu Week 9 đã chấm (Duyên báo đã cập nhật nhưng Drive chưa có) → game cần bổ sung chặng nhắm lỗi thật khi có.
 - Bảng kiến thức tuần 9; vai trò giấc ngủ; số trang Workbook thật của trường.
+
+---
+
+# PHỤ LỤC (tối 18/11, sau khi Duyên báo "đã cập nhật bài làm Week 8") — phiếu Week 8 ĐÃ LÀM VÀ ĐÃ CHẤM
+
+Drive: `Science/Week 8 & Week 9` có thêm **3 ảnh** `IMG_1384`, `IMG_1385`, `IMG_1386` (sửa 18/11 23:36 giờ máy). Bản sao: `raw/bool/assets/2026-11-18-science-w8/w8-IMG_xxxx.jpg`. Cùng đợt up còn thư mục **`Science/Week 10`** (IMG_1376–1379), **`Science/Week 11`** (IMG_1380–1383) và file `Bool_KHHT_Tuần 11.pdf` (kế hoạch học tập tuần 11) — **chưa ingest**. Week 9 (Teeth) vẫn chưa có bản chấm.
+
+**Phiếu "CAMBRIDGE SCIENCE WORKSHEET GRADE 2 – WEEK 8 · UNIT 4.4. KEEPING HEALTHY"**, tên "Nhật Linh", lớp 2C(I)3, ngày để trống. Cô chấm bút đỏ: ✓ từng câu, vòng đỏ [điểm phần]. Ô điểm góc phải trên: số đỏ "?1/31" (chữ số đầu bị viết đè, đọc chưa chắc là 30 hay 31).
+- **1. Write the food groups [6]** (ảnh 1384): Bool viết đúng cả 6, cô ✓ cả 6. **Bố cục tháp trên phiếu (khác tháp sách)**: đỉnh = Sugar; tầng 2 = Dairy product (trái) + Protein (phải); tầng 3 = Vegetable (trái) + Fruit (phải); đáy = Carbohydrate. Bool viết đủ chữ r ở "Carbohydrate".
+- **2. Based on the food triangle LB p.107, eat a little / some / lots [14]** (ảnh 1385): cô ✓ 13, gạch [14] ghi **13**. Đúng: cam eat lots · cơm eat lots · thịt bò eat some · trứng eat some · xà lách eat lots · cá eat some · cà chua eat lots · phô mai eat some · bánh mì eat lots · khoai lang eat lots · kẹo eat a little · donut eat a little · pasta eat lots. **Butter (bơ)**: ô duy nhất bị trừ; chữ Bool viết ở ô này bị gạch/đè, có vệt đỏ, đọc chưa chắc Bool viết gì (đáp án chuẩn theo tháp: eat a little).
+- **3a. Choose ONE correct word [5]** (ảnh 1386): tiredness ✓ · runny nose ✓ · cough ✓ · fever ✓ · germs ✓ = 5/5. **3b. thermometer [1]** ✓ (Bool viết đủ r). **4. True/False [5]**: a True ✓ · b False ✓ · c False ✓ · d True ✓ · e False ✓ = 5/5.
+- **Tổng các phần**: 6 + 13 + 5 + 1 + 5 = **30/31** (mất 1 ở butter); ô điểm góc đọc chưa chắc (30 hoặc 31).
+- **Hệ quả**: mọi đáp án Week 8 mà game từng ghi "vault suy" (cam, phô mai, xà lách, donut, 5 câu True/False) đều được cô xác nhận. Lỗi duy nhất: butter.
+- Bài cắt dán khay thức ăn (0925) vẫn như đã ingest 17/11.
