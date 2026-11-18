@@ -78,3 +78,6 @@ Ký hiệu: **PC** = đã có phiếu cô chấm · **PN** = có phiếu nhưng 
 - Phủ đủ 3 chủ đề không chỉ phần chắc thi (memory "học không chỉ để thi"); **Keeping healthy + Teeth** nên có chặng riêng vì chưa có dữ liệu thật.
 - Chặng ≤20 câu; hình (tháp thực phẩm, mũi tên, Venn, block graph) vẽ lại SVG; thí nghiệm "cushion/fabric" nên viết lại kiểu điền số.
 - Khi Duyên có phiếu 20/9, 8/10, Week 9 được chấm → cập nhật mục 2C.
+
+## 5. Cập nhật 18/11/2026 — game tuần 8–9
+Game **Smile Clinic** (https://claude.ai/artifact/4N5gpV3i8mu4qN1gWxDQkv) đã dựng cho Keeping healthy (4.4) và Teeth (4.5): 9 chặng 158 câu, trong đó 3 chặng kiểm tra từ vựng phủ đủ thông báo HK1 + bảng tuần 8. Duyên báo đã cập nhật phiếu Week 8 & 9 nhưng Drive chưa có file mới (vẫn 9 ảnh 8/11), nên Week 8 còn trống, Week 9 chưa chấm. Chi tiết: [bool-science-tuan-8-9-tien-do-va-game](bool-science-tuan-8-9-tien-do-va-game.md); kiến thức: [bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9](../khai-niem/bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9.md). Mảng 4.1–4.3, Forces, Materials chưa có game (HK1 là game riêng, chờ Duyên).
