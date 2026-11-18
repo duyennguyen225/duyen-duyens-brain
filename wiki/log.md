@@ -30,3 +30,7 @@ Duyên yêu cầu đối chiếu KHHT tuần 11 với bản 2 rồi ra bản 3. 
 ## [2026-11-19] production | Bit: lịch tuần 16/11 v2 + tuần 23/11 nháp (T7 ông bà, T2–T3 nghỉ trường)
 
 Duyên báo: T7 21/11 Bit + Bool qua ông bà nội, chiều nghỉ Karate; T2 23/11 + T3 24/11 trường nghỉ Văn hoá Việt Nam; Present cô Cathy kết hợp Speaking Cam và thi DGS. Tạo [[bit-lich-tuan-2026-11-16-v2]] (v1 giữ nguyên) + [[bit-lich-tuan-2026-11-23]] (nháp); thêm mục 12 vào [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]]; cập nhật [[bit-thoi-gian-bieu-hien-tai]]. Giả định chờ Duyên: UP-ENG sáng T7 vẫn đi, Present T2 vẫn học. Chưa cập nhật Artifact lịch tổng quan; chưa dựng game Phòng Nói.
+
+## [2026-11-19] production | Bit: game Phòng Nói Cambridge + cập nhật Artifact lịch tổng quan
+
+Duyên duyệt dựng Phòng Nói và cập nhật Artifact lịch. Game mới [[bit-phong-noi-cambridge-game]]: 13 phòng cố định (5 cấu trúc ngữ pháp, 4 chủ đề Unit 4-7, 2 thảo luận cặp, 2 nêu ý kiến) + 2 mock, https://claude.ai/artifact/4K1nJG3H5oiH1SsFLANpny (riêng tư, cần Share); check bằng `production/bit-phong-noi-tools/real-test.js` đạt (bắt lỗi `.app{display:flex}` đè `hidden`). Artifact lịch tổng quan https://claude.ai/artifact/BgyGVQeF6w6o7ujMJP5xiL cập nhật v3 cùng link (T7 21/11 ông bà + nghỉ Karate, T2-T3 23-24/11 nghỉ trường, bảng game, giờ chơi). artifacts.json + CSV/md đã sinh lại. Duyên báo sẽ up Math 5CI8, English tuần 8-12, Science Week 11/Enquery.

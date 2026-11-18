@@ -80,3 +80,7 @@ Vòng 4: **T2 7/12 tối** Science chặng dễ ≤30' · **T3 8/12 tối** Engl
 3. Cô Cathy đồng ý mock Speaking T6 20/11.
 4. Slot Vietwise 20'/ngày (từ lịch Duyên làm game) có giữ trong 3 tuần này không, hay nhường cho Cam?
 5. Lịch của Duyên làm game ([[bit-lich-duyen-lam-game]]) tạm thay bằng nhịp mục 3 trong 3 tuần này, đồng ý không?
+
+## Cập nhật 19/11/2026
+
+**Phòng Nói Cambridge đã dựng** (sớm hơn hạn T6 20/11): [[bit-phong-noi-cambridge-game]], link https://claude.ai/artifact/4K1nJG3H5oiH1SsFLANpny. Bản 1 đã gồm cả thẻ 4 phần lẫn Mock trọn (không tách bản 2). Giờ chơi mới theo lịch tuần: [[bit-lich-tuan-2026-11-16-v2]], [[bit-lich-tuan-2026-11-23]]. Từ vựng Unit 4–7, Quark mảng 3–4, Ngữ pháp Cam, Xưởng Viết, Math Cam, Phòng Thi Cambridge vẫn **chưa dựng**.

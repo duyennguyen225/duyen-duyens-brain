@@ -1,0 +1,358 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Phòng Nói Cambridge</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script src="bit-game-kit.js"></script>
+<style>
+/* Công cụ cho ba/mẹ (và cô Cathy) cầm máy khi hỏi Bit luyện Speaking Cambridge HK1. Nền tối vũ trụ, nhấn vàng/xanh, mỗi nhóm phòng một màu glow. */
+:root{
+  --bg:#12132b; --panel:#1a1c3d; --panel2:#22254d; --line:#34386b; --ink:#f3f1ff; --muted:#a3a6d4;
+  --gold:#ffc940; --green:#41d99b; --blue:#3fa7f5; --orange:#ff9147; --purple:#a58bff; --red:#ff5a5f;
+  --ac:var(--gold);
+  --f-title:"Bungee","Arial Black",system-ui,sans-serif; --f-body:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.4;min-height:100vh;
+  padding:18px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
+.app{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-family:var(--f-title);font-weight:400;font-size:34px;letter-spacing:.02em;margin:0;color:var(--gold);text-shadow:0 3px 0 #7a5410,0 0 24px rgba(255,201,64,.4);text-wrap:balance}
+h2{font-family:var(--f-title);font-weight:400;font-size:19px;letter-spacing:.02em;margin:0;text-wrap:balance}
+p{margin:0}.muted{color:var(--muted)}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:9px}
+.card.room{border-color:var(--ac)}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:#1b1400;background:var(--ac);border-radius:999px;padding:1px 10px;width:fit-content}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.btn{background:var(--blue);color:#06142b;border:0;border-radius:12px;padding:12px 18px;font-weight:800}
+.btn.gold{background:var(--gold);color:#1b1400}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);padding:9px 14px}
+.btn:active{transform:translateY(2px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grp{font-family:var(--f-title);font-size:13px;letter-spacing:.06em;color:var(--ac);margin-top:6px}
+.timer{font-family:var(--f-title);font-size:60px;line-height:1;text-align:center}
+.phase{text-align:center;font-weight:800;color:var(--gold);font-size:18px}
+.q{background:var(--panel2);border-radius:12px;padding:14px;font-size:21px;font-weight:800;text-wrap:balance}
+.q small{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:6px}
+.crits{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.crit{background:var(--panel2);border:2px solid var(--line);border-radius:12px;padding:10px;text-align:left;font-weight:700;display:flex;gap:8px;align-items:flex-start}
+.crit b{display:block;color:var(--gold)}
+.crit .d{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.crit[aria-pressed="true"]{border-color:var(--gold);background:#3a3216}
+.crit .box{width:22px;height:22px;border-radius:6px;border:2px solid var(--muted);flex:none;display:grid;place-items:center;font-size:15px}
+.crit[aria-pressed="true"] .box{background:var(--gold);border-color:var(--gold);color:#1b1400}
+.kibar{height:26px;border-radius:999px;background:#0a0c20;border:1px solid var(--line);overflow:hidden;position:relative}
+.kifill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--gold));border-radius:999px;transition:width .35s}
+.kibar .mark{position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.35)}
+.kilabel{display:flex;justify-content:space-between;font-weight:800}
+.tier{font-family:var(--f-title);font-size:22px}
+.qtabs{display:flex;gap:6px;flex-wrap:wrap}.qtab{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+.qtab[aria-current="true"]{border-color:var(--gold);color:var(--gold)}
+select,textarea{font:inherit;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px;width:100%}
+textarea{min-height:56px;resize:vertical}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left}.scroll{overflow-x:auto}
+.hint{background:#161a3b;border-radius:10px;padding:8px 12px;font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}
+.frame{background:#2b2410;border:1px dashed var(--gold);border-radius:10px;padding:8px 12px;font-weight:700}
+details{background:var(--panel2);border-radius:10px;padding:8px 12px}summary{cursor:pointer;font-weight:800;color:var(--gold)}details[open] summary{margin-bottom:6px}
+.model{white-space:pre-line;font-size:15px}
+.step{display:flex;gap:10px}.step b{color:var(--gold);min-width:80px;flex:none}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50}
+@media (prefers-reduced-motion:reduce){.kifill{transition:none}}
+</style>
+<canvas id="fx"></canvas>
+<div class="app">
+  <header class="top">
+    <div>
+      <h1>Phòng Nói Cambridge</h1>
+      <p class="muted">Luyện Speaking HK1 Cambridge 5CI. Ba/mẹ (hoặc cô Cathy) cầm máy, đọc câu hỏi, chấm Ki. Bit không cần nhìn màn hình. Nên ghi âm bằng điện thoại để nghe lại.</p>
+    </div>
+  </header>
+  <div class="row"><button class="btn ghost" id="bMusic" type="button">Nhạc: tắt</button><button class="btn ghost" id="bSfx" type="button">Hiệu ứng: bật</button></div>
+  <section id="home" class="app"></section>
+  <section id="guide" class="app" hidden></section>
+  <section id="session" class="app" hidden></section>
+  <section id="result" class="app" hidden></section>
+</div>
+
+<script>
+/*PURE*/
+var CRIT={
+ gram:function(frame){return [
+  {k:"frame",t:"Dùng đúng cấu trúc",d:frame},
+  {k:"full",t:"Trọn câu",d:"Không chỉ 1 vài từ"},
+  {k:"why",t:"Có lý do",d:"because / so"},
+  {k:"tense",t:"Phần còn lại đúng thì",d:"không lẫn quá khứ / hiện tại"},
+  {k:"link",t:"Nối ý",d:"and, but, then, also"}]},
+ topic:[
+  {k:"words",t:"Dùng ≥ 3 từ của Unit",d:"xem thẻ từ vựng"},
+  {k:"full",t:"Trọn câu + có lý do",d:"because / so"},
+  {k:"ex",t:"Ví dụ cụ thể",d:"tên, nơi, lúc"},
+  {k:"gram",t:"Có 1 câu dùng ngữ pháp đã học",d:"quá khứ / if / wish / might"},
+  {k:"time",t:"Nói gần đủ 1 phút",d:"không im lặng"}],
+ pair:[
+  {k:"ask",t:"Hỏi lại bạn",d:"What do you think? How about…?"},
+  {k:"phr",t:"Dùng cụm Unit 5",d:"I share your view / Building on …'s point"},
+  {k:"opi",t:"Đồng ý hoặc không + lý do",d:"I agree because… / I think I disagree…"},
+  {k:"turn",t:"Nghe rồi mới nói",d:"phản hồi đúng ý bạn, không độc thoại"},
+  {k:"close",t:"Chốt chung",d:"So shall we choose…?"}],
+ opin:[
+  {k:"op",t:"Nêu ý kiến rõ",d:"In my opinion… / I think…"},
+  {k:"r1",t:"Lý do thứ nhất",d:"because…"},
+  {k:"r2",t:"Lý do 2 hoặc ví dụ",d:"Also… / For example…"},
+  {k:"phr",t:"Cụm nêu ý kiến Unit 5",d:"I definitely agree / I think I disagree"},
+  {k:"end",t:"Kết 1 câu",d:"That's why… / So I think…"}]
+};
+function kiOf(f){var n=0;for(var i=0;i<f.length;i++)if(f[i])n++;return n}
+function totalKi(main,burst,bq){var tot=0,per=[];for(var q=0;q<main.length;q++){var s=kiOf(main[q]);if(q===bq){var b=kiOf(burst);if(b>s)s=b}per.push(s);tot+=s}return {per:per,total:tot}}
+function tierOf(k,max){var r=max?k/max:0;
+  if(r>=1)return {n:3,name:"Super Saiyan 3"};
+  if(r>=.8)return {n:2,name:"Super Saiyan 2"};
+  if(r>=.53)return {n:1,name:"Super Saiyan 1"};
+  return {n:0,name:"Chưa lên cấp"}}
+function weakestQ(main){var w=0,m=99;for(var q=0;q<main.length;q++){var s=kiOf(main[q]);if(s<m){m=s;w=q}}return w}
+/*ENDPURE*/
+
+/* ===== DỮ LIỆU: 13 phòng cố định (không random) + 2 mock. Tất cả câu hỏi + mẫu do vault tự soạn theo thông báo 13/11 (nhãn own). ===== */
+var ROOMS=[
+ {id:"A1",g:"A",name:"Phòng 1 · Quá khứ đơn (past simple)",frame:"Past simple: went, played, watched… + kể thứ tự: first, then, after that",
+  tip:"Nghe đuôi -ed: watched /t/, played /d/, wanted /id/. Chuyện thật của Bit, 4–5 câu.",words:["first","then","after that","finally","yesterday","last weekend"],
+  items:[
+   {q:"What did you do last weekend? Tell me three things.",m:"Last weekend I went to my karate class on Saturday and then I played basketball with my friends. After that, we watched a film at home. I really enjoyed it because the story was exciting."},
+   {q:"Tell me about a celebration you went to. What happened?",m:"Last year we celebrated Mid-Autumn Festival. First, we lit lanterns, then we ate moon cakes and fruit. My cousins and I played games until it was late. It was great because the whole family was together."},
+   {q:"What was the last film or story you enjoyed? What happened in it?",m:"The last story I enjoyed was about a robot that wanted to be a hero. In the beginning nobody trusted it. Then the robot saved a little boy and everybody cheered. I liked it because it was funny and it had a good message."}]},
+ {id:"A2",g:"A",name:"Phòng 2 · Điều kiện loại 1 (first conditional)",frame:"If + present simple, will + verb · unless = if … not",
+  tip:"Khả năng có thật ở tương lai. Nhớ: sau if dùng hiện tại đơn, không nói 'if it will rain'.",words:["if","unless","will","might","probably"],
+  items:[
+   {q:"What will you do if it rains this weekend?",m:"If it rains this weekend, I will stay at home and build a robot model. If my friends come, we will play board games together. I won't be bored because I always have something to make."},
+   {q:"If you get a good mark in the Cambridge test, what will you do?",m:"If I get a good mark, I will tell my parents first and then I will have a small celebration with my family. If I have time, I will play basketball with my friends because I want to relax."},
+   {q:"Your friend is nervous before a test. Tell him what will happen if he practises, and what will happen unless he sleeps well.",m:"If you practise every day, you will feel more confident. But unless you sleep well, you will be tired and you might forget the answers. So you should practise and go to bed early."}]},
+ {id:"A3",g:"A",name:"Phòng 3 · Điều kiện loại 2 (second conditional)",frame:"If + past simple, would + verb · If I were …",
+  tip:"Điều không có thật bây giờ. Sau if dùng quá khứ đơn, mệnh đề chính dùng would.",words:["if","would","could","were","imagine"],
+  items:[
+   {q:"If you could meet any person from history, who would you meet? Why?",m:"If I could meet any person from history, I would meet Albert Einstein because he was a great scientist. I would ask him how he got his ideas. I think he would explain things in a simple way."},
+   {q:"If you had a day with no school, what would you do?",m:"If I had a day with no school, I would wake up early and play basketball in the morning. Then I would build something with my robot kit. In the evening I would watch a film with my family because it would be a perfect day."},
+   {q:"If you were the head of the school, what would you change?",m:"If I were the head of the school, I would build a bigger science room because students could do more experiments. I would also make the break time longer, so everybody could play outside and feel happy."}]},
+ {id:"A4",g:"A",name:"Phòng 4 · Wish (ước)",frame:"Wish + past simple (hiện tại) · wish + had + past participle (quá khứ) · wish … would / could",
+  tip:"Hiện tại: I wish I could / I wish I were. Quá khứ: I wish I had practised.",words:["I wish","could","were","had practised","would"],
+  items:[
+   {q:"Tell me something you wish you could do. Why?",m:"I wish I could fly because I would see the whole city from above. I wish I could also travel to every country, so I could try the food and learn new languages."},
+   {q:"Is there something you wish you were better at?",m:"I wish I were better at speaking in front of many people. Sometimes I feel nervous and I forget my words. If I were more confident, I could explain my ideas more clearly."},
+   {q:"Think about last week. Is there something you wish you had done differently?",m:"I wish I had started my homework earlier last week. I started late and I felt very tired. I also wish I had checked my answers carefully because I made some small mistakes."}]},
+ {id:"A5",g:"A",name:"Phòng 5 · Quá khứ hoàn thành (past perfect)",frame:"had + past participle · before / after / already / by the time",
+  tip:"Hành động xảy ra TRƯỚC một mốc trong quá khứ. Kể 2 việc: việc xảy ra trước dùng had + V3, việc sau dùng quá khứ đơn.",words:["had","before","after","already","by the time"],
+  items:[
+   {q:"What had you done before you came to school this morning?",m:"Before I came to school this morning, I had eaten breakfast and I had packed my bag. I had also practised English for ten minutes. After that, I went to school with my dad."},
+   {q:"A boy lost his bag. What had he done before he lost it? What happened after?",m:"Before he lost his bag, the boy had bought an ice cream and he had put his bag on a bench. When he finished, the bag had disappeared. He looked everywhere, and finally a kind lady had found it and brought it back."},
+   {q:"Tell me about a time you were surprised. What had happened before?",m:"Once, my family planned a surprise party for me. Before I came home, they had decorated the room and they had hidden a present. When I opened the door, everybody shouted 'Surprise!'. I was so happy."}]},
+
+ {id:"B1",g:"B",name:"Phòng 6 · Unit 4 Special occasions",frame:"Chủ đề: lễ hội, trang phục, món ăn, cảm xúc",
+  tip:"Chọn 1 lễ hội thật của nhà Bit. Dùng ≥3 từ trong thẻ.",words:["fireworks","costumes","feast","lanterns","blessing","harvest","lunar calendar","jolly","anxious","boiled","chewy"],
+  items:[
+   {q:"Tell me about your favourite celebration. What do people do? Use at least three words from Unit 4.",m:"My favourite celebration is Tet, the Lunar New Year, which follows the Chinese lunar calendar. We have a big feast with my family and we watch fireworks at midnight. Everybody feels jolly because we receive blessings and wish each other good luck."},
+   {q:"Describe the food and the clothes at a celebration.",m:"At Mid-Autumn Festival we eat moon cakes and fruit. Some food is soft and some is chewy. Children often wear costumes and carry lanterns in the evening, and the streets look colourful."},
+   {q:"How did you feel at the last celebration? Choose an adjective such as jolly, anxious or moody and explain.",m:"At my last celebration I felt jolly because I played with my cousins all day. In the morning I was a little anxious because I had to perform on the stage, but after the show I was proud."}]},
+ {id:"B2",g:"B",name:"Phòng 7 · Unit 5 Our brains",frame:"Chủ đề: não và cơ thể",
+  tip:"Não: cerebrum (nghĩ, nhớ), cerebellum (thăng bằng, phối hợp), brain stem (thở, nhịp tim, tiêu hoá).",words:["brain stem","cerebrum","cerebellum","digestion","blood circulation","balance","coordination","nerve cells"],
+  items:[
+   {q:"What does your brain do for your body? Name two parts.",m:"My brain controls everything I do. The cerebrum helps me think and remember, and the brain stem controls things like my breathing and blood circulation, so my body works even when I sleep. Nerve cells carry messages around the body."},
+   {q:"Which part of the brain helps you with balance when you play sport? Explain.",m:"The cerebellum helps me keep my balance and move smoothly. When I do karate or play basketball, it works with my muscles for good coordination, so I don't fall when I kick or turn quickly."},
+   {q:"How can you look after your brain?",m:"I can look after my brain by sleeping enough, eating healthy food and doing exercise. If I sleep well, I can remember more. I should also take breaks, because a tired brain can't concentrate."}]},
+ {id:"B3",g:"B",name:"Phòng 8 · Unit 6 Great stories",frame:"Chủ đề: truyện, bài học, kể chuyện",
+  tip:"Dùng khung kể: setting → problem → resolution → lesson.",words:["fable","fairy tale","anecdote","setting","resolution","moral","The Little Prince"],
+  items:[
+   {q:"Tell me about a story you like. What kind of story is it?",m:"I like fables because they are short and they teach a lesson. In one fable a tortoise races a hare. The hare is proud, so he sleeps, and the tortoise wins. The lesson is that slow and steady can win."},
+   {q:"Tell me the story of The Little Prince, or another story, using setting, problem and resolution.",m:"The setting is a tiny planet where the Little Prince lives with a rose. He has a problem because he feels lonely, so he travels to other planets. In the end he learns that the most important things are invisible to the eyes. That is the lesson."},
+   {q:"Tell me a short anecdote: a true, funny thing that happened to you.",m:"Once I tried to make pancakes for my family. I forgot to put oil in the pan, so the first pancake stuck. We laughed a lot and ate cereal instead. After that I always check the recipe twice."}]},
+ {id:"B4",g:"B",name:"Phòng 9 · Unit 7 Ancient Rome and Egypt",frame:"Chủ đề: Ai Cập và La Mã cổ đại",
+  tip:"Có thể dùng might/probably để đoán. Quên từ thì tả công dụng.",words:["pyramids","mummy","hieroglyphics","canopic jar","gladiator","amphitheatre","aqueduct","toga","chariot","treasure"],
+  items:[
+   {q:"Which would you rather visit: Ancient Egypt or Ancient Rome? Why?",m:"I would rather visit Ancient Egypt because I want to see the pyramids and learn about mummies. I would also like to read hieroglyphics. In Rome I might feel scared of the gladiators, so Egypt is my first choice."},
+   {q:"Describe something the Egyptians or the Romans built or invented. Why was it important?",m:"The Romans built aqueducts, which were bridges that carried water to the cities. They were important because people could have clean water, even far from a river. The Romans were also good at building roads and the amphitheatre."},
+   {q:"Imagine you are an archaeologist and you find a hidden room. What do you see? What do you do?",m:"I find a hidden room under a pyramid. I see a golden throne, a canopic jar and some treasure. It might be the room of a pharaoh. First, I take photos, then I carefully tell the other archaeologists because we must protect it."}]},
+
+ {id:"C1",g:"C",name:"Phòng 10 · Thảo luận cặp 1 (chọn chung)",pair:true,frame:"Ba/mẹ đóng vai bạn thi. Thảo luận rồi cùng chọn MỘT phương án.",
+  tip:"Điểm quan trọng là cách tương tác: hỏi lại, phản hồi, chốt chung. Mỗi lượt 2–3 câu.",words:["What do you think?","I share your view","I definitely agree","Building on …'s point","I think I disagree","So shall we choose…?"],
+  items:[
+   {q:"Choose the best way to celebrate a school festival: fireworks, a feast, a lantern parade or a costume show. Decide together.",m:"A: What's your opinion about the lantern parade? B: I definitely agree, because it looks beautiful and everybody can join. A: Building on your point, we could add a feast after it. But fireworks might be dangerous at school, so I think I disagree with fireworks. B: I share your view. So shall we choose the lantern parade? A: Yes, let's go with that."},
+   {q:"Choose the best thing to take on a trip to Egypt: a camera, a book about hieroglyphics, a hat or a map. Decide together.",m:"A: I think a hat is the most useful because Egypt is hot. What do you think? B: I agree, but I'd choose a camera because we want to remember the pyramids. A: Good point. Building on that, a camera is useful every day, while a hat is only for the sun. B: So shall we choose the camera? A: Yes, let's choose it and buy a cheap hat too."},
+   {q:"Choose the best way to look after your brain: sleep, exercise, puzzles or healthy food. Decide together.",m:"A: In my opinion sleep is the most important because the brain rests at night. What do you think? B: I share your view, but exercise also helps blood circulation to the brain. A: That's true, but without sleep we can't concentrate. B: I think I disagree a little, however I agree sleep is first. So shall we choose sleep? A: Yes, sleep first, then exercise."}]},
+ {id:"C2",g:"C",name:"Phòng 11 · Thảo luận cặp 2 (chọn chung)",pair:true,frame:"Ba/mẹ đóng vai bạn thi. Nghe bạn nói rồi mới nói.",
+  tip:"Bạn im thì hỏi: 'What do you think about …?'. Đừng ngắt lời, muốn thêm thì nói 'Can I add something?'.",words:["What do you think?","I share your view","I definitely agree","Building on …'s point","I think I disagree","So shall we choose…?"],
+  items:[
+   {q:"Choose a type of story for the class library: fables, fairy tales, adventure stories or picture books. Decide together.",m:"A: How about adventure stories? What do you think? B: I definitely agree, because they are exciting and children want to read on. A: Building on your point, they can teach courage too. But fables are short, so busy students can read them quickly. B: That's a good idea. So shall we choose adventure stories and a few fables? A: Yes, let's go with that."},
+   {q:"Plan a class party. Choose the best activity: a quiz, a film, a dance or a cooking game. Decide together.",m:"A: I think a quiz is fun because everybody works in teams. What do you think? B: I share your view, but a dance is more active. A: I think I disagree a little, because some students are shy. B: That's true. So shall we choose the quiz, and add music? A: Yes, let's choose the quiz."},
+   {q:"Choose the best present for a friend who loves science: a telescope, a microscope, a robot kit or a book about the brain. Decide together.",m:"A: A robot kit is the best because he can build and learn. What do you think? B: I agree, but a telescope would let him see the stars. A: Building on that, a telescope is great at night, but the weather must be clear. B: That's a good point. So shall we choose the robot kit? A: Yes, let's go with it."}]},
+
+ {id:"D1",g:"D",name:"Phòng 12 · Nêu ý kiến + lý do (1)",frame:"What's your opinion about…? · In my opinion… because… · Also…",
+  tip:"Không cần ý kiến 'đúng', cần có lý do và một ví dụ. Hết ý thì thêm ví dụ, đừng im lặng.",words:["In my opinion","I think … because","Also","For example","That's why"],
+  items:[
+   {q:"What's your opinion about doing homework every day?",m:"In my opinion, doing a little homework every day is a good idea because it helps me remember what I learned. Also, I don't feel stressed before a test. For example, when I practise English for ten minutes every day, I remember new words more easily. That's why I think daily homework is useful if it is not too long."},
+   {q:"What's your opinion about playing computer games?",m:"I think games are fine if you play for a short time. They can be fun and some games teach problem-solving. However, if you play too long, you get tired and you can't focus. That's why I think thirty minutes a day is enough."},
+   {q:"Do you think children should use tablets at school?",m:"I think tablets can be useful in some lessons because students can read, search for information and make presentations. But I also think writing by hand is important, so teachers shouldn't use tablets all day. So I think a balance is best."}]},
+ {id:"D2",g:"D",name:"Phòng 13 · Nêu ý kiến + lý do (2)",frame:"Is it better…? · I definitely agree / I think I disagree · That's why…",
+  tip:"Chọn một bên, nêu 2 lý do. Có thể nói 'on the other hand' để cho thấy hiểu bên kia.",words:["It is better to","On the other hand","I definitely agree","I think I disagree","That's why"],
+  items:[
+   {q:"Is it better to celebrate with a big party or a quiet family dinner?",m:"I think a big party is more fun because we can see our friends and play games. On the other hand, a family dinner is calm and everybody can talk. For me, a big party is better, because I love music and dancing. That's why I choose the party."},
+   {q:"Which is more important for a healthy brain: sleep or exercise?",m:"I think sleep is more important because the brain rests and remembers things at night. If you don't sleep, you can't concentrate. Exercise is also good, for example it helps blood circulation, but sleep comes first. That's why I choose sleep."},
+   {q:"Should museums let visitors touch ancient objects?",m:"I think museums shouldn't let visitors touch ancient objects because they are very old and they can break easily. For example, a mummy or a canopic jar could be damaged. However, museums could make copies, so children can touch them and learn."}]}
+];
+var GROUPS={A:{name:"A · Hỏi đáp dùng cấu trúc ngữ pháp",ac:"#41d99b"},B:{name:"B · Nói theo chủ đề Unit 4–7",ac:"#3fa7f5"},C:{name:"C · Thảo luận cặp",ac:"#ff9147"},D:{name:"D · Nêu ý kiến + lý do",ac:"#a58bff"}};
+/* Mock trọn: mỗi mock = 4 câu lấy từ 4 nhóm, cố định. ref = "idPhòng.chỉ số câu" */
+var MOCKS=[
+ {id:"M1",name:"Mock trọn 1 (4 nhóm)",refs:["A3.0","B4.0","C1.1","D1.0"]},
+ {id:"M2",name:"Mock trọn 2 (4 nhóm)",refs:["A4.0","B1.0","C2.0","D2.1"]}
+];
+function roomById(id){for(var i=0;i<ROOMS.length;i++)if(ROOMS[i].id===id)return ROOMS[i];return null}
+function critFor(r){return r.g==="A"?CRIT.gram(r.frame):r.g==="B"?CRIT.topic:r.g==="C"?CRIT.pair:CRIT.opin}
+/* Chuẩn hoá thành "phiên" */
+function sessionOf(id){
+  var r=roomById(id);
+  if(r){return {id:r.id,name:r.name,g:r.g,frame:r.frame,tip:r.tip,words:r.words,warm:r.pair?"Ba/mẹ đóng vai bạn thi. Mở đầu bằng 'Hello, let's talk about this together.'":"Khởi động: hỏi 1 câu dễ để Bit mở giọng (What did you have for breakfast today?).",
+    qs:r.items.map(function(it){return {q:it.q,m:it.m,crit:critFor(r),g:r.g,words:r.words,frame:r.frame,secs:r.pair?90:60}})}}
+  for(var i=0;i<MOCKS.length;i++)if(MOCKS[i].id===id){
+    var qs=MOCKS[i].refs.map(function(ref){var p=ref.split("."),rr=roomById(p[0]),it=rr.items[+p[1]];return {q:it.q,m:it.m,crit:critFor(rr),g:rr.g,words:rr.words,frame:rr.frame,secs:rr.pair?90:60,room:rr.name}});
+    return {id:MOCKS[i].id,name:MOCKS[i].name,g:"M",frame:"4 câu, mỗi nhóm 1 câu, như một lượt thi thử. Thời lượng tự đặt (chưa biết thời lượng thi thật).",tip:"Ba/mẹ không chữa lỗi giữa chừng. Ghi âm cả lượt, nghe lại sau.",words:[],warm:"Khởi động 20 giây rồi vào 4 câu.",qs:qs}}
+  return null}
+function makePhases(S){var ph=[{n:"Khởi động",s:20,kind:"warm"}];
+  S.qs.forEach(function(q,i){ph.push({n:"Câu "+(i+1)+(q.room?" · "+q.room.split(" · ")[0]:""),s:q.secs,kind:"q",q:i})});
+  ph.push({n:"Ki Burst: nói lại câu yếu nhất",s:60,kind:"burst"});
+  ph.push({n:"Nhận xét: 1 điều giữ, 1 điều đổi",s:30,kind:"fb"});return ph}
+
+/* ===== ENGINE ===== */
+var K=window.BitKit||null,Snd=K?K.Sound:{play:function(){},toggleMusic:function(){return false},toggleSfx:function(){return true},setTrack:function(){},duck:function(){},musicOn:false,sfxOn:true};
+Snd.setTrack&&Snd.setTrack("quest");
+var burstFx=K?K.makeBurst("fx"):function(){};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function mmss(s){s=Math.max(0,s);var m=Math.floor(s/60),r=s%60;return m+":"+(r<10?"0":"")+r}
+var HKEY="phongnoi.history.v1";
+function loadH(){try{return JSON.parse(localStorage.getItem(HKEY)||"[]")}catch(e){return []}}
+function saveH(h){try{localStorage.setItem(HKEY,JSON.stringify(h))}catch(e){}}
+var home=document.getElementById("home"),guide=document.getElementById("guide"),sess=document.getElementById("session"),res=document.getElementById("result");
+function show(v){guide.hidden=v!=="guide";home.hidden=v!=="home";sess.hidden=v!=="session";res.hidden=v!=="result";window.scrollTo(0,0)}
+function acOf(g){return g==="M"?"#ffc940":GROUPS[g].ac}
+function setAc(g){document.documentElement.style.setProperty("--ac",acOf(g))}
+function applyBg(){if(K)document.body.style.background=K.spaceGlowBg(["#ffc940","#3fa7f5"]);document.body.style.backgroundColor="#12132b"}
+function styleBtns(root){if(!K)return;(root||document).querySelectorAll(".btn.gold").forEach(function(b){b.style.boxShadow=K.btnLedge("#ffc940")});(root||document).querySelectorAll(".btn:not(.gold):not(.ghost)").forEach(function(b){b.style.boxShadow=K.btnLedge("#3fa7f5")})}
+function glowCard(c,g){if(K)c.style.boxShadow=K.glowShadow(acOf(g),.4)}
+function chips(a){var c=el("div","chips");a.forEach(function(t){c.appendChild(el("span","chip",t))});return c}
+
+function renderHome(){
+  home.textContent="";setAc("M");
+  var intro=el("div","card");intro.appendChild(el("h2",null,"Cách chơi"));
+  var ul=el("ul");ul.style.margin="0";ul.style.paddingLeft="20px";
+  ["Mỗi phòng 3 câu cố định (không random), mỗi câu 60 giây (thảo luận cặp 90 giây). Ba/mẹ đọc câu hỏi, Bit trả lời, ba/mẹ chạm các ô Bit làm được: tối đa 5 Ki mỗi câu.","Thang Ki theo tỉ lệ: ≥ 53% Super Saiyan 1 · ≥ 80% Super Saiyan 2 · đủ 100% Super Saiyan 3. Ki Burst: nói lại câu yếu nhất, điểm cao hơn thì lấy điểm mới.","Mở 'Mẫu tham khảo' chỉ sau khi Bit đã nói. Mẫu do tớ (AI) soạn để so cấu trúc, Bit nói chuyện thật của mình, không học thuộc.","Nên ghi âm điện thoại cả lượt; cuối buổi nghe lại, nói đúng 2 ý: 1 điều giữ, 1 điều đổi.","Nội dung theo thông báo ngày 13/11: Nói gồm hỏi đáp dùng cấu trúc đã học, nói theo chủ đề, thảo luận cặp, nêu ý kiến + lý do. Cấu trúc đề chi tiết và thời lượng thi thật CHƯA có, nên thời lượng ở đây là tự đặt."].forEach(function(t){ul.appendChild(el("li",null,t))});
+  intro.appendChild(ul);home.appendChild(intro);
+  ["A","B","C","D"].forEach(function(g){
+    home.appendChild(el("div","grp",GROUPS[g].name)).style.setProperty("--ac",GROUPS[g].ac);
+    ROOMS.filter(function(r){return r.g===g}).forEach(function(r){
+      var c=el("div","card room");c.style.setProperty("--ac",GROUPS[g].ac);glowCard(c,g);
+      c.appendChild(el("h2",null,r.name));c.appendChild(el("p","muted",r.frame));
+      var hist=loadH().filter(function(h){return h.id===r.id});
+      if(hist.length){var l=hist[hist.length-1];c.appendChild(el("p","muted","Lần gần nhất: "+l.total+"/"+l.max+" Ki · "+l.tier+" (đã chơi "+hist.length+" lần)"))}
+      var rw=el("div","row");var b=el("button","btn gold","Xem hướng dẫn, rồi bắt đầu");b.type="button";b.addEventListener("click",function(){renderGuide(r.id)});
+      var b2=el("button","btn ghost","Bắt đầu ngay");b2.type="button";b2.addEventListener("click",function(){Snd.play("go");startSession(r.id)});
+      rw.appendChild(b);rw.appendChild(b2);c.appendChild(rw);home.appendChild(c)})});
+  home.appendChild(el("div","grp","MOCK · Thi thử trọn (4 nhóm)")).style.setProperty("--ac","#ffc940");
+  MOCKS.forEach(function(m){var s=sessionOf(m.id);var c=el("div","card room");c.style.setProperty("--ac","#ffc940");glowCard(c,"M");
+    c.appendChild(el("h2",null,m.name));c.appendChild(el("p","muted",s.qs.map(function(q,i){return "Câu "+(i+1)+": "+q.room.split(" · ")[1]}).join(" · ")));
+    var hist=loadH().filter(function(h){return h.id===m.id});if(hist.length){var l=hist[hist.length-1];c.appendChild(el("p","muted","Lần gần nhất: "+l.total+"/"+l.max+" Ki · "+l.tier)) }
+    var b=el("button","btn gold","Bắt đầu mock");b.type="button";b.addEventListener("click",function(){Snd.play("go");startSession(m.id)});c.appendChild(b);home.appendChild(c)});
+  var H=loadH();var hc=el("div","card");hc.appendChild(el("h2",null,"Lịch sử trên máy này"));
+  if(!H.length)hc.appendChild(el("p","muted","Chưa có lần nào. Xong 1 lượt thì kết quả hiện ở đây (mỗi lần chơi được lưu, không ghi đè)."));
+  else{var sc=el("div","scroll"),t=el("table"),hd=el("tr");["Ngày","Phòng","Ki","Cấp","Giữ / Đổi"].forEach(function(x){hd.appendChild(el("th",null,x))});t.appendChild(hd);
+    H.slice().reverse().slice(0,15).forEach(function(r){var tr=el("tr"),dt=new Date(r.ts);[dt.getDate()+"/"+(dt.getMonth()+1),r.id,r.total+"/"+r.max,r.tier,(r.keep||"-")+" / "+(r.change||"-")].forEach(function(x){tr.appendChild(el("td",null,x))});t.appendChild(tr)});
+    sc.appendChild(t);hc.appendChild(sc)}
+  home.appendChild(hc);show("home");styleBtns(home)}
+
+function renderGuide(id){
+  var s=sessionOf(id);setAc(s.g);guide.textContent="";guide.appendChild(el("h1",null,s.name));
+  var a=el("div","card room");glowCard(a,s.g);a.appendChild(el("h2",null,"Mục tiêu"));a.appendChild(el("div","frame",s.frame));a.appendChild(el("p",null,s.tip));guide.appendChild(a);
+  if(s.words&&s.words.length){var b=el("div","card");b.appendChild(el("h2",null,"Cụm / từ nên dùng"));b.appendChild(chips(s.words));guide.appendChild(b)}
+  var c=el("div","card");c.appendChild(el("h2",null,"Ba/mẹ làm gì"));
+  var u=el("ul");u.style.margin="0";u.style.paddingLeft="20px";["Đọc câu hỏi to, không gợi đáp án, không chữa lỗi giữa chừng.","Chấm Ki thật thà: Bit tự đếm trước, ba/mẹ xác nhận.","Sau câu, mở mẫu để so cấu trúc, đừng đọc cho Bit trước.","Cuối buổi: 1 điều giữ + 1 điều đổi."].forEach(function(t){u.appendChild(el("li",null,t))});c.appendChild(u);guide.appendChild(c);
+  var r=el("div","row");var go=el("button","btn gold","Bắt đầu");go.type="button";go.addEventListener("click",function(){Snd.play("go");startSession(id)});
+  var bk=el("button","btn ghost","Quay lại");bk.type="button";bk.addEventListener("click",renderHome);r.appendChild(go);r.appendChild(bk);guide.appendChild(r);show("guide");styleBtns(guide)}
+
+var S=null,P=null,tick=null;
+function startSession(id){var s=sessionOf(id);var n=s.qs.length;
+  S={id:id,def:s,n:n,main:s.qs.map(function(){return [false,false,false,false,false]}),burst:[false,false,false,false,false],burstQ:0,burstChosen:false,ph:0,left:0,running:false,lastTier:0,mo:{}};
+  P=makePhases(s);S.left=P[0].s;setAc(s.g);renderSession();show("session")}
+function curKind(){return P[S.ph].kind}
+function activeFlags(){var k=curKind();if(k==="q")return S.main[P[S.ph].q];if(k==="burst")return S.burst;return null}
+function activeQ(){var k=curKind();if(k==="q")return S.def.qs[P[S.ph].q];if(k==="burst")return S.def.qs[S.burstQ];return null}
+function stopTick(){if(tick){clearInterval(tick);tick=null}if(S){S.running=false}Snd.duck(false)}
+function renderSession(){
+  var d=S.def,ph=P[S.ph];sess.textContent="";
+  var top=el("div","card room");glowCard(top,d.g);top.appendChild(el("div","tag",d.name));
+  top.appendChild(el("div","phase",ph.n));var tm=el("div","timer",mmss(S.left));tm.id="tm";top.appendChild(tm);
+  var row=el("div","row");
+  var go=el("button","btn gold",S.running?"Tạm dừng":"Bắt đầu / tiếp tục");go.type="button";go.id="bGo";go.addEventListener("click",toggleRun);
+  var nx=el("button","btn ghost",S.ph<P.length-1?"Phần tiếp":"Xong, xem kết quả");nx.type="button";nx.id="bNext";nx.addEventListener("click",function(){nextPhase(true)});
+  var ex=el("button","btn ghost","Thoát");ex.type="button";ex.addEventListener("click",function(){stopTick();renderHome()});
+  row.appendChild(go);row.appendChild(nx);row.appendChild(ex);top.appendChild(row);sess.appendChild(top);
+  var qc=el("div","card");var q=el("div","q");
+  if(ph.kind==="warm")q.textContent=d.warm;
+  else if(ph.kind==="q"){q.textContent=d.qs[ph.q].q;q.appendChild(el("small",null,(d.qs[ph.q].g==="C"?"Ba/mẹ đóng vai bạn thi. ":"Ba/mẹ đọc to. ")+"Bit trả lời, ba/mẹ chạm ô Ki bên dưới."))}
+  else if(ph.kind==="burst"){q.textContent="Chọn câu Bit thấy yếu nhất để nói lại:";q.appendChild(el("small",null,"Mặc định là câu đang ít Ki nhất."))}
+  else q.textContent="Ba/mẹ nói đúng 2 ý: 1 điều Bit làm tốt, 1 điều đổi lần sau. Ghi ở màn kết quả.";
+  qc.appendChild(q);
+  var aq=activeQ();
+  if(aq&&aq.frame&&ph.kind==="q")qc.appendChild(el("div","frame",aq.frame));
+  if(aq&&aq.words&&aq.words.length&&ph.kind==="q"){var wd=el("details");wd.appendChild(el("summary",null,"Thẻ từ / cụm gợi ý"));wd.appendChild(chips(aq.words));wd.open=!!S.mo.w;wd.addEventListener("toggle",function(){S.mo.w=wd.open});qc.appendChild(wd)}
+  if(ph.kind==="q"){var md=el("details");md.appendChild(el("summary",null,"Mẫu tham khảo (mở sau khi Bit đã nói)"));md.appendChild(el("p","model",d.qs[ph.q].m));md.appendChild(el("p","muted","Do AI soạn, chỉ để so cấu trúc. Bit nói chuyện thật của mình."));md.open=!!S.mo["m"+ph.q];md.addEventListener("toggle",function(){S.mo["m"+ph.q]=md.open});qc.appendChild(md)}
+  if(ph.kind==="burst"){
+    var sel=el("select");sel.id="bq";sel.setAttribute("aria-label","Câu nói lại");
+    d.qs.forEach(function(it,i){var o=el("option",null,"Câu "+(i+1)+": "+it.q);o.value=String(i);sel.appendChild(o)});
+    if(!S.burstChosen){S.burstQ=weakestQ(S.main);S.burstChosen=true}
+    sel.value=String(S.burstQ);sel.addEventListener("change",function(){S.burstQ=parseInt(sel.value,10);S.burst=[false,false,false,false,false];renderSession()});
+    qc.appendChild(sel);qc.appendChild(el("p","hint",d.qs[S.burstQ].q))}
+  var flags=activeFlags();
+  if(flags){var g=el("div","crits");activeQ().crit.forEach(function(c,i){
+      var b=el("button","crit");b.type="button";b.setAttribute("aria-pressed",String(!!flags[i]));
+      b.appendChild(el("span","box",flags[i]?"✓":""));var tx=el("span");tx.appendChild(el("b",null,c.t));tx.appendChild(el("span","d",c.d));b.appendChild(tx);
+      b.addEventListener("click",function(){flags[i]=!flags[i];Snd.play(flags[i]?"right":"pick");renderSession();checkTier()});g.appendChild(b)});qc.appendChild(g)}
+  sess.appendChild(qc);
+  var tabs=el("div","qtabs");S.main.forEach(function(f,i){var t=el("span","qtab","Câu "+(i+1)+": "+kiOf(f)+" Ki");if(ph.kind==="q"&&ph.q===i)t.setAttribute("aria-current","true");tabs.appendChild(t)});
+  var bt=el("span","qtab","Burst: "+kiOf(S.burst)+" Ki");if(ph.kind==="burst")bt.setAttribute("aria-current","true");tabs.appendChild(bt);sess.appendChild(tabs);
+  sess.appendChild(kiMeter());styleBtns(sess)}
+function kiMeter(){var max=S.n*5,r=totalKi(S.main,S.burst,S.burstQ),t=tierOf(r.total,max);
+  var box=el("div","card");glowCard(box,"M");var lab=el("div","kilabel");lab.appendChild(el("span","tier",t.name));lab.appendChild(el("span",null,r.total+" / "+max+" Ki"));box.appendChild(lab);
+  var bar=el("div","kibar"),f=el("div","kifill");f.style.width=(r.total/max*100)+"%";if(K&&t.n>=1)f.style.boxShadow=K.glowShadow(t.n>=2?"#ff9147":"#ffc940",.9,18,3);
+  if(t.n>=2)f.style.background="linear-gradient(90deg,#ffc940,#ff9147)";if(t.n>=3)f.style.background="linear-gradient(90deg,#ff9147,#fff)";
+  bar.appendChild(f);[.53,.8].forEach(function(v){var mk=el("div","mark");mk.style.left=(v*100)+"%";bar.appendChild(mk)});box.appendChild(bar);
+  box.appendChild(el("div","muted","Mốc: 53% · 80% · 100%"));return box}
+function checkTier(){var t=tierOf(totalKi(S.main,S.burst,S.burstQ).total,S.n*5).n;if(t>S.lastTier){Snd.play("level");burstFx(innerWidth/2,innerHeight/3,["#ffc940","#ff9147","#fff"],50+t*20)}S.lastTier=t}
+function toggleRun(){
+  if(S.running){stopTick();renderSession();return}
+  S.running=true;Snd.play("go");Snd.duck(true);
+  tick=setInterval(function(){S.left--;var tm=document.getElementById("tm");if(tm)tm.textContent=mmss(S.left);if(S.left<=0){Snd.play("done");nextPhase(false)}},1000);
+  renderSession()}
+function nextPhase(manual){
+  if(S.ph>=P.length-1){stopTick();finish();return}
+  S.ph++;S.left=P[S.ph].s;if(P[S.ph].kind==="burst")S.burstChosen=false;
+  var was=S.running;renderSession();if(manual&&!was)stopTick()}
+function finish(){
+  var max=S.n*5,r=totalKi(S.main,S.burst,S.burstQ),t=tierOf(r.total,max),d=S.def;setAc(d.g);res.textContent="";
+  var c=el("div","card room");glowCard(c,d.g);c.appendChild(el("h2",null,"Kết quả: "+d.name));c.appendChild(el("div","tier",t.name+" · "+r.total+" / "+max+" Ki"));
+  r.per.forEach(function(s,i){c.appendChild(el("p",null,"Câu "+(i+1)+": "+s+" Ki"+(i===S.burstQ&&kiOf(S.burst)>kiOf(S.main[i])?" (nhờ Ki Burst)":"")))});
+  var miss=[];S.def.qs.forEach(function(q,i){q.crit.forEach(function(cr,j){if(!S.main[i][j])miss.push(cr.t)})});
+  var cnt={};miss.forEach(function(m){cnt[m]=(cnt[m]||0)+1});var worst=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]}).slice(0,2);
+  if(worst.length)c.appendChild(el("p","hint","Ô hay thiếu nhất: "+worst.join(", ")+". Lần sau ba/mẹ nhắc đúng 1 ô này trước khi vào phòng."));
+  c.appendChild(el("p","muted","Ba/mẹ chỉ nói 2 ý. Gõ ngắn bên dưới (có thể bỏ trống)."));
+  var k1=el("textarea");k1.id="keep";k1.placeholder="1 điều giữ (vd: có because ở cả 3 câu)";var k2=el("textarea");k2.id="chg";k2.placeholder="1 điều đổi (vd: thêm ví dụ cụ thể)";
+  c.appendChild(k1);c.appendChild(k2);
+  var row=el("div","row"),sv=el("button","btn gold","Lưu vào lịch sử"),cp=el("button","btn","Sao chép kết quả"),nw=el("button","btn ghost","Về trang đầu"),msg=el("p","muted","");
+  sv.type=cp.type=nw.type="button";sv.id="bSave";cp.id="bCopy";
+  sv.addEventListener("click",function(){var H=loadH();H.push({ts:Date.now(),id:S.id,total:r.total,max:max,tier:t.name,keep:k1.value.trim(),change:k2.value.trim(),per:r.per,miss:worst});saveH(H);msg.textContent="Đã lưu (mỗi lần chơi được giữ riêng).";sv.disabled=true});
+  cp.addEventListener("click",function(){var dt=new Date(),txt="Phòng Nói Cambridge "+dt.getDate()+"/"+(dt.getMonth()+1)+" · "+d.name+": "+r.total+"/"+max+" ("+t.name+"); từng câu: "+r.per.join(", ")+"; ô hay thiếu: "+(worst.join(", ")||"-")+"; giữ: "+(k1.value.trim()||"-")+"; đổi: "+(k2.value.trim()||"-");
+    function fb(){var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");msg.textContent="Đã sao chép."}catch(e){msg.textContent=txt}document.body.removeChild(ta)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){msg.textContent="Đã sao chép."},fb)}else fb()});
+  nw.addEventListener("click",renderHome);row.appendChild(sv);row.appendChild(cp);row.appendChild(nw);c.appendChild(row);c.appendChild(msg);res.appendChild(c);show("result");styleBtns(res);
+  Snd.play(t.n>0?"level":"done");burstFx(innerWidth/2,innerHeight/3,["#ffc940","#ff9147","#fff"],40+t.n*30)}
+
+document.getElementById("bMusic").addEventListener("click",function(e){var on=Snd.toggleMusic();e.target.textContent="Nhạc: "+(on?"bật":"tắt")});
+document.getElementById("bSfx").addEventListener("click",function(e){var on=Snd.toggleSfx();e.target.textContent="Hiệu ứng: "+(on?"bật":"tắt")});
+applyBg();renderHome();styleBtns(document.querySelector(".top").parentNode);
+</script>
