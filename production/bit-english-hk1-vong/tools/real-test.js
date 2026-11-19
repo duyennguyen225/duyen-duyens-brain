@@ -4,9 +4,9 @@
 //  ngọc chỉ khi đúng, chốt lượt + lịch sử không ghi đè, reload giữ dữ liệu, hình SVG ma trận, nhạc, không lỗi JS.
 const { spawn } = require('child_process'); const fs = require('fs'); const path = require('path'); const os = require('os');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hk1vong-'));
-const here = path.resolve(__dirname, '..');
-['index.html', 'data-hk1.js', 'data-vocab.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
-fs.copyFileSync(path.join(here, '..', 'bit-game-kit.js'), path.join(tmp, 'bit-game-kit.js'));
+const base = path.resolve(__dirname, '..'); const here = process.argv[3] ? path.join(base, process.argv[3]) : base;
+fs.copyFileSync(path.join(here, 'index.html'), path.join(tmp, 'index.html')); ['data-hk1.js', 'data-vocab.js'].forEach(f => fs.copyFileSync(path.join(base, f), path.join(tmp, f)));
+fs.copyFileSync(path.join(base, '..', 'bit-game-kit.js'), path.join(tmp, 'bit-game-kit.js'));
 const chrome = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const url = 'file:///' + path.join(tmp, 'index.html').replace(/\\/g, '/');
 const port = 9371, W = +(process.argv[2] || 400);
@@ -26,12 +26,13 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const load = async () => { await send('Page.navigate', { url }); await sleep(900); };
   await load(); await ev('localStorage.clear()'); await load();
   const out = []; const ok = (name, cond, extra) => { out.push((cond ? 'OK   ' : 'FAIL ') + name + (extra ? ' — ' + extra : '')); };
-  const NCH = await ev(`CHANGS.length`); ok('home: ' + NCH + ' cổng + 3 tiêu đề vùng', (await ev(`document.querySelectorAll('.gate').length`)) === NCH && (await ev(`document.querySelectorAll('.zone').length`)) === 3);
+  const NCH = await ev(`CHANGS.length`); ok('home: ' + NCH + ' cổng + 1 tiêu đề vùng', (await ev(`document.querySelectorAll('.gate').length`)) === NCH && (await ev(`document.querySelectorAll('.zone').length`)) === 1);
   ok('home: 5 Châu Ngọc', (await ev(`document.querySelectorAll('.gem').length`)) === 5);
   ok('không tràn ngang (home)', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
   await shot('hk1vong-home.png');
   // checklist thiết kế (bước 6 skill game-hoa-bai-hoc): kit được gọi thật
   const src = fs.readFileSync(path.join(here, 'index.html'), 'utf8');
+  const F0 = await ev(`CHANGS[0].id`), FL = await ev(`CHANGS[CHANGS.length-1].id`);
   ok('thiết kế: gọi glowShadow + btnLedge + spaceGlowBg + Sound.setTrack(quest) + makeBurst', /K\.glowShadow/.test(src) && /K\.btnLedge/.test(src) && /K\.spaceGlowBg/.test(src) && /setTrack\("quest"\)/.test(src) && /makeBurst/.test(src));
   ok('thiết kế: có nút Sao chép kết quả + lịch sử lượt', /copyAttempt/.test(src) && /c\.hist\.push/.test(src));
   // fill: nhận đúng/sai
@@ -67,17 +68,17 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     ok('  ' + cid + ': lượt mới trống sau chốt', await ev(`Object.keys(chState('${cid}').cur.items).length===0`));
     ok('  ' + cid + ': màn kết quả hiện, có "Sao chép"', await ev(`view.v==='res' && document.body.innerText.includes('Sao chép kết quả')`));
   }
-  await ev(`view={v:'ch',id:'g1'};render();finishAttempt('g1');finishAttempt('g1')`);
-  ok('lịch sử g1 có 2 lượt (không ghi đè)', (await ev(`chState('g1').hist.length`)) === 2);
-  const txt = await ev(`attemptText(chOf('g1'),chState('g1').hist[0])`);
+  await ev(`view={v:'ch',id:'${F0}'};render();finishAttempt('${F0}');finishAttempt('${F0}')`);
+  ok('lịch sử g1 có 2 lượt (không ghi đè)', (await ev(`chState('${F0}').hist.length`)) === 2);
+  const txt = await ev(`attemptText(chOf('${F0}'),chState('${F0}').hist[0])`);
   ok('bản sao chép nêu câu sai kèm đáp án', /SAI — đáp án/.test(txt), txt.split(String.fromCharCode(10)).slice(0, 3).join(' | '));
   await load();
-  ok('reload giữ lịch sử + ngọc', await ev(`chState('g1').hist.length===2 && Object.keys(S.gems).length>0`));
+  ok('reload giữ lịch sử + ngọc', await ev(`chState('${F0}').hist.length===2 && Object.keys(S.gems).length>0`));
   await ev(`go('home')`); await shot('hk1vong-home2.png');
-  await ev(`S.ch={};view={v:'item',id:'g3',i:2};render(true)`); await shot('hk1vong-w3-q3.png');
-  await ev(`view={v:'item',id:'p3',i:4};render(true)`); await shot('hk1vong-w4-fix.png');
+  await ev(`S.ch={};view={v:'item',id:'${F0}',i:2};render(true)`); await shot('hk1vong-w3-q3.png');
+  await ev(`view={v:'item',id:'${F0}',i:3};render(true)`); await shot('hk1vong-w4-fix.png');
   ok('không tràn ngang (câu sửa lỗi)', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
-  await ev(`view={v:'ch',id:'p3'};render(true)`); await shot('hk1vong-w6-list.png');
+  await ev(`view={v:'ch',id:'${FL}'};render(true)`); await shot('hk1vong-w6-list.png');
   ok('nhạc: track quest', (await ev(`Snd.track`)) === 'quest');
   await ev(`Snd.toggleMusic()`); await sleep(2500);
   ok('nhạc: chạy 2,5s không lỗi', await ev(`Snd.musicOn`));

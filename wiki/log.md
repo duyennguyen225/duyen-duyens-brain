@@ -46,3 +46,7 @@ Duyên up `5CI8_Eng/2. Week 8` (6 ảnh), `3. Ôn tập cuối kỳ 1` (14 ảnh
 ## [2026-11-19] production | Game "Hành Trình Ngân Hà" — ôn HK1 English (27 chặng, 472 câu)
 
 https://claude.ai/artifact/5DtTFmZdFZUU263kcNqW1D (riêng tư, cần Share). Vùng A ngữ pháp từng thì (G1–G11), vùng B phiếu W8 giống hệt (P1–P3), vùng C từ vựng Unit 4–8 (V1–V13, sinh tự động từ raw bằng `tools/build-vocab.py`). `production/bit-english-hk1-vong/`. check-data khớp 100% (103 câu `gr` tìm lại nguyên câu trong raw, 50 câu `w8` khớp khoá phiếu, 170 dòng Rv khớp, 145 từ TB đều có câu gõ, soát mẫu lỗi ngữ pháp); real-test headless đạt cả 27 chặng; verify Artifact list + CSS glow. Câu `own` (95) và nghĩa 54 từ `vs` do vault soạn, gắn nhãn. Tầng 3: skill `game-hoa-bai-hoc` thêm quy tắc từ vựng theo danh sách thi.
+
+## [2026-11-19] production | Tách bộ ôn HK1 thành 3 game + cập nhật Artifact lịch tổng quan
+
+Duyên thấy 1 game 27 chặng quá dài → tách 3 game từ cùng khung/data bằng `production/bit-english-hk1-vong/build-games.py` (lọc `zone`, khoá localStorage riêng, real-test chạy riêng từng game, đạt cả 3): **Pháp Sư Ngữ Pháp** https://claude.ai/artifact/5DtTFmZdFZUU263kcNqW1D (link cũ, v2) · **Boss Cuối Week 8** https://claude.ai/artifact/XJjz4FhB6QpEL6eyt8a1dV · **Thợ Săn Từ Vựng** https://claude.ai/artifact/RDcaC1zsyZYXzWty4SCeBU. Artifact lịch tổng quan BgyGVQeF6w6o7ujMJP5xiL (v4) cập nhật: thay 2 dòng "Đề xuất dựng" bằng 3 game có link, sửa thứ tự dựng, giờ chơi, mục "Ai dựng, khi nào". artifacts.json + wiki + bàn giao đã đồng bộ.
