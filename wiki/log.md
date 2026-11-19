@@ -38,3 +38,11 @@ Duyên duyệt dựng Phòng Nói và cập nhật Artifact lịch. Game mới [
 ## [2026-11-19] production | Bit: bảng lịch dán tường tuần 16/11 v2 + tuần 23/11
 
 Duyên yêu cầu dựng bản dán tường cho cả 2 tuần. Sinh từ `production/bit-lich-tuan-tools/build-wall.py` (khung bản 9/11, 9 loại màu, bấm chú giải làm nổi, ngày đã qua mờ): tuần 16–22/11 v2 https://claude.ai/artifact/UgEkgCJJMgrPNpfwSkGxzB · tuần 23–29/11 (nháp) https://claude.ai/artifact/5Q77Vg2gpcVjLpFr5doNvB (riêng tư, cần Share). Dữ liệu bám [[bit-lich-tuan-2026-11-16-v2]] và [[bit-lich-tuan-2026-11-23]]; T2–T4 tuần 16/11 là kế hoạch gốc, chưa có 'thực tế'. Sửa lịch thì sửa data trong build-wall.py rồi publish lại cùng URL.
+
+## [2026-11-19] ingest | Bit English 5CI8: Week 8 (46/50) + Ôn tập cuối kỳ 1 + Kiến thức tuần → ma trận phủ + game Hành Trình Ngân Hà
+
+Duyên up `5CI8_Eng/2. Week 8` (6 ảnh), `3. Ôn tập cuối kỳ 1` (14 ảnh Vocabulary Reviewer U4–8 + Grammar Review; thiếu IMG_1402 và 1406) và `5CI8_chung/Bit_Kiến Thức Tuần_~tuần 10` + PDF thông báo. Raw: `raw/bit/2026-11-19-eng-5ci8-tuan8-va-on-hk1-drive-snapshot.md` (chép từ ảnh; phiếu W8 từng câu + nguyên văn bài đọc; bảng Rv từng dòng; câu ví dụ Grammar Review nguyên văn; tóm tắt English 14 tab). Wiki: [[bit-english-hk1-ma-tran-phu-kien-thuc]] (ma trận ngữ pháp/từ vựng/kỹ năng × tuần × sách × phiếu × chặng) + [[bit-english-5ci8-tuan-8-va-on-hk1-tien-do-va-game]]. Phiếu W8 cô chấm 46/50; lỗi thật: III.4 loại 2↔3, `could played`, `wouldn't talked`, thiếu s *buildings*. Cập nhật hub bit.md, index cong-viec + khai-niem, [[bit-ket-qua-kiem-tra]], artifacts.json.
+
+## [2026-11-19] production | Game "Hành Trình Ngân Hà" — ôn HK1 English (27 chặng, 472 câu)
+
+https://claude.ai/artifact/5DtTFmZdFZUU263kcNqW1D (riêng tư, cần Share). Vùng A ngữ pháp từng thì (G1–G11), vùng B phiếu W8 giống hệt (P1–P3), vùng C từ vựng Unit 4–8 (V1–V13, sinh tự động từ raw bằng `tools/build-vocab.py`). `production/bit-english-hk1-vong/`. check-data khớp 100% (103 câu `gr` tìm lại nguyên câu trong raw, 50 câu `w8` khớp khoá phiếu, 170 dòng Rv khớp, 145 từ TB đều có câu gõ, soát mẫu lỗi ngữ pháp); real-test headless đạt cả 27 chặng; verify Artifact list + CSS glow. Câu `own` (95) và nghĩa 54 từ `vs` do vault soạn, gắn nhãn. Tầng 3: skill `game-hoa-bai-hoc` thêm quy tắc từ vựng theo danh sách thi.

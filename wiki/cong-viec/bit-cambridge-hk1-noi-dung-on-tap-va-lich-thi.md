@@ -59,3 +59,5 @@ Va chạm cần nhớ: **TIMO quốc gia CN 6/12** (ngay trước ngày thi Toá
 | Math Cam | Chưa thấy ingest dữ liệu Math Cambridge 5CI8 | Cần folder phiếu/vở Math 5CI8 (hoặc SGK Cambridge Maths Level 6) để biết dạng đề thật |
 
 Hai việc đo trước (chưa có dữ liệu): **dạng đề thi HK1 Cam năm ngoái** (Bit mới vào Cambridge nên có thể không có) và **thời lượng + cấu trúc từng bài** (Toán, Science, English LRW). Cô chưa báo; chờ Duyên hỏi.
+
+**Cập nhật 19/11**: ma trận đối chiếu nội dung thi ↔ kiến thức tuần ↔ sách ↔ phiếu ↔ game ở [[bit-english-hk1-ma-tran-phu-kien-thuc]]; game ngữ pháp + từ vựng đã dựng: [[bit-english-5ci8-tuan-8-va-on-hk1-tien-do-va-game]] (Hành Trình Ngân Hà).
