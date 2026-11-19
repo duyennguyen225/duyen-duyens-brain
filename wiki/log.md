@@ -34,3 +34,7 @@ Duyên báo: T7 21/11 Bit + Bool qua ông bà nội, chiều nghỉ Karate; T2 2
 ## [2026-11-19] production | Bit: game Phòng Nói Cambridge + cập nhật Artifact lịch tổng quan
 
 Duyên duyệt dựng Phòng Nói và cập nhật Artifact lịch. Game mới [[bit-phong-noi-cambridge-game]]: 13 phòng cố định (5 cấu trúc ngữ pháp, 4 chủ đề Unit 4-7, 2 thảo luận cặp, 2 nêu ý kiến) + 2 mock, https://claude.ai/artifact/4K1nJG3H5oiH1SsFLANpny (riêng tư, cần Share); check bằng `production/bit-phong-noi-tools/real-test.js` đạt (bắt lỗi `.app{display:flex}` đè `hidden`). Artifact lịch tổng quan https://claude.ai/artifact/BgyGVQeF6w6o7ujMJP5xiL cập nhật v3 cùng link (T7 21/11 ông bà + nghỉ Karate, T2-T3 23-24/11 nghỉ trường, bảng game, giờ chơi). artifacts.json + CSV/md đã sinh lại. Duyên báo sẽ up Math 5CI8, English tuần 8-12, Science Week 11/Enquery.
+
+## [2026-11-19] production | Bit: bảng lịch dán tường tuần 16/11 v2 + tuần 23/11
+
+Duyên yêu cầu dựng bản dán tường cho cả 2 tuần. Sinh từ `production/bit-lich-tuan-tools/build-wall.py` (khung bản 9/11, 9 loại màu, bấm chú giải làm nổi, ngày đã qua mờ): tuần 16–22/11 v2 https://claude.ai/artifact/UgEkgCJJMgrPNpfwSkGxzB · tuần 23–29/11 (nháp) https://claude.ai/artifact/5Q77Vg2gpcVjLpFr5doNvB (riêng tư, cần Share). Dữ liệu bám [[bit-lich-tuan-2026-11-16-v2]] và [[bit-lich-tuan-2026-11-23]]; T2–T4 tuần 16/11 là kế hoạch gốc, chưa có 'thực tế'. Sửa lịch thì sửa data trong build-wall.py rồi publish lại cùng URL.

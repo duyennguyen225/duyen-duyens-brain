@@ -4,6 +4,8 @@ Dựng 19/11/2026 theo Duyên: **T2 23/11 và T3 24/11 trường nghỉ ngày V�
 
 **Nháp**: T2–T3 chi tiết (ngày nghỉ là cơ hội lớn nhất); T4–CN theo khung cố định, sẽ chỉnh khi biết ngày thi Nói của Bit và kết quả đo vòng 1.
 
+**Bảng dán tường (Artifact, riêng tư, cần Share)**: https://claude.ai/artifact/5Q77Vg2gpcVjLpFr5doNvB · nguồn `production/bit-lich-tuan-2026-11-23.html` (sinh bằng `production/bit-lich-tuan-tools/build-wall.py`).
+
 **Mọi ngày**: 6h00 tắm nắng + luyện não · khối **A 15'** · đóng học trước 21:00 → 30' game/hoạt hình → Memohack → nến → 22:00.
 
 ## Hai ngày nghỉ: nguyên tắc dùng

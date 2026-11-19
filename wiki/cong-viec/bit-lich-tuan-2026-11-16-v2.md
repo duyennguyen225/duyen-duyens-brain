@@ -2,6 +2,8 @@
 
 **Thay [[bit-lich-tuan-2026-11-16]] (v1, giữ nguyên) vì** Duyên báo 19/11: **T7 21/11 Bit + Bool qua ông bà nội nghỉ ngơi, chiều T7 nghỉ Karate**. T2 16/11 – T4 18/11 là quá khứ, không đổi. Chiến lược: [[bit-chien-luoc-on-hk1-cambridge-17-11-9-12]] (mục 12). Tuần sau: [[bit-lich-tuan-2026-11-23]]. Tổng quan: [[bit-thoi-gian-bieu-hien-tai]].
 
+**Bảng dán tường (Artifact, riêng tư, cần Share)**: https://claude.ai/artifact/UgEkgCJJMgrPNpfwSkGxzB · nguồn `production/bit-lich-tuan-2026-11-16-v2.html` (sinh bằng `production/bit-lich-tuan-tools/build-wall.py`).
+
 **Mọi ngày (cố định)**: 6h00-7h00 tắm nắng + luyện não · khối **A "Xem lại & tự kiểm tra" 15'** sau BTVN · đóng học **trước 21:00** → 30' game/hoạt hình cùng bố mẹ → 15' Memohack → nến → 22h00 giường.
 
 ## Phần còn lại của tuần (T5 19/11 → CN 22/11)
