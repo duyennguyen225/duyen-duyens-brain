@@ -1,6 +1,6 @@
 # Bool English tuần 8–9: Past simple (-ed, didn't, Did) và ôn chia thì
 
-Kiến thức chuẩn từ phiếu Week 8 (cô chấm) và Week 9 (chưa chấm). Nguồn: [snapshot 8/11](../../raw/bool/2026-11-08-english-w8-w9-phieu-past-simple-drive-snapshot.md). Tiến độ + lỗi + game: [bool-english-tuan-8-9-tien-do-va-game](../cong-viec/bool-english-tuan-8-9-tien-do-va-game.md). Nối tiếp [bool-english-v-ing-was-were-past-simple-kien-thuc-tuan-6-8](bool-english-v-ing-was-were-past-simple-kien-thuc-tuan-6-8.md). Hub: [Bool](../bool.md).
+Kiến thức chuẩn từ phiếu Week 8 (cô chấm) và Week 9 (cô chấm "Very good ★" ngày 23/11). Nguồn: [snapshot 8/11](../../raw/bool/2026-11-08-english-w8-w9-phieu-past-simple-drive-snapshot.md) + [snapshot 23/11 — Week 9 đã chữa](../../raw/bool/2026-11-23-english-w9-da-chua-drive-snapshot.md). Tiến độ + lỗi + game: [bool-english-tuan-8-9-tien-do-va-game](../cong-viec/bool-english-tuan-8-9-tien-do-va-game.md). Nối tiếp [bool-english-v-ing-was-were-past-simple-kien-thuc-tuan-6-8](bool-english-v-ing-was-were-past-simple-kien-thuc-tuan-6-8.md). Hub: [Bool](../bool.md).
 
 ## 1. Past simple có quy tắc — 4 nhóm (bảng I phiếu Week 8)
 | Nhóm | Luật | Ví dụ trong phiếu |
@@ -34,5 +34,5 @@ Bẫy: nguyên âm + y giữ y (play→played, stay→stayed); wait/repeat có 2
 Họ hái **3 tomatoes** (không phải strawberries — strawberries chưa chín nên để lại); **Oliver** xách bình tưới (không phải Grace); mưa bắt đầu lúc **11 giờ**; Oliver **muốn quay lại** next month → True.
 
 ## Mâu thuẫn / ghi chú nguồn
-- Phiếu Week 8 có số "−5" cô ghi không đọc chắc; Week 9 chưa chấm → đáp án game ở phần "Giống phiếu Week 9" là vault tự đối chiếu với đề.
+- Phiếu Week 8 có số "−5" cô ghi không đọc chắc; Week 9 đã chấm 23/11: cô chỉ gạch 2 chỗ — III.4 (viết *brush*, phải *brushed*) và IV.3 (khoanh cả True/False; đúng True). Đáp án game ở phần "Giống phiếu Week 9" khớp cô chấm.
 - Bảng kiến thức tuần 9 của trường chưa có trong Drive.

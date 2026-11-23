@@ -1,7 +1,7 @@
 // DỮ LIỆU GAME "Cỗ Máy Thời Gian — English Tuần 8-9" (Bool, lớp 2CI3, Cambridge Global English Stage 2). Tách khỏi khung trang (index.html).
 // NGUỒN (ghi trên từng câu bằng `ref`):
 //   Phiếu Week 8 (4/11/2026): "REVISION: PAST SIMPLE – REGULAR VERBS (NEGATIVE AND QUESTION FORM)" — 3 ảnh, cô chấm bút đỏ ("Well done!").
-//   Phiếu Week 9 (6/11/2026): "REVISION: PAST SIMPLE (REGULAR VERBS)" — 2 ảnh, CHƯA chấm (Bool làm bằng bút chì).
+//   Phiếu Week 9 (6/11/2026): "REVISION: PAST SIMPLE (REGULAR VERBS)" — 2 ảnh + 2 ảnh đã CHỮA (IMG_1661/1662, cập nhật 23/11): cô chấm "Very good! ★". Bool sai thật 2 chỗ: III.4 (brush thay vì brushed) và IV.3 (khoanh cả True lẫn False; cô khoanh đỏ True).
 //   Snapshot: raw/bool/2026-11-08-english-w8-w9-phieu-past-simple-drive-snapshot.md
 // Chặng 1-4 = Tuần 8 · Chặng 5-6 = Tuần 9 · Chặng 7-8 = Ôn chia thì (Duyên yêu cầu 8/11) · Chặng 9 = Tổng hợp.
 // Mỗi chặng ≤20 câu (quy tắc Bool); mục "Giống phiếu" (real) + mục "Đề mới" (đáp án vault tự soạn, kiểm bằng tools/check-data.js).
@@ -171,7 +171,7 @@ const B5 = [
   NEG("mới 2", "We", "visit", "the museum last month.")
 ];
 B5.forEach(it => { it.ref = "Đề mới"; });
-const CH5 = chang({ id: "c5", name: "Vườn Động Từ Quá Khứ", short: "Tuần 9 · A", date: "Tuần 9 · phiếu Week 9 phần I + II (6/11, chưa chấm)", color: "#ff3fa4", icon: "gem",
+const CH5 = chang({ id: "c5", name: "Vườn Động Từ Quá Khứ", short: "Tuần 9 · A", date: "Tuần 9 · phiếu Week 9 phần I + II (6/11, cô chấm ✓ 18/18)", color: "#ff3fa4", icon: "gem",
   blurb: "Gõ lại phần I (chia 10 động từ trong khung) và phần II (didn't + động từ, Did + động từ) của phiếu Week 9. Chú ý: ở câu 11-14 phải viết ĐỦ didn't + động từ.",
   secs: [["Giống phiếu Week 9 · phần I + II", A5, true], ["Đề mới: didn't + động từ", B5, false]] });
 
@@ -183,14 +183,14 @@ const A6 = [
   RO(1, "children / the / at / looked / starfish / The / yesterday.", V("The children looked at the starfish yesterday."), "Chủ ngữ + looked at + tân ngữ + yesterday. Giữ đúng các từ cho sẵn.", true),
   RO(2, "to / Did / birds / they / the / listen / yesterday?", V("Did they listen to the birds yesterday?"), "Câu hỏi: Did + they + listen (nguyên mẫu) + to the birds. Chép ĐỦ chữ s của 'birds' (đề cho birds, số nhiều).", true),
   RO(3, "didn't / The / clean / boys / room / their / yesterday.", V("The boys didn't clean their room yesterday."), "The boys + didn't + clean + their room + yesterday. Giữ đúng số nhiều 'boys'.", true),
-  RO(4, "Yesterday / he / his / morning, / teeth. / brushed", V("Yesterday morning, he brushed his teeth."), "Yesterday morning, he brushed his teeth. Động từ đề cho là brushed — phải có -ed (không viết brush).", true),
+  RO(4, "Yesterday / he / his / morning, / teeth. / brushed", V("Yesterday morning, he brushed his teeth."), "Yesterday morning, he brushed his teeth. Động từ đề cho là brushed — phải có -ed (không viết brush). Cô đã chữa: Bool từng viết brush (thiếu -ed).", true),
   RO(5, "Anna / Did / her / last / room / clean / weekend?", V("Did Anna clean her room last weekend?"), "Did + Anna + clean (nguyên mẫu) + her room + last weekend.", true)
 ];
 const TF = (n, s, c, why, real) => mc(s, ["True", "False"], c, why, real ? W9 + " · IV." + n : "Đề mới", { g: "tinhmat", ctx: OLIVER });
 A6.push(
   TF(1, "Oliver and Grace visited a community garden last Sunday.", 0, "Đoạn đầu: Last Sunday, Oliver and his cousin Grace visited a community garden → True. Đọc kỹ.", true),
   TF(2, "The children picked three strawberries for their grandmother.", 1, "Họ hái three TOMATOES và để lại strawberries (chưa chín) → False. Đọc kỹ.", true),
-  TF(3, "Oliver wanted to return to the garden.", 0, "Câu cuối: he wanted to return next month → True (Oliver muốn quay lại). Đọc kỹ từng chữ!", true),
+  TF(3, "Oliver wanted to return to the garden.", 0, "Câu cuối: he wanted to return next month → True (Oliver muốn quay lại). Đọc kỹ từng chữ! Cô đã chữa: chỉ khoanh MỘT đáp án (True), Bool từng khoanh cả True lẫn False.", true),
   fill("Everyone moved into a wooden ___ .   (1 từ trong bài)", ["shed"], "Đoạn bài: everyone moved into a wooden shed.", W9 + " · IV.4", { g: "tinhmat", ctx: OLIVER }),
   fill("Oliver wrote his name in the visitor ___ .   (1 từ trong bài)", ["book"], "Đoạn bài: Oliver wrote his name in the visitor book.", W9 + " · IV.5", { g: "tinhmat", ctx: OLIVER })
 );
@@ -201,11 +201,13 @@ const B6 = [
   TF(0, "Grace carried a watering can.", 1, "Trong bài: Grace dug small holes while OLIVER carried a watering can → False. Đọc kỹ ai làm gì.", false),
   TF(0, "The strawberries were ready.", 1, "Trong bài: they left the strawberries because they were NOT ready → False. Đọc kỹ.", false),
   TF(0, "A volunteer told them why bees are important.", 0, "Trong bài: a volunteer told them why bees are important → True. Đọc kỹ.", false),
+  RO(0, "Yesterday / Ben / his / brushed / teeth / morning,", V("Yesterday morning, Ben brushed his teeth."), "Yesterday morning, Ben brushed his teeth. Chép ĐÚNG dạng đề cho: brushed (có -ed) — lỗi Bool đã bị cô chữa.", false),
+  TF(0, "Oliver wanted to leave the garden and never return.", 1, "Câu cuối: he wanted to RETURN next month → câu này False. Chỉ khoanh MỘT đáp án.", false),
   fill("At eleven o'clock, it began to ___ .   (1 từ trong bài)", ["drizzle"], "Đoạn bài: At eleven o'clock, it began to drizzle (mưa phùn).", "Đề mới", { g: "tinhmat", ctx: OLIVER }),
   fill("Oliver was muddy and ___ .   (1 từ trong bài)", ["tired"], "Đoạn bài: He was muddy and tired.", "Đề mới", { g: "tinhmat", ctx: OLIVER })
 ];
-const CH6 = chang({ id: "c6", name: "Nhà Kính Đọc Hiểu", short: "Tuần 9 · B", date: "Tuần 9 · phiếu Week 9 phần III + IV (6/11, chưa chấm)", color: "#6ec6ff", icon: "star",
-  blurb: "Sắp xếp 5 câu và đọc bài Oliver & Grace ở vườn cộng đồng (3 True/False + 2 điền từ), đúng như phiếu Week 9. Đề mới thêm câu sắp xếp và đọc kỹ chi tiết.",
+const CH6 = chang({ id: "c6", name: "Nhà Kính Đọc Hiểu", short: "Tuần 9 · B", date: "Tuần 9 · phiếu Week 9 phần III + IV (6/11, cô chấm: sai III.4 và IV.3)", color: "#6ec6ff", icon: "star",
+  blurb: "Sắp xếp 5 câu (cẩn thận câu 4: chép đúng brushed) và đọc bài Oliver & Grace ở vườn cộng đồng (3 True/False + 2 điền từ), đúng như phiếu Week 9. Đề mới thêm câu sắp xếp và đọc kỹ chi tiết.",
   secs: [["Giống phiếu Week 9 · phần III + IV", A6, true], ["Đề mới: sắp xếp & đọc kỹ", B6, false]] });
 
 // =====================================================================
