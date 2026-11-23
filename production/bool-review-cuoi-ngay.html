@@ -1,0 +1,206 @@
+<title>Review Cuối Ngày Của Bool</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style id="pgcss">
+/* Layout: một cột hẹp như sổ tay buổi tối: form 5 dòng trên cùng, rồi tuần này, rồi Sổ lỗi. Hồng–tím của Bool, sáng/tối đều có. */
+:root{
+  --bg:#f6effc; --panel:#ffffff; --panel2:#fbf6ff; --ink:#2a1840; --muted:#6b5a85; --line:#d8c8ee;
+  --pink:#d81b84; --lilac:#7a4fd0; --gold:#a8680a; --ok:#1f8a6e; --bad:#c23a4a;
+  --f-display:'Baloo 2','Trebuchet MS',sans-serif; --f-body:'Be Vietnam Pro','Segoe UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#150b22; --panel:#1f1230; --panel2:#2a1a3d; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; --ok:#5eead4; --bad:#ff6b6b; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#150b22; --panel:#1f1230; --panel2:#2a1a3d; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; --ok:#5eead4; --bad:#ff6b6b; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.45;
+  padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-family:var(--f-display);font-size:30px;line-height:1.1;margin:0;background:linear-gradient(90deg,var(--pink),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-family:var(--f-display);font-size:20px;margin:0 0 8px;color:var(--pink)}
+.sub{color:var(--muted);margin:2px 0 0;font-size:13.5px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
+.status{font-size:13px;color:var(--muted);background:var(--panel2);border:1px dashed var(--line);border-radius:10px;padding:8px 12px}
+.status.bad{color:var(--bad);border-color:var(--bad)}
+.status.ok{color:var(--ok)}
+label.q{display:block;font-weight:600;margin:14px 0 6px}
+label.q small{font-weight:400;color:var(--muted)}
+input[type=date],input[type=text],textarea{font:inherit;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;width:100%;min-width:0}
+textarea{min-height:70px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;color:var(--ink);background:var(--panel2);border:2px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--pink);background:linear-gradient(90deg,rgba(255,63,164,.2),rgba(185,140,255,.2));font-weight:600}
+.en{display:flex;gap:8px}
+.en button{flex:1 1 0;min-width:0;font:inherit;font-size:20px;color:var(--ink);background:var(--panel2);border:2px solid var(--line);border-radius:12px;padding:8px 0;cursor:pointer}
+.en button[aria-pressed="true"]{border-color:var(--pink);background:linear-gradient(90deg,rgba(255,63,164,.25),rgba(185,140,255,.25))}
+.cap{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:4px}
+.btn{font:inherit;font-weight:600;color:#fff;background:linear-gradient(90deg,var(--pink),var(--lilac));border:0;border-radius:999px;padding:10px 22px;cursor:pointer}
+.btn.sec{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:default}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.wk{display:flex;flex-direction:column;gap:8px}
+.day{display:grid;grid-template-columns:62px 1fr;gap:10px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;text-align:left;font:inherit;color:var(--ink);width:100%}
+.day.sel{border-color:var(--pink)}
+.day.empty{opacity:.6;cursor:pointer}
+.day b{font-family:var(--f-display);font-size:16px;line-height:1.1}
+.day small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.day .tx{min-width:0;overflow-wrap:anywhere;font-size:13.5px}
+.tag{display:inline-block;font-size:12px;border-radius:999px;padding:0 8px;background:var(--panel);border:1px solid var(--line);margin-right:4px}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:12px}
+.sum div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.sum b{display:block;font-family:var(--f-display);font-size:22px;line-height:1.1;color:var(--gold);font-variant-numeric:tabular-nums}
+.sum span{font-size:12px;color:var(--muted)}
+.errs{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.errs li span{color:var(--muted);font-size:12px}
+.empty-note{color:var(--muted);font-size:14px}
+</style>
+
+<div class="wrap">
+  <div>
+    <h1>Review Cuối Ngày</h1>
+    <p class="sub">3 phút trước khi đi ngủ (ô 21h45–22h). Cuối tuần, tớ đọc các phiếu này để dựng lịch tuần sau.</p>
+  </div>
+  <div class="status" id="status">Đang kết nối nơi lưu…</div>
+
+  <section class="card" aria-labelledby="h-form">
+    <h2 id="h-form">Hôm nay của Bool</h2>
+    <label class="q" for="date">Ngày</label>
+    <input type="date" id="date">
+
+    <label class="q">1. Hôm nay làm gì? <small>(chạm để chọn)</small></label>
+    <div class="row" id="subj"></div>
+
+    <label class="q" for="score">2. Điểm game / đề <small>(vd: Rocket Launch Pad chặng 3: 8/10)</small></label>
+    <input type="text" id="score" autocomplete="off">
+
+    <label class="q" for="errs">3. Lỗi mới <small>(mỗi dòng một lỗi, sẽ vào Sổ lỗi; để trống nếu không có)</small></label>
+    <textarea id="errs" placeholder="vd: quên đơn vị cm ở câu 4"></textarea>
+
+    <label class="q">4. Năng lượng buổi tối</label>
+    <div class="en" id="energy"></div>
+    <div class="cap"><span>mệt</span><span>tràn đầy</span></div>
+
+    <label class="q" for="proud">5. Một việc Bool tự hào hôm nay</label>
+    <input type="text" id="proud" autocomplete="off">
+
+    <div class="acts">
+      <button class="btn" id="save" type="button">Lưu review</button>
+      <span id="saved" class="sub" role="status"></span>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="h-wk">
+    <h2 id="h-wk">Tuần này</h2>
+    <div class="sum" id="sum"></div>
+    <div class="wk" id="wk"></div>
+    <div class="acts"><button class="btn sec" id="copy" type="button">Sao chép tóm tắt tuần để gửi cho tớ</button><span id="copied" class="sub" role="status"></span></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-err">
+    <h2 id="h-err">Sổ lỗi ngớ ngẩn (từ các review)</h2>
+    <ol class="errs" id="errlist"></ol>
+    <p class="empty-note" id="errempty">Chưa có lỗi nào được ghi. Khi Bool ghi lỗi ở mục 3, lỗi hiện ở đây.</p>
+  </section>
+</div>
+
+<script>
+var SUBJ=['Speaking','Science','Math Cam','English','TIMO','Toán/Văn VN','Văn/Đọc sách'];
+var EN=['😴','😐','🙂','😄','🤩'];
+var db=null, reviews={}, state={date:'',subj:[],energy:0}, local=false, busy=false, dirty=false;
+function iso(d){var m=d.getMonth()+1,dd=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(dd<10?'0':'')+dd}
+function fmt(s){var p=s.split('-');return p[2]+'/'+p[1]}
+function $(i){return document.getElementById(i)}
+function setStatus(t,c){var e=$('status');e.textContent=t;e.className='status '+(c||'')}
+function mon(s){var p=s.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);var w=(d.getDay()+6)%7;d.setDate(d.getDate()-w);return d}
+function weekDays(s){var m=mon(s),a=[];for(var i=0;i<7;i++){var d=new Date(m);d.setDate(m.getDate()+i);a.push(iso(d))}return a}
+var DN=['T2','T3','T4','T5','T6','T7','CN'];
+
+function renderChips(){
+  $('subj').innerHTML='';
+  SUBJ.forEach(function(s){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=s;
+    b.setAttribute('aria-pressed',state.subj.indexOf(s)>=0);
+    b.onclick=function(){var i=state.subj.indexOf(s);if(i>=0)state.subj.splice(i,1);else state.subj.push(s);renderChips()};
+    $('subj').appendChild(b)});
+  $('energy').innerHTML='';
+  EN.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.textContent=e;b.setAttribute('aria-label','Năng lượng '+(i+1));
+    b.setAttribute('aria-pressed',state.energy===i+1);
+    b.onclick=function(){state.energy=state.energy===i+1?0:i+1;renderChips()};
+    $('energy').appendChild(b)});
+}
+function loadForm(){
+  dirty=false;var r=reviews[state.date];
+  state.subj=r&&r.done?r.done.slice():[];state.energy=r&&r.energy||0;
+  $('score').value=r&&r.score||'';$('errs').value=r&&r.errors||'';$('proud').value=r&&r.proud||'';
+  $('saved').textContent=r?'Đã lưu lúc '+(r.updatedAt||'').slice(11,16)+'. Sửa rồi lưu lại được.':'';
+  renderChips();
+}
+function renderWeek(){
+  var days=weekDays(state.date),n=0,es=0,en=0,sc={};
+  var html=days.map(function(d,i){var r=reviews[d];
+    if(!r)return '<button type="button" class="day empty'+(d===state.date?' sel':'')+'" data-d="'+d+'"><b>'+DN[i]+'<small>'+fmt(d)+'</small></b><span class="tx">Chưa có review</span></button>';
+    n++;if(r.energy){es+=r.energy;en++}(r.done||[]).forEach(function(s){sc[s]=(sc[s]||0)+1});
+    var tags=(r.done||[]).map(function(s){return '<span class="tag"></span>'.replace('></span>','>'+esc(s)+'</span>')}).join('');
+    return '<button type="button" class="day'+(d===state.date?' sel':'')+'" data-d="'+d+'"><b>'+DN[i]+'<small>'+fmt(d)+'</small></b><span class="tx">'+tags+(r.energy?EN[r.energy-1]+' ':'')+
+      (r.score?'<div>Điểm: '+esc(r.score)+'</div>':'')+(r.errors?'<div>Lỗi: '+esc(r.errors.replace(/\n+/g,' · '))+'</div>':'')+(r.proud?'<div>Tự hào: '+esc(r.proud)+'</div>':'')+'</span></button>'}).join('');
+  $('wk').innerHTML=html;
+  Array.prototype.forEach.call($('wk').querySelectorAll('.day'),function(b){b.onclick=function(){setDate(b.getAttribute('data-d'))}});
+  var top=Object.keys(sc).sort(function(a,b){return sc[b]-sc[a]})[0];
+  $('sum').innerHTML='<div><b>'+n+'/7</b><span>ngày có review</span></div><div><b>'+(en?(es/en).toFixed(1):'–')+'</b><span>năng lượng TB (1–5)</span></div><div><b>'+(top?esc(top):'–')+'</b><span>môn làm nhiều nhất</span></div>';
+}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function renderErrs(){
+  var keys=Object.keys(reviews).sort().reverse(),items=[];
+  keys.forEach(function(k){String(reviews[k].errors||'').split('\n').forEach(function(l){l=l.trim();if(l)items.push([l,k])})});
+  $('errlist').innerHTML=items.map(function(i){return '<li>'+esc(i[0])+' <span>('+fmt(i[1])+')</span></li>'}).join('');
+  $('errempty').hidden=items.length>0;
+}
+function renderAll(){renderWeek();renderErrs()}
+function setDate(d){state.date=d;$('date').value=d;loadForm();renderAll()}
+$('date').addEventListener('change',function(){if(this.value)setDate(this.value)});
+
+function summaryText(){
+  var days=weekDays(state.date),L=['Review tuần '+fmt(days[0])+'–'+fmt(days[6])+' (Bool)'];
+  days.forEach(function(d,i){var r=reviews[d];L.push(DN[i]+' '+fmt(d)+': '+(r?[
+    'làm: '+((r.done||[]).join(', ')||'–'),'điểm: '+(r.score||'–'),'lỗi mới: '+((r.errors||'–').replace(/\n+/g,'; ')),'năng lượng: '+(r.energy||'–')+'/5','tự hào: '+(r.proud||'–')].join(' | '):'chưa review'))});
+  return L.join('\n');
+}
+$('copy').onclick=function(){var t=summaryText(),el=$('copied');
+  var ok=function(){el.textContent='Đã sao chép. Dán vào chat với tớ.'};
+  var fb=function(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok()}catch(e){el.textContent='Không sao chép được. Chọn và copy tay.'}ta.remove()};
+  try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}};
+
+async function save(){
+  if(busy)return;busy=true;$('save').disabled=true;
+  var data={date:state.date,done:state.subj.slice(),score:$('score').value.trim(),errors:$('errs').value.trim(),energy:state.energy,proud:$('proud').value.trim(),updatedAt:new Date().toISOString()};
+  try{
+    if(db){await db.doc('reviews/'+state.date).set(data)}
+    else{reviews[state.date]=data;try{localStorage.setItem('bool-review',JSON.stringify(reviews))}catch(e){}}
+    reviews[state.date]=data;dirty=false;$('saved').textContent='Đã lưu. Giỏi lắm!';renderAll();
+  }catch(e){
+    $('saved').textContent=(e&&e.code==='invalid_argument')?'Tài khoản này chỉ xem được, chưa lưu được. Nhờ mẹ mở link bằng tài khoản có quyền Contributor.':'Chưa lưu được, thử lại sau.';
+  }
+  busy=false;$('save').disabled=false;
+}
+$('save').onclick=save;
+['score','errs','proud'].forEach(function(i){$(i).addEventListener('input',function(){dirty=true})});
+$('subj').addEventListener('click',function(){dirty=true});$('energy').addEventListener('click',function(){dirty=true});
+
+(async function(){
+  var today=iso(new Date());
+  state.date=today;$('date').value=today;renderChips();
+  try{db=await claude.use('db')}catch(e){db=null}
+  if(!db){
+    local=true;try{reviews=JSON.parse(localStorage.getItem('bool-review')||'{}')}catch(e){reviews={}}
+    setStatus('Chưa kết nối được nơi lưu chung: review chỉ lưu trên thiết bị này.','bad');loadForm();renderAll();return;
+  }
+  var t=setTimeout(function(){setStatus('Chưa kết nối được dữ liệu. Có thể đang hiện bản cũ.','bad')},10000);
+  db.collection('reviews').orderBy('date','desc').limit(200).onSnapshot(function(snap){
+    var m={};snap.docs.forEach(function(d){m[d.id]=d.data()});reviews=m;
+    if(!snap.metadata.fromCache){clearTimeout(t);setStatus('Đã kết nối. Review được lưu chung, mẹ và Bool cùng xem được.','ok')}
+    if(!busy&&!dirty){loadForm()}renderAll();
+  },function(e){clearTimeout(t);setStatus('Không đọc được dữ liệu ('+(e&&e.code||'lỗi')+').','bad')});
+})();
+</script>

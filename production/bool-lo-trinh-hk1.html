@@ -1,0 +1,168 @@
+<title>Lộ Trình HK1 Của Bool</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style id="pgcss">
+/* Layout: một cột như cuộn giấy dài: đếm ngược mốc thi, 5 pha theo ngày, target từng tuần, bản đồ game, các việc còn chờ. Hồng–tím của Bool. */
+:root{
+  --bg:#f6effc; --panel:#ffffff; --panel2:#fbf6ff; --ink:#2a1840; --muted:#6b5a85; --line:#d8c8ee;
+  --pink:#d81b84; --lilac:#7a4fd0; --gold:#a8680a; --ok:#1f8a6e; --warn:#b4570a;
+  --f-display:'Baloo 2','Trebuchet MS',sans-serif; --f-body:'Be Vietnam Pro','Segoe UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#150b22; --panel:#1f1230; --panel2:#2a1a3d; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; --ok:#5eead4; --warn:#ffb86b; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#150b22; --panel:#1f1230; --panel2:#2a1a3d; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; --ok:#5eead4; --warn:#ffb86b; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;
+  padding-block:20px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1{font-family:var(--f-display);font-size:34px;line-height:1.05;margin:0;background:linear-gradient(90deg,var(--pink),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
+h2{font-family:var(--f-display);font-size:22px;margin:0 0 10px;color:var(--pink)}
+p{margin:0}
+.sub{color:var(--muted);font-size:14px;margin-top:4px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{color:#fff;background:linear-gradient(90deg,var(--pink),var(--lilac));text-decoration:none;font-weight:600;border-radius:999px;padding:8px 16px;font-size:14px}
+.links a.sec{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cd{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.cd div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.cd div.past{opacity:.5}
+.cd div.next{border-color:var(--pink)}
+.cd b{display:block;font-family:var(--f-display);font-size:30px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.cd span{display:block;font-size:13px}
+.cd small{display:block;color:var(--muted);font-size:12px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.k{font-family:var(--f-display);font-weight:700;white-space:nowrap}
+.pill{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 10px;border:1px solid var(--line);white-space:nowrap}
+.pill.now{border-color:var(--pink);color:var(--pink)}
+.pill.done{color:var(--ok);border-color:var(--ok)}
+.pill.todo{color:var(--muted)}
+.pill.warn{color:var(--warn);border-color:var(--warn)}
+.gm{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.gm div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.gm h3{font-family:var(--f-display);font-size:16px;margin:0 0 4px}
+.gm ul{margin:0;padding-left:18px;font-size:13.5px}
+.gm li{margin:2px 0;overflow-wrap:anywhere}
+.gm a{color:var(--lilac)}
+.gm .gap{color:var(--warn)}
+ul.l{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px}
+.note{font-size:13px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Lộ Trình HK1 Của Bool</h1>
+    <p class="sub">Từ 23/11 đến hết thi học kì I (9/12), rồi nối sang Toán–Văn. Mục tiêu: TOP 1% Nguyễn Siêu, nghĩa là về 0 lỗi ngớ ngẩn. Cập nhật 23/11/2026.</p>
+  </header>
+
+  <nav class="links" aria-label="Các trang của Bool">
+    <a href="https://claude.ai/artifact/5NYXTUsd9CLaEWG9go45Ww" target="_blank" rel="noopener">Lịch tuần 23–29/11 (in A4)</a>
+    <a href="https://claude.ai/artifact/2qMiLtQP5pQD76frcZg3xD" target="_blank" rel="noopener">Review cuối ngày</a>
+    <a class="sec" href="https://claude.ai/artifact/EUp5JQsc6jFz52gJT9RJM6" target="_blank" rel="noopener">Lịch tuần A 16–22/11</a>
+  </nav>
+
+  <section class="card" aria-labelledby="h-cd">
+    <h2 id="h-cd">Đếm ngược các mốc thi</h2>
+    <div class="cd" id="cd"></div>
+    <p class="note" style="margin-top:8px">Thi Nói từ 25/11: ngày cụ thể của Bool do cô gọi. Giờ thi TIMO 6/12 báo sau. Toán–Văn VN là <b>giả định</b> thi giống Bit, ngày sau nghỉ Tết Dương lịch; chưa có thông báo chính thức.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-ph">
+    <h2 id="h-ph">5 pha</h2>
+    <div class="tw"><table id="ph"><thead><tr><th>Pha</th><th>Ngày</th><th>Trọng tâm</th><th>Trạng thái</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-tg">
+    <h2 id="h-tg">Target cần đạt mỗi tuần</h2>
+    <div class="tw"><table><thead><tr><th>Tuần</th><th>Speaking</th><th>Science (8/12)</th><th>Math Cam (7/12)</th><th>English (9/12)</th><th>TIMO (6/12)</th><th>Toán/Văn VN</th></tr></thead><tbody>
+      <tr><td class="k">B<br>23–29/11</td><td>5 mẩu 10' trước 25/11, rồi 5–10'/ngày</td><td>Rocket Launch Pad chế độ Thi ≥90% lượt đầu</td><td>Money/Time đề ngắn ≥90%; làm quen Hình 3D, đối xứng, ½ ¼ ¾, Statistics</td><td>Chặng sửa 2 lỗi đúng hết; phát âm long i</td><td>CN 29/11 thi thử 90': đủ 25 câu, 0 câu mất điểm vì chép sai</td><td>1 chặng game</td></tr>
+      <tr><td class="k">C<br>30/11–6/12</td><td>2 mẩu giữ</td><td>Thi thử T5 3/12 ≥95%</td><td>Thi thử T3 1/12 ≥95%</td><td>Thi thử Nghe–Đọc–Viết T6 4/12 ≥95%</td><td>CN 6/12 thi thật; tối nghỉ</td><td>Không (Math Cam đã phủ)</td></tr>
+      <tr><td class="k">D<br>7–9/12</td><td>–</td><td>Thi 8/12; tối trước ôn nhẹ</td><td>Thi 7/12; tối ôn nhẹ Science</td><td>Thi 9/12; tối nghỉ hẳn</td><td>–</td><td>–</td></tr>
+      <tr><td class="k">E<br>10/12–3/1</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td><span class="pill warn">Đề xuất</span> đề thi thử Toán và Văn ≥95%; lấy phạm vi thật khi cô báo</td></tr>
+    </tbody></table></div>
+    <p class="note" style="margin-top:8px">Một môn thi thử dưới 90% thì thêm 1 khối vá, rút từ môn đạt ≥95%. Chỉ số ≥90% và ≥95% lấy từ chiến lược ngày 17/11; các mức chi tiết từng tuần là đề xuất, chờ Duyên duyệt.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-gm">
+    <h2 id="h-gm">Bản đồ game theo môn</h2>
+    <div class="gm">
+      <div><h3>Science</h3><ul>
+        <li><a href="https://claude.ai/artifact/838dKSEm8rndT3ur6mqfzz" target="_blank" rel="noopener">Rocket Launch Pad</a> · tuần 11, Forces</li>
+        <li><a href="https://claude.ai/artifact/HZQF1T5wwNQPYT2cAyBURL" target="_blank" rel="noopener">Sprout Lab</a> · tuần 10, Unit 4</li>
+        <li><a href="https://claude.ai/artifact/4N5gpV3i8mu4qN1gWxDQkv" target="_blank" rel="noopener">Smile Clinic</a> · tuần 8–9, ăn uống, răng</li>
+        <li class="gap">Còn thiếu: Materials (natural/made, property, reversible)</li></ul></div>
+      <div><h3>English</h3><ul>
+        <li><a href="https://claude.ai/artifact/1LiVtmzh3csHYMA3yXzQW2" target="_blank" rel="noopener">Cỗ Máy Thời Gian</a> · tuần 8–9, v2</li>
+        <li><a href="https://claude.ai/artifact/KjWkWem99KbXgGZzcw9WbP" target="_blank" rel="noopener">Phi Thuyền Mặt Trăng</a> · tuần 10</li>
+        <li><a href="https://claude.ai/artifact/WFNKC3biTqzVDSfNNGsT73" target="_blank" rel="noopener">Thị Trấn Hàng Xóm</a> · tuần 11</li>
+        <li><a href="https://claude.ai/artifact/JtiGJ83yK6TNFtCtrWrZmy" target="_blank" rel="noopener">Lâu Đài Tiếng Anh</a> · tuần 6–8</li>
+        <li><a href="https://claude.ai/artifact/Dw51xe3UaPkKG84YBfnkkd" target="_blank" rel="noopener">Nữ Hoàng Unit 2</a> · Unit 1–2</li>
+        <li class="gap">Còn thiếu: Speaking (ghi âm, nghe lại), long a/long i</li></ul></div>
+      <div><h3>Math Cam</h3><ul>
+        <li><a href="https://claude.ai/artifact/FDxyUzLVDdBg9ni8akMGzx" target="_blank" rel="noopener">Kho Báu Hoàng Gia</a> · Math tuần 6–8</li>
+        <li class="gap">Còn thiếu: game HK1 cho Hình 3D, đối xứng, phân số, Statistics, Money/Time (chờ Duyên nói "dựng")</li></ul></div>
+      <div><h3>Toán và Văn tiếng Việt</h3><ul>
+        <li><a href="https://claude.ai/artifact/RGDPaqwNyFB7g256R643Z3" target="_blank" rel="noopener">Vương Miện Giữa Kì</a> · Toán giữa kì</li>
+        <li><a href="https://claude.ai/artifact/2fMM3nnaTWcwiBN4crjHXu" target="_blank" rel="noopener">Đảo Ngọc Thuyền Giấy</a> · Toán tuần 9</li>
+        <li><a href="https://claude.ai/artifact/FAt2tqYyDwqxY8MEbaihhD" target="_blank" rel="noopener">Kho Báu Hoàng Gia Toán</a> · tuần 5–8</li>
+        <li><a href="https://claude.ai/artifact/3QpLfptaNaCG3p6mt9yS4F" target="_blank" rel="noopener">Thư Viện Bút Màu</a> · Văn tuần 6–7</li>
+        <li><a href="https://claude.ai/artifact/3s9Zw1rLotASe7WYR4Qs3v" target="_blank" rel="noopener">Tiệm Chữ Ngọt Ngào</a> · Văn tuần 8–9</li>
+        <li><a href="https://claude.ai/artifact/UzX4NBNJuTtHFnP89Sm4xL" target="_blank" rel="noopener">Giỏ Than Kỳ Diệu</a> · Văn giữa kì</li>
+        <li class="gap">Phạm vi HK1 chưa có thông báo</li></ul></div>
+      <div><h3>TIMO</h3><ul><li>Luyện đề giấy (bộ Fermat khối 2), chưa có game</li><li>CN 29/11 thi thử 90'</li></ul></div>
+      <div><h3>Vui chơi</h3><ul><li class="gap">Picnic Quest cho 24/11: chờ Duyên chọn và cho biết bạn đi cùng</li></ul></div>
+    </div>
+    <p class="note" style="margin-top:8px">Hầu hết link còn riêng tư, cần Share trước khi Bool chơi. Bool chơi xong thì bấm "Sao chép kết quả" rồi gửi cho mẹ.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-nt">
+    <h2 id="h-nt">Nguyên tắc giữ cả lộ trình</h2>
+    <ul class="l">
+      <li>Không thêm ô mới vào tờ lịch dán tường, chỉ gán nội dung cho ô có sẵn.</li>
+      <li>Đo trước, vá sau. Cuốn chiếu theo ngày thi: Nói, TIMO, Math, Science, English.</li>
+      <li>Học Science và Hình học bằng đồ vật thật. Game để củng cố, tối đa 45' mỗi ngày, từ 21h không màn hình.</li>
+      <li>36 giờ trước mỗi môn không học nội dung mới. 22h lên giường.</li>
+      <li>Võ, Bóng rổ, Piano, Hát, Ukulele giữ nguyên.</li>
+      <li>Mỗi tối review 3 phút. Cuối tuần đối chiếu target rồi mới dựng lịch tuần sau.</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-wait">
+    <h2 id="h-wait">Còn chờ Duyên</h2>
+    <ul class="l">
+      <li>Share các link game cho Bool và cho Bool chơi; chưa có dữ liệu lượt chơi nào để đo target.</li>
+      <li>Xác nhận Võ T2 23/11 và hướng picnic 24/11 (ôn nhẹ hay Picnic Quest, bạn nào đi cùng).</li>
+      <li>Ingest file Speaking của cô (<code>2CI3_Speaking_Kì 1.pdf</code>) trước 25/11; Math tuần 10–11; Science Week 11 đã chấm.</li>
+      <li>Giờ thi TIMO 6/12, ngày thi Nói của Bool, phạm vi Toán–Văn HK1 chính thức.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+var MOCS=[['Thi Nói bắt đầu','2026-11-25','Ngày của Bool do cô gọi'],['TIMO quốc gia','2026-12-06','Sáng CN, giờ báo sau'],['Thi Math Cam','2026-12-07','T2'],['Thi Science','2026-12-08','T3'],['Thi English','2026-12-09','T4, Nghe–Đọc–Viết'],['Thi Toán–Văn VN','2027-01-04','Giả định, chờ thông báo']];
+var PHASES=[
+ ['A. Đo và lấp','2026-11-18','2026-11-22','18–22/11','Speaking mỗi ngày; Science làm quen bằng đồ vật; đo Math Cam; TIMO 2 lần'],
+ ['B. Tuần thi Nói','2026-11-23','2026-11-29','23–29/11','Speaking lên đỉnh trước 25/11; vá Math Cam; Science đi sâu bằng game; CN 29/11 thi thử TIMO 90\''],
+ ['C. Thi thử','2026-11-30','2026-12-06','30/11–6/12','Mỗi môn 1 đề đúng giờ: Math 1/12, Science 3/12, English 4/12; CN 6/12 TIMO'],
+ ['D. Thi','2026-12-07','2026-12-09','7–9/12','T2 Math, T3 Science, T4 English; tối trước chỉ ôn nhẹ'],
+ ['E. Toán–Văn','2026-12-10','2027-01-03','10/12–3/1','10–13/12 nghỉ hồi sức và lấy phạm vi; 14–27/12 vá lỗi và đề tổng hợp; 28/12–3/1 thi thử và giảm tải (nghỉ 1/1)']
+];
+function D(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
+var now=new Date(),T=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+function days(a){return Math.round((D(a)-T)/86400000)}
+function dm(s){var p=s.split('-');return +p[2]+'/'+ +p[1]}
+var nextDone=false;
+document.getElementById('cd').innerHTML=MOCS.map(function(m){
+  var n=days(m[1]),past=n<0,cls=past?'past':'';
+  if(!past&&!nextDone){cls='next';nextDone=true}
+  return '<div class="'+cls+'"><b>'+(past?'đã qua':(n===0?'Hôm nay':n))+'</b><span>'+(past?'':(n===0?'':'ngày nữa · '))+m[0]+'</span><small>'+dm(m[1])+' · '+m[2]+'</small></div>'}).join('');
+document.querySelector('#ph tbody').innerHTML=PHASES.map(function(p){
+  var s=days(p[1]),e=days(p[2]),st=e<0?['done','Xong']:(s<=0?['now','Đang chạy']:['todo','Chưa tới']);
+  return '<tr><td class="k">'+p[0]+'</td><td>'+p[3]+'</td><td>'+p[4]+'</td><td><span class="pill '+st[0]+'">'+st[1]+'</span></td></tr>'}).join('');
+</script>

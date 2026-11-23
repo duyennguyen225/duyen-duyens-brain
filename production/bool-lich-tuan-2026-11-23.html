@@ -1,0 +1,213 @@
+<title>Lịch Tuần Bool 23/11</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style id="pgcss">
+/* Layout: 2 tờ A4 ngang (lịch 7 ngày + phiếu target/review) trên tờ giấy sáng; khung quanh theo theme hồng-tím của Bool. In: đúng A4 ngang, lề 8mm. */
+:root{
+  --bg:#f6effc; --panel:#ffffff; --ink:#2a1840; --muted:#6b5a85; --line:#d8c8ee;
+  --pink:#d81b84; --lilac:#7a4fd0; --gold:#a8680a;
+  --f-display:'Baloo 2','Trebuchet MS',sans-serif; --f-body:'Be Vietnam Pro','Segoe UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#150b22; --panel:#1f1230; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#150b22; --panel:#1f1230; --ink:#f6ecff; --muted:#c9b8e6; --line:#4a3366;
+  --pink:#ff3fa4; --lilac:#b98cff; --gold:#ffd166; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.4;
+  padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.chrome{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+.chrome h1{font-family:var(--f-display);font-size:26px;margin:0;line-height:1.1;background:linear-gradient(90deg,var(--pink),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.chrome p{margin:0;color:var(--muted);font-size:13px;flex:1 1 280px;min-width:0}
+.btn{font:inherit;font-weight:600;color:#fff;background:linear-gradient(90deg,var(--pink),var(--lilac));border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.btn[hidden]{display:none}
+.msg{font-size:12.5px;color:var(--muted);flex-basis:100%}
+.assume{background:var(--panel);border:1px dashed var(--gold);border-radius:12px;padding:10px 16px;font-size:13px;color:var(--muted)}
+.assume b{color:var(--gold)}
+.scroll{overflow-x:auto;padding-bottom:8px}
+
+/* ===== Tờ giấy A4 (sáng cố định, như tờ in) ===== */
+.sheet{width:281mm;height:194mm;background:#fff;color:#2a1840;margin:0 0 14px;padding:0;box-shadow:0 2px 14px rgba(40,10,70,.25);overflow:hidden;font-family:var(--f-body);font-size:7.7pt;line-height:1.28;display:flex;flex-direction:column;gap:2.4mm;position:relative}
+.sheet *{box-sizing:border-box}
+.sheet-in{padding:0;display:flex;flex-direction:column;gap:2.4mm;height:100%}
+.hdr{display:flex;align-items:baseline;gap:5mm;border-bottom:.5mm solid #d81b84;padding:2mm 3mm 1.6mm}
+.hdr h2{margin:0;font-family:'Baloo 2','Trebuchet MS',sans-serif;font-size:17pt;line-height:1;color:#c2307f}
+.hdr .rg{font-family:'Baloo 2',sans-serif;font-size:11pt;color:#6b5a85}
+.hdr .dl{margin-left:auto;font-size:8pt;color:#6b5a85;text-align:right}
+.hdr .dl b{color:#a8680a}
+.tg{display:grid;grid-template-columns:repeat(5,1fr);gap:1.6mm;padding:0 3mm}
+.tg div{border:.3mm solid #d8c8ee;border-radius:1.4mm;padding:1mm 1.8mm;background:#fbf6ff;font-size:7.2pt}
+.tg b{display:block;color:#7a4fd0;font-size:6.8pt;text-transform:uppercase;letter-spacing:.04em}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:1.6mm;padding:0 3mm;flex:1;min-height:0}
+.day{display:flex;flex-direction:column;gap:1.1mm;min-width:0}
+.dh{border-radius:1.4mm;color:#fff;text-align:center;padding:1mm .8mm .9mm;font-family:'Baloo 2',sans-serif;font-weight:700;font-size:10pt;line-height:1.05}
+.dh small{display:block;font-family:'Be Vietnam Pro',sans-serif;font-weight:500;font-size:6.6pt;opacity:.95}
+.its{display:flex;flex-direction:column;gap:.9mm;flex:1;min-height:0}
+.it{border-left:1.1mm solid #999;border-radius:.8mm;padding:.7mm 1.3mm .8mm;background:#f4f0f8;overflow-wrap:anywhere}
+.it .t{display:block;font-size:6.2pt;font-weight:600;color:#6b5a85;letter-spacing:.02em}
+.c-speak{background:#e6dcff;border-color:#6a4aa8}.c-sci{background:#d3ecfa;border-color:#1c7aa8}
+.c-math{background:#ffe9b8;border-color:#b87a14}.c-eng{background:#d6e4ff;border-color:#2c5ab2}
+.c-game{background:#ffd8ee;border-color:#d81b84}.c-timo{background:#ffd5b8;border-color:#c25a14}
+.c-vn{background:#ecdcf8;border-color:#8a5ab0}.c-sport{background:#d2f2e0;border-color:#2a9a65}
+.c-hw{background:#ffe0da;border-color:#c25a4a}.c-life{background:#efeaf4;border-color:#9a8ab0}
+.c-key{background:#fff2b0;border-color:#d4a000;font-weight:600}
+.rv{border:.3mm dashed #9a8ab0;border-radius:1.2mm;padding:.8mm 1.2mm;font-size:6.3pt;color:#4a3a66;background:#fffdfb}
+.rv b{display:block;color:#c2307f;font-size:6.2pt;text-transform:uppercase;letter-spacing:.04em}
+.rv .ln{border-bottom:.2mm solid #b9a9d0;height:3.1mm;margin-top:.4mm}
+.rv .en{letter-spacing:.7mm;font-size:7pt}
+.ftr{padding:0 3mm 2mm;font-size:6.6pt;color:#6b5a85;display:flex;gap:3mm;flex-wrap:wrap}
+.ftr span.k{display:inline-block;width:2.6mm;height:2.6mm;border-radius:.5mm;margin-right:.8mm;vertical-align:-.4mm}
+
+/* Tờ 2 */
+.s2{display:grid;grid-template-columns:1.25fr 1fr;gap:3mm;padding:0 3mm;flex:0 0 auto}
+table.tb{border-collapse:collapse;width:100%;font-size:7.3pt}
+table.tb th,table.tb td{border:.3mm solid #cdbde6;padding:.9mm 1.4mm;vertical-align:top;text-align:left}
+table.tb th{background:#efe6fb;color:#4a3a66;font-size:6.8pt;text-transform:uppercase;letter-spacing:.03em}
+.box{border:.3mm solid #cdbde6;border-radius:1.6mm;padding:1.4mm 2.2mm;background:#fbf6ff}
+.box h3{margin:0 0 .8mm;font-family:'Baloo 2',sans-serif;font-size:9.5pt;color:#c2307f}
+.box ol{margin:0;padding-left:4mm;font-size:7.3pt}
+.box li{margin:.3mm 0}
+.s2b{padding:0 3mm;flex:1;min-height:0}
+table.rvt td{height:13.4mm;font-size:6.4pt;color:#6b5a85}
+table.rvt td.d{width:15mm;font-weight:700;color:#2a1840;font-size:8pt}
+table.rvt td.d small{display:block;font-weight:500;color:#6b5a85;font-size:6.2pt}
+.cb{display:inline-block;width:2.4mm;height:2.4mm;border:.3mm solid #7a4fd0;border-radius:.4mm;margin-right:.6mm;vertical-align:-.3mm}
+
+@media print{
+  @page{size:A4 landscape;margin:8mm}
+  html,body{background:#fff !important;padding:0 !important;margin:0 !important}
+  .chrome,.assume{display:none !important}
+  .wrap{max-width:none;gap:0}
+  .scroll{overflow:visible;padding:0}
+  .sheet{box-shadow:none;margin:0;page-break-after:always;break-after:page}
+  .sheet:last-child{page-break-after:auto;break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+
+<div class="wrap">
+  <div class="chrome">
+    <h1>Lịch Tuần Bool 23–29/11</h1>
+    <p>Tuần B "Tuần thi Nói": 2 tờ A4 ngang. Tờ 1 là lịch 7 ngày kèm ô review cuối ngày, tờ 2 là target tuần và phiếu review để điền tay. Bản nháp chờ Duyên duyệt.</p>
+    <button class="btn" id="dl" type="button" hidden>Tải bản in A4 (.html)</button>
+    <div class="msg" id="msg">Tải về, mở file bằng trình duyệt rồi bấm in (Ctrl+P), chọn khổ A4, nằm ngang, lề mặc định, bật "Hình nền/Background graphics".</div>
+  </div>
+  <div class="assume"><b>Giả định chờ xác nhận:</b> Võ T2 23/11 có học theo khung · T3 24/11 picnic nên bỏ Bóng rổ · ngày thi Nói của Bool chưa biết (cô gọi) · Toán–Văn VN giả định thi T2 4/1/2027.</div>
+  <div class="scroll"><div id="sheets"></div></div>
+</div>
+
+<script>
+var DAYS=[
+{d:'Thứ 2',dt:'23/11',tag:'Nghỉ · ở nhà',col:'#c2307f',its:[
+ ['Sáng','speak','Speaking 1+2 (2×10\'): giới thiệu bản thân · "What did you do yesterday?" (-ed). Mẹ chấm 3 ô'],
+ ['Sáng','sci','Science Forces đồ thật 20\': thổi bóng ngược chiều, đẩy từ trên/dưới, dây chun'],
+ ['Chiều','game','Game ≤45\': Rocket Launch Pad chặng 3+7 (20\') · Cỗ Máy Thời Gian chặng sửa 2 lỗi (15\')'],
+ ['Chiều','math','Math Cam 15\': Statistics bằng đồ vật (2 vòng dây Venn, pictogram)'],
+ ['Chiều','sport','Võ theo khung (chờ xác nhận)'],
+ ['21h30','life','Memo hack 15\' · truyện · review cuối ngày'],
+ ['22h','life','Lên giường sớm, mai picnic dậy sớm']]},
+{d:'Thứ 3',dt:'24/11',tag:'Picnic cả ngày',col:'#7d52d6',its:[
+ ['Cả ngày','key','Picnic cả nhà, sáng sớm đến tối. Không có khối bắt buộc'],
+ ['Vui','game','Picnic Quest (nếu chọn): thẻ nhiệm vụ ngoài trời, nói tiếng Anh với bạn, tìm vật natural/made, đẩy/kéo, đếm phân loại'],
+ ['Hoặc','eng','Ôn nhẹ lời nói: hỏi nhau "What did you do yesterday?" trên xe'],
+ ['Tối','life','Về nhà: review 3\' (chỉ ghi 1 việc tự hào + mệt hay không)'],
+ ['21h30','life','Ngủ sớm, mai có thể thi Nói']]},
+{d:'Thứ 4',dt:'25/11',tag:'Thi Nói bắt đầu',col:'#d4465f',its:[
+ ['Ở trường','key','Thi Nói nếu cô gọi tên Bool'],
+ ['16h–17h','hw','BTVN'],
+ ['17h–19h','sport','Võ'],
+ ['20h00','speak','Speaking 10\': mẹ hỏi ngẫu nhiên 10 câu thông tin cá nhân'],
+ ['20h10–20h40','math','Math Cam: Hình 3D, cầm hộp/lon/bóng đếm faces, edges, vertices'],
+ ['21h00–21h20','eng','Phát âm long i ôn lại (right, line, night, kite, sky, fly)'],
+ ['21h30 · 22h','life','Memo hack · truyện · review · lên giường']]},
+{d:'Thứ 5',dt:'26/11',tag:'Science · Writing',col:'#5b6fd6',its:[
+ ['16h–17h','hw','BTVN'],
+ ['17h–19h','sport','Bóng rổ'],
+ ['20h00–20h25','game','Sprout Lab chặng 4+6 (young animals, ai thừa hưởng gì, răng)'],
+ ['20h25','speak','Speaking 10\''],
+ ['21h00–21h20','eng','Writing: 3 câu compound nouns + 2 câu past simple -ed. Hoặc Phi Thuyền Mặt Trăng 1 chặng'],
+ ['21h30 · 22h','life','Memo hack · truyện · review · lên giường']]},
+{d:'Thứ 6',dt:'27/11',tag:'Hạn nộp phiếu',col:'#b2459e',its:[
+ ['16h–17h','key','BTVN. NỘP phiếu Đọc mở rộng tuần 12'],
+ ['17h–18h','sport','Bóng rổ tự tập'],
+ ['18h–18h25','math','Math Cam vá Money/Time: 10 câu ngắn, đọc Sổ lỗi trước. Đo: ≥90%'],
+ ['20h00–20h20','vn','Toán VN giữ nhịp: Vương Miện Giữa Kì, 1 chặng'],
+ ['20h20','speak','Speaking 10\''],
+ ['21h30 · 22h','life','Memo hack · truyện · review · lên giường']]},
+{d:'Thứ 7',dt:'28/11',tag:'Ôn các môn',col:'#3c9e92',its:[
+ ['8h · 9h · 10h','life','Piano · Hát · Văn/Đọc sách'],
+ ['11h–11h30','sci','Science Materials: Smile Clinic chặng 9 hoặc đồ thật natural/made'],
+ ['14h–14h30','game','English Unit 1–2 (Nữ Hoàng Unit 2) · Thị Trấn Hàng Xóm 1 chặng'],
+ ['15h–16h','math','KTCT Science/Math: mảng còn hụt theo kết quả tuần'],
+ ['17h–19h','sport','Võ · rồi Tắm/Ăn'],
+ ['20h00–20h20','timo','TIMO 10 câu luyện cuối. Đọc Sổ lỗi trước'],
+ ['21h30 · 22h','life','Memo hack · truyện · review · lên giường']]},
+{d:'Chủ nhật',dt:'29/11',tag:'Thi thử TIMO',col:'#d4465f',its:[
+ ['Sáng','key','THI THỬ TIMO 90\' đúng giờ, 25 câu điền đáp án, không nhắc'],
+ ['Chiều','life','Piano · Ukulele · nghỉ'],
+ ['Chiều','timo','Chữa TIMO + ghi lỗi mới vào Sổ lỗi'],
+ ['Tối','sci','Science ôn tổng: Rocket Launch Pad c8 · Sprout Lab c8'],
+ ['21h30','key','Tổng kết tuần 10\': đối chiếu target, gửi 7 phiếu review cho AI dựng tuần C'],
+ ['22h','life','Lên giường']]}
+];
+var TARGETS=[
+ ['Speaking','5 mẩu 10\' trước 25/11, rồi 5–10\'/ngày'],
+ ['Science','Rocket Launch Pad chế độ Thi ≥90% lượt đầu'],
+ ['Math Cam','Money/Time đề ngắn ≥90%; làm quen Hình 3D, đối xứng, ½ ¼ ¾'],
+ ['English','Chặng sửa 2 lỗi mới đúng hết; không lặp lỗi cũ'],
+ ['TIMO','CN thi thử 90\': đủ 25 câu, 0 câu sai do chép đáp án']
+];
+var LEG=[['c-speak','Speaking'],['c-sci','Science'],['c-math','Math Cam'],['c-eng','English'],['c-game','Game'],['c-timo','TIMO'],['c-vn','Toán/Văn VN'],['c-sport','Thể thao'],['c-hw','BTVN'],['c-key','Mốc quan trọng']];
+var LEGC={'c-speak':'#6a4aa8','c-sci':'#1c7aa8','c-math':'#b87a14','c-eng':'#2c5ab2','c-game':'#d81b84','c-timo':'#c25a14','c-vn':'#8a5ab0','c-sport':'#2a9a65','c-hw':'#c25a4a','c-key':'#d4a000'};
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function sheet1(){
+  var h='<div class="sheet"><div class="hdr"><h2>Lịch Tuần Bool</h2><span class="rg">23 – 29/11/2026 · Tuần B</span><div class="dl">Thi Nói từ <b>25/11</b> · Nộp phiếu Đọc mở rộng <b>T6 27/11</b> · Thi thử TIMO <b>CN 29/11</b><br>Game ≤45\'/ngày · 22h lên giường</div></div>';
+  h+='<div class="tg">'+TARGETS.map(function(t){return '<div><b>'+esc(t[0])+'</b>'+esc(t[1])+'</div>'}).join('')+'</div>';
+  h+='<div class="days">'+DAYS.map(function(d){
+    return '<div class="day"><div class="dh" style="background:'+d.col+'">'+d.d+' '+d.dt+'<small>'+esc(d.tag)+'</small></div><div class="its">'+
+      d.its.map(function(i){return '<div class="it c-'+i[1]+'"><span class="t">'+esc(i[0])+'</span>'+esc(i[2])+'</div>'}).join('')+'</div>'+
+      '<div class="rv"><b>Review cuối ngày</b><span class="cb"></span>Nói <span class="cb"></span>Sci <span class="cb"></span>Math <span class="cb"></span>Anh <span class="cb"></span>TIMO <span class="cb"></span>Văn<div class="ln"></div><div>Lỗi mới → Sổ lỗi</div><div class="ln"></div><div class="en">Năng lượng ① ② ③ ④ ⑤</div></div></div>'
+  }).join('')+'</div>';
+  h+='<div class="ftr">'+LEG.map(function(l){return '<span><span class="k" style="background:'+LEGC[l[0]]+'"></span>'+l[1]+'</span>'}).join('')+'</div></div>';
+  return h;
+}
+function sheet2(){
+  var h='<div class="sheet"><div class="hdr"><h2>Target tuần &amp; Phiếu review</h2><span class="rg">23 – 29/11/2026</span><div class="dl">Cuối tuần (CN 21h30) đối chiếu rồi gửi AI</div></div><div class="s2">';
+  h+='<div><table class="tb"><tr><th>Môn</th><th>Target tuần B</th><th>Cách đo</th><th>Đạt?</th></tr>'+
+   '<tr><td>Speaking</td><td>5 mẩu 10\' trước 25/11, sau đó 5–10\'/ngày</td><td>Mẹ chấm 3 ô</td><td><span class="cb"></span></td></tr>'+
+   '<tr><td>Science (thi 8/12)</td><td>Rocket Launch Pad chế độ Thi ≥90% lượt đầu; Sprout Lab c4+c6 sai ≤1 câu</td><td>Bấm "Sao chép kết quả"</td><td><span class="cb"></span></td></tr>'+
+   '<tr><td>Math Cam (thi 7/12)</td><td>Money/Time đề ngắn ≥90%; làm quen Hình 3D, đối xứng, ½ ¼ ¾, Statistics</td><td>10 câu T6 18h</td><td><span class="cb"></span></td></tr>'+
+   '<tr><td>English (thi 9/12)</td><td>Chặng sửa 2 lỗi đúng hết; phát âm long i; không lặp lỗi cũ</td><td>Sổ lỗi + game</td><td><span class="cb"></span></td></tr>'+
+   '<tr><td>TIMO (thi 6/12)</td><td>Thi thử 90\' đủ 25 câu, 0 câu mất điểm vì chép sai</td><td>CN 29/11</td><td><span class="cb"></span></td></tr>'+
+   '<tr><td>Toán/Văn VN</td><td>1 chặng game giữ nhịp</td><td>T6 27/11</td><td><span class="cb"></span></td></tr></table></div>';
+  h+='<div class="box"><h3>Sổ lỗi ngớ ngẩn: đọc to 30 giây trước Toán/Math/TIMO</h3><ol><li>Có đơn vị chưa? (cm, m, $, ¢, đồng, giờ, ngày)</li><li>Khoanh chữ khoá: more/less/fewer, nhiều hơn/ít hơn, before/after, tuần sau, giờ chiều</li><li>Đáp án nhiều chữ cái thì có dấu phẩy: D, E, C</li><li>Bài mua hàng: đã tính giá sau giảm chưa?</li><li>Chép lại số từ đề sang bài có đúng không?</li></ol></div></div>';
+  h+='<div class="s2b"><table class="tb rvt"><tr><th>Ngày</th><th>Làm gì (đánh dấu)</th><th>Điểm game/đề</th><th>Lỗi mới → Sổ lỗi</th><th>Năng lượng</th><th>Một việc con tự hào</th></tr>'+
+   DAYS.map(function(d){return '<tr><td class="d">'+d.d+'<small>'+d.dt+'</small></td><td><span class="cb"></span>Nói <span class="cb"></span>Science <span class="cb"></span>Math <span class="cb"></span>English <span class="cb"></span>TIMO <span class="cb"></span>Văn</td><td></td><td></td><td>① ② ③ ④ ⑤</td><td></td></tr>'}).join('')+'</table></div>';
+  h+='<div class="ftr">Quy tắc: năng lượng ≤2 hai tối liên tiếp thì bỏ khối 21h · lỗi mới đúng 3 lần liên tiếp thì gạch khỏi Sổ lỗi · một môn dưới 90% thì thêm 1 khối vá.</div></div>';
+  return h;
+}
+document.getElementById('sheets').innerHTML=sheet1()+sheet2();
+
+var PRINTCSS=null;
+function buildDoc(){
+  var css=document.getElementById('pgcss').textContent;
+  return '<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Lịch Tuần Bool 23-29/11 (bản in A4)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap"><style>'+css+
+   '\nbody{background:#eee;padding:10px}.sheet{margin:0 auto 10px}@media print{body{padding:0}}</style></head><body><div class="wrap"><div class="scroll">'+
+   document.getElementById('sheets').innerHTML+'</div></div></body></html>';
+}
+(async function(){
+  try{
+    var dl=await claude.use('downloads');
+    if(!dl) return;
+    var b=document.getElementById('dl'), m=document.getElementById('msg');
+    b.hidden=false;
+    b.addEventListener('click',async function(){
+      try{ await dl.save({filename:'lich-tuan-bool-2026-11-23-A4.html',data:buildDoc()}); m.textContent='Đã lưu. Mở file bằng trình duyệt rồi in: A4, nằm ngang, bật Hình nền/Background graphics.'; }
+      catch(e){ m.textContent=(e&&e.code==='declined')?'Bạn đã huỷ lưu. Bấm lại khi cần.':'Không lưu được ở chế độ xem này. Mở trang trực tiếp trên trình duyệt và bấm Ctrl+P.'; }
+    });
+  }catch(e){}
+})();
+</script>
