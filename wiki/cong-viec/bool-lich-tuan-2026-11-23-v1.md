@@ -1,10 +1,11 @@
 # Bool: lịch tuần 23/11 ~ 29/11/2026 (bản 1 của tuần), pha B "Tuần thi Nói"
 
-Dựng 23/11/2026 theo yêu cầu Duyên. Nối tiếp [[bool-lich-tuan-2026-11-16-v3]] (tuần A, giữ nguyên, không sửa). Chiến lược: [[bool-chien-luoc-on-hk1-cam-17-11-9-12]] (pha B). Hub: [Bool](../bool.md). **Trạng thái: bản nháp chờ Duyên duyệt.** Duyên chốt 23/11: làm cả 3 hạng mục, **mỗi tuần một Artifact lịch riêng, có bản in A4**. Đã dựng:
-- Lịch tuần (2 tờ A4 ngang: lịch 7 ngày + ô review, phiếu target + Sổ lỗi + bảng review tay; nút tải bản in .html): https://claude.ai/artifact/5NYXTUsd9CLaEWG9go45Ww — nguồn `production/bool-lich-tuan-2026-11-23.html`.
-- Review cuối ngày (lưu chung bằng `db`, tóm tắt tuần, Sổ lỗi tự gom, nút sao chép tóm tắt gửi AI): https://claude.ai/artifact/2qMiLtQP5pQD76frcZg3xD — nguồn `production/bool-review-cuoi-ngay.html`. Bool/mẹ chỉ ghi được khi tài khoản có quyền Contributor trở lên, nếu không chỉ xem.
-- Lộ trình HK1 (đếm ngược, 5 pha, target B–E, bản đồ game): https://claude.ai/artifact/AM4cJuEv5gBbq3PHABfiQt — nguồn `production/bool-lo-trinh-hk1.html`.
-Cả ba riêng tư, **cần Share**. Chưa dựng Picnic Quest.
+Dựng 23/11/2026 theo yêu cầu Duyên. Nối tiếp [[bool-lich-tuan-2026-11-16-v3]] (tuần A, giữ nguyên, không sửa). Chiến lược: [[bool-chien-luoc-on-hk1-cam-17-11-9-12]] (pha B). Hub: [Bool](../bool.md). **Trạng thái: bản nháp chờ Duyên duyệt.** Duyên chốt 23/11 (làm cả 3 hạng mục, mỗi tuần một Artifact lịch riêng, in được A4), rồi **phản hồi bản đầu quá nhiều chữ, giao diện bị thu hẹp theo khổ in** → dựng lại 24/11 theo luật thiết kế ở skill [`chien-luoc-on-thi-ky`](../../.claude/skills/chien-luoc-on-thi-ky/SKILL.md). Bộ sản phẩm hiện tại (nguồn ở `production/`):
+- **Lịch tuần 23–29/11** "Rainbow Xinh": khuôn bảng dán tường Time × 7 ngày như các tuần trước, ô chỉ có giờ + ký hiệu + ≤4 chữ; bảng ký hiệu, target, Sổ lỗi, chi tiết từng ngày, game, chờ xác nhận nằm **ngoài bảng** (tờ ghi chú = trang 2 khi in); nút tải bản in A4 ngang. https://claude.ai/artifact/5NYXTUsd9CLaEWG9go45Ww — `bool-lich-tuan-2026-11-23.html`.
+- **Rainbow Selfcheck (game)**: 7 dải cầu vồng = 7 ngày, ngày chưa tới **khoá**, 6 bước (môn · 5 mục tiêu tự soát · điểm · lỗi ngớ ngẩn · năng lượng · tự hào), âm thanh Web Audio, pháo giấy, góc của mẹ (tóm tắt tuần, Sổ lỗi, nút sao chép). Lưu `db` collection `reviews`. https://claude.ai/artifact/2qMiLtQP5pQD76frcZg3xD — `bool-review-cuoi-ngay.html`.
+- **Thẻ Selfcheck giấy**: A4 dọc 8 thẻ cắt rời, màu cầu vồng theo thứ, cùng nội dung với game. https://claude.ai/artifact/CA9JPoa6a9jVAdMLBzaRdX — `bool-selfcheck-giay-cat-roi.html`.
+- **Lộ trình HK1**: đếm ngược, 5 pha, target B–E, **bảng 15 game có tick "Đã chơi" + kết quả + ngày** (db `games`, đã seed 1 kết quả thật: Cỗ Máy Thời Gian chặng 1 10/10). https://claude.ai/artifact/AM4cJuEv5gBbq3PHABfiQt — `bool-lo-trinh-hk1.html`.
+Chưa kiểm hiển thị bản in thật trên máy in. Chưa dựng Picnic Quest.
 
 ## Dữ kiện Duyên chốt 23/11
 
