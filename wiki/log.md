@@ -86,3 +86,8 @@ Duyên khen bản 1 và yêu cầu tham khảo Speed Rounds của Bit: chọn n�
 ## [2026-11-25] production | Bản đồ game Bit/Bool môn × tuần (Artifact); Sheet ma trận Drive đã hủy
 
 Duyên nhờ bảng thấy ngay game nào còn thiếu cho Bit/Bool. AI dựng Sheet Drive trước (sai kiểu), Duyên bảo hủy, làm Artifact theo mẫu "Bản đồ game theo môn" của Lộ Trình Bool. Đã trash Sheet, revert commit, publish Artifact `4XmeuQQTut6mQi1N2dCEf5`; script `production/build-ma-tran-game.py`; artifacts.json thêm Quark + Ki Meter. Ô T1–T5 chưa kiểm với Drive.
+
+## [2026-11-25] ingest | Bool Math Week 11 — Revision Unit 4 & 9 (Statistics), phiếu 25/30
+
+Duyên báo cập nhật folder `Math/Week 11_Revision Unit 4&9` (4 ảnh IMG_1773–1776, mới, đủ trang). Đọc từng câu: đúng hết Carroll (Q1–2), tally, pictogram, block graph; **Q5 Venn (fewer than 6 sides × even number of sides) 3/8** — sai a, b, c, d và đặt hexagon sai vùng. Tạo snapshot `raw/bool/2026-11-25-math-w11-revision-unit4-9-drive-snapshot.md` và trang `wiki/cong-viec/bool-math-tuan-11-thong-ke-tien-do.md`; cập nhật hub Bool, index công việc, bảng kết quả. Chưa dựng game (chờ Duyên). Lưu ý: nét đỏ của cô ở Q5d khó đọc (4 hay 6), vault dùng phép tính 6.
+
