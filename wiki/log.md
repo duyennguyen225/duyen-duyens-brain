@@ -102,3 +102,12 @@ Duyên báo cập nhật 3 folder trong `Bit/5CI8_Science`. Đọc 27 ảnh (6 +
 ## [2026-11-25] production | 3 game Science "ôn chắc": Mỏ Đá Thiên Thạch · Tàu Cẩm Nang Tinh Vân · Trạm Y Tế Vũ Trụ
 
 Mỗi bài một game (91 + 160 + 62 câu). Khung mới `production/bit-science-mastery/`: thẻ ôn nhanh, Đã thông ≥8/10, Vòng Vá câu sai, sổ lỗi, hẹn ôn lại 2 ngày → ⭐ Vững, Boss tổng hợp. check-data khớp 100% khoá chép riêng từ ảnh; real-test 32/32 mỗi game; sửa lỗi phân bố đáp án dồn một vị trí. Tầng 3: skill `game-hoa-bai-hoc` thêm mục khung ôn chắc. artifacts.json +3 dòng. Link ở wiki trang trên và `ban-giao.md`.
+
+## [2026-11-26] ingest | Bit Math 5CI8 Week 11: Revision Term Test 1 + Term Test 2
+
+Duyên up 6 ảnh phiếu (`5CI8_Math/Week 11/Revision term test 1, 2`). Đọc trực tiếp ảnh → snapshot `raw/bit/2026-11-26-math-5ci8-week11-revision-term-test-1-2-drive-snapshot.md` + wiki [[bit-math-5ci8-tuan-11-revision-test-1-2-tien-do-va-game]]. Test 1 (Unit 14+16) 15/15; Test 2 (Unit 5) 30/30 do Bit tự chấm; vault giải lại 45/45 khớp, không có lỗi thật. Folder Practice test 1 còn rỗng.
+
+## [2026-11-26] production | Game Cổng Không-Thời Gian (Math Cambridge, 3 chặng)
+
+https://claude.ai/artifact/2Xu61WLdD7QCdh3ZSwfG3o (riêng tư). Chặng 1 = Term Test 1 (2 cổng), Chặng 2 = Term Test 2 (3 cổng), Chặng 3 = Tổng hợp thử thách; 104 câu (46 từ phiếu, 58 câu mới vault soạn), 47 hình SVG. Khung Trạm Thí Nghiệm Quark + gom 3 khu; thiếu đơn vị = sai; đồng hồ tắt mặc định (chưa có giờ thi Toán). check-data tính lại đáp án bằng máy khớp 100%, real-test đạt, đã xem ảnh các hình (sửa nhãn bị cắt, số ①–④ quá nhỏ). Code `production/bit-math-hk1-revision/`; artifacts.json đã thêm dòng.
+
