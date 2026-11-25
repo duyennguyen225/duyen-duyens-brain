@@ -69,7 +69,7 @@
 <script>
 "use strict";
 // ============================================================
-// SỞ THÚ BIỂU ĐỒ — Toán Tuần 11 của Bool. Dữ liệu ở data-math-w11.js (CHANGS, GEMS). Khung từ game Đạo Tràng Ninja (Bit),
+// SỞ THÚ BIỂU ĐỒ — Math Week 11 của Bool. Dữ liệu ở data-math-w11.js (CHANGS, GEMS). Khung từ game Đạo Tràng Ninja (Bit),
 // giao diện từ bool-game-kit.css. Âm thanh/pháo hoa dùng module trung tính của bit-game-kit.js (Web Audio thuần, không gắn màu Bit).
 // Lưu: localStorage khoá KEY (bọc try/catch). Mỗi chặng có `cur` (lượt đang làm) và `hist` (lượt đã chốt, không ghi đè).
 // ============================================================
@@ -107,7 +107,7 @@ function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = 
 
 function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
 function render(top) { app.innerHTML = view.v === "home" ? vHome() : view.v === "ch" ? vCh() : view.v === "item" ? vItem() : vRes(); if (top) window.scrollTo(0, 0); }
-const hdr = right => `<div class="mtop"><div><div class="mtitle">Sở Thú Biểu Đồ</div><div class="msub">Toán tuần 11 · Thống kê · Bool · 5 chặng</div></div><div class="mtools">${right || ""}<button class="mtog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="mtog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+const hdr = right => `<div class="mtop"><div><div class="mtitle">Sở Thú Biểu Đồ</div><div class="msub">Math Week 11 · Statistics · Bool · 5 chặng</div></div><div class="mtools">${right || ""}<button class="mtog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="mtog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
 
 function vHome() {
   const allHist = [];
@@ -203,9 +203,9 @@ function attemptText(ch, rec) {
   return s;
 }
 function gemLine() { return "Châu Ngọc tích luỹ: " + Object.keys(GEMS).map(g => GEMS[g].name + " " + (S.gems[g] || 0)).join(", ") + "\n"; }
-function copyAttempt(id) { const ch = chOf(id), c = chState(id); copyText("SO THU BIEU DO (Bool, Toan tuan 11) — kết quả\n" + attemptText(ch, c.hist[c.hist.length - 1]) + gemLine()); }
+function copyAttempt(id) { const ch = chOf(id), c = chState(id); copyText("SO THU BIEU DO (Bool, Math Week 11) — kết quả\n" + attemptText(ch, c.hist[c.hist.length - 1]) + gemLine()); }
 function copyAll() {
-  let s = "SO THU BIEU DO (Bool, Toan tuan 11) — toàn bộ kết quả\n";
+  let s = "SO THU BIEU DO (Bool, Math Week 11) — toàn bộ kết quả\n";
   CHANGS.forEach(ch => { const c = chState(ch.id); s += `\n[${ch.name}]\n`; if (!c.hist.length) s += "  (chưa chốt lượt nào)\n"; c.hist.forEach((h, i) => { s += `Lần ${i + 1}: ` + attemptText(ch, h); }); });
   copyText(s + "\n" + gemLine());
 }

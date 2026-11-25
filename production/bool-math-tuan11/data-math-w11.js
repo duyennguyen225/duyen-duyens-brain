@@ -1,4 +1,4 @@
-// DỮ LIỆU GAME "Sở Thú Biểu Đồ — Toán Tuần 11 (Statistics)" (Bool, lớp 2CI3). Tách khỏi khung trang (index.html).
+// DỮ LIỆU GAME "Sở Thú Biểu Đồ — Math Week 11 (Statistics)" (Bool, lớp 2CI3). Tách khỏi khung trang (index.html).
 // 5 chặng ≤20 câu: C1 phiếu Q1–Q4 · C2 phiếu Q5–Q7 · C3 Venn số cạnh + and/or/NOT (đề mới nhắm LỖI THẬT) · C4 Carroll/tally/pictogram/block graph đề mới · C5 tổng hợp.
 // NGUỒN: raw/bool/2026-11-25-math-w11-revision-unit4-9-drive-snapshot.md (phiếu Week 11 Unit 4 & 9, cô chấm 25/30; mất 5đ ở Q5 Venn).
 // Kiểm máy bằng tools/check-data.js: cnt (đếm theo điều kiện), sel (chọn số theo điều kiện), place (vùng Venn), gcount (đếm hình lưới), chk (phép tính).
