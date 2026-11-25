@@ -55,7 +55,11 @@ Giữ **cùng một bộ `SUBJ`/`TARGETS`** giữa game (c) và thẻ giấy (d)
 5. **Selfcheck = game**: hiệu ứng, âm thanh, icon; dải của ngày chưa tới **khoá** (🔒, rung + âm trầm), ngày đã qua vẫn bù được. Nhạc/âm chỉ bắt đầu sau lần chạm; tôn trọng `prefers-reduced-motion`; có nút tắt tiếng.
 6. **Hai phiên bản review**: giấy (thẻ cắt rời, mang đi) + game (làm mọi lúc), cùng nội dung.
 7. **Bảng game** phải có cột tick "Đã chơi" + "Kết quả" + ngày; dữ liệu thật vào `db` (seed bằng `ArtifactData` chỉ từ kết quả đã biết, không bịa).
-8. Tên Artifact là danh từ cụ thể (vd "Lịch Tuần Bool 23/11"), một icon; mỗi tuần mới = **Artifact mới**, tuần cũ không sửa (xem feedback lịch versioning).
+8. **Cho cả bản PDF**: Duyên không biết in file .html. Với tài liệu in (thẻ giấy, lịch) xuất PDF thật bằng `python production/build-pdf.py <file.html> <out.pdf>` (Edge/Chrome headless; trang phải có `@page` A4 + `print-color-adjust:exact`), lưu PDF vào `production/`, xem lại ảnh PDF (Read pages) xem **vừa đúng 1 tờ**, rồi đăng kèm làm file phụ của Artifact (`files`) và nút tải bằng `downloads` (`fetch` tương đối → `arrayBuffer` → `save` đuôi `.pdf`). Bản PDF cố định theo tuần; tuần khác chạy lại script.
+9. **Hình cho trẻ**: thêm hình xinh vào chỗ trống của bản in (cầu vồng, nhân vật dễ thương). Không sao chép hình nhân vật có bản quyền (Kuromi, My Melody…): tự vẽ SVG kiểu "lấy cảm hứng", nói rõ với Duyên; nếu Duyên có ảnh thật thì để cô gửi file.
+10. **Nhãn pha ≠ hoàn thành**: không ghi "Xong" theo ngày tháng. Ghi "Theo lịch: đã qua ngày" và thêm cột "Vẫn duy trì" (Speaking, TIMO… tiếp tục đến hết thi) kèm mốc của pha chưa đạt. *Lý do*: 25/11 Duyên hỏi "Done nghĩa là sao, Speaking và TIMO không cần duy trì nữa à?".
+11. **Lịch đổi giữa tuần** (học sinh ốm, nghỉ đột xuất): ra bản `-v2.html` của tuần, đăng lên cùng link, giữ nguyên file cũ; ghi lý do và việc bù (BTVN, Speaking bù), nhắc hỏi cô lịch thi bù nếu trúng ngày thi.
+12. Tên Artifact là danh từ cụ thể (vd "Lịch Tuần Bool 23/11"), một icon; mỗi tuần mới = **Artifact mới**, tuần cũ không sửa (xem feedback lịch versioning).
 
 ## Verify (bắt buộc, đọc lại sản phẩm thật)
 - `node --check` cho script trích từ mỗi file HTML trước khi publish.

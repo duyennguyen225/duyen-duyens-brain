@@ -88,7 +88,8 @@ ul.gap li{color:var(--warn)}
 
   <section class="card" aria-labelledby="h-ph">
     <h2 id="h-ph">5 pha</h2>
-    <div class="tw"><table id="ph"><thead><tr><th>Pha</th><th>Ngày</th><th>Trọng tâm</th><th>Trạng thái</th></tr></thead><tbody></tbody></table></div>
+    <div class="tw"><table id="ph"><thead><tr><th>Pha</th><th>Ngày</th><th>Trọng tâm</th><th>Vẫn duy trì</th><th>Theo lịch</th></tr></thead><tbody></tbody></table></div>
+    <p class="note" style="margin-top:8px">Cột "Theo lịch" chỉ cho biết pha đã tới hay đã qua về ngày tháng, <b>không có nghĩa là việc đó đã xong hay không cần làm nữa</b>. Các việc ở cột "Vẫn duy trì" tiếp tục đến hết thi.</p>
   </section>
 
   <section class="card" aria-labelledby="h-tg">
@@ -144,11 +145,11 @@ ul.gap li{color:var(--warn)}
 <script>
 var MOCS=[['Thi Nói bắt đầu','2026-11-25','Ngày của Bool do cô gọi'],['TIMO quốc gia','2026-12-06','Sáng CN, giờ báo sau'],['Thi Math Cam','2026-12-07','T2'],['Thi Science','2026-12-08','T3'],['Thi English','2026-12-09','T4, Nghe–Đọc–Viết'],['Thi Toán–Văn VN','2027-01-04','Giả định, chờ thông báo']];
 var PHASES=[
- ['A. Đo và lấp','2026-11-18','2026-11-22','18–22/11','Speaking mỗi ngày; Science làm quen bằng đồ vật; đo Math Cam; TIMO 2 lần'],
- ['B. Tuần thi Nói','2026-11-23','2026-11-29','23–29/11','Speaking lên đỉnh trước 25/11; vá Math Cam; Science đi sâu bằng game; CN 29/11 thi thử TIMO 90\''],
- ['C. Thi thử','2026-11-30','2026-12-06','30/11–6/12','Mỗi môn 1 đề đúng giờ: Math 1/12, Science 3/12, English 4/12; CN 6/12 TIMO'],
- ['D. Thi','2026-12-07','2026-12-09','7–9/12','T2 Math, T3 Science, T4 English; tối trước chỉ ôn nhẹ'],
- ['E. Toán–Văn','2026-12-10','2027-01-03','10/12–3/1','10–13/12 nghỉ hồi sức và lấy phạm vi; 14–27/12 vá lỗi và đề tổng hợp; 28/12–3/1 thi thử và giảm tải (nghỉ 1/1)']
+ ['A. Đo và lấp','2026-11-18','2026-11-22','18–22/11','Speaking mỗi ngày; Science làm quen bằng đồ vật; đo Math Cam; TIMO 2 lần','Speaking 5–10 phút/ngày và TIMO 1–2 lần/tuần vẫn tiếp tục đến hết thi. Mốc "bảng mảng hụt Math + Science" chưa đạt vì chưa có kết quả game để đo'],
+ ['B. Tuần thi Nói','2026-11-23','2026-11-29','23–29/11','Speaking lên đỉnh trước 25/11; vá Math Cam; Science đi sâu bằng game; CN 29/11 thi thử TIMO 90 phút','Speaking mỗi ngày, TIMO 2 lần + thi thử; Selfcheck mỗi tối'],
+ ['C. Thi thử','2026-11-30','2026-12-06','30/11–6/12','Mỗi môn 1 đề đúng giờ: Math 1/12, Science 3/12, English 4/12; CN 6/12 TIMO','Speaking 2 mẩu/tuần; TIMO 1 lần rồi thi thật; Selfcheck mỗi tối'],
+ ['D. Thi','2026-12-07','2026-12-09','7–9/12','T2 Math, T3 Science, T4 English; tối trước chỉ ôn nhẹ','Ngủ 22h; Selfcheck nhẹ; Speaking nếu còn lượt thi Nói'],
+ ['E. Toán–Văn','2026-12-10','2027-01-03','10/12–3/1','10–13/12 nghỉ hồi sức và lấy phạm vi; 14–27/12 vá lỗi và đề tổng hợp; 28/12–3/1 thi thử và giảm tải (nghỉ 1/1)','Memo hack 15 phút/ngày; Selfcheck; giữ Speaking nhẹ']
 ];
 function D(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
 var now=new Date(),T=new Date(now.getFullYear(),now.getMonth(),now.getDate());
@@ -160,8 +161,8 @@ document.getElementById('cd').innerHTML=MOCS.map(function(m){
   if(!past&&!nextDone){cls='next';nextDone=true}
   return '<div class="'+cls+'"><b>'+(past?'đã qua':(n===0?'Hôm nay':n))+'</b><span>'+(past?'':(n===0?'':'ngày nữa · '))+m[0]+'</span><small>'+dm(m[1])+' · '+m[2]+'</small></div>'}).join('');
 document.querySelector('#ph tbody').innerHTML=PHASES.map(function(p){
-  var s=days(p[1]),e=days(p[2]),st=e<0?['done','Xong']:(s<=0?['now','Đang chạy']:['todo','Chưa tới']);
-  return '<tr><td class="k">'+p[0]+'</td><td>'+p[3]+'</td><td>'+p[4]+'</td><td><span class="pill '+st[0]+'">'+st[1]+'</span></td></tr>'}).join('');
+  var s=days(p[1]),e=days(p[2]),st=e<0?['todo','Đã qua ngày']:(s<=0?['now','Đang chạy']:['todo','Chưa tới']);
+  return '<tr><td class="k">'+p[0]+'</td><td>'+p[3]+'</td><td>'+p[4]+'</td><td>'+p[5]+'</td><td><span class="pill '+st[0]+'">'+st[1]+'</span></td></tr>'}).join('');
 
 var GAMES=[
  ['sci-rocket','Science','Rocket Launch Pad','Tuần 11 · Forces and movement · 8 chặng 133 câu','838dKSEm8rndT3ur6mqfzz'],

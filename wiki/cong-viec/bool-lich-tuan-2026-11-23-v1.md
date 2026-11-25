@@ -128,3 +128,11 @@ Mẫu 5 dòng, điền vào tờ giấy hoặc trang review; cuối tuần gửi
 
 ## Lịch sử
 - 23/11/2026: tạo bản nháp tuần 23–29/11.
+
+
+## Cập nhật 25/11/2026 (bản 2 của tuần, file `production/bool-lich-tuan-2026-11-23-v2.html`, cùng link Artifact)
+
+- **T3 24/11 picnic đã diễn ra.** Duyên báo: cả nhóm vui; Bool gần trưa nổi ban (không sốt), buồn ngủ, nằm lều nhưng vẫn tham gia hoạt động cùng đội. Picnic Quest **không dựng** vì ngày đã qua (yêu cầu viết trước picnic).
+- **T4 25/11 Bool nghỉ ở nhà** để cơ thể khoẻ hẳn, tránh gió lạnh (còn ít nốt ban). Lịch hôm nay: nghỉ Võ; 16h BTVN + bài bù; 20h **Speaking bù 2 mẩu**; Hình 3D 25'; long i bỏ nếu mệt; Selfcheck; 22h ngủ. Thi Nói bắt đầu hôm nay: **cần hỏi cô lịch bù**. T5 26/11 Bóng rổ nghỉ nếu còn ban hoặc trời lạnh. Bản v1 của tuần giữ nguyên trong file cũ.
+- Thẻ Selfcheck giấy: thêm hình tự vẽ (cầu vồng, bé thỏ mũ hồng, bé quỷ nhỏ mũ tím, bé gái nơ hồng, ngôi sao) vào chỗ trống mỗi dòng ô vuông; có **PDF** `production/bool-selfcheck-the-cat-roi-2026-11-23.pdf` (xuất bằng Edge headless, 1 tờ A4 dọc, 8 thẻ).
+- Lộ trình HK1: cột trạng thái pha đổi từ "Xong" thành "Theo lịch: Đã qua ngày" và thêm cột "Vẫn duy trì" (Speaking mỗi ngày, TIMO vẫn tiếp tục; mốc "bảng mảng hụt" của pha A chưa đạt vì chưa có kết quả game).
