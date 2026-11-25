@@ -15,6 +15,7 @@ const SPK_DECKS = [
   { id: "diff",  name: "Find the Change",     emoji: "🔍", ac: "#ff9147", info: "Sets A, B, C (slides 8, 12, 16)" },
   { id: "but",   name: "BUT Power",           emoji: "⚡", ac: "#ffe066", info: "Join two ideas (slide 17)" },
   { id: "choose",name: "Choose & Talk",       emoji: "🎯", ac: "#ff6b9d", info: "Two new sentences (slide 18)" },
+  { id: "new",   name: "Detail Detective",    emoji: "🔍", ac: "#8be9fd", info: "New questions + zoom photos (Stage 2)" },
   { id: "me",    name: "About Me",            emoji: "🙋", ac: "#41d99b", info: "Personal questions (exam notice)" }
 ];
 
@@ -57,8 +58,8 @@ const SPK_CARDS = [
   /* ---------- Picture Adventure 3 (pic3) ---------- */
   { id:"p3-1", deck:"pa3", img:"pic3", src:"pdf", q:"Where is the skipping rope?", a:"The skipping rope is on the floor.", alt:["It is next to the ball."], f:"The skipping rope is ...", k:["skipping rope","on the floor"],
     g:["Full sentence: The skipping rope is …","Place: “on the floor”","Bonus: “next to the ball”"] },
-  { id:"p3-2", deck:"pa3", img:"pic3", src:"pdf", q:"Where is the green backpack?", a:"The green backpack is on the floor, next to the desk.", alt:["It is under the desk."], f:"The green backpack is ...", k:["green backpack","on the floor","next to the desk"],
-    g:["Full sentence: The green backpack is …","Place word: on / next to / under","Says “floor” or “desk”"] },
+  { id:"p3-2", deck:"pa3", img:"pic3", src:"pdf", q:"Where is the green backpack?", a:"The green backpack is on the chair.", alt:["It is next to the desk."], f:"The green backpack is ...", k:["green backpack","on the chair","next to the desk"],
+    g:["Full sentence: The green backpack is …","Place word: on / next to","Says “chair” or “desk”"] },
   { id:"p3-3", deck:"pa3", img:"pic3", src:"pdf", q:"What is the teacher pointing to?", a:"The teacher is pointing to the map.", alt:["She is pointing to the board."], f:"The teacher is pointing to ...", k:["is pointing to","the map"],
     g:["Full sentence with “is pointing to”","Says “map” or “board”","“She” or “The teacher”"] },
   { id:"p3-4", deck:"pa3", img:"pic3", src:"pdf", q:"What is the boy in red doing?", a:"He is kicking a football.", alt:["He is playing football."], f:"He is ... -ing", k:["kicking","football"],
@@ -106,6 +107,44 @@ const SPK_CARDS = [
   { id:"c3", deck:"choose", img:"hum", src:"pdf", q:"BIRD LIFE — Say TWO new sentences about this picture.", a:"A hummingbird is next to a pink flower. It can fly.", alt:["The bird is small. It can’t play football."], f:"Try: What? Where? Can / Can’t?", k:["hummingbird","flower","can fly"],
     g:["Says TWO different sentences","Each sentence is full (subject + verb)","Sentences match the picture"] },
 
+  /* ---------- Detail Detective (Chặng 2: đề mới cùng dạng + ảnh zoom; vault soạn, đáp án suy từ tranh) ---------- */
+  { id:"n1", deck:"new", img:"pic1", zoom:"p1-window", src:"new", q:"What are the girls outside doing?", a:"They are skipping.", alt:["The girls are skipping."], f:"They are ... -ing", k:["They are","skipping"],
+    g:["Full sentence: They are … -ing","Says “skipping”","“They are” (two girls = more than one)"] },
+  { id:"n2", deck:"new", img:"pic1", zoom:"p1-desk", src:"new", q:"How many pencils are on the desk?", a:"There are four pencils on the desk.", f:"There are ... pencils.", k:["There are","four","pencils"],
+    g:["Full sentence: There are … pencils","Number is four (yellow, blue, red, green)","“pencils” with -s"] },
+  { id:"n3", deck:"new", img:"pic1", zoom:"p1-ball", src:"new", q:"Where is the beach ball?", a:"The ball is on the floor, under the chair.", alt:["The ball is on the floor."], f:"The ball is ...", k:["The ball is","on the floor","under the chair"],
+    g:["Full sentence: The ball is …","Place: “on the floor”","Bonus: “under / next to the chair”"] },
+  { id:"n4", deck:"new", img:"pic1", zoom:"p1-window", src:"new", q:"How many birds are in the tree?", a:"There are two birds in the tree.", f:"There are ... birds in the tree.", k:["There are","two","birds"],
+    g:["Full sentence: There are … birds","Number is two (blue + yellow)","“in the tree”"] },
+  { id:"n5", deck:"new", img:"pic1", zoom:"p1-desk", src:"new", q:"What is on the desk? Say TWO things.", a:"There are two books and four pencils on the desk.", alt:["There is a purple book and a blue book."], f:"There are ... and ... on the desk.", k:["books","pencils"],
+    g:["Full sentence: There are … on the desk","Names TWO things (books, pencils)","“and” between the two things"] },
+  { id:"n6", deck:"new", img:"pic1", zoom:"p1-girls", src:"new", q:"What is the girl with the yellow bow doing?", a:"She is listening to the teacher.", alt:["She is looking at the teacher."], f:"She is ... -ing", k:["She is","listening","looking"],
+    g:["Full sentence: She is … -ing","Says “listening” or “looking”","“She” (not “he”)"] },
+  { id:"n7", deck:"new", img:"pic2", zoom:"p2-bag", src:"new", q:"Where is the red backpack?", a:"The red backpack is on the chair.", alt:["It is next to the desk."], f:"The red backpack is ...", k:["red backpack","on the chair"],
+    g:["Full sentence: The red backpack is …","Place: “on the chair”","Says “red backpack”"] },
+  { id:"n8", deck:"new", img:"pic2", zoom:"p2-table", src:"new", q:"Where is the beach ball?", a:"The ball is under the small table.", f:"The ball is ...", k:["The ball is","under the small table"],
+    g:["Full sentence: The ball is …","Place word “under”","Says “table”"] },
+  { id:"n9", deck:"new", img:"pic2", zoom:"p2-table", src:"new", q:"What is the boy in yellow kicking?", a:"He is kicking a football.", f:"He is kicking ...", k:["He is kicking","a football"],
+    g:["Full sentence: He is kicking …","Says “football” or “ball”","“He” (not “she”)"] },
+  { id:"n10", deck:"new", img:"pic2", zoom:"p2-stall", src:"new", q:"What is the baker wearing?", a:"She is wearing a white hat and a red apron.", alt:["She is wearing a white hat."], f:"She is wearing ...", k:["She is wearing","a white hat","a red apron"],
+    g:["Full sentence: She is wearing …","Says “hat” (white)","Bonus: “apron” (red)"] },
+  { id:"n11", deck:"new", img:"pic2", zoom:"p2-stall", src:"new", q:"What is in the basket?", a:"There is bread in the basket.", f:"There is ... in the basket.", k:["There is","bread"],
+    g:["Full sentence: There is … in the basket","Says “bread”","“There is” (bread is one thing, not “are”)"] },
+  { id:"n12", deck:"new", img:"pic2", zoom:"p2-wall", src:"new", q:"What is the teacher holding?", a:"She is holding a stick.", f:"She is holding ...", k:["She is holding","a stick"],
+    g:["Full sentence: She is holding …","Says “stick”","“She” (not “he”)"] },
+  { id:"n13", deck:"new", img:"pic3", zoom:"p3-umbrella", src:"new", q:"Where is the blue umbrella?", a:"The blue umbrella is next to the window.", alt:["It is next to the small table."], f:"The blue umbrella is ...", k:["blue umbrella","next to"],
+    g:["Full sentence: The blue umbrella is …","Place words: next to / by / near","Says “window” or “table”"] },
+  { id:"n14", deck:"new", img:"pic3", zoom:"p3-desk", src:"new", q:"How many pencils are on the desk?", a:"There are five pencils on the desk.", f:"There are ... pencils.", k:["There are","five","pencils"],
+    g:["Full sentence: There are … pencils","Number is five (red, yellow, green, blue, purple)","“pencils” with -s"] },
+  { id:"n15", deck:"new", img:"pic3", zoom:"p3-teacher", src:"new", q:"What is the teacher holding?", a:"She is holding a blue book.", alt:["She is holding a book."], f:"She is holding ...", k:["She is holding","a book"],
+    g:["Full sentence: She is holding …","Says “book”","Bonus: colour “blue”"] },
+  { id:"n16", deck:"new", img:"pic3", zoom:"p3-girls", src:"new", q:"How many girls are jumping outside?", a:"There are two girls jumping outside.", f:"There are ... girls jumping.", k:["There are","two","girls"],
+    g:["Full sentence: There are … girls","Number is two","“girls” with -s, “are” (not “is”)"] },
+  { id:"n17", deck:"new", img:"swan", src:"new", q:"Can a swan fly?", a:"Yes, it can. A swan can fly.", f:"Yes, it ...", k:["Yes","it can"],
+    g:["Says “Yes, it can.”","Adds a full sentence: A swan can fly","Clear voice"] },
+  { id:"n18", deck:"new", img:"hum", src:"new", q:"Can a hummingbird swim?", a:"No, it can’t. A hummingbird can’t swim.", f:"No, it ...", k:["No","it can’t"],
+    g:["Says “No, it can’t.”","Adds a full sentence with “can’t swim”","“can’t” is clear"] },
+
   /* ---------- About Me (vault thêm theo thông báo thi: "trả lời câu hỏi thông tin cá nhân") ---------- */
   { id:"m1", deck:"me", src:"tip", q:"What is your name?", a:"My name is ... (full name).", f:"My name is ...", k:["My name is"],
     g:["Full sentence: My name is …","Says own real name clearly","Clear voice"] },
@@ -118,3 +157,12 @@ const SPK_CARDS = [
   { id:"m5", deck:"me", src:"tip", q:"What do you like to do at school?", a:"I like to read books at school.", alt:["I like drawing."], f:"I like to ... at school.", k:["I like to","play / read / draw"],
     g:["Full sentence: I like to …","Says a real activity","Clear voice"] }
 ];
+
+/* ---- Chặng: Stage 1 = đúng thứ tự slide (35 thẻ src:"pdf", chia 17 + 18 để mỗi chặng ≤20); Stage 2 = 18 thẻ đề mới có ảnh zoom ---- */
+const SPK_ORDER = ["w1","w2","p1-1","p1-2","p1-3","p1-4","p1-5","p1-6","b1","b2","d1","p2-1","p2-2","p2-3","p2-4","p2-5","p2-6",
+                   "b3","b4","d2","p3-1","p3-2","p3-3","p3-4","p3-5","p3-6","b5","b6","d3","u1","u2","u3","c1","c2","c3"];
+const SPK_STAGES = {
+  s1a: { name: "Stage 1A", sub: "Same as the slides · part 1", info: "Warm-up · Picture Adventure 1 · Swan · Set A · Picture Adventure 2", ids: SPK_ORDER.slice(0, 17), shuffle: false, ac: "#ff3fa4", emoji: "📑" },
+  s1b: { name: "Stage 1B", sub: "Same as the slides · part 2", info: "Hummingbird · Set B · Picture Adventure 3 · Nest · Set C · BUT · Choose & Talk", ids: SPK_ORDER.slice(17), shuffle: false, ac: "#b98cff", emoji: "📑" },
+  s2:  { name: "Stage 2", sub: "New questions · zoom photos", info: "Same kind of questions as the slides, but new details to find. A zoom photo shows where to look.", ids: SPK_CARDS.filter(c => c.deck === "new").map(c => c.id), shuffle: true, ac: "#8be9fd", emoji: "🔍" }
+};

@@ -29,7 +29,8 @@ Chuẩn chung: trả lời **một câu đầy đủ**, không một từ; câu 
 | TR2 · boy in yellow | He is kicking a football. | |
 | TR2 · books on small table | There are **two** books on the small table. (đã zoom: xanh dương + xanh lá) | |
 | TR2 · birds | The birds are in the tree. | |
-| TR3 · skipping rope / green backpack | …on the floor (next to the ball) / …on the floor, next to the desk. | under the desk |
+| TR3 · skipping rope | The skipping rope is on the floor. (bonus: next to the ball) | |
+| TR3 · green backpack | The green backpack is on the **chair**. (sửa 25/11 sau khi zoom: balo nằm trên ghế, không phải sàn) | next to the desk |
 | TR3 · teacher pointing | The teacher is pointing to the map. | board |
 | TR3 · boy in red | He is kicking a football. | |
 | TR3 · next to the clock | A calendar is next to the clock. | |
@@ -38,6 +39,9 @@ Chuẩn chung: trả lời **một câu đầy đủ**, không một từ; câu 
 | Find the Change A/B/C | In Picture 1, the girl is eating an apple, but in Picture 2, she is drinking orange juice. · …the dog is under the bench, but … next to the bench. · …holding a teddy bear, but … holding a robot. | |
 | BUT | I can dance, but I cannot fly. · He is hopping, but she is walking. · The hat is on the chair, but the bag is under the desk. | tự nghĩ câu khác |
 | Choose & Talk | 2 câu mới khác nhau, mỗi câu đủ chủ ngữ + động từ, đúng tranh | |
+
+## Chặng 2 — đề mới có ảnh zoom (vault soạn, 18 thẻ)
+Cùng dạng câu hỏi như slide (Where / What … doing / How many / Can), hỏi chi tiết khác trên 3 tranh gốc; mỗi thẻ có ảnh cắt phóng to từ PDF gốc. Chi tiết đã zoom đếm: tranh 1 có **4 bút chì** (vàng, xanh dương, đỏ, xanh lá) + 2 sách, **2 chim** (xanh + vàng), bóng dưới ghế; tranh 2 có **4 bút chì** + 3 sách ở bàn trái, balo ĐỎ trên ghế, bóng dưới bàn nhỏ, cô cầm que chỉ; tranh 3 có **5 bút chì** + 3 sách, dù xanh cạnh cửa sổ/bàn nhỏ, 2 bạn nữ nhảy + cậu áo đỏ sút bóng, cô cầm sách xanh. + 2 thẻ Bird mới (swan can fly, hummingbird can't swim). Mọi đáp án: vault suy, chưa cô xác nhận.
 
 ## Điểm dễ trượt (dự đoán từ khung câu, chưa có dữ liệu thật của Bool)
 is/are với danh từ nhiều ("birds are"); "makes" thiếu -s; nhầm he/she với cô giáo, cô bánh; "can't" nuốt âm nghe thành "can"; Find the Change chỉ nói một vế; BUT đặt hai ý giống nhau. **Chưa có phiếu/nhận xét Speaking nào của cô** → cập nhật mục này sau lần thi thật.
