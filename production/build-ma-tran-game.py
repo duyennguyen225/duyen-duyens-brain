@@ -5,9 +5,7 @@ import json, io, os, datetime, html
 
 H = os.path.dirname(os.path.abspath(__file__))
 J = json.load(io.open(os.path.join(H, "danh-sach-artifact", "artifacts.json"), encoding="utf8"))
-EXTRA = {"Trạm Thí Nghiệm Quark": "9Zpf8BWHoYP1qMUZ8pzy1v", "Ki Meter (Mini Speak)": "8nRek6sX9L9PQjPzY5Fm3p"}
 ID = {r["ten"]: r["id"] for k in ("bit", "bool") for r in J[k]}
-ID.update(EXTRA)
 
 
 def g(*names):

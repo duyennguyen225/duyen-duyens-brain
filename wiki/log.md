@@ -82,3 +82,7 @@ Duyên yêu cầu ingest `English/Học kì 1/2CI3_Speaking_Kì 1.pdf` và tạo
 ## [2026-11-25] production | Bool Speaking Star Cards bản 2: tab Free/Stage 1A-1B/Stage 2, thẻ lật hồi hộp, đồng hồ 20s/60s, đề mới có ảnh zoom
 
 Duyên khen bản 1 và yêu cầu tham khảo Speed Rounds của Bit: chọn nội dung/chặng, thẻ lật hồi hộp, chặng đúng slide ôn tập, chặng đề tương tự có ảnh chi tiết. Làm: 4 chế độ (Free draw chọn bộ; Stage 1A 17 + 1B 18 thẻ đúng thứ tự slide; Stage 2 = 18 thẻ đề mới + 12 ảnh zoom cắt từ PDF gốc), thẻ úp → rung → lật 3D, đồng hồ THINK 20s / SPEAK 60s (tắt được). Zoom kiểm lại tranh phát hiện lỗi bản 1: balo xanh lá tranh 3 nằm trên ghế (không phải sàn) → sửa data + wiki. `real-test.js` + `check-data.js` toàn OK (58 thẻ = 35 pdf + 18 new + 5 tip). Cùng URL, version 2. Wiki [[bool-english-speaking-hk1-tien-do-va-game]], [[bool-english-speaking-hk1-kien-thuc-va-dap-an-mau]]; skill `bool-ingest-tuan` §14 bổ sung.
+
+## [2026-11-25] production | Bản đồ game Bit/Bool môn × tuần (Artifact); Sheet ma trận Drive đã hủy
+
+Duyên nhờ bảng thấy ngay game nào còn thiếu cho Bit/Bool. AI dựng Sheet Drive trước (sai kiểu), Duyên bảo hủy, làm Artifact theo mẫu "Bản đồ game theo môn" của Lộ Trình Bool. Đã trash Sheet, revert commit, publish Artifact `4XmeuQQTut6mQi1N2dCEf5`; script `production/build-ma-tran-game.py`; artifacts.json thêm Quark + Ki Meter. Ô T1–T5 chưa kiểm với Drive.
