@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mỏ Đá Thiên Thạch</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;
+  --ground:#12132b;--ground2:#1a1c3d;--surface:#22254d;--line:#34386b;--ink:#f3f1ff;--muted:#a3a6d4;
+  --gold:#ffc940;--green:#41d99b;--red:#ff5a5f;--blue:#3fa7f5;--orange:#ff9147;--purple:#a58bff;
+  --ac:#41d99b;--bs:0 4px 0 #1b7a57;--gs:0 0 26px -6px rgba(65,217,155,.45);
+  --disp:"Bungee","Arial Black",system-ui,sans-serif;
+  --body:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;overflow-wrap:anywhere;min-height:100vh;overflow-x:hidden}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50}
+.wrap{max-width:900px;margin:0 auto;padding:12px 16px 90px}
+h1,h2,h3{margin:0}
+.title{font-family:var(--disp);color:var(--gold);font-size:clamp(26px,7vw,40px);line-height:1.1;text-shadow:0 3px 0 #b3771a,0 0 24px rgba(255,201,64,.4);letter-spacing:.5px}
+.sub{color:var(--muted);font-size:15px;margin-top:4px}
+.top{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:6px 0 10px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn{border:0;border-radius:14px;padding:12px 16px;font-weight:700;font-size:16px;background:var(--ac);color:#10261c;min-height:46px;box-shadow:var(--bs);transition:transform .08s}
+.btn:active{transform:translateY(3px)}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.sm{padding:8px 12px;min-height:38px;font-size:14px;border-radius:11px}
+.btn.big{width:100%;font-size:19px;min-height:56px;margin-top:10px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.tog{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px;min-height:40px;color:var(--muted)}
+.clk{position:fixed;top:max(8px,env(safe-area-inset-top,0px));right:max(10px,env(safe-area-inset-right,0px));z-index:40;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:16px;border:2px solid var(--gold);background:var(--surface);font-weight:800;font-size:28px;line-height:1;font-variant-numeric:tabular-nums;color:var(--ink);box-shadow:0 0 22px -2px rgba(255,201,64,.65),0 6px 18px rgba(0,0,0,.45)}
+.clk svg{width:30px;height:30px;color:var(--gold)}
+.clk small{font-weight:600;font-size:12px;color:var(--muted)}
+.clk.low{color:var(--gold);animation:clkp 1s ease-in-out infinite}
+.clk.over{color:#fff;background:var(--red);border-color:#fff;box-shadow:0 0 24px rgba(255,90,95,.8)}
+.clk.over svg,.clk.over small{color:#fff}
+@keyframes clkp{50%{box-shadow:0 0 30px 2px rgba(255,201,64,.95)}}
+@media (prefers-reduced-motion:reduce){.clk.low{animation:none}}
+@media (max-width:520px){.clk{font-size:25px;padding:7px 11px 7px 8px}.clk svg{width:26px;height:26px}.clk small{display:none}.top.hasclk{padding-right:150px}.tog{padding:6px 9px;font-size:13px;min-height:34px}}
+.top.hasclk{padding-right:175px}
+.opt.sel{border-color:var(--ac);background:rgba(255,255,255,.08);box-shadow:0 0 0 2px var(--ac) inset}
+.tile.pend{border-color:var(--ac);color:var(--ac)}
+details.rv{background:var(--ground);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+details.rv.ok{border-color:var(--green)}details.rv.no{border-color:var(--red)}
+details.rv summary{cursor:pointer;padding:4px 0}
+.tog.on{color:var(--gold);border-color:var(--gold);box-shadow:0 0 14px -4px rgba(255,201,64,.6)}
+.panel{background:linear-gradient(160deg,var(--surface),var(--ground2));border:1px solid var(--line);border-radius:20px;padding:16px;margin:14px 0}
+.panel.glow{border-color:var(--ac);box-shadow:var(--gs)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>.btn{flex:1 1 130px}
+.meta{color:var(--muted);font-size:14px}
+.badge{display:inline-block;font-size:12px;border-radius:8px;padding:1px 8px;border:1px solid var(--line);color:var(--muted);vertical-align:middle}
+.badge.ok{border-color:var(--green);color:var(--green)}
+.badge.ai{border-color:var(--orange);color:var(--orange)}
+.gates{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.gate{background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 22%,var(--surface)),var(--ground2));border:1px solid var(--ac);border-radius:20px;padding:16px;box-shadow:var(--gs);display:flex;flex-direction:column;gap:8px}
+.gate .ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:var(--ac);color:#10261c;box-shadow:var(--gs)}
+.gate .ic svg{width:30px;height:30px}
+.gate h3{font-family:var(--disp);font-size:20px;color:var(--ac);line-height:1.15}
+.bar{height:10px;border-radius:8px;background:var(--ground);border:1px solid var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ac);box-shadow:0 0 12px var(--ac)}
+.hist{font-size:14px;color:var(--muted);margin:4px 0}
+.hist div{border-left:3px solid var(--ac);padding-left:8px;margin:2px 0}
+.gems{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.gem{background:var(--ground);border:1px solid var(--line);border-radius:16px;padding:10px 6px;text-align:center;font-size:13px}
+.gem .stone{width:44px;height:44px;margin:0 auto 4px;border-radius:50%;display:grid;place-items:center;color:#1a1230;background:radial-gradient(circle at 30% 28%,#fff,var(--gc) 55%,color-mix(in srgb,var(--gc) 55%,black));box-shadow:0 0 18px -2px var(--gc)}
+.gem .stone svg{width:24px;height:24px}
+.gem.zero .stone{filter:grayscale(1) brightness(.5);box-shadow:none}
+.gem b{display:block;color:var(--gc)}
+.sec{font-family:var(--disp);font-size:15px;color:var(--ac);margin:16px 0 8px;letter-spacing:.4px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
+.tile{position:relative;border:1px solid var(--line);background:var(--ground2);border-radius:14px;min-height:62px;font-weight:800;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.tile small{font-size:11px;font-weight:600;color:var(--muted)}
+.tile.done{border-color:var(--ac);background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 25%,var(--ground2)),var(--ground2));box-shadow:var(--gs)}
+.tile.done small{color:var(--ac)}
+.tile.bad{border-color:var(--red);background:linear-gradient(160deg,rgba(255,90,95,.2),var(--ground2))}
+.tile.bad small{color:var(--red)}
+.qhead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.qtxt{font-size:19px;font-weight:600;margin:10px 0}
+.ctx{background:var(--ground);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:15px;line-height:1.6;max-height:260px;overflow:auto;color:#dcdcf5}
+.opt{display:block;width:100%;text-align:left;background:var(--ground2);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;min-height:50px;font-size:17px}
+.opt b{color:var(--ac);margin-right:8px}
+.opt.right{border-color:var(--green);background:rgba(65,217,155,.14)}
+.opt.wrong{border-color:var(--red);background:rgba(255,90,95,.14)}
+.fig{background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px;margin:8px 0;display:flex;justify-content:center}
+.fig svg{max-width:100%;height:auto;max-height:240px}
+.fig{flex-direction:column;align-items:center;color:#1b1b2f}
+.fig table.dt{border-collapse:collapse;font-size:14px;max-width:100%}
+.fig table.dt caption{font-weight:700;padding:4px 6px;font-size:13px}
+.fig table.dt th,.fig table.dt td{border:1px solid #9aa;padding:5px 8px;text-align:center}
+.fig table.dt th{background:#e8ecf8}
+input[type=text]{width:100%;background:var(--ground);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:18px}
+input.right{border-color:var(--green)}input.wrong{border-color:var(--red)}
+.expl{background:rgba(255,201,64,.1);border-left:4px solid var(--gold);border-radius:10px;padding:10px 12px;margin:10px 0}
+.expl.good{background:rgba(65,217,155,.12);border-color:var(--green)}
+.expl.bad{background:rgba(255,90,95,.12);border-color:var(--red)}
+.gemget{display:flex;align-items:center;gap:12px;background:linear-gradient(160deg,color-mix(in srgb,var(--gc) 25%,var(--surface)),var(--ground2));border:1px solid var(--gc);border-radius:16px;padding:10px 14px;margin:10px 0;box-shadow:0 0 22px -6px var(--gc)}
+.gemget .stone{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#1a1230;flex:none;background:radial-gradient(circle at 30% 28%,#fff,var(--gc) 55%,color-mix(in srgb,var(--gc) 55%,black));box-shadow:0 0 18px -2px var(--gc)}
+.gemget .stone svg{width:26px;height:26px}
+.gemget.pending{opacity:.7;border-style:dashed}
+.nav{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(0deg,var(--ground) 70%,transparent);padding:10px 14px 14px;z-index:20}
+.nav .in{max-width:900px;margin:0 auto;display:flex;gap:8px}
+.nav .btn{flex:1}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl td,.tbl th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;background:var(--surface);border:1px solid var(--gold);border-radius:12px;padding:8px 14px;z-index:60;font-size:15px}
+.chip{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;border:1px solid var(--line);color:var(--muted);vertical-align:middle}
+.chip.fix{border-color:var(--orange);color:var(--orange);background:rgba(255,145,71,.12)}
+.chip.ok{border-color:var(--green);color:var(--green);background:rgba(65,217,155,.12)}
+.chip.strong{border-color:var(--gold);color:var(--gold);background:rgba(255,201,64,.14);box-shadow:0 0 14px -4px rgba(255,201,64,.7)}
+.due{color:var(--gold);font-weight:700;font-size:14px}
+.next{outline:2px dashed var(--gold);outline-offset:3px}
+.nxt{display:inline-block;background:var(--gold);color:#2b1d00;font-weight:800;font-size:12px;border-radius:8px;padding:1px 8px}
+details.recap{background:var(--ground);border:1px solid var(--ac);border-radius:14px;padding:8px 14px;margin:10px 0}
+details.recap summary{cursor:pointer;padding:4px 0;color:var(--ac)}
+details.recap li{margin:6px 0;font-size:16px}
+.sumline{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0}
+.sumline .box{background:var(--ground2);border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:14px;color:var(--muted)}
+.sumline .box b{display:block;font-size:22px;color:var(--ink)}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="wrap" id="app"></div>
+<script src="bit-game-kit.js"></script>
+<script src="common-data.js"></script>
+<script src="data.js"></script>
+<script>
+"use strict";
+// ============================================================
+// Mỏ Đá Thiên Thạch — khung trang ÔN CHẮC (sinh từ production/bit-science-mastery/make-engine.py). Dữ liệu ở common-data.js + data.js (CHANGS, GEMS).
+// Khung lấy từ game Đạo Tràng Ninja (Up English Day 15-16).
+// Lưu: localStorage khoá KEY (mọi truy cập bọc try/catch). Mỗi chặng có `cur` (lượt đang làm) và `hist` (các lượt đã chốt, không ghi đè).
+// ============================================================
+const KEY = "bit.science.mastery.w9.v1";
+const app = document.getElementById("app");
+const K = window.BitKit, Snd = K.Sound, burst = K.makeBurst("fx");
+if (Snd.setTrack) Snd.setTrack("quest");
+const blank = () => ({ gems: {}, ch: {}, timer: true, mode: "exam" });
+let S = (() => { try { const r = localStorage.getItem(KEY); if (r) { const o = JSON.parse(r); if (o && typeof o === "object") return Object.assign(blank(), o); } } catch (e) {} return blank(); })();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function chState(id) { const c = (S.ch[id] = S.ch[id] || { hist: [], cur: null }); if (!c.cur) c.cur = { t: Date.now(), items: {}, used: 0 }; if (!c.hist) c.hist = []; return c; }
+const FIX = {};
+const chOf = id => FIX[id] || CHANGS.find(c => c.id === id);
+const isFix = id => String(id || "").endsWith("~fix");
+const isExam = () => S.mode === "exam" && !isFix(view.id);
+let view = { v: "home" }, armed = false, toastT = null;
+
+// ---------- tiện ích ----------
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const T = s => esc(s).replace(/\n/g, "<br>");
+const fmt = n => String(Math.round(n * 100) / 100).replace(".", ",");
+const dstr = ts => { const d = new Date(ts); return d.getDate() + "/" + (d.getMonth() + 1) + " " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); };
+const norm = s => String(s).toLowerCase().replace(/[’‘`´]/g, "'").replace(/\s+/g, " ").replace(/\s*[.!?]+$/, "").trim();
+const optTxt = o => o.replace(/^[A-F]\.\s+/, "");
+function toast(msg) { document.querySelectorAll(".toast").forEach(e => e.remove()); const d = document.createElement("div"); d.className = "toast"; d.textContent = msg; document.body.appendChild(d); clearTimeout(toastT); toastT = setTimeout(() => d.remove(), 2600); }
+function theme(color) { return `--ac:${color};--bs:${K.btnLedge(color)};--gs:${K.glowShadow(color)}`; }
+function stone(g) { const G = GEMS[g]; return `<span class="stone" style="--gc:${G.color}">${K.icon(G.icon)}</span>`; }
+const altOf = it => it.accept.slice(1).filter(a => /(did|had|would|could|were|was|does|do) not/.test(a) === /(did|had|would|could|were|was|does|do) not/.test(it.accept[0])).slice(0, 4);
+const altHtml = it => { const a = altOf(it); return a.length ? " <span class='meta'>(cũng nhận: " + esc(a.join(" · ")) + ")</span>" : ""; };
+const answerOf = it => it.k === "mc" ? "ABCDEF"[it.c] + ". " + optTxt(it.o[it.c]) : it.accept[0];
+
+// ---------- điểm số ----------
+function totals(ch, cur) {
+  let e = 0, max = 0, done = 0;
+  ch.items.forEach(it => { max += it.max; const r = cur.items[it.id]; if (r && (r.done || r.pend)) done++; if (r && r.done) e += r.e; });
+  return { e, max, done, n: ch.items.length, s10: max ? Math.round(e / max * 1000) / 100 : 0 };
+}
+// Chế độ THI: trả lời chỉ được ghi lại (đổi được), chưa chấm; "Nộp bài" chấm cả chặng một lượt.
+function gradeAll(ch, cur) {
+  let n = 0;
+  ch.items.forEach(it => { const r = cur.items[it.id]; if (!r || r.done || !r.pend) return;
+    r.e = it.k === "mc" ? (r.pick === it.c ? 1 : 0) : (it.accept.some(a => norm(a) === norm(r.val || "")) ? 1 : 0);
+    r.done = true; if (r.e) { r.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1; n++; } });
+  return n;
+}
+function saveFill(v) { const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return; const raw = String(v).trim(); if (raw) { rec.pend = true; rec.val = raw; rec.at = usedOf(chState(ch.id)); } else { rec.pend = false; rec.val = ""; } save(); }
+function award(it, rec) {
+  if (rec.gem || !rec.e) return;
+  rec.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1;
+  Snd.play("coin"); burst(innerWidth / 2, innerHeight * .35, [GEMS[it.g].color, "#fff", "#ffc940"], 55);
+}
+function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = c.cur.items[it.id] || {}); }
+
+// ---------- điều hướng ----------
+function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
+function render(top) { app.innerHTML = view.v === "home" ? vHome() : view.v === "ch" ? vCh() : view.v === "item" ? vItem() : vRes(); if (top) window.scrollTo(0, 0); }
+// ---------- đồng hồ (giờ MỀM: hết giờ vẫn làm tiếp, chỉ ghi nhận "đúng trong giờ"; chỉ chạy khi đang ở màn một câu và chặng chưa xong) ----------
+const mmss = s => { s = Math.abs(Math.round(s)); return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); };
+const limitOf = ch => Math.round((ch.mins || 0) * 60);
+const anyMins = () => CHANGS.some(c => c.mins);
+const clockOn = () => S.timer && view.v === "item" && !!chOf(view.id).mins;
+const usedOf = c => (c.cur && c.cur.used) || 0;
+function clockHtml() {
+  if (!clockOn()) return "";
+  const ch = chOf(view.id), c = chState(ch.id), left = limitOf(ch) - usedOf(c), over = left < 0;
+  return `<span class="clk ${over ? "over" : left <= 60 ? "low" : ""}" id="clk">${K.icon("clock", 2.4)}<span class="t">${over ? "+" + mmss(left) : mmss(left)}</span><small>${over ? "quá giờ" : "/ " + mmss(limitOf(ch))}</small></span>`;
+}
+let warned = {};
+function tickTimer() {
+  if (!clockOn() || document.hidden) return;
+  const ch = chOf(view.id), c = chState(ch.id), t = totals(ch, c.cur); if (t.done >= t.n) return;
+  c.cur.used = usedOf(c) + 1;
+  const left = limitOf(ch) - c.cur.used, wk = ch.id + ":" + c.cur.t;
+  if (left === 60 && !warned[wk + "a"]) { warned[wk + "a"] = 1; toast("Còn 1 phút!"); }
+  if (left === 0 && !warned[wk + "b"]) { warned[wk + "b"] = 1; Snd.play("wrong"); toast("Hết giờ! Làm nốt để ôn — chỉ các câu đúng trong giờ được tính 'đúng giờ'."); }
+  const el = document.getElementById("clk"); if (el) { el.outerHTML = clockHtml(); }
+  if (c.cur.used % 5 === 0) save();
+}
+setInterval(tickTimer, 1000);
+const hdr = (right) => `<div class="top ${clockOn() ? "hasclk" : ""}">${clockHtml()}<div><div class="title">Mỏ Đá Thiên Thạch</div><div class="sub">Science lớp 5CI8 · Week 9 · Revision Unit 3 · Rocks, the rock cycle and soil · ôn chắc từng chặng</div></div><div class="tools">${right || ""}${anyMins() ? `<button class="tog ${S.timer ? "on" : ""}" onclick="S.timer=!S.timer;save();render()">Tính giờ</button>` : ""}<button class="tog on" onclick="S.mode=S.mode==='exam'?'learn':'exam';save();armed=false;render()">${S.mode === "exam" ? "Chế độ: Thi" : "Chế độ: Ôn"}</button><button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+
+
+// ---------- ÔN CHẮC: trạng thái chặng, Vòng Vá, thẻ ôn nhanh ----------
+// Quy tắc (chốt 25/11/2026 — Duyên: "đảm bảo Bit ôn chắc từng bài, từng chặng"):
+//  • Đạt ≥80% một lượt Nộp bài  → ĐÃ THÔNG.  Dưới 80% → CẦN VÁ: bấm "Vòng Vá" làm lại đúng các câu sai (chấm ngay + giải thích); vá hết câu sai → cũng tính ĐÃ THÔNG.
+//  • ĐÃ THÔNG chưa chắc nhớ lâu: làm lại lượt Nộp bài sau ≥2 ngày mà vẫn ≥80% → ⭐ VỮNG (lặp lại cách quãng).
+//  • Không khoá cứng chặng nào (Bit vẫn vào làm tuỳ ý), nhưng trang chủ chỉ ra chặng NÊN LÀM TIẾP.
+const DAY = 864e5, PASS = 8;
+function wrongOf(ch) { const c = chState(ch.id); if (!c.last) return []; const old = c.last.cur, ok = c.vaOk || {}; return ch.items.filter(it => { const r = old.items[it.id]; return !(r && r.done && r.e >= it.max) && !ok[it.id]; }); }
+function statusOf(ch) {
+  const c = chState(ch.id), h = c.hist; if (!h.length) return { k: "new" };
+  const last = h[h.length - 1], fixed = c.fixedAt && c.fixedAt >= last.ts, passOk = last.s10 >= PASS || fixed;
+  const ev = h.filter(x => x.s10 >= PASS).map(x => x.ts); if (c.fixedAt) ev.push(c.fixedAt); ev.sort((a, b) => a - b);
+  let strong = false; for (let i = 0; i < ev.length; i++) for (let j = i + 1; j < ev.length; j++) if (ev[j] - ev[i] >= 2 * DAY && last.s10 >= PASS) strong = true;
+  if (!passOk) return { k: "fix" };
+  if (strong) return { k: "strong" };
+  const base = Math.max(last.s10 >= PASS ? last.ts : 0, fixed ? c.fixedAt : 0);
+  return { k: "ok", due: base + 2 * DAY };
+}
+const CHIP = { new: ["Chưa làm", ""], fix: ["Cần vá", "fix"], ok: ["Đã thông", "ok"], strong: ["⭐ Vững", "strong"] };
+const chipHtml = ch => { const st = statusOf(ch), c = CHIP[st.k]; return `<span class="chip ${c[1]}">${c[0]}</span>`; };
+function nextHint(ch) { const st = statusOf(ch); if (st.k === "ok") return Date.now() >= st.due ? `<div class="due">Đến hạn ôn lại — làm lượt mới (≥80%) để lên ⭐ Vững</div>` : `<div class="meta">Hẹn ôn lại từ ${dstr(st.due)} để lên ⭐ Vững</div>`; if (st.k === "fix") return `<div class="due">Chưa đạt 80% — bấm «Vòng Vá» nhé</div>`; return ""; }
+function recapHtml(ch) { return ch.recap && ch.recap.length ? `<details class="recap" ${chState(ch.id).hist.length ? "" : "open"}><summary><b>Thẻ ôn nhanh — đọc 1 phút trước khi làm</b></summary><ul>${ch.recap.map(t => `<li>${T(t)}</li>`).join("")}</ul></details>` : ""; }
+function startFix(chIds) {
+  const items = []; chIds.forEach(id => { const ch = chOf(id); wrongOf(ch).forEach(it => items.push(Object.assign({}, it, { orig: { c: id, i: it.id } }))); });
+  if (!items.length) { toast("Không còn câu sai nào để vá!"); return; }
+  const fid = chIds.length === 1 ? chIds[0] + "~fix" : "all~fix", base = chOf(chIds[0]);
+  items.forEach((it, i) => { it.n = i + 1; it.id = fid + "-" + (i + 1); });
+  FIX[fid] = { id: fid, name: "Vòng Vá — " + (chIds.length === 1 ? base.short : "toàn bộ câu sai"), short: "Vá", date: "Vòng Vá · chỉ làm lại các câu đã sai (chấm ngay + giải thích)", color: "#ff9147", icon: "flame", blurb: "Làm lại đúng các câu đã sai. Đúng hết = chặng được tính ĐÃ THÔNG.", mins: 0, items, sections: [["Các câu cần vá", 0, items.length]], recap: null };
+  S.ch[fid] = S.ch[fid] || { hist: [], cur: null }; S.ch[fid].cur = null; chState(fid); save(); go("ch", fid);
+}
+function markFixed(ch, cur) {
+  const touched = {}; ch.items.forEach(it => { const r = cur.items[it.id]; if (r && r.done && r.e && it.orig) { const oc = chState(it.orig.c); oc.vaOk = oc.vaOk || {}; oc.vaOk[it.orig.i] = true; touched[it.orig.c] = 1; } });
+  Object.keys(touched).forEach(id => { if (!wrongOf(chOf(id)).length) chState(id).fixedAt = Date.now(); });
+}
+
+// ---------- Trang chủ ----------
+function vHome() {
+  let allHist = [];
+  const firstTodo = CHANGS.find(ch => { const k = statusOf(ch).k; return k === "new" || k === "fix"; });
+  const gates = CHANGS.map(ch => {
+    const c = chState(ch.id), t = totals(ch, c.cur), nw = wrongOf(ch).length;
+    c.hist.forEach((h, i) => allHist.push({ ch, h, i }));
+    const last = c.hist.length ? c.hist[c.hist.length - 1] : null, best = c.hist.reduce((m, h) => Math.max(m, h.s10), 0);
+    return `<div class="gate ${firstTodo === ch ? "next" : ""}" style="${theme(ch.color)}"><div class="ic">${K.icon(ch.icon)}</div><h3>${esc(ch.name)}</h3><div>${chipHtml(ch)} ${firstTodo === ch ? '<span class="nxt">NÊN LÀM TIẾP</span>' : ""}</div><div class="meta">${esc(ch.date)}${S.timer && ch.mins ? " · ⏱ " + mmss(limitOf(ch)) : ""}</div><div style="font-size:15px">${esc(ch.blurb)}</div>
+      <div class="bar"><i style="width:${t.done / t.n * 100}%"></i></div><div class="meta">Lượt đang làm: ${t.done}/${t.n} câu · đúng ${fmt(t.e)}</div>
+      <div class="meta">${last ? `Lượt gần nhất: <b>${fmt(last.s10)}/10</b> · tốt nhất: <b>${fmt(best)}/10</b> (${c.hist.length} lượt)` : "Chưa chốt lượt nào"}</div>
+      ${nextHint(ch)}<button class="btn" onclick="go('ch','${ch.id}')">${t.done ? "Làm tiếp chặng" : "Vào chặng"}</button>${nw && statusOf(ch).k === "fix" ? `<button class="btn ghost sm" onclick="startFix(['${ch.id}'])">Vòng Vá · ${nw} câu</button>` : ""}</div>`;
+  }).join("");
+  allHist.sort((a, b) => a.h.ts - b.h.ts);
+  const gemHtml = Object.keys(GEMS).map(g => { const G = GEMS[g], n = S.gems[g] || 0; return `<div class="gem ${n ? "" : "zero"}" style="--gc:${G.color}">${stone(g)}<b>${esc(G.name)}</b><span class="meta">${n ? "× " + n : "chưa có"}</span></div>`; }).join("");
+  const total = Object.values(S.gems).reduce((a, b) => a + b, 0);
+  const histHtml = allHist.length ? `<table class="tbl"><tr><th>Chặng</th><th>Lần</th><th>Lúc</th><th>Đúng</th><th>/10</th></tr>${allHist.map(x => `<tr><td>${esc(x.ch.short)}</td><td>${x.i + 1}</td><td>${dstr(x.h.ts)}</td><td>${fmt(x.h.e)}/${x.h.max}</td><td><b>${fmt(x.h.s10)}</b></td></tr>`).join("")}</table>` : `<div class="meta">Chưa có lượt nào được chốt. Làm xong (hoặc làm tới đâu cũng được) rồi bấm «Chốt điểm lượt này» ở trong chặng.</div>`;
+  const cnt = k => CHANGS.filter(ch => statusOf(ch).k === k).length, allWrong = CHANGS.filter(ch => wrongOf(ch).length).map(ch => ch.id), nAllWrong = allWrong.reduce((a, id) => a + wrongOf(chOf(id)).length, 0);
+  return hdr() + `<div class="sumline"><div class="box"><b>${cnt("ok") + cnt("strong")}/${CHANGS.length}</b>chặng đã thông</div><div class="box"><b>${cnt("strong")}</b>⭐ vững</div><div class="box"><b>${nAllWrong}</b>câu còn sai (sổ lỗi)</div></div>
+  <div class="meta" style="margin-bottom:8px">Cách ôn chắc: đọc thẻ ôn nhanh → làm chặng (≥80% = Đã thông) → Vòng Vá các câu sai → hẹn làm lại sau 2 ngày để lên ⭐ Vững → cuối cùng đánh Boss.</div>${nAllWrong ? `<button class="btn" id="fixall" style="margin-bottom:10px;background:var(--orange)" onclick="startFix(${JSON.stringify(allWrong).replace(/"/g, "'")})">Vá toàn bộ sổ lỗi (${nAllWrong} câu)</button>` : ""}<div class="gates">${gates}</div>
+  <div class="panel glow" style="${theme("#ffc940")}"><h3 style="font-family:var(--disp);color:var(--gold)">Bộ sưu tập Châu Ngọc (${total})</h3><div class="meta" style="margin:4px 0 10px">Trả lời đúng một câu → nhận một Châu Ngọc hợp với kiểu câu đó (tỉnh táo, cẩn thận, kiên nhẫn, sáng tạo, bền chí).</div><div class="gems">${gemHtml}</div></div>
+  <div class="panel"><h3 style="font-family:var(--disp);color:var(--gold)">Điểm từng lần làm</h3>${histHtml}<button class="btn ghost sm" style="margin-top:10px" onclick="copyAll()">Sao chép toàn bộ kết quả</button></div>`;
+}
+
+// ---------- Danh sách câu trong chặng ----------
+function vCh() {
+  const ch = chOf(view.id), c = chState(ch.id), t = totals(ch, c.cur);
+  const secs = ch.sections.map(([name, a, b]) => `<div class="sec">${esc(name)}</div><div class="tiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; const pd = !d && r && r.pend; return `<button class="tile ${d ? (r.e ? "done" : "bad") : pd ? "pend" : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (r.e ? "đúng" : "sai") : pd ? "đã làm" : it.k === "mc" ? "chọn" : "gõ"}</small></button>`; }).join("")}</div>`).join("");
+  const hist = c.hist.length ? `<div class="hist">${c.hist.map((h, i) => `<div>Lần ${i + 1} · ${dstr(h.ts)} · đúng ${fmt(h.e)}/${h.max} = <b>${fmt(h.s10)}/10</b> (${h.done}/${h.total} câu)</div>`).join("")}</div>` : `<div class="meta">Chưa có lượt nào được chốt.</div>`;
+  return hdr(`<button class="tog" onclick="go('home')">← Trang chủ</button>`) + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac);font-size:24px">${esc(ch.name)}</h2><div class="meta">${esc(ch.date)}</div><p>${esc(ch.blurb)}</p>${isFix(ch.id) ? "" : `<div>${chipHtml(ch)}</div>${nextHint(ch)}`}${recapHtml(ch)}${S.timer && ch.mins ? `<div class="meta">⏱ Giờ quy định: <b>${mmss(limitOf(ch))}</b> (${ch.items.length} câu) · đã dùng lượt này: ${mmss(usedOf(c))}. Giờ chỉ chạy khi đang ở màn một câu; hết giờ vẫn làm tiếp được.</div>` : ""}
+    <div class="bar"><i style="width:${t.done / t.n * 100}%"></i></div><div style="margin-top:6px">Lượt này: đã làm <b>${t.done}/${t.n}</b> câu${isExam() ? " · <span class='meta'>Chế độ Thi: chưa chấm cho tới khi nộp bài</span>" : ` · đúng <b>${fmt(t.e)}</b>${t.done ? ` = <b>${fmt(t.s10)}/10</b>` : ""}`}</div>${hist}</div>
+    ${secs}
+    <div class="panel" style="margin-top:18px">${!isFix(ch.id) && wrongOf(ch).length ? `<button class="btn big" style="background:var(--orange);margin:0 0 10px" onclick="startFix(['${ch.id}'])">Vòng Vá — làm lại ${wrongOf(ch).length} câu đã sai</button>` : ""}<div class="meta">Nộp bài = chấm cả chặng một lượt (hiện đúng/sai + đáp án từng câu), ghi vào lịch sử rồi mở lượt mới (lịch sử không bị ghi đè). Câu chưa làm tính 0 điểm.</div>
+    <button class="btn big" onclick="finishAttempt('${ch.id}')">${armed ? "Chắc chắn? Bấm lần nữa để nộp" + (t.done < t.n ? " (còn " + (t.n - t.done) + " câu chưa làm)" : "") : "Nộp bài & chấm"}</button></div></div>`;
+}
+
+// ---------- Màn một câu ----------
+function vItem() {
+  const ch = chOf(view.id), it = ch.items[view.i], rec = recOf(ch, it), sec = ch.sections.find(s => view.i >= s[1] && view.i < s[2]);
+  const src = it.src === "own" ? `<span class="badge ai">Câu mới (vault soạn thêm để ôn chắc — kiến thức chuẩn)</span>` : it.src === "sug" ? `<span class="badge ai">Đề của phiếu · đáp án vault suy (cô chưa có dấu/đáp án)</span>` : `<span class="badge ok">Giống hệt phiếu · đáp án theo phiếu cô chấm</span>`;
+  const G = GEMS[it.g];
+  const gemBox = rec.done && rec.e ? `<div class="gemget" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">Nhận Châu Ngọc ${esc(G.name)}</b><div class="meta">${esc(G.why)}</div></div></div>` : `<div class="gemget pending" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">${rec.done ? "Câu này chưa được ngọc — làm lại ở lượt sau nhé" : "Trả lời đúng → Châu Ngọc " + esc(G.name)}</b><div class="meta">${esc(G.why)}</div></div></div>`;
+  const EX = isExam() && !rec.done, gemShow = EX ? "" : gemBox;
+  let body = "";
+  if (it.k === "mc") {
+    body = it.o.map((o, i) => { let cl = ""; if (rec.done) cl = i === it.c ? "right" : i === rec.pick ? "wrong" : ""; else if (rec.pend && rec.pick === i) cl = "sel"; return `<button class="opt ${cl}" ${rec.done ? "disabled" : ""} onclick="answerMC(${i})"><b>${"ABCDEF"[i]}</b>${T(optTxt(o))}</button>`; }).join("");
+    if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng — đáp án là " + "ABCDEF"[it.c] + "."}</b><br>${T(it.why)}</div>`;
+  } else {
+    const cl = rec.done ? (rec.e ? "right" : "wrong") : "";
+    body = `${it.hint ? `<div class="meta">${esc(it.hint)}</div>` : ""}<input type="text" id="fi" class="${cl}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ đáp án bằng tiếng Anh" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} oninput="saveFill(this.value)" onkeydown="if(event.key==='Enter')answerFill()">
+      ${rec.done ? "" : `<button class="btn big" onclick="answerFill()">${EX ? "Lưu & câu tiếp" : "Kiểm tra"}</button>`}`;
+    if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng."}</b> Đáp án: <b>${esc(it.accept[0])}</b>${altHtml(it)}<br>${T(it.why)}</div>`;
+  }
+  const last = view.i === ch.items.length - 1;
+  return hdr(`<button class="tog" onclick="go('ch','${ch.id}')">← Danh sách</button>`) + `<div style="${theme(ch.color)}"><div class="panel glow">
+    <div class="qhead"><b style="color:var(--ac)">${esc(ch.short)} · câu ${it.n}/${ch.items.length}</b><span class="meta">${esc(sec ? sec[0] : "")}</span></div>
+    ${it.ref && !EX ? `<div class="meta">${esc(it.ref)}</div>` : ""}${EX ? `<div class="meta">${rec.pend ? "✔ Đã lưu đáp án — chưa chấm, đổi được tới khi nộp bài." : "Chế độ Thi: làm hết rồi nộp bài mới chấm."}</div>` : ""}<div style="margin-top:4px">${src}</div>
+    ${it.ctx ? `<div class="ctx">${T(it.ctx)}</div>` : ""}<div class="qtxt">${T(it.q)}</div>${it.svg ? `<div class="fig">${it.svg}</div>` : ""}${body}${gemShow}</div></div>
+    <div class="nav" style="${theme(ch.color)}"><div class="in"><button class="btn ghost" ${view.i ? "" : "disabled"} onclick="go('item','${ch.id}',${view.i - 1})">← Câu trước</button><button class="btn" onclick="${last ? `go('ch','${ch.id}')` : `go('item','${ch.id}',${view.i + 1})`}">${last ? (EX ? "Danh sách & nộp bài" : "Về danh sách") : "Câu tiếp →"}</button></div></div>`;
+}
+
+// ---------- hành động trong một câu ----------
+function cur() { const ch = chOf(view.id); return [ch, ch.items[view.i]]; }
+function answerMC(i) {
+  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  if (isExam()) { rec.pend = true; rec.pick = i; rec.at = usedOf(chState(ch.id)); save(); render(); return; }
+  rec.done = true; rec.at = usedOf(chState(ch.id)); rec.pick = i; rec.e = i === it.c ? 1 : 0; Snd.play(rec.e ? "right" : "wrong"); award(it, rec); save(); render();
+}
+function answerFill() {
+  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  const raw = (document.getElementById("fi").value || "").trim(); if (!raw) { toast("Gõ đáp án trước đã nhé"); return; }
+  if (isExam()) { rec.pend = true; rec.val = raw; rec.at = usedOf(chState(ch.id)); save(); if (view.i < ch.items.length - 1) go("item", ch.id, view.i + 1); else render(); return; }
+  const ok = it.accept.some(a => norm(a) === norm(raw));
+  rec.done = true; rec.at = usedOf(chState(ch.id)); rec.val = raw; rec.e = ok ? 1 : 0; Snd.play(ok ? "right" : "wrong"); award(it, rec); save(); render();
+}
+
+// ---------- chốt lượt ----------
+function finishAttempt(id) {
+  const ch = chOf(id), c = chState(id);
+  if (!armed) { armed = true; render(); return; }
+  gradeAll(ch, c.cur); const t = totals(ch, c.cur);
+  const s10all = t.n ? Math.round(t.e / t.n * 1000) / 100 : 0;   // chấm trên TOÀN BỘ câu của chặng (câu chưa làm = 0)
+  const rec = { ts: Date.now(), e: Math.round(t.e * 100) / 100, max: t.n, s10: s10all, done: t.done, total: t.n, items: {} };
+  if (S.timer && ch.mins) { const lim = limitOf(ch); let eIn = 0; ch.items.forEach(it => { const r = c.cur.items[it.id]; if (r && r.done && r.e && (r.at || 0) <= lim) eIn += r.e; }); Object.assign(rec, { used: usedOf(c), limit: lim, eIn, s10In: t.n ? Math.round(eIn / t.n * 1000) / 100 : 0 }); }
+  ch.items.forEach(it => { const r = c.cur.items[it.id]; rec.items[it.id] = r && r.done ? r.e : null; });
+  c.hist.push(rec); c.last = { cur: c.cur, rec }; if (isFix(id)) markFixed(ch, c.cur); else c.vaOk = {}; c.cur = null; chState(id); save();
+  Snd.play(s10all >= 8 ? "level" : "done"); if (s10all >= 8) burst(innerWidth / 2, innerHeight * .3, ["#41d99b", "#ffc940", "#3fa7f5", "#fff"], 90);
+  view = { v: "res", id }; armed = false; render(true);
+}
+function vRes() {
+  const ch = chOf(view.id), c = chState(ch.id), rec = c.hist[c.hist.length - 1], old = c.last ? c.last.cur : { items: {} };
+  const rows = ch.sections.map(([name, a, b]) => { let e = 0, mx = 0; ch.items.slice(a, b).forEach(it => { mx += it.max; const r = old.items[it.id]; if (r && r.done) e += r.e; }); return `<tr><td>${esc(name)}</td><td><b>${fmt(e)}</b>/${mx}</td></tr>`; }).join("");
+  const redo = ch.items.filter(it => { const r = old.items[it.id]; return !r || !r.done || r.e < it.max; });
+  const gemsGot = {}; ch.items.forEach(it => { const r = old.items[it.id]; if (r && r.gem) gemsGot[r.gem] = (gemsGot[r.gem] || 0) + 1; });
+  return hdr() + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac)">Lượt ${c.hist.length} — ${esc(ch.short)}</h2>
+    <div style="font-size:30px;font-weight:800;margin:6px 0">đúng ${fmt(rec.e)}/${rec.max} = <span style="color:var(--gold)">${fmt(rec.s10)}/10</span></div><div class="meta">Làm ${rec.done}/${rec.total} câu</div>${rec.limit ? `<div style="margin-top:6px">⏱ Dùng <b>${mmss(rec.used)}</b> / ${mmss(rec.limit)} · <b>đúng trong giờ: ${fmt(rec.eIn)}/${rec.max} = <span style="color:var(--gold)">${fmt(rec.s10In)}/10</span></b>${rec.used > rec.limit ? " <span class='meta'>(quá giờ " + mmss(rec.used - rec.limit) + ")</span>" : ""}</div>` : ""}
+    <table class="tbl" style="margin-top:8px">${rows}</table>
+    <div class="sec">Châu Ngọc lượt này</div><div class="gems">${Object.keys(gemsGot).map(g => `<div class="gem" style="--gc:${GEMS[g].color}">${stone(g)}<b>${esc(GEMS[g].name)}</b><span class="meta">× ${gemsGot[g]}</span></div>`).join("") || '<div class="meta">Chưa có</div>'}</div>
+    <div class="sec">Chấm từng câu (bấm để mở)</div>${ch.items.map(it => { const r = old.items[it.id], st = !r || !r.done ? "chưa làm" : r.e ? "đúng" : "sai", mine = !r || !r.done ? "—" : it.k === "mc" ? (it.o[r.pick] !== undefined ? optTxt(it.o[r.pick]) : "—") : (r.val || "—"); return `<details class="rv ${st === "đúng" ? "ok" : "no"}" ${st === "đúng" ? "" : "open"}><summary>Câu ${it.n} · <b>${st}</b></summary><div class="qtxt" style="font-size:15px">${T(it.q)}</div>${it.svg ? `<div class="fig">${it.svg}</div>` : ""}<div>Bit chọn/gõ: <b>${esc(mine)}</b></div><div>Đáp án: <b>${esc(it.k === "mc" ? optTxt(it.o[it.c]) : it.accept[0])}</b></div><div class="expl ${st === "đúng" ? "good" : "bad"}">${T(it.why)}</div><div class="meta">${esc(it.ref || "")}</div></details>`; }).join("")}
+    <div class="sec">Nên làm lại / xem lại</div>${redo.length ? `<div class="meta">${redo.map(it => `Câu ${it.n}`).join(" · ")}</div>` : "<div>Không có — đúng hết cả chặng!</div>"}
+    ${isFix(ch.id) ? (() => { const ids = ch.id === "all~fix" ? CHANGS.map(x => x.id) : [ch.id.replace("~fix", "")], left = ids.reduce((a, id) => a + wrongOf(chOf(id)).length, 0); return left ? `<div class="expl bad"><b>Còn ${left} câu chưa vá được.</b> Đọc lại lời giải rồi vá tiếp nhé.</div><button class="btn big" style="background:var(--orange)" onclick="startFix(${JSON.stringify(ids).replace(/"/g, "'")})">Vá tiếp ${left} câu còn sai</button>` : `<div class="expl good"><b>Đã vá hết lỗi — chặng được tính ĐÃ THÔNG.</b> Hẹn làm lại lượt Nộp bài sau 2 ngày để lên ⭐ Vững.</div>`; })() : (rec.s10 >= PASS ? `<div class="expl good"><b>Đạt ${fmt(rec.s10)}/10 (≥8) → ĐÃ THÔNG chặng này.</b> Hẹn làm lại sau 2 ngày (vẫn ≥8) để lên ⭐ Vững.</div>` : `<div class="expl bad"><b>${fmt(rec.s10)}/10 — chưa tới 8.</b> Bấm «Vòng Vá» để làm lại đúng các câu sai; vá hết là được tính ĐÃ THÔNG.</div>`) + (redo.length ? `<button class="btn big" style="background:var(--orange)" onclick="startFix(['${ch.id}'])">Vòng Vá — ${redo.length} câu</button>` : "")}
+    <div class="row" style="margin-top:14px"><button class="btn" onclick="copyAttempt('${ch.id}')">Sao chép kết quả</button>${isFix(ch.id) ? "" : `<button class="btn ghost" onclick="go('ch','${ch.id}')">Làm lượt mới</button>`}<button class="btn ghost" onclick="go('home')">Trang chủ</button></div></div></div>`;
+}
+
+// ---------- sao chép kết quả (dán vào chat để vault ghi nhận) ----------
+function attemptText(ch, rec) {
+  let s = `${ch.name} — lượt ${dstr(rec.ts)}: đúng ${fmt(rec.e)}/${rec.max} = ${fmt(rec.s10)}/10 (làm ${rec.done}/${rec.total} câu)` + (rec.limit ? ` · dùng ${mmss(rec.used)}/${mmss(rec.limit)} · đúng trong giờ ${fmt(rec.eIn)}/${rec.max} = ${fmt(rec.s10In)}/10` : "") + "\n";
+  ch.items.forEach(it => { const v = rec.items[it.id]; if (v === null || v === undefined) s += `  Câu ${it.n}: chưa làm\n`; else if (v < it.max) s += `  Câu ${it.n} (${it.ref || ""}): SAI — đáp án ${answerOf(it)}\n`; });
+  return s;
+}
+function copyAttempt(id) { const ch = chOf(id), c = chState(id); copyText("MO DA THIEN THACH — kết quả\n" + attemptText(ch, c.hist[c.hist.length - 1]) + gemLine()); }
+function gemLine() { return "Châu Ngọc tích luỹ: " + Object.keys(GEMS).map(g => GEMS[g].name + " " + (S.gems[g] || 0)).join(", ") + "\n"; }
+function copyAll() {
+  let s = "MO DA THIEN THACH — toàn bộ kết quả\n";
+  CHANGS.forEach(ch => { const c = chState(ch.id); s += `\n[${ch.name}]\n`; if (!c.hist.length) s += "  (chưa chốt lượt nào)\n"; c.hist.forEach((h, i) => { s += `Lần ${i + 1}: ` + attemptText(ch, h); }); });
+  copyText(s + "\n" + gemLine());
+}
+function copyText(txt) {
+  const fall = () => { const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} ta.remove(); toast(ok ? "Đã sao chép — dán vào chat nhé" : "Không sao chép được, hãy chụp màn hình"); };
+  try { navigator.clipboard.writeText(txt).then(() => toast("Đã sao chép — dán vào chat nhé"), fall); } catch (e) { fall(); }
+}
+
+// ---------- khởi động ----------
+document.body.style.background = K.spaceGlowBg([K.PALETTE.blue || K.PALETTE.green, K.PALETTE.gold]);
+document.body.style.backgroundAttachment = "fixed";
+render(true);
+</script>
+</body>
+</html>

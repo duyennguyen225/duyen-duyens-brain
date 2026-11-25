@@ -94,3 +94,11 @@ Duyên báo cập nhật folder `Math/Week 11_Revision Unit 4&9` (4 ảnh IMG_17
 ## [2026-11-25] production | Bool Math tuần 11: game "Sở Thú Biểu Đồ" (5 chặng, 83 câu)
 
 Duyên yêu cầu dựng game sau ingest phiếu Statistics 25/30. Khung `bool-math-tuan9` → `production/bool-math-tuan11/`: C1–C2 y hệt phiếu, C3 Venn số cạnh + and/or/NOT (nhắm lỗi Q5), C4 biểu đồ đề mới, C5 tổng hợp (Venn đổi điều kiện có vùng ngoài). Kiểm máy mới trong `check-data.js` (cnt/sel/place/gcount); `real-test.js` 16/16; sửa lỗi hiển thị 2 SVG đặt cạnh nhau (hàm `stack`) và tiêu đề hàng Carroll bị cắt. Artifact `RzZyWRJfoZm2qgczHsoRoj`, thêm `artifacts.json`. Chưa thử trên máy Bool.
+
+## [2026-11-25] ingest | Bit Science 5CI8: Week 9 (Revision Unit 3) + Week 11 Booklet + First Term Test Reviewer
+
+Duyên báo cập nhật 3 folder trong `Bit/5CI8_Science`. Đọc 27 ảnh (6 + 13 + 8), copy vào `raw/bit/assets/2026-11-25-science-w9-w11/`, chép phiếu vào snapshot `raw/bit/2026-11-25-science-w9-w11-booklet-reviewer-drive-snapshot.md`, trang `wiki/cong-viec/bit-science-5ci8-tuan-9-11-on-chac-tien-do-va-game.md`. Điểm: Week 9 ô góc 45,5/56 nhưng điểm trừ ra 49,5 (chưa khớp); Booklet bìa 69,5/80; **Reviewer 22,5/30 chưa tới mốc 24**. `Week 12/Revision Unit 2` còn trống → chưa ingest.
+
+## [2026-11-25] production | 3 game Science "ôn chắc": Mỏ Đá Thiên Thạch · Tàu Cẩm Nang Tinh Vân · Trạm Y Tế Vũ Trụ
+
+Mỗi bài một game (91 + 160 + 62 câu). Khung mới `production/bit-science-mastery/`: thẻ ôn nhanh, Đã thông ≥8/10, Vòng Vá câu sai, sổ lỗi, hẹn ôn lại 2 ngày → ⭐ Vững, Boss tổng hợp. check-data khớp 100% khoá chép riêng từ ảnh; real-test 32/32 mỗi game; sửa lỗi phân bố đáp án dồn một vị trí. Tầng 3: skill `game-hoa-bai-hoc` thêm mục khung ôn chắc. artifacts.json +3 dòng. Link ở wiki trang trên và `ban-giao.md`.
