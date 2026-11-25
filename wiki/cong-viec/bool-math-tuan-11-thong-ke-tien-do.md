@@ -20,6 +20,13 @@ Nguồn: [snapshot](../../raw/bool/2026-11-25-math-w11-revision-unit4-9-drive-sn
 3. **and / or / NOT**: and = vùng giao, or = cả hai vòng (hợp), NOT = ngoài vòng đó. Chưa vững chữ **or** (đáp án 6 = tất cả 6 hình, vì hình nào cũng "ít hơn 6 cạnh" hoặc "chẵn").
 Điểm mạnh: Carroll 2 điều kiện (Q1, Q2) đúng hết, tally/pictogram/block graph đọc và so sánh (more/fewer/most/total) đúng 100% → W6 từng mất 0.5 ở Carroll nay đã vá.
 
+## Game "Sở Thú Biểu Đồ" (25/11/2026, riêng tư, cần Share) — https://claude.ai/artifact/RzZyWRJfoZm2qgczHsoRoj
+Code `production/bool-math-tuan11/` (khung từ `bool-math-tuan9`). **5 chặng, 83 câu**:
+- **C1 Cổng Sở Thú (15)** y hệt phiếu Q1–Q4 · **C2 Ao Venn & Chuồng Thú (17)** y hệt Q5–Q7 (Q5 đếm a–d theo đáp án cô sửa: 4, 2, 2, 6).
+- **C3 Cầu Venn Số Cạnh (18, đề mới nhắm lỗi)**: số cạnh chẵn/lẻ (6 câu), đặt đúng vùng Venn (4, có hexagon), đếm and/or/NOT trên Venn đã xếp (6), nghĩa của and/or (2).
+- **C4 Rừng Biểu Đồ (17)**: Carroll số + hình, tally, pictogram, block graph, đề mới. **C5 Đỉnh Thống Kê (16)**: Venn đổi điều kiện (More than 4 / Odd, có hình NGOÀI hai vòng), Venn số, pictogram nhiều bước.
+- Kiểm máy: `check-data.js` (đếm theo điều kiện `cnt`, chọn số `sel`, vùng Venn `place`, đếm hình lưới `gcount`, bảng số cạnh độc lập) khớp 100%; `real-test.js` 16/16 OK; đã xem ảnh chụp hình.
+**Vault tự dựng/suy**: hình lưới Q3 dựng lại từ bảng 6·8·9 (tổng 23), số cột block graph Q7 suy từ 4 đáp án cô chấm; đáp án Q5d = 6 theo phép tính; các chặng 3–5 là đề mới vault tự tính. Bool chưa chơi, chưa thử trên máy Bool.
+
 ## Việc còn mở
-- **Chưa dựng game** (Duyên chưa yêu cầu). Nếu dựng: ≥5 câu mỗi lỗi ở trên (Venn số cạnh, and/or/NOT, chẵn/lẻ số cạnh), chặng ≤20 câu, hình SVG vẽ lại, đề mới đổi bộ hình/điều kiện (vd "have a right angle" vs "even sides" — chỉ nếu sách Unit 9 có).
 - Sách Cam Unit 9 chưa đối chiếu; 3 mảng HK1 chưa có dữ liệu: Hình 3D, đối xứng, phân số.

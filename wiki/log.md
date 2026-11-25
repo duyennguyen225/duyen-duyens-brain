@@ -91,3 +91,6 @@ Duyên nhờ bảng thấy ngay game nào còn thiếu cho Bit/Bool. AI dựng S
 
 Duyên báo cập nhật folder `Math/Week 11_Revision Unit 4&9` (4 ảnh IMG_1773–1776, mới, đủ trang). Đọc từng câu: đúng hết Carroll (Q1–2), tally, pictogram, block graph; **Q5 Venn (fewer than 6 sides × even number of sides) 3/8** — sai a, b, c, d và đặt hexagon sai vùng. Tạo snapshot `raw/bool/2026-11-25-math-w11-revision-unit4-9-drive-snapshot.md` và trang `wiki/cong-viec/bool-math-tuan-11-thong-ke-tien-do.md`; cập nhật hub Bool, index công việc, bảng kết quả. Chưa dựng game (chờ Duyên). Lưu ý: nét đỏ của cô ở Q5d khó đọc (4 hay 6), vault dùng phép tính 6.
 
+## [2026-11-25] production | Bool Math tuần 11: game "Sở Thú Biểu Đồ" (5 chặng, 83 câu)
+
+Duyên yêu cầu dựng game sau ingest phiếu Statistics 25/30. Khung `bool-math-tuan9` → `production/bool-math-tuan11/`: C1–C2 y hệt phiếu, C3 Venn số cạnh + and/or/NOT (nhắm lỗi Q5), C4 biểu đồ đề mới, C5 tổng hợp (Venn đổi điều kiện có vùng ngoài). Kiểm máy mới trong `check-data.js` (cnt/sel/place/gcount); `real-test.js` 16/16; sửa lỗi hiển thị 2 SVG đặt cạnh nhau (hàm `stack`) và tiêu đề hàng Carroll bị cắt. Artifact `RzZyWRJfoZm2qgczHsoRoj`, thêm `artifacts.json`. Chưa thử trên máy Bool.
