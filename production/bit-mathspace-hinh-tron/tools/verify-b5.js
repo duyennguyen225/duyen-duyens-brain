@@ -2,7 +2,7 @@
 // Chạy: node tools/verify-b5.js
 const fs = require("fs"), path = require("path");
 const rd = f => fs.readFileSync(path.join(__dirname, "..", f), "utf8");
-eval(rd("data-cd3.js") + ";" + rd("data-cd3-b34.js") + ";" + rd("data-cd3-b5.js") + ";globalThis.CH=CHANGS;");
+eval(rd("data-core.js") + ";" + rd("data-b5.js") + ";globalThis.CH=CHANGS;");
 let bad = 0, n = 0;
 const ev = e => {
   let t = e.replace(/\s+/g, " ").replace(/−/g, "-").replace(/×/g, "*").replace(/ : /g, " / ").replace(/(\d) ?: ?(\d)/g, "$1/$2");

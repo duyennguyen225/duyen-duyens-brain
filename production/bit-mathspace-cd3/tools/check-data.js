@@ -1,6 +1,6 @@
 // Kiểm tra dữ liệu: tổng barem = điểm bài, điểm trong hình tồn tại, gem hợp lệ. Chạy: node tools/check-data.js
 const fs = require("fs"), path = require("path");
-eval(fs.readFileSync(path.join(__dirname, "..", "data-cd3.js"), "utf8") + ";" + fs.readFileSync(path.join(__dirname, "..", "data-cd3-b34.js"), "utf8") + ";" + fs.readFileSync(path.join(__dirname, "..", "data-cd3-b5.js"), "utf8") + ";globalThis.CH=CHANGS;globalThis.G=GEMS;");
+eval(fs.readFileSync(path.join(__dirname, "..", "data-cd3.js"), "utf8") + ";" + fs.readFileSync(path.join(__dirname, "..", "data-cd3-b34.js"), "utf8") + ";globalThis.CH=CHANGS;globalThis.G=GEMS;");
 let bad = 0;
 for (const c of CH) {
   let tot = 0;

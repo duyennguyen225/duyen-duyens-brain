@@ -4,7 +4,7 @@
 const { spawn } = require('child_process'); const fs = require('fs'); const path = require('path'); const os = require('os');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'cd3-'));
 const here = path.resolve(__dirname, '..');
-['index.html', 'data-cd3.js', 'data-cd3-b34.js', 'data-cd3-b5.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
+['index.html', 'data-cd3.js', 'data-cd3-b34.js'].forEach(f => fs.copyFileSync(path.join(here, f), path.join(tmp, f)));
 fs.copyFileSync(path.join(here, '..', 'bit-game-kit.js'), path.join(tmp, 'bit-game-kit.js'));
 const chrome = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const url = 'file:///' + path.join(tmp, 'index.html').replace(/\\/g, '/');
@@ -25,7 +25,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const load = async () => { await send('Page.navigate', { url }); await sleep(900); };
   await load(); await ev('localStorage.clear()'); await load();
   const out = []; const ok = (name, cond, extra) => { out.push((cond ? 'OK   ' : 'FAIL ') + name + (extra ? ' — ' + extra : '')); };
-  ok('home: 13 cổng', (await ev(`document.querySelectorAll('.gate').length`)) === 13);
+  ok('home: 9 cổng', (await ev(`document.querySelectorAll('.gate').length`)) === 9);
   ok('home: 7 Châu Ngọc', (await ev(`document.querySelectorAll('.gem').length`)) === 7);
   ok('không tràn ngang', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
   await shot('cd3-home.png');
@@ -43,7 +43,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   ok('fill: sai đơn vị cm vs cm²', await ev(`(()=>{const ch=chOf('b1'),i=ch.items.findIndex(x=>x.k==='fill'&&x.u==='cm2');S.ch={};view={v:'item',id:'b1',i};render();document.getElementById('fi').value='270 cm';answerFill();return chState('b1').cur.items[ch.items[i].id].e===0})()`));
   // chạy trọn từng chặng
   await load(); await ev('localStorage.clear()'); await load();
-  for (const cid of ['b1', 'b1k', 'b2', 'b3', 'tc1', 'tc2', 'ht1', 'ht2', 'ht3', 'hn1', 'hn2', 'hn3', 'ht4']) {
+  for (const cid of ['b1', 'b1k', 'b2', 'b3', 'tc1', 'tc2', 'ht1', 'ht2', 'ht3']) {
     const info = await ev(`(()=>{const ch=chOf('${cid}');let nMC=0,nF=0,nE=0;
       ch.items.forEach((it,i)=>{view={v:'item',id:ch.id,i};render();
         if(it.k==='mc'){answerMC(i%2?it.c:(it.c+1)%it.o.length);nMC++;}
@@ -66,15 +66,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     out.push('  hist ' + h);
     ok('  lượt mới trống sau chốt', await ev(`Object.keys(chState('${cid}').cur.items).length===0`));
   }
-  // gd: đúng đủ → điểm tối đa; sai bước 1 → trừ 1
-  const gdt = await ev(`(()=>{delete S.ch['hn1'];const ch=chOf('hn1'),i=ch.items.findIndex(x=>x.k==='gd'),it=ch.items[i];view={v:'item',id:'hn1',i};render();
-    const out=[];it.steps.forEach((sp,k)=>{document.getElementById('gi').value=k===0?'999 cm':String(sp.n).replace('.',',')+' '+unitTxt(sp.u);answerGd();});
-    const r=chState('hn1').cur.items[it.id];return JSON.stringify({done:r.done,e:r.e,max:it.max,html:document.querySelector('.model')?1:0})})()`);
-  out.push('gd 1 bước sai: ' + gdt); ok('gd: sai 1 bước trừ đúng 1 điểm + có bài giải mẫu', /"e":1,"max":2,"html":1/.test(gdt) || (JSON.parse(gdt).e === JSON.parse(gdt).max - 1 && JSON.parse(gdt).html === 1));
-  // dữ liệu đáp số fill khác số thứ tự (lỗi it.n đè v đã sửa 26/11)
-  ok('fill: đáp số không bị đè bởi số thứ tự', await ev(`CHANGS.every(c=>c.items.filter(x=>x.k==='fill').every(x=>typeof x.v==='number'&&x.v!==undefined))`));
   // bản in
-  for (const [cid, a] of [['hn1', 0], ['hn1', 1], ['ht4', 0], ['b1', 1]]) {
+  for (const [cid, a] of [['ht1', 0], ['ht1', 1], ['ht3', 0], ['b1', 1]]) {
     await send('Page.navigate', { url: url + '?print=' + cid + (a ? '&ans=1' : '') }); await sleep(900);
     const pv = await ev(`JSON.stringify({pi:document.querySelectorAll('.pv .pi').length,sc:document.querySelectorAll('.pv .sc').length,ready:!!window.__printReady,items:CHANGS.find(c=>c.id==='${cid}').items.length,w:document.documentElement.scrollWidth})`);
     out.push('print ' + cid + (a ? ' đáp án ' : ' đề ') + pv); const o = JSON.parse(pv); ok('print ' + cid + (a ? ' ans' : '') + ': đủ câu', o.ready && o.pi === o.items);
@@ -90,11 +83,6 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   await ev(`view={v:'item',id:'b3',i:7};render(true)`); await shot('cd3-b3-essay.png');
   await ev(`view={v:'item',id:'b2',i:19};render(true);showAns();tick(0,true);tick(1,true);window.scrollTo(0,document.body.scrollHeight)`); await sleep(300); await shot('cd3-essay-b2.png');
   for (const [c, i] of [['b1k', 5], ['tc1', 4], ['tc1', 12], ['ht1', 10], ['ht2', 14], ['ht3', 8]]) { await ev(`view={v:'item',id:'${c}',i:${i}};render(true)`); await shot('cd3-' + c + '-' + (i + 1) + '.png'); }
-  await ev(`delete S.ch['hn1'];view={v:'item',id:'hn1',i:12};render(true);['25 cm','1962,5 cm2','1962,5 : 100'].forEach(v=>{document.getElementById('gi').value=v;answerGd();});`); await sleep(200);
-  await shot('cd3-hn1-gd-mid.png');
-  await ev(`['0,3925 m2','66725 dong'].forEach(v=>{if(document.getElementById('gi')){document.getElementById('gi').value=v;answerGd();}});window.scrollTo(0,document.body.scrollHeight)`); await sleep(200);
-  await shot('cd3-hn1-gd-done.png');
-  await ev(`view={v:'ch',id:'hn1'};render(true);window.scrollTo(0,document.body.scrollHeight)`); await shot('cd3-hn1-ch-pdf.png');
   ok('nhạc: track quest', (await ev(`Snd.track`)) === 'quest');
   await ev(`Snd.toggleMusic()`); await sleep(2500);
   ok('nhạc: chạy 2,5s không lỗi', await ev(`Snd.musicOn`));

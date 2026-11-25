@@ -119,3 +119,7 @@ Folder `Buổi 5_20112026` (phẳng, không Doc nhận xét): 2 PDF MathX (giáo
 ## [2026-11-26] production | Tinh Vân Tam Giác v4: 4 chặng + bài giải theo bước + PDF in làm bổ
 
 Cùng link https://claude.ai/artifact/CW8xVVYXhFwUoPTN9Yaajm: chặng `hn1` (cô cầm tay), `hn2` (tự trình bày), `hn3` (đề mới nhắm lỗi Bit), `ht4` (BTVN buổi 4). Kiểu câu mới `gd` (từng bước theo cách cô viết) + nút tải PDF (26 file A4, `tools/make-pdf.js`). **Tìm & sửa lỗi cũ**: đáp số câu «điền» bị `it.n = i+1` ghi đè (game cũ chấm theo số thứ tự câu) → trường `v`; hiển thị làm tròn 3,7994→3,8 → `num()`. Tầng 3: skill `mathspace-ingest-buoi` mục 7.
+
+## [2026-11-26] production | Tách buổi 5 thành game mới «Hành Tinh Tròn» (level 2); game cũ về 9 chặng
+
+Duyên phản đối việc nối vào game cũ (game dài mãi → Bit chán; game cũ có thể đã có kết quả). Game mới https://claude.ai/artifact/7yszdTikFcNpy1xxPqmGmv (4 chặng 59 câu, khung «Lên trình: LEVEL 2»); game cũ v5 = 9 chặng + sửa lỗi + PDF. Skill `mathspace-ingest-buoi` mục 8, memory `feedback-add-not-modify-game`.

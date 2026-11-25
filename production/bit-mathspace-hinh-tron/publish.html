@@ -1,0 +1,415 @@
+<title>Hành Tinh Tròn</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;
+  --ground:#12132b;--ground2:#1a1c3d;--surface:#22254d;--line:#34386b;--ink:#f3f1ff;--muted:#a3a6d4;
+  --gold:#ffc940;--green:#41d99b;--red:#ff5a5f;--blue:#3fa7f5;--orange:#ff9147;--purple:#a58bff;
+  --ac:#ffc940;--bs:0 4px 0 #8a5d12;--gs:0 0 26px -6px rgba(255,201,64,.45);
+  --disp:"Bungee","Arial Black",system-ui,sans-serif;
+  --body:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;overflow-wrap:anywhere;min-height:100vh;overflow-x:hidden}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50}
+.wrap{max-width:900px;margin:0 auto;padding:12px 16px 90px}
+h1,h2,h3{margin:0}
+.title{font-family:var(--disp);color:var(--gold);font-size:clamp(26px,7vw,40px);line-height:1.1;text-shadow:0 3px 0 #b3771a,0 0 24px rgba(255,201,64,.4);letter-spacing:.5px}
+.sub{color:var(--muted);font-size:15px;margin-top:4px}
+.top{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;padding:6px 0 10px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn{border:0;border-radius:14px;padding:12px 16px;font-weight:700;font-size:16px;background:var(--ac);color:#1a1230;min-height:46px;box-shadow:var(--bs);transition:transform .08s}
+.btn:active{transform:translateY(3px)}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.sm{padding:8px 12px;min-height:38px;font-size:14px;border-radius:11px}
+.btn.big{width:100%;font-size:19px;min-height:56px;margin-top:10px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.tog{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px;min-height:40px;color:var(--muted)}
+.tog.on{color:var(--gold);border-color:var(--gold);box-shadow:0 0 14px -4px rgba(255,201,64,.6)}
+.panel{background:linear-gradient(160deg,var(--surface),var(--ground2));border:1px solid var(--line);border-radius:20px;padding:16px;margin:14px 0}
+.panel.glow{border-color:var(--ac);box-shadow:var(--gs)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>.btn{flex:1 1 130px}
+.meta{color:var(--muted);font-size:14px}
+.badge{display:inline-block;font-size:12px;border-radius:8px;padding:1px 8px;border:1px solid var(--line);color:var(--muted);vertical-align:middle}
+.badge.ok{border-color:var(--green);color:var(--green)}
+.badge.ai{border-color:var(--orange);color:var(--orange)}
+.gates{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.gate{background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 22%,var(--surface)),var(--ground2));border:1px solid var(--ac);border-radius:20px;padding:16px;box-shadow:var(--gs);display:flex;flex-direction:column;gap:8px}
+.gate .ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:var(--ac);color:#1a1230;box-shadow:var(--gs)}
+.gate .ic svg{width:30px;height:30px}
+.gate h3{font-family:var(--disp);font-size:20px;color:var(--ac);line-height:1.15}
+.bar{height:10px;border-radius:8px;background:var(--ground);border:1px solid var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ac);box-shadow:0 0 12px var(--ac)}
+.hist{font-size:14px;color:var(--muted);margin:4px 0}
+.hist div{border-left:3px solid var(--ac);padding-left:8px;margin:2px 0}
+.gems{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.gem{background:var(--ground);border:1px solid var(--line);border-radius:16px;padding:10px 6px;text-align:center;font-size:13px}
+.gem .stone{width:44px;height:44px;margin:0 auto 4px;border-radius:50%;display:grid;place-items:center;color:#1a1230;background:radial-gradient(circle at 30% 28%,#fff,var(--gc) 55%,color-mix(in srgb,var(--gc) 55%,black));box-shadow:0 0 18px -2px var(--gc)}
+.gem .stone svg{width:24px;height:24px}
+.gem.zero .stone{filter:grayscale(1) brightness(.5);box-shadow:none}
+.gem b{display:block;color:var(--gc)}
+.sec{font-family:var(--disp);font-size:15px;color:var(--ac);margin:16px 0 8px;letter-spacing:.4px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
+.tile{position:relative;border:1px solid var(--line);background:var(--ground2);border-radius:14px;min-height:62px;font-weight:800;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.tile small{font-size:11px;font-weight:600;color:var(--muted)}
+.tile.done{border-color:var(--ac);background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 25%,var(--ground2)),var(--ground2));box-shadow:var(--gs)}
+.tile.done small{color:var(--ac)}
+.qhead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.qtxt{font-size:19px;font-weight:600;margin:10px 0}
+.opt{display:block;width:100%;text-align:left;background:var(--ground2);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;min-height:50px;font-size:17px}
+.opt b{color:var(--ac);margin-right:8px}
+.opt.right{border-color:var(--green);background:rgba(65,217,155,.14)}
+.opt.wrong{border-color:var(--red);background:rgba(255,90,95,.14)}
+.fig{background:var(--ground);border:1px solid var(--line);border-radius:14px;padding:6px;margin:8px 0;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.fig svg{max-width:100%;height:auto;max-height:230px}
+input[type=text],input[type=number],textarea{width:100%;background:var(--ground);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:18px}
+input.right{border-color:var(--green)}input.wrong{border-color:var(--red)}
+textarea{min-height:90px;resize:vertical;font-size:16px}
+.expl{background:rgba(255,201,64,.1);border-left:4px solid var(--gold);border-radius:10px;padding:10px 12px;margin:10px 0}
+.expl.good{background:rgba(65,217,155,.12);border-color:var(--green)}
+.expl.bad{background:rgba(255,90,95,.12);border-color:var(--red)}
+.step{display:flex;gap:10px;align-items:flex-start;background:var(--ground2);border:1px solid var(--line);border-radius:12px;padding:10px;margin:6px 0}
+.step input{width:24px;height:24px;flex:none;margin-top:3px;accent-color:var(--green)}
+.step .pt{margin-left:auto;flex:none;font-weight:800;color:var(--gold);white-space:nowrap}
+.step.on{border-color:var(--green)}
+.score{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.score input{max-width:130px;text-align:center;font-weight:800}
+.gemget{display:flex;align-items:center;gap:12px;background:linear-gradient(160deg,color-mix(in srgb,var(--gc) 25%,var(--surface)),var(--ground2));border:1px solid var(--gc);border-radius:16px;padding:10px 14px;margin:10px 0;box-shadow:0 0 22px -6px var(--gc)}
+.gemget .stone{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#1a1230;flex:none;background:radial-gradient(circle at 30% 28%,#fff,var(--gc) 55%,color-mix(in srgb,var(--gc) 55%,black));box-shadow:0 0 18px -2px var(--gc)}
+.gemget .stone svg{width:26px;height:26px}
+.gemget.pending{opacity:.7;border-style:dashed}
+.nav{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(0deg,var(--ground) 70%,transparent);padding:10px 14px 14px;z-index:20}
+.nav .in{max-width:900px;margin:0 auto;display:flex;gap:8px}
+.nav .btn{flex:1}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl td,.tbl th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+sub{font-size:.7em}
+.gstep{background:var(--ground2);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}
+.gstep.ok{border-color:var(--green)}.gstep.no{border-color:var(--red)}
+.gstep .say{font-weight:700;color:var(--ac)}
+.gstep .hint{font-size:15px;color:var(--muted);margin:4px 0}
+.gstep .exp{font-size:16px;margin-top:6px}
+.gstep .row2{display:flex;gap:8px;margin-top:8px}.gstep .row2 input{flex:1}
+.model{background:var(--ground);border:1px dashed var(--ac);border-radius:14px;padding:12px;margin:10px 0}
+.model div{margin:3px 0}
+.chk{font-size:14px;color:var(--muted);margin-top:8px}
+body.pm{background:#fff!important;color:#111;font-size:12.5pt;line-height:1.45;font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif;min-height:0}
+body.pm #fx{display:none}
+.pv{max-width:190mm;margin:0 auto;padding:0}
+.pv h1{font-size:19pt;margin:0 0 2mm;color:#111}.pv .pl{color:#333;font-size:11pt}
+.pv .hd{border:1.5px solid #111;border-radius:6px;padding:3mm 4mm;margin:3mm 0 4mm;font-size:11.5pt}
+.pv .sc{font-weight:800;margin:5mm 0 2mm;padding:1mm 3mm;background:#e6e6e6;border-left:4px solid #111;break-after:avoid}
+.pv .pi{border-bottom:1px solid #bbb;padding:2.5mm 0 3mm;break-inside:avoid}
+.pv .pi .t{font-weight:700}.pv .pi .rf{font-size:9.5pt;color:#555}
+.pv .ln{border-bottom:1px dotted #555;height:7mm}
+.pv .fig{background:#fff;border:1px solid #999;display:inline-flex}
+.pv .fig{float:right;margin:0 0 2mm 4mm}
+.pv .fig svg{width:50mm;height:auto;max-height:40mm}
+.pv .opt b{color:#111}.pv .pi{overflow:hidden}
+.pv .opt{display:block;border:0;background:none;padding:0;margin:1mm 0;min-height:0;font-size:12pt}
+.pv .gs{margin:2mm 0 1mm}.pv .gs .s{font-weight:600}.pv .gs .h{font-size:9.5pt;color:#555;font-style:italic}
+.pv .ds{font-weight:800;margin-top:2mm}
+.pv .an{background:#f0f0f0;border-radius:4px;padding:1.5mm 3mm;margin:1mm 0;font-size:11pt}
+.pv sub{font-size:.7em}
+@page{size:A4;margin:12mm}
+@media print{body{background:#fff!important}.nav,.toast,#fx{display:none!important}}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;background:var(--surface);border:1px solid var(--gold);border-radius:12px;padding:8px 14px;z-index:60;font-size:15px}
+</style>
+<canvas id="fx"></canvas>
+<div class="wrap" id="app"></div>
+<script src="bit-game-kit.js"></script>
+<script src="data-core.js"></script>
+<script src="data-b5.js"></script>
+<script>
+"use strict";
+// ============================================================
+// TINH VÂN TAM GIÁC — khung trang. Dữ liệu câu hỏi ở data-cd3.js (CHANGS, GEMS).
+// Lưu: localStorage khoá KEY (mọi truy cập bọc try/catch). Mỗi chặng có `cur` (lượt đang làm) và `hist` (các lượt đã chốt).
+// ============================================================
+const KEY = "bit.mathspace.hinhtron.v1";
+const app = document.getElementById("app");
+const K = window.BitKit, Snd = K.Sound, burst = K.makeBurst("fx");
+if (Snd.setTrack) Snd.setTrack("quest"); // nhạc tươi, nhiều năng lượng (Duyên chê nhạc cũ đơn điệu, 28/10/2026)
+const blank = () => ({ gems: {}, ch: {} });
+let S = (() => { try { const r = localStorage.getItem(KEY); if (r) { const o = JSON.parse(r); if (o && typeof o === "object") return Object.assign(blank(), o); } } catch (e) {} return blank(); })();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function chState(id) { const c = (S.ch[id] = S.ch[id] || { hist: [], cur: null }); if (!c.cur) c.cur = { t: Date.now(), items: {} }; if (!c.hist) c.hist = []; return c; }
+const chOf = id => CHANGS.find(c => c.id === id);
+let view = { v: "home" }, armed = false, toastT = null;
+
+// ---------- tiện ích ----------
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const T = s => esc(s).replace(/S_([A-Z]+)/g, "S<sub>$1</sub>").replace(/\n/g, "<br>");
+const fmt = n => String(Math.round(n * 100) / 100).replace(".", ",");
+const num = n => String(Math.round(n * 1e6) / 1e6).replace(".", ",");   // đáp số/bước giải: giữ đủ chữ số thập phân (3,7994 không được hiện 3,8)
+const unitTxt = u => u === "dong" ? "đồng" : u.replace("2", "²");
+const dstr = ts => { const d = new Date(ts); return d.getDate() + "/" + (d.getMonth() + 1) + " " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); };
+function toast(msg) { document.querySelectorAll(".toast").forEach(e => e.remove()); const d = document.createElement("div"); d.className = "toast"; d.textContent = msg; document.body.appendChild(d); clearTimeout(toastT); toastT = setTimeout(() => d.remove(), 2600); }
+function theme(color) { return `--ac:${color};--bs:${K.btnLedge(color)};--gs:${K.glowShadow(color)}`; }
+function stone(g) { const G = GEMS[g]; return `<span class="stone" style="--gc:${G.color}">${K.icon(G.icon)}</span>`; }
+
+// ---------- sơ đồ hình ----------
+const PAL_SCR = { line: "#b9c2ff", pt: "#ffc940", txt: "#f3f1ff", dash: "#ffc940", tt: "#ffd77a" };
+const PAL_PRN = { line: "#222", pt: "#222", txt: "#000", dash: "#666", tt: "#333" };
+function figSvg(f, color, pr) {
+  const pal = pr ? PAL_PRN : PAL_SCR, fillC = pr ? "rgba(110,110,110,.38)" : K.hexA(color, .32);
+  const names = Object.keys(f.P).filter(k => !f.nl.includes(k));
+  let cx = 0, cy = 0; names.forEach(k => { cx += f.P[k][0]; cy += f.P[k][1]; }); cx /= names.length || 1; cy /= names.length || 1;
+  const pt = k => f.P[k], pr_ = a => a.map(k => pt(k).join(",")).join(" ");
+  let s = `<svg viewBox="-26 -24 ${f.w + 52} ${f.h + 48}" role="img" aria-label="Hình minh hoạ" xmlns="http://www.w3.org/2000/svg">`;
+  f.S.forEach(sh => { s += `<polygon points="${pr_([...sh])}" fill="${fillC}" stroke="none"/>`; });
+  if (f.X) s += f.X.replace(/\$F/g, fillC).replace(/\$L/g, pal.line).replace(/\$D/g, pal.dash);
+  f.L.split(" ").filter(Boolean).forEach(l => { const a = pt(l[0]), b = pt(l[1]); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${pal.line}" stroke-width="2.2" stroke-linecap="round"/>`; });
+  (f.D || "").split(" ").filter(Boolean).forEach(l => { const a = pt(l[0]), b = pt(l[1]); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${pal.dash}" stroke-width="2" stroke-dasharray="5 4"/>`; });
+  f.R.forEach(([c, p, q]) => { const C = pt(c), u = v => { const d = [pt(v)[0] - C[0], pt(v)[1] - C[1]], n = Math.hypot(d[0], d[1]) || 1; return [d[0] / n * 9, d[1] / n * 9]; }, a = u(p), b = u(q); s += `<path d="M${C[0] + a[0]},${C[1] + a[1]} l${b[0]},${b[1]} L${C[0] + b[0]},${C[1] + b[1]}" fill="none" stroke="${pal.line}" stroke-width="1.6"/>`; });
+  names.forEach(k => { const p = pt(k); let dx = p[0] - cx, dy = p[1] - cy; const n = Math.hypot(dx, dy) || 1; s += `<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="${pal.pt}"/><text x="${p[0] + dx / n * 14}" y="${p[1] + dy / n * 14}" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="800" fill="${pal.txt}" font-family="Be Vietnam Pro,Segoe UI,sans-serif">${k}</text>`; });
+  f.T.forEach(([x, y, t]) => { s += `<text x="${x}" y="${y}" font-size="13" font-weight="700" fill="${pal.tt}" font-family="Be Vietnam Pro,Segoe UI,sans-serif">${esc(t)}</text>`; });
+  return s + "</svg>";
+}
+const figHtml = (fig, color, pr) => fig ? `<div class="fig">${[].concat(fig).map(f => figSvg(f, color, pr)).join("")}</div>` : "";
+
+// ---------- điểm số ----------
+function totals(ch, cur) {
+  let e = 0, max = 0, done = 0;
+  ch.items.forEach(it => { max += it.max; const r = cur.items[it.id]; if (r && r.done) { e += r.e; done++; } });
+  return { e, max, done, n: ch.items.length, s10: max ? Math.round(e / max * 1000) / 100 : 0 };
+}
+function award(ch, it, rec) {
+  if (rec.gem) return;
+  rec.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1;
+  Snd.play("coin"); burst(innerWidth / 2, innerHeight * .35, [GEMS[it.g].color, "#fff", "#ffc940"], 55);
+}
+function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = c.cur.items[it.id] || {}); }
+
+// ---------- điều hướng ----------
+function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
+function render(top) { app.innerHTML = view.v === "home" ? vHome() : view.v === "ch" ? vCh() : view.v === "item" ? vItem() : vRes(); if (top) window.scrollTo(0, 0); }
+const hdr = (right) => `<div class="top"><div><div class="title">Hành Tinh Tròn</div><div class="sub">MathSpace · Chuyên đề 3 · Buổi 5 hình tròn + BTVN buổi 4 · <b style="color:var(--gold)">LEVEL 2</b></div></div><div class="tools">${right || ""}<button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+
+// ---------- Trang chủ ----------
+function vHome() {
+  let allHist = [];
+  const gates = CHANGS.map(ch => {
+    const c = chState(ch.id), t = totals(ch, c.cur);
+    c.hist.forEach((h, i) => allHist.push({ ch, h, i }));
+    const last = c.hist.length ? c.hist[c.hist.length - 1] : null, best = c.hist.reduce((m, h) => Math.max(m, h.s10), 0);
+    return `<div class="gate" style="${theme(ch.color)}"><div class="ic">${K.icon(ch.icon)}</div><h3>${esc(ch.name)}</h3><div class="meta">${esc(ch.date)}</div><div style="font-size:15px">${esc(ch.blurb)}</div>
+      <div class="bar"><i style="width:${t.done / t.n * 100}%"></i></div><div class="meta">Lượt đang làm: ${t.done}/${t.n} câu · ${fmt(t.e)}/${t.max} điểm</div>
+      <div class="meta">${last ? `Lượt gần nhất: <b>${fmt(last.s10)}/10</b> · tốt nhất: <b>${fmt(best)}/10</b> (${c.hist.length} lượt)` : "Chưa chốt lượt nào"}</div>
+      <button class="btn" onclick="go('ch','${ch.id}')">${t.done ? "Làm tiếp chặng" : "Vào chặng"}</button></div>`;
+  }).join("");
+  allHist.sort((a, b) => a.h.ts - b.h.ts);
+  const gemHtml = Object.keys(GEMS).map(g => { const G = GEMS[g], n = S.gems[g] || 0; return `<div class="gem ${n ? "" : "zero"}" style="--gc:${G.color}">${stone(g)}<b>${esc(G.name)}</b><span class="meta">${n ? "× " + n : "chưa có"}</span></div>`; }).join("");
+  const total = Object.values(S.gems).reduce((a, b) => a + b, 0);
+  const histHtml = allHist.length ? `<table class="tbl"><tr><th>Chặng</th><th>Lần</th><th>Lúc</th><th>Điểm</th><th>/10</th></tr>${allHist.map(x => `<tr><td>${esc(x.ch.short)}</td><td>${x.i + 1}</td><td>${dstr(x.h.ts)}</td><td>${fmt(x.h.e)}/${x.h.max}</td><td><b>${fmt(x.h.s10)}</b></td></tr>`).join("")}</table>` : `<div class="meta">Chưa có lượt nào được chốt. Làm xong (hoặc làm tới đâu cũng được) rồi bấm «Chốt điểm lượt này» ở trong chặng.</div>`;
+  const lvl = `<div class="panel glow" style="${theme("#ffc940")}"><h3 style="font-family:var(--disp);color:var(--gold)">Lên trình: LEVEL 2</h3><div style="margin:6px 0">Game này là <b>level cao hơn</b> của <b>«Tinh Vân Tam Giác»</b> (tam giác &amp; hình thang, buổi 1–4). Khác ở chỗ: bài giải đi <b>từng bước theo cách cô viết</b> (câu lời giải → phép tính → đơn vị → đáp số), có chặng tự trình bày không gợi ý, và có <b>PDF để in làm bổ</b>. Điểm và Châu Ngọc của game cũ vẫn nằm nguyên ở game cũ.</div><a class="btn ghost sm" style="text-decoration:none;display:inline-block" href="https://claude.ai/artifact/CW8xVVYXhFwUoPTN9Yaajm" target="_blank" rel="noopener">Về game cũ: Tinh Vân Tam Giác</a></div>`;
+  return hdr() + lvl + `<div class="gates">${gates}</div>
+  <div class="panel glow" style="${theme("#ffc940")}"><h3 style="font-family:var(--disp);color:var(--gold)">Bộ sưu tập Châu Ngọc (${total})</h3><div class="meta" style="margin:4px 0 10px">Mỗi bài hoàn thành được ghi nhận bằng một Châu Ngọc, tuỳ tính chất của bài đó.</div><div class="gems">${gemHtml}</div></div>
+  <div class="panel"><h3 style="font-family:var(--disp);color:var(--gold)">Điểm từng lần làm</h3>${histHtml}<button class="btn ghost sm" style="margin-top:10px" onclick="copyAll()">Sao chép toàn bộ kết quả</button></div>`;
+}
+
+// ---------- Danh sách câu trong chặng ----------
+function vCh() {
+  const ch = chOf(view.id), c = chState(ch.id), t = totals(ch, c.cur);
+  const secs = ch.sections.map(([name, a, b]) => `<div class="sec">${esc(name)}</div><div class="tiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; return `<button class="tile ${d ? "done" : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (it.k === "es" || it.k === "gd" ? fmt(r.e) + "/" + it.max : r.e ? "đúng" : "sai") : it.k === "mc" ? "chọn" : it.k === "fill" ? "điền" : it.k === "gd" ? "từng bước" : "tự luận"}</small></button>`; }).join("")}</div>`).join("");
+  const hist = c.hist.length ? `<div class="hist">${c.hist.map((h, i) => `<div>Lần ${i + 1} · ${dstr(h.ts)} · ${fmt(h.e)}/${h.max} điểm = <b>${fmt(h.s10)}/10</b> (${h.done}/${h.total} câu)</div>`).join("")}</div>` : `<div class="meta">Chưa có lượt nào được chốt.</div>`;
+  return hdr(`<button class="tog" onclick="go('home')">← Trang chủ</button>`) + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac);font-size:24px">${esc(ch.name)}</h2><div class="meta">${esc(ch.date)}</div><p>${esc(ch.blurb)}</p>
+    <div class="bar"><i style="width:${t.done / t.n * 100}%"></i></div><div style="margin-top:6px">Lượt này: <b>${t.done}/${t.n}</b> câu · <b>${fmt(t.e)}/${t.max}</b> điểm${t.done ? ` = <b>${fmt(t.s10)}/10</b>` : ""}</div>${hist}</div>
+    ${secs}
+    <div class="panel" style="margin-top:18px"><div class="meta">Chốt lượt = ghi lại tổng điểm lượt này vào lịch sử rồi mở lượt mới (lịch sử không bị ghi đè). Câu chưa làm tính 0 điểm.</div>
+    <button class="btn big" onclick="finishAttempt('${ch.id}')">${armed ? "Chắc chắn? Bấm lần nữa để chốt" + (t.done < t.n ? " (còn " + (t.n - t.done) + " câu chưa làm)" : "") : "Chốt điểm lượt này"}</button></div>
+    <div class="panel"><b style="color:var(--ac)">In ra giấy để làm bổ (PDF, khổ A4)</b><div class="meta" style="margin:4px 0 8px">Phiếu có sẵn đề, hình, dòng kẻ để viết bài giải (bài «dẫn dắt» in sẵn từng câu lời giải của cô). Đáp án + bài giải mẫu để file riêng cho bố mẹ.</div>
+    <div class="row"><button class="btn" onclick="dlPdf('${ch.id}','de')">Tải phiếu làm bài (PDF)</button><button class="btn ghost" onclick="dlPdf('${ch.id}','da')">Tải đáp án cho bố mẹ (PDF)</button></div></div></div>`;
+}
+
+// ---------- Màn một câu ----------
+function vItem() {
+  const ch = chOf(view.id), it = ch.items[view.i], rec = recOf(ch, it), sec = ch.sections.find(s => view.i >= s[1] && view.i < s[2]);
+  const src = it.k === "mc" && !it.src ? "" : it.src === "AI" ? `<span class="badge ai">Đáp án: AI tự giải (tài liệu gốc không có đáp án)</span>` : it.src ? `<span class="badge ok">Đáp án: sách MathX</span>` : "";
+  const G = GEMS[it.g];
+  const gemBox = rec.done ? `<div class="gemget" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">Nhận Châu Ngọc ${esc(G.name)}</b><div class="meta">${esc(G.why)}</div></div></div>` : `<div class="gemget pending" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">Hoàn thành bài này → Châu Ngọc ${esc(G.name)}</b><div class="meta">${esc(G.why)}</div></div></div>`;
+  let body = "";
+  if (it.k === "mc") {
+    body = it.o.map((o, i) => { let cl = ""; if (rec.done) cl = i === it.c ? "right" : i === rec.pick ? "wrong" : ""; return `<button class="opt ${cl}" ${rec.done ? "disabled" : ""} onclick="answerMC(${i})"><b>${"ABCD"[i]}</b>${T(o)}</button>`; }).join("");
+    if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng — đáp án là " + "ABCD"[it.c] + "."}</b><br>${T(it.why)}</div>`;
+  } else if (it.k === "fill") {
+    const cl = rec.done ? (rec.e ? "right" : "wrong") : "";
+    body = `<input type="text" id="fi" class="${cl}" autocomplete="off" placeholder="Gõ đáp số kèm đơn vị, ví dụ: ${it.u === "cm2" ? "12,5 cm²" : it.u === "m2" ? "40 m²" : "12 " + it.u}" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} onkeydown="if(event.key==='Enter')answerFill()">
+      ${rec.done ? "" : `<button class="btn big" onclick="answerFill()">Kiểm tra</button>`}`;
+    if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng."}</b> Đáp số: <b>${num(it.v)} ${unitTxt(it.u)}</b>${rec.note ? "<br>" + esc(rec.note) : ""}<br>${T(it.why)}</div>`;
+  } else if (it.k === "gd") {
+    const sts = rec.st || [], k = sts.length;
+    body = `<div class="expl"><b>Cô dẫn từng bước</b> — mỗi bước gõ kết quả ${it.lvl === 2 ? "(lần này không có gợi ý — chỉ hiện gợi ý khi sai)" : "(có gợi ý công thức)"}. Kết quả gõ kèm đơn vị, ví dụ <i>31,4 cm</i> hoặc <i>78,5 cm²</i>.</div>`;
+    it.steps.forEach((x, i) => {
+      if (i > k) return;
+      const a = sts[i];
+      if (a) body += `<div class="gstep ${a.ok ? "ok" : "no"}"><div class="say">Bước ${i + 1} · ${esc(x.say)}</div><div class="exp">Em gõ: <b>${esc(a.val)}</b> — ${a.ok ? "đúng ✓" : "chưa đúng ✗"}</div>${a.note && a.ok ? `<div class="meta">${esc(a.note)}</div>` : ""}<div class="exp">Cô viết: ${esc(x.say)} <b>${esc(x.expr)} = ${num(x.n)}</b> (${esc(unitTxt(x.u))})</div>${!a.ok && x.hint ? `<div class="hint">Gợi ý: ${esc(x.hint)}</div>` : ""}${!a.ok && x.trap ? `<div class="expl bad" style="margin:6px 0 0">${esc(x.trap)}</div>` : ""}</div>`;
+      else body += `<div class="gstep"><div class="say">Bước ${i + 1} · ${esc(x.say)}</div>${it.lvl !== 2 && x.hint ? `<div class="hint">Gợi ý của cô: ${esc(x.hint)}</div>` : ""}<div class="row2"><input type="text" id="gi" autocomplete="off" placeholder="Kết quả${x.u ? " + " + unitTxt(x.u) : ""}" onkeydown="if(event.key==='Enter')answerGd()"><button class="btn sm" onclick="answerGd()">Kiểm tra</button></div></div>`;
+    });
+    if (rec.done) {
+      body += `<div class="model"><b style="color:var(--gold)">Bài giải mẫu — trình bày đúng như cô</b>${it.steps.map(x => `<div>${esc(x.say)} ${esc(x.expr)} = ${num(x.n)} (${esc(unitTxt(x.u))})</div>`.replace(" ()", "")).join("")}<div style="margin-top:6px"><b>${esc(it.ans)}</b></div></div>
+        <div class="expl ${rec.e === it.max ? "good" : "bad"}"><b>${fmt(rec.e)}/${it.max} bước đúng.</b>${it.tip ? "<br>" + T(it.tip) : ""}</div>
+        <div class="chk">Soi lại bài giải trong vở của em: ☐ mỗi bước có câu lời giải  ☐ phép tính và kết quả rõ ràng  ☐ đơn vị trong ngoặc (chu vi: cm, dm, m — diện tích: cm², dm², m²)  ☐ dòng «Đáp số» có số và đơn vị.</div>`;
+    }
+  } else {
+    const ticks = rec.ticks || it.steps.map(() => 0);
+    const sum = it.steps.reduce((a, s, i) => a + (ticks[i] ? s[0] : 0), 0);
+    body = `<textarea id="notes" placeholder="Làm vào vở/sách như bài thật rồi mới xem đáp án. Ô này chỉ để ghi nhanh ý chính (không bắt buộc)." oninput="saveNotes(this.value)">${esc(rec.notes || "")}</textarea>`;
+    if (!rec.shown) body += `<button class="btn big" onclick="showAns()">Xem đáp án &amp; barem điểm</button>`;
+    else {
+      body += `<div class="expl"><b>Đáp án chi tiết &amp; thang điểm</b> — tổng ${it.max} điểm. Tick vào từng bước em làm đúng, điểm tự cộng vào ô chấm.</div>` +
+        it.steps.map((s, i) => `<label class="step ${ticks[i] ? "on" : ""}"><input type="checkbox" ${ticks[i] ? "checked" : ""} onchange="tick(${i},this.checked)"><span>${T(s[1])}</span><span class="pt">${fmt(s[0])} đ</span></label>`).join("") +
+        `<div class="expl good"><b>${esc(it.ans)}</b>${it.tip ? "<br>" + T(it.tip) : ""}</div>
+        <div class="score"><span>Điểm sau khi chấm:</span><input type="number" id="sc" min="0" max="${it.max}" step="0.25" inputmode="decimal" value="${rec.done ? rec.e : sum}"><span>/ ${it.max}</span><button class="btn sm" onclick="commitScore()">${rec.done ? "Nhập lại điểm" : "Ghi điểm"}</button></div>
+        <div class="meta">Tự chấm thật thà theo barem hoặc nhập lại điểm cô chấm. Điểm đã ghi vẫn sửa lại được cho tới khi chốt lượt.${rec.done ? " Đang ghi: <b>" + fmt(rec.e) + "/" + it.max + "</b>." : ""}</div>`;
+    }
+  }
+  const last = view.i === ch.items.length - 1;
+  return hdr(`<button class="tog" onclick="go('ch','${ch.id}')">← Danh sách</button>`) + `<div style="${theme(ch.color)}"><div class="panel glow">
+    <div class="qhead"><b style="color:var(--ac)">${esc(ch.short)} · câu ${it.n}/${ch.items.length}</b><span class="meta">${esc(sec ? sec[0] : "")} · ${it.max} điểm</span></div>
+    ${it.ref ? `<div class="meta">${esc(it.ref)}</div>` : ""}${src ? `<div style="margin-top:4px">${src}</div>` : ""}
+    <div class="qtxt">${T(it.q)}</div>${figHtml(it.fig, ch.color)}${body}${gemBox}</div></div>
+    <div class="nav" style="${theme(ch.color)}"><div class="in"><button class="btn ghost" ${view.i ? "" : "disabled"} onclick="go('item','${ch.id}',${view.i - 1})">← Câu trước</button><button class="btn" onclick="${last ? `go('ch','${ch.id}')` : `go('item','${ch.id}',${view.i + 1})`}">${last ? "Về danh sách" : "Câu tiếp →"}</button></div></div>`;
+}
+
+// ---------- hành động trong một câu ----------
+function cur() { const ch = chOf(view.id); return [ch, ch.items[view.i]]; }
+function answerMC(i) {
+  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  rec.done = true; rec.pick = i; rec.e = i === it.c ? 1 : 0; Snd.play(rec.e ? "right" : "wrong"); award(ch, it, rec); save(); render();
+}
+// chấm một đáp số gõ tay: số đúng + đơn vị đúng (bỏ dấu tiếng Việt, khoảng trắng, ², dấu phẩy = dấu chấm)
+function judge(raw, n, u) {
+  const s = raw.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/\s+/g, "").replace(/²/g, "2").replace(/\^/g, "").replace(/,/g, "."), m = s.match(/^(-?\d+(?:\.\d+)?)(.*)$/);
+  let ok = false, note = "";
+  if (m && Math.abs(parseFloat(m[1]) - n) < 1e-9) {
+    if (!m[2]) { ok = true; note = u ? "Đúng số — nhớ ghi đơn vị " + unitTxt(u) + " vào đáp số (cô hay trừ điểm chỗ này)." : ""; }
+    else if (m[2] === u) ok = true;
+    else note = "Đúng số nhưng sai đơn vị: đề cần " + unitTxt(u) + ", em ghi «" + raw + "».";
+  } else note = m ? "Số chưa đúng." : "Chưa đọc được đáp số.";
+  return { ok, note };
+}
+function answerFill() {
+  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  const raw = (document.getElementById("fi").value || "").trim(); if (!raw) { toast("Gõ đáp số trước đã nhé"); return; }
+  const r = judge(raw, it.v, it.u);
+  rec.done = true; rec.val = raw; rec.e = r.ok ? 1 : 0; rec.note = r.note; Snd.play(r.ok ? "right" : "wrong"); award(ch, it, rec); save(); render();
+}
+// giải theo bước (kiểu "gd"): mỗi bước 1 điểm, chấm tự động; sai thì hiện bài giải đúng của bước đó rồi đi tiếp
+function answerGd() {
+  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  rec.st = rec.st || []; const k = rec.st.length, stp = it.steps[k], el = document.getElementById("gi");
+  const raw = (el && el.value || "").trim(); if (!raw) { toast("Gõ kết quả của bước này trước đã nhé"); return; }
+  const r = judge(raw, stp.n, stp.u);
+  rec.st.push({ val: raw, ok: r.ok ? 1 : 0, note: r.note }); Snd.play(r.ok ? "right" : "wrong");
+  if (rec.st.length === it.steps.length) { rec.done = true; rec.e = rec.st.reduce((a, x) => a + x.ok, 0); award(ch, it, rec); if (rec.e === it.max) Snd.play("done"); }
+  save(); render();
+}
+function saveNotes(v) { const [ch, it] = cur(); recOf(ch, it).notes = v; save(); }
+function showAns() { const [ch, it] = cur(), rec = recOf(ch, it); rec.shown = true; rec.ticks = rec.ticks || it.steps.map(() => 0); Snd.play("pick"); save(); render(); }
+function tick(i, on) {
+  const [ch, it] = cur(), rec = recOf(ch, it); rec.ticks = rec.ticks || it.steps.map(() => 0); rec.ticks[i] = on ? 1 : 0;
+  const sum = it.steps.reduce((a, s, k) => a + (rec.ticks[k] ? s[0] : 0), 0); save(); render();
+  const sc = document.getElementById("sc"); if (sc && !rec.done) sc.value = sum;
+}
+function commitScore() {
+  const [ch, it] = cur(), rec = recOf(ch, it), v = parseFloat(String(document.getElementById("sc").value).replace(",", "."));
+  if (isNaN(v)) { toast("Nhập điểm là một số nhé"); return; }
+  const e = Math.max(0, Math.min(it.max, Math.round(v * 4) / 4)), first = !rec.done;
+  rec.done = true; rec.e = e; if (first) { Snd.play(e >= it.max * .8 ? "done" : "right"); award(ch, it, rec); } else toast("Đã nhập lại điểm: " + fmt(e) + "/" + it.max);
+  save(); render();
+}
+
+// ---------- chốt lượt ----------
+function finishAttempt(id) {
+  const ch = chOf(id), c = chState(id), t = totals(ch, c.cur);
+  if (!armed) { armed = true; render(); return; }
+  const rec = { ts: Date.now(), e: Math.round(t.e * 100) / 100, max: t.max, s10: t.s10, done: t.done, total: t.n, items: {} };
+  ch.items.forEach(it => { const r = c.cur.items[it.id]; rec.items[it.id] = r && r.done ? r.e : null; });
+  c.hist.push(rec); c.last = { cur: c.cur, rec }; c.cur = null; chState(id); save();
+  Snd.play(t.s10 >= 8 ? "level" : "done"); if (t.s10 >= 8) burst(innerWidth / 2, innerHeight * .3, ["#ffc940", "#41d99b", "#3fa7f5", "#fff"], 90);
+  view = { v: "res", id }; armed = false; render(true);
+}
+function vRes() {
+  const ch = chOf(view.id), c = chState(ch.id), rec = c.hist[c.hist.length - 1], old = c.last ? c.last.cur : { items: {} };
+  const rows = ch.sections.map(([name, a, b]) => { let e = 0, mx = 0; ch.items.slice(a, b).forEach(it => { mx += it.max; const r = old.items[it.id]; if (r && r.done) e += r.e; }); return `<tr><td>${esc(name)}</td><td><b>${fmt(e)}</b>/${mx}</td></tr>`; }).join("");
+  const redo = ch.items.filter(it => { const r = old.items[it.id]; return !r || !r.done || r.e < it.max * .7; });
+  const gemsGot = {}; ch.items.forEach(it => { const r = old.items[it.id]; if (r && r.gem) gemsGot[r.gem] = (gemsGot[r.gem] || 0) + 1; });
+  return hdr() + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac)">Lượt ${c.hist.length} — ${esc(ch.short)}</h2>
+    <div style="font-size:30px;font-weight:800;margin:6px 0">${fmt(rec.e)}/${rec.max} điểm = <span style="color:var(--gold)">${fmt(rec.s10)}/10</span></div><div class="meta">Làm ${rec.done}/${rec.total} câu</div>
+    <table class="tbl" style="margin-top:8px">${rows}</table>
+    <div class="sec">Châu Ngọc lượt này</div><div class="gems">${Object.keys(gemsGot).map(g => `<div class="gem" style="--gc:${GEMS[g].color}">${stone(g)}<b>${esc(GEMS[g].name)}</b><span class="meta">× ${gemsGot[g]}</span></div>`).join("") || '<div class="meta">Chưa có</div>'}</div>
+    <div class="sec">Nên làm lại</div>${redo.length ? `<div class="meta">${redo.map(it => `Câu ${it.n}`).join(" · ")}</div>` : "<div>Không có — cả lượt đều trên 70% điểm!</div>"}
+    <div class="row" style="margin-top:14px"><button class="btn" onclick="copyAttempt('${ch.id}')">Sao chép kết quả</button><button class="btn ghost" onclick="go('ch','${ch.id}')">Làm lượt mới</button><button class="btn ghost" onclick="go('home')">Trang chủ</button></div></div></div>`;
+}
+
+// ---------- sao chép kết quả (dán vào chat để vault ghi nhận) ----------
+function attemptText(ch, rec, curItems) {
+  let s = `${ch.name} — lượt ${dstr(rec.ts)}: ${fmt(rec.e)}/${rec.max} điểm = ${fmt(rec.s10)}/10 (${rec.done}/${rec.total} câu)\n`;
+  ch.items.forEach(it => { const v = rec.items[it.id]; if (v === null || v === undefined) s += `  Câu ${it.n}: chưa làm\n`; else if (v < it.max * .7) s += `  Câu ${it.n} (${it.ref || ""}): ${fmt(v)}/${it.max} — cần xem lại\n`; });
+  return s;
+}
+function copyAttempt(id) { const ch = chOf(id), c = chState(id); copyText("HANH TINH TRON — kết quả\n" + attemptText(ch, c.hist[c.hist.length - 1]) + gemLine()); }
+function gemLine() { return "Châu Ngọc tích luỹ: " + Object.keys(GEMS).map(g => GEMS[g].name + " " + (S.gems[g] || 0)).join(", ") + "\n"; }
+function copyAll() {
+  let s = "HANH TINH TRON — toàn bộ kết quả\n";
+  CHANGS.forEach(ch => { const c = chState(ch.id); s += `\n[${ch.name}]\n`; if (!c.hist.length) s += "  (chưa chốt lượt nào)\n"; c.hist.forEach((h, i) => { s += `Lần ${i + 1}: ` + attemptText(ch, h); }); });
+  copyText(s + "\n" + gemLine());
+}
+function copyText(txt) {
+  const fall = () => { const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} ta.remove(); toast(ok ? "Đã sao chép — dán vào chat nhé" : "Không sao chép được, hãy chụp màn hình"); };
+  try { navigator.clipboard.writeText(txt).then(() => toast("Đã sao chép — dán vào chat nhé"), fall); } catch (e) { fall(); }
+}
+
+// ---------- tải PDF (file sinh sẵn từ chính dữ liệu game bằng tools/make-pdf.js, nằm ở pdf/<id>-de.pdf và pdf/<id>-da.pdf) ----------
+async function dlPdf(id, kind) {
+  const f = "pdf/" + id + "-" + kind + ".pdf", name = "TinhVanTamGiac-" + id + (kind === "de" ? "-phieu-lam-bai.pdf" : "-dap-an.pdf");
+  try {
+    const dl = window.claude && await window.claude.use("downloads");
+    if (dl) { const r = await fetch(f); if (!r.ok) throw new Error("fetch " + r.status); await dl.save({ filename: name, data: await r.blob() }); toast("Đã gửi file — kiểm tra thư mục Tải xuống"); return; }
+  } catch (e) { if (e && e.code === "declined") return; }
+  const a = document.createElement("a"); a.href = f; a.download = name; a.target = "_blank"; a.rel = "noopener"; document.body.appendChild(a); a.click(); a.remove();
+  toast("Đang mở file PDF…");
+}
+
+// ---------- bản in (?print=<id chặng>&ans=1) — dùng để sinh PDF và cũng xem được ngay trên trình duyệt ----------
+function vPrint(ch, ans) {
+  const blank = n => Array.from({ length: n }, () => '<div class="ln"></div>').join("");
+  const one = it => {
+    const sec = ch.sections.find(x => it.n - 1 >= x[1] && it.n - 1 < x[2]);
+    let h = `<div class="pi"><div class="t">Câu ${it.n}. ${T(it.q)}</div><div class="rf">${esc(it.ref || "")} · ${fmt(it.max)} điểm</div>${figHtml(it.fig, "#666", true)}`;
+    if (it.k === "mc") {
+      h += it.o.map((o, i) => `<span class="opt">${ans && i === it.c ? "☑" : "☐"} <b>${"ABCD"[i]}.</b> ${T(o)}</span>`).join("");
+      if (ans) h += `<div class="an">Đáp án: <b>${"ABCD"[it.c]}</b> — ${T(it.why)}</div>`;
+    } else if (it.k === "fill") {
+      h += ans ? `<div class="an">Đáp số: <b>${num(it.v)} ${esc(unitTxt(it.u))}</b> — ${T(it.why)}</div>` : `<div class="ds">Đáp số: ................................ ${it.u ? "(đơn vị: " + esc(unitTxt(it.u)) + ")" : ""}</div>`;
+    } else if (it.k === "gd") {
+      if (ans) h += `<div class="an">${it.steps.map(x => `${esc(x.say)} ${esc(x.expr)} = <b>${num(x.n)}</b> (${esc(unitTxt(x.u))})`).join("<br>")}<br><b>${esc(it.ans)}</b>${it.tip ? "<br>" + T(it.tip) : ""}</div>`;
+      else h += it.steps.map((x, i) => `<div class="gs"><span class="s">${i + 1}) ${esc(x.say)}</span>${it.lvl !== 2 && x.hint ? ` <span class="h">(gợi ý: ${esc(x.hint)})</span>` : ""}<div class="ln"></div></div>`).join("") + `<div class="ds">Đáp số: ......................................................................</div>`;
+    } else {
+      h += ans ? `<div class="an"><b>Thang điểm:</b><br>${it.steps.map(x => `• ${T(x[1])} <b>(${fmt(x[0])}đ)</b>`).join("<br>")}<br><b>${esc(it.ans)}</b>${it.tip ? "<br>" + T(it.tip) : ""}</div>` : `<div class="meta" style="font-size:10pt">Bài giải (ghi đủ: câu lời giải · phép tính · đơn vị · Đáp số):</div>${blank(Math.max(5, Math.round(it.max * 2)))}`;
+    }
+    return { h: h + "</div>", sec };
+  };
+  let out = `<div class="pv"><h1>Hành Tinh Tròn — ${esc(ch.name)}</h1><div class="pl">MathSpace · Chuyên đề 3 · ${esc(ch.date)} · ${ans ? "ĐÁP ÁN + BÀI GIẢI MẪU (cho bố mẹ)" : "PHIẾU LÀM BÀI"}</div>`;
+  out += ans ? `<div class="hd">Đáp án dựa trên lời giải MathX và bảng cô. Câu có nhãn «AI» do vault tự giải và đã kiểm bằng máy. Chấm bài giải theo 4 điểm cô hay trừ: câu lời giải · phép tính · đơn vị · «Đáp số».</div>`
+    : `<div class="hd">Họ tên: ................................ Ngày: ............ &nbsp; Điểm: ........ / ${ch.items.reduce((a, x) => a + x.max, 0)}<br><b>Nhớ trình bày như cô:</b> ① câu lời giải ② phép tính = kết quả ③ đơn vị trong ngoặc (chu vi: cm · diện tích: cm²) ④ dòng «Đáp số». Đề cho <i>đường kính</i> hay <i>bán kính</i>? Đọc kỹ rồi mới tính.</div>`;
+  let lastSec = null;
+  ch.items.forEach(it => { const r = one(it); if (r.sec && r.sec !== lastSec) { out += `<div class="sc">${esc(r.sec[0])}</div>`; lastSec = r.sec; } out += r.h; });
+  return out + "</div>";
+}
+
+// ---------- khởi động ----------
+const PQ = (() => { try { return new URLSearchParams(location.search); } catch (e) { return new URLSearchParams(""); } })();
+if (PQ.get("print") && chOf(PQ.get("print"))) {
+  document.body.className = "pm"; document.title = "Phiếu " + PQ.get("print");
+  app.className = ""; app.innerHTML = vPrint(chOf(PQ.get("print")), PQ.get("ans") === "1"); window.__printReady = true;
+} else {
+  document.body.style.background = K.spaceGlowBg([K.PALETTE.gold, K.PALETTE.blue]);
+  document.body.style.backgroundAttachment = "fixed";
+  document.addEventListener("pointerdown", function once() { document.removeEventListener("pointerdown", once); }, { once: true });
+  render(true);
+}
+</script>

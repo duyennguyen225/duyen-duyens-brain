@@ -28,7 +28,7 @@ BIT = {
                                7: g("Up English - Bài thực hành bổ trợ", "Đạo Tràng Ninja")},
     "Toán MathSpace": {2: g("Trạm Vũ Trụ Toán"), 3: g("Ngân Hàng Vũ Trụ"), 4: g("Ngân Hàng Vũ Trụ"),
                        6: g("Tinh Vân Tam Giác"), 7: g("Tinh Vân Tam Giác"), 9: g("Tinh Vân Tam Giác"),
-                       10: g("Tinh Vân Tam Giác"), 11: g("Tinh Vân Tam Giác")},
+                       10: g("Tinh Vân Tam Giác"), 11: g("Hành Tinh Tròn")},
     "Văn Next Nobel": {6: g("Phòng Thi Văn - Next Nobel"), 7: g("Phòng Thi Văn - Next Nobel")},
     "Science 5CI8": {12: g("Trạm Thí Nghiệm Quark")},
     "Math Cambridge 5CI8": {},

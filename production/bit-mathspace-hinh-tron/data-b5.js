@@ -1,4 +1,4 @@
-// DỮ LIỆU THÊM — "Tinh Vân Tam Giác": Buổi 5 (20/11/2026, HÌNH TRÒN) + BTVN Buổi 4 (hình thang P2). Nạp SAU data-cd3-b34.js.
+// DỮ LIỆU THÊM — "Tinh Vân Tam Giác": Buổi 5 (20/11/2026, HÌNH TRÒN) + BTVN Buổi 4 (hình thang P2). Nạp SAU data-core.js. (Game «Hành Tinh Tròn» = level 2 của «Tinh Vân Tam Giác».)
 // Module riêng, không sửa các chặng cũ (Duyên: "thêm cửa mới").
 // NGUỒN: "MathX" = lời giải trong PDF MathX Quyển 3 (GIÁO TRÌNH BUỔI 5, BTVN BUỔI 4) — raw/mathspace-cd3/pdf/MX_Q3_*; bảng cô 20/11 + bài Bit làm trong sách (raw/mathspace-cd3/assets/b5/).
 //        "AI" = đề mới do vault soạn; đáp số kiểm bằng tools/verify-b5.js (tính lại từng biểu thức `expr`).
