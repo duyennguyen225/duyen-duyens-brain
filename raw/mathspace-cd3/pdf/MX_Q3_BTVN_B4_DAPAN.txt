@@ -1,0 +1,337 @@
+MathX – Trung tâm Toán học & Phát triển tư duy                BTVN - Quyển 3 – 5G
+
+                BUỔI 4. (Ngày …… tháng …… năm ………)
+
+                CÁC BÀI TOÁN VỀ HÌNH THANG (PHẦN 2)
+
+I. Điền đáp án
+
+STT                         Đề bài                            Đáp án
+
+     Cho hình thang ABCD có đáy nhỏ AB là 18cm, đáy lớn
+
+     CD là 28cm. Nếu kéo dài đáy lớn thêm 6cm thì diện tích
+
+      của hình tăng 42cm2. Tính diện tích hình thang đã cho.  322 cm2
+1
+
+      Hướng dẫn:
+
+     Chiều cao hình thang là: 42 × 2 : 6 = 14 (cm)
+
+     Diện tích hình thang là: (18 + 28) × 14 : 2 = 322 (cm2)
+
+     Một miếng đất hình thang có diện tích 705,5m2, đáy lớn
+
+     hơn đáy bé 8m, nếu đáy lớn được tăng thêm 6m thì
+
+     miếng đất có diện tích bằng 756,5m2. Tính độ dài mỗi
+
+     đáy hình thang.
+
+      Hướng dẫn:                                              Đáy lớn: 45,5m
+2                                                             Đáy bé: 37,5m
+
+      Diện tích phần tăng thêm là: 756,5 – 705,5 = 51 (m2)
+
+     Chiều cao hình thang là: 51 × 2 : 6 = 17 (m)
+
+     Tổng độ dài 2 đáy là: 705,5 × 2 : 17 = 83 (m)
+
+     Độ dài đáy lớn là: (83 + 8) : 2 = 45,5 (m)
+
+     Độ dài đáy bé là: 83 – 45,5 = 37,5 (m)
+
+     (LTV 2012-2013)
+
+     Cho hình thang
+
+     ABCD có diện tích
+
+     bằng 612 cm2. Biết
+
+      rằng độ dài cạnh đáy                                    SABC = 204cm2
+3                                                             SACD = 408cm2
+
+      CD gấp hai lần độ
+
+     dài cạnh đáy AB.
+
+     Tính diện tích tam giác ABC và tam giác ACD.
+
+     Hướng dẫn:
+
+ mathx.vn  0984 886 277                                     Trang 1
+MathX – Trung tâm Toán học & Phát triển tư duy            BTVN - Quyển 3 – 5G
+
+Ta có: SABC = AB = 1 (có chiều cao bằng nhau và đáy
+         SADC CD 2
+
+AB = 1 CD)
+       2
+
+Mà: SABC + SACD = SABCD
+
+Suy ra: SABCD = 3 SABC
+
+→ SABC = 612 : 3 = 204 (cm2)
+
+SACD = 612 – 204 = 408 (cm2)
+
+(LTV 2022 – 2023)
+
+Cho hai hình thang có diện tích bằng nhau. Hình thang
+
+thứ nhất có hai đáy dài 8cm và 10cm. Hình thang thứ
+
+hai có hai đáy dài 5cm và 14cm. Hỏi hình thang nào có
+
+      chiều cao lớn hơn?                                      Hình thang thứ
+4 Hướng dẫn:                                                         nhất
+
+      S hình thang = Tổng độ dài hai đáy x chiều cao : 2
+
+Hai hình thang có diện tích bằng nhau.
+
+Tổng độ dài hai đáy của hình thang thứ nhất nhỏ hơn
+
+hình thang thứ hai (vì 8 + 10 < 5 + 14)
+
+→ Hình thang thứ nhất có chiều cao lớn hơn.
+
+(LTV 2018 - 2019)
+
+Cho hình vẽ bên,
+
+biết AE = EF = FB ,
+
+DH = HG = GC và
+
+diện tích tứ giác
+
+5 ABCD bằng 15cm2. Tính diện tích tứ giác GHEF?               5 cm2
+      Hướng dẫn:
+
+Ba hình thang AEHD, EFGH và FBCG có diện tích bằng
+
+nhau vì chúng có các đáy bằng nhau và chiều cao bằng
+
+nhau.
+
+Suy ra: SAEHD = SGHEF = SFBCG = 13 SABCD = 15 : 3 = 5(cm2 )
+
+ mathx.vn  0984 886 277                                     Trang 2
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+(Archimedes 2022 – 2023)
+Cho tứ giác ABCD với các kích thước như hình vẽ bên.
+Diện tích tứ giác ABCD là:
+
+6                                                            35, 5cm2
+
+      Hướng dẫn:
+      SABH = 5  3 : 2 = 7, 5cm2
+      SBHKC = (5 + 4)  4 : 2 = 18cm2
+      SDKC = 4  5 : 2 = 10cm2
+      SABCD = 7, 5 + 18 + 10 = 35, 5cm2
+      Cho hình thang ABCD. Hai đường chéo AC và BD cắt
+      nhau tại O. Biết diện tích tam giác AOB bằng 16cm2 và
+      diện tích tam giác DOC bằng 64cm2. Tìm diện tích hình
+      thang ABCD.
+      Hướng dẫn:
+
+7                                                            144cm2
+
+      Ta có: SAOB  SDOC = SAOD  SBOC
+      → 16  64 = SAOD  SBOC
+      Mà: SBOC = SAOD
+      → SBOC = SAOD = 32(cm2 )
+      SABCD = 16 + 64 + 32 + 32 = 144(cm2 )
+
+ mathx.vn  0984 886 277                                    Trang 3
+MathX – Trung tâm Toán học & Phát triển tư duy          BTVN - Quyển 3 – 5G
+
+   Cho hình thang ABCD có 2 đáy là AB và CD. Trên AB
+
+   lấy điểm M và trên CD lấy điểm N (xem hình dưới). Các
+
+   đoạn thẳng AN và DM cắt nhau tại E. Các đoạn thẳng
+
+   CM và BN cắt nhau  AM                             B
+
+   tại F. Biết tổng diện                          F
+
+                                               E  N     C
+
+   tích tam giác AED và
+
+   BFC bằng 512cm2.
+   Tìm diện tích của tứ D
+
+   giác MENF.
+
+   Hướng dẫn:
+
+8                                                             512cm2
+
+         Nối M với N ta được:                                 Trang 4
+         SADN = SMDN (chung đáy DN, chiều cao hạ từ A và M
+         xuống đáy DN bằng nhau)
+         Mà SADN = SAED + SDEN; SMDN = SMEN + SDEN
+         => SAED = SMEN
+         Tương tự ta có:
+         SMNC = SBNC (chung đáy NC, chiều cao hạ từ B và M
+         xuống NC bằng nhau)
+          Mà SMNC = SMFN + SFCN; SBNC = SBFC + SFCN
+         SBFC = SMFN
+         SMNEF = SMEN + SMFN = SAED + SBFC = 512cm2
+         Cho hình thang ABCD. Hai đường chéo AC và BD cắt
+         nhau tại O. Biết diện tích tam giác AOB bằng 30cm2,
+   9 cạnh AO = 4cm, cạnh OC = 6cm. Tìm diện tích hình
+         thang ABCD.
+         Hướng dẫn:
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+       Ta có:
+       SAOB = AO = 4 = 2 (chung chiều cao hạ từ B xuống AC)
+       SBOC OC 6 3
+
+    SBOC = SAOB : 23 = 30 : 23 = 45(cm2 )
+
+       Ta có: SADC = SBDC (hai tam giác có chung đáy DC và
+       chiều cao bằng nhau)
+       SADC = SAOD + SDOC
+       SBDC = SBOC + SDOC
+
+    Suy ra: SAOD = SBOC = 45(cm2 )
+
+       SAOD = AO = 2 (chung chiều cao hạ từ D xuống AC)
+       SDOC OC 3
+
+    SDOC = 45 : 23 = 67,5(cm2 )
+    SABCD = 30 + 45 2 + 67,5 = 187,5(cm2 )
+
+       Cho hình thang ABCD có đáy nhỏ AB. Hai đường chéo
+       AC, BD cắt nhau tại O. Biết diện tích tam giác AOB là
+       25cm2, cạnh DO = 20cm và gấp bốn lần cạnh OB.
+10 a) Tính diện tích hình thang ABCD.
+       b) Tính AB
+
+                  DC
+       Hướng dẫn:
+
+ mathx.vn  0984 886 277                                     Trang 5
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+         a)
+
+          SABO = BO = 1
+          SAOD OD 4
+          → SAOD = 25  4 = 100(cm2 )
+          SBOC = SAOD
+          → SBOC = 100(cm2 )
+          SBOC = BO = 1
+          SDOC OD 4
+          → SDOC = 100  4 = 400(cm2 )
+          SABCD = 25 + 100 + 100 + 400 = 625(cm2 )
+
+         b)
+          AB = SABD = 25 + 100 = 125 = 1 (có chiều cao hạ từ A
+          DC SADC 100 + 400 500 4
+
+         xuống CD và chiều cao hạ từ D xuống AB bằng nhau)
+
+II. Trình bày chi tiết lời giải
+
+Bài 11. Cho hình thang ABCD. Hai đường chéo AC và BD cắt nhau tại I. Biết diện
+
+tích tam giác AIB là 9cm2, diện tích tam giác CID là 16cm2.
+
+a) Tìm các cặp tam giác có diện tích bằng nhau.
+
+b) Tính diện tích tam giác AID và tam giác BIC.
+
+c) Tính tỉ số AI và AB
+                 IC CD
+
+Hướng dẫn:
+
+ mathx.vn  0984 886 277                       Trang 6
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+a)
+
++) SACD = SBCD (chiều cao hạ xuống đáy CD bằng nhau, cạnh CD chung)
+
++) SACD = SAID + SCID; SBCD = SBIC + SCID
+Suy ra: SAID = SBIC
++) SABD = SAID + SAIB; SABC = SBIC + SAIB
+Suy ra: SABD = SABC
+b)
+Ta có: SABI = BI (Hai tam giác có chung chiều cao hạ từ A xuống BD)
+
+         SAID ID
+SBIC = BI (Hai tam giác có chung chiều cao hạ từ C xuống BD)
+SDIC ID
+Suy ra: SABI = SBIC = BI
+
+          SAID SDIC ID
+Suy ra:
+SAID  SBIC = SAIB  SDIC
+SAID  SBIC = 9  16
+SAID  SBIC = 144(cm2 )
+Mà: 144 = 12 x 12
+Suy ra: SAID = SBIC = 12(cm2 )
+c)
+Ta có: SAID = AI = 12 = 3 (chung chiều cao hạ từ D xuống AC)
+
+         SDIC IC 16 4
+AB = SABD = SAIB + SAID = 9 + 12 = 21 = 3 (có chiều cao hạ từ A xuống CD và
+CD SADC SAID + SDIC 12 + 16 28 4
+chiều cao hạ từ D xuống AB bằng nhau)
+Đáp số: a) SACD = SBCD; SAID = SBIC; SABD = SABC
+
+           b) 12cm2
+           c) AI = 3 ; AB = 3
+
+               IC 4 CD 4
+
+ mathx.vn  0984 886 277                       Trang 7
+MathX – Trung tâm Toán học & Phát triển tư duy  BTVN - Quyển 3 – 5G
+
+Bài 12. Cho hình thang ABCD có đáy nhỏ AB. Hai đường chéo AC, BD cắt nhau
+tại O. Biết diện tích tam giác AOB là 60cm2, diện tích tam giác BOC là 90cm2.
+a) Tính diện tích hình thang ABCD.
+b) Tính tỉ số AB .
+
+                 CD
+Hướng dẫn:
+
+a) Ta có: SAOB = 60 = 2 = AO (chung chiều cao hạ từ B xuống đáy AC)
+            SBOC 90 3 OC
+
+Ta có: SADC = SBDC (hai tam giác có chung đáy DC và chiều cao bằng nhau)
+SADC = SAOD + SDOC
+SBDC = SBOC + SDOC
+
+Suy ra: SAOD = SBOC = 90(cm2 )
+
+SAOD = AO = 2 (chung chiều cao hạ từ D xuống đáy AC)
+SDOC OC 3
+
+SDOC = 90 : 23 = 135(cm2 )
+SABCD = 60 + 90 2 + 135 = 375(cm2 )
+
+b)
+AB = SABD = SAOB + SAOD = 60 + 90 = 150 = 2 (có chiều cao hạ từ A xuống CD và
+CD SADC SAOD + SDOC 90 + 135 225 3
+chiều cao hạ từ D xuống AB bằng nhau)
+Đáp số: a) SABCD = 375cm2
+
+           b) AB = 2
+               CD 3
+
+ mathx.vn  0984 886 277                       Trang 8
+

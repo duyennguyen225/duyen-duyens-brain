@@ -86,6 +86,35 @@ textarea{min-height:90px;resize:vertical;font-size:16px}
 .tbl{width:100%;border-collapse:collapse;font-size:15px}
 .tbl td,.tbl th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
 sub{font-size:.7em}
+.gstep{background:var(--ground2);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}
+.gstep.ok{border-color:var(--green)}.gstep.no{border-color:var(--red)}
+.gstep .say{font-weight:700;color:var(--ac)}
+.gstep .hint{font-size:15px;color:var(--muted);margin:4px 0}
+.gstep .exp{font-size:16px;margin-top:6px}
+.gstep .row2{display:flex;gap:8px;margin-top:8px}.gstep .row2 input{flex:1}
+.model{background:var(--ground);border:1px dashed var(--ac);border-radius:14px;padding:12px;margin:10px 0}
+.model div{margin:3px 0}
+.chk{font-size:14px;color:var(--muted);margin-top:8px}
+body.pm{background:#fff!important;color:#111;font-size:12.5pt;line-height:1.45;font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif;min-height:0}
+body.pm #fx{display:none}
+.pv{max-width:190mm;margin:0 auto;padding:0}
+.pv h1{font-size:19pt;margin:0 0 2mm;color:#111}.pv .pl{color:#333;font-size:11pt}
+.pv .hd{border:1.5px solid #111;border-radius:6px;padding:3mm 4mm;margin:3mm 0 4mm;font-size:11.5pt}
+.pv .sc{font-weight:800;margin:5mm 0 2mm;padding:1mm 3mm;background:#e6e6e6;border-left:4px solid #111;break-after:avoid}
+.pv .pi{border-bottom:1px solid #bbb;padding:2.5mm 0 3mm;break-inside:avoid}
+.pv .pi .t{font-weight:700}.pv .pi .rf{font-size:9.5pt;color:#555}
+.pv .ln{border-bottom:1px dotted #555;height:7mm}
+.pv .fig{background:#fff;border:1px solid #999;display:inline-flex}
+.pv .fig{float:right;margin:0 0 2mm 4mm}
+.pv .fig svg{width:50mm;height:auto;max-height:40mm}
+.pv .opt b{color:#111}.pv .pi{overflow:hidden}
+.pv .opt{display:block;border:0;background:none;padding:0;margin:1mm 0;min-height:0;font-size:12pt}
+.pv .gs{margin:2mm 0 1mm}.pv .gs .s{font-weight:600}.pv .gs .h{font-size:9.5pt;color:#555;font-style:italic}
+.pv .ds{font-weight:800;margin-top:2mm}
+.pv .an{background:#f0f0f0;border-radius:4px;padding:1.5mm 3mm;margin:1mm 0;font-size:11pt}
+.pv sub{font-size:.7em}
+@page{size:A4;margin:12mm}
+@media print{body{background:#fff!important}.nav,.toast,#fx{display:none!important}}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;background:var(--surface);border:1px solid var(--gold);border-radius:12px;padding:8px 14px;z-index:60;font-size:15px}
 </style>
 <canvas id="fx"></canvas>
@@ -93,6 +122,7 @@ sub{font-size:.7em}
 <script src="bit-game-kit.js"></script>
 <script src="data-cd3.js"></script>
 <script src="data-cd3-b34.js"></script>
+<script src="data-cd3-b5.js"></script>
 <script>
 "use strict";
 // ============================================================
@@ -114,27 +144,32 @@ let view = { v: "home" }, armed = false, toastT = null;
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const T = s => esc(s).replace(/S_([A-Z]+)/g, "S<sub>$1</sub>").replace(/\n/g, "<br>");
 const fmt = n => String(Math.round(n * 100) / 100).replace(".", ",");
-const unitTxt = u => u.replace("2", "²");
+const num = n => String(Math.round(n * 1e6) / 1e6).replace(".", ",");   // đáp số/bước giải: giữ đủ chữ số thập phân (3,7994 không được hiện 3,8)
+const unitTxt = u => u === "dong" ? "đồng" : u.replace("2", "²");
 const dstr = ts => { const d = new Date(ts); return d.getDate() + "/" + (d.getMonth() + 1) + " " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); };
 function toast(msg) { document.querySelectorAll(".toast").forEach(e => e.remove()); const d = document.createElement("div"); d.className = "toast"; d.textContent = msg; document.body.appendChild(d); clearTimeout(toastT); toastT = setTimeout(() => d.remove(), 2600); }
 function theme(color) { return `--ac:${color};--bs:${K.btnLedge(color)};--gs:${K.glowShadow(color)}`; }
 function stone(g) { const G = GEMS[g]; return `<span class="stone" style="--gc:${G.color}">${K.icon(G.icon)}</span>`; }
 
 // ---------- sơ đồ hình ----------
-function figSvg(f, color) {
+const PAL_SCR = { line: "#b9c2ff", pt: "#ffc940", txt: "#f3f1ff", dash: "#ffc940", tt: "#ffd77a" };
+const PAL_PRN = { line: "#222", pt: "#222", txt: "#000", dash: "#666", tt: "#333" };
+function figSvg(f, color, pr) {
+  const pal = pr ? PAL_PRN : PAL_SCR, fillC = pr ? "rgba(110,110,110,.38)" : K.hexA(color, .32);
   const names = Object.keys(f.P).filter(k => !f.nl.includes(k));
   let cx = 0, cy = 0; names.forEach(k => { cx += f.P[k][0]; cy += f.P[k][1]; }); cx /= names.length || 1; cy /= names.length || 1;
-  const pt = k => f.P[k], pr = a => a.map(k => pt(k).join(",")).join(" ");
+  const pt = k => f.P[k], pr_ = a => a.map(k => pt(k).join(",")).join(" ");
   let s = `<svg viewBox="-26 -24 ${f.w + 52} ${f.h + 48}" role="img" aria-label="Hình minh hoạ" xmlns="http://www.w3.org/2000/svg">`;
-  f.S.forEach(sh => { s += `<polygon points="${pr([...sh])}" fill="${K.hexA(color, .32)}" stroke="none"/>`; });
-  f.L.split(" ").filter(Boolean).forEach(l => { const a = pt(l[0]), b = pt(l[1]); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#b9c2ff" stroke-width="2.2" stroke-linecap="round"/>`; });
-  (f.D || "").split(" ").filter(Boolean).forEach(l => { const a = pt(l[0]), b = pt(l[1]); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#ffc940" stroke-width="2" stroke-dasharray="5 4"/>`; });
-  f.R.forEach(([c, p, q]) => { const C = pt(c), u = v => { const d = [pt(v)[0] - C[0], pt(v)[1] - C[1]], n = Math.hypot(d[0], d[1]) || 1; return [d[0] / n * 9, d[1] / n * 9]; }, a = u(p), b = u(q); s += `<path d="M${C[0] + a[0]},${C[1] + a[1]} l${b[0]},${b[1]} L${C[0] + b[0]},${C[1] + b[1]}" fill="none" stroke="#b9c2ff" stroke-width="1.6"/>`; });
-  names.forEach(k => { const p = pt(k); let dx = p[0] - cx, dy = p[1] - cy; const n = Math.hypot(dx, dy) || 1; s += `<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="#ffc940"/><text x="${p[0] + dx / n * 14}" y="${p[1] + dy / n * 14}" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="800" fill="#f3f1ff" font-family="Be Vietnam Pro,Segoe UI,sans-serif">${k}</text>`; });
-  f.T.forEach(([x, y, t]) => { s += `<text x="${x}" y="${y}" font-size="13" font-weight="700" fill="#ffd77a" font-family="Be Vietnam Pro,Segoe UI,sans-serif">${esc(t)}</text>`; });
+  f.S.forEach(sh => { s += `<polygon points="${pr_([...sh])}" fill="${fillC}" stroke="none"/>`; });
+  if (f.X) s += f.X.replace(/\$F/g, fillC).replace(/\$L/g, pal.line).replace(/\$D/g, pal.dash);
+  f.L.split(" ").filter(Boolean).forEach(l => { const a = pt(l[0]), b = pt(l[1]); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${pal.line}" stroke-width="2.2" stroke-linecap="round"/>`; });
+  (f.D || "").split(" ").filter(Boolean).forEach(l => { const a = pt(l[0]), b = pt(l[1]); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${pal.dash}" stroke-width="2" stroke-dasharray="5 4"/>`; });
+  f.R.forEach(([c, p, q]) => { const C = pt(c), u = v => { const d = [pt(v)[0] - C[0], pt(v)[1] - C[1]], n = Math.hypot(d[0], d[1]) || 1; return [d[0] / n * 9, d[1] / n * 9]; }, a = u(p), b = u(q); s += `<path d="M${C[0] + a[0]},${C[1] + a[1]} l${b[0]},${b[1]} L${C[0] + b[0]},${C[1] + b[1]}" fill="none" stroke="${pal.line}" stroke-width="1.6"/>`; });
+  names.forEach(k => { const p = pt(k); let dx = p[0] - cx, dy = p[1] - cy; const n = Math.hypot(dx, dy) || 1; s += `<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="${pal.pt}"/><text x="${p[0] + dx / n * 14}" y="${p[1] + dy / n * 14}" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="800" fill="${pal.txt}" font-family="Be Vietnam Pro,Segoe UI,sans-serif">${k}</text>`; });
+  f.T.forEach(([x, y, t]) => { s += `<text x="${x}" y="${y}" font-size="13" font-weight="700" fill="${pal.tt}" font-family="Be Vietnam Pro,Segoe UI,sans-serif">${esc(t)}</text>`; });
   return s + "</svg>";
 }
-const figHtml = (fig, color) => fig ? `<div class="fig">${[].concat(fig).map(f => figSvg(f, color)).join("")}</div>` : "";
+const figHtml = (fig, color, pr) => fig ? `<div class="fig">${[].concat(fig).map(f => figSvg(f, color, pr)).join("")}</div>` : "";
 
 // ---------- điểm số ----------
 function totals(ch, cur) {
@@ -152,7 +187,7 @@ function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = 
 // ---------- điều hướng ----------
 function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
 function render(top) { app.innerHTML = view.v === "home" ? vHome() : view.v === "ch" ? vCh() : view.v === "item" ? vItem() : vRes(); if (top) window.scrollTo(0, 0); }
-const hdr = (right) => `<div class="top"><div><div class="title">Tinh Vân Tam Giác</div><div class="sub">MathSpace · Chuyên đề 3 · Diện tích tam giác &amp; hình thang (buổi 1–4 + tăng cường)</div></div><div class="tools">${right || ""}<button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+const hdr = (right) => `<div class="top"><div><div class="title">Tinh Vân Tam Giác</div><div class="sub">MathSpace · Chuyên đề 3 · Tam giác, hình thang &amp; hình tròn (buổi 1–5 + tăng cường)</div></div><div class="tools">${right || ""}<button class="tog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="tog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
 
 // ---------- Trang chủ ----------
 function vHome() {
@@ -178,13 +213,15 @@ function vHome() {
 // ---------- Danh sách câu trong chặng ----------
 function vCh() {
   const ch = chOf(view.id), c = chState(ch.id), t = totals(ch, c.cur);
-  const secs = ch.sections.map(([name, a, b]) => `<div class="sec">${esc(name)}</div><div class="tiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; return `<button class="tile ${d ? "done" : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (it.k === "es" ? fmt(r.e) + "/" + it.max : r.e ? "đúng" : "sai") : it.k === "mc" ? "chọn" : it.k === "fill" ? "điền" : "tự luận"}</small></button>`; }).join("")}</div>`).join("");
+  const secs = ch.sections.map(([name, a, b]) => `<div class="sec">${esc(name)}</div><div class="tiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; return `<button class="tile ${d ? "done" : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (it.k === "es" || it.k === "gd" ? fmt(r.e) + "/" + it.max : r.e ? "đúng" : "sai") : it.k === "mc" ? "chọn" : it.k === "fill" ? "điền" : it.k === "gd" ? "từng bước" : "tự luận"}</small></button>`; }).join("")}</div>`).join("");
   const hist = c.hist.length ? `<div class="hist">${c.hist.map((h, i) => `<div>Lần ${i + 1} · ${dstr(h.ts)} · ${fmt(h.e)}/${h.max} điểm = <b>${fmt(h.s10)}/10</b> (${h.done}/${h.total} câu)</div>`).join("")}</div>` : `<div class="meta">Chưa có lượt nào được chốt.</div>`;
   return hdr(`<button class="tog" onclick="go('home')">← Trang chủ</button>`) + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac);font-size:24px">${esc(ch.name)}</h2><div class="meta">${esc(ch.date)}</div><p>${esc(ch.blurb)}</p>
     <div class="bar"><i style="width:${t.done / t.n * 100}%"></i></div><div style="margin-top:6px">Lượt này: <b>${t.done}/${t.n}</b> câu · <b>${fmt(t.e)}/${t.max}</b> điểm${t.done ? ` = <b>${fmt(t.s10)}/10</b>` : ""}</div>${hist}</div>
     ${secs}
     <div class="panel" style="margin-top:18px"><div class="meta">Chốt lượt = ghi lại tổng điểm lượt này vào lịch sử rồi mở lượt mới (lịch sử không bị ghi đè). Câu chưa làm tính 0 điểm.</div>
-    <button class="btn big" onclick="finishAttempt('${ch.id}')">${armed ? "Chắc chắn? Bấm lần nữa để chốt" + (t.done < t.n ? " (còn " + (t.n - t.done) + " câu chưa làm)" : "") : "Chốt điểm lượt này"}</button></div></div>`;
+    <button class="btn big" onclick="finishAttempt('${ch.id}')">${armed ? "Chắc chắn? Bấm lần nữa để chốt" + (t.done < t.n ? " (còn " + (t.n - t.done) + " câu chưa làm)" : "") : "Chốt điểm lượt này"}</button></div>
+    <div class="panel"><b style="color:var(--ac)">In ra giấy để làm bổ (PDF, khổ A4)</b><div class="meta" style="margin:4px 0 8px">Phiếu có sẵn đề, hình, dòng kẻ để viết bài giải (bài «dẫn dắt» in sẵn từng câu lời giải của cô). Đáp án + bài giải mẫu để file riêng cho bố mẹ.</div>
+    <div class="row"><button class="btn" onclick="dlPdf('${ch.id}','de')">Tải phiếu làm bài (PDF)</button><button class="btn ghost" onclick="dlPdf('${ch.id}','da')">Tải đáp án cho bố mẹ (PDF)</button></div></div></div>`;
 }
 
 // ---------- Màn một câu ----------
@@ -201,7 +238,21 @@ function vItem() {
     const cl = rec.done ? (rec.e ? "right" : "wrong") : "";
     body = `<input type="text" id="fi" class="${cl}" autocomplete="off" placeholder="Gõ đáp số kèm đơn vị, ví dụ: ${it.u === "cm2" ? "12,5 cm²" : it.u === "m2" ? "40 m²" : "12 " + it.u}" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} onkeydown="if(event.key==='Enter')answerFill()">
       ${rec.done ? "" : `<button class="btn big" onclick="answerFill()">Kiểm tra</button>`}`;
-    if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng."}</b> Đáp số: <b>${fmt(it.n)} ${unitTxt(it.u)}</b>${rec.note ? "<br>" + esc(rec.note) : ""}<br>${T(it.why)}</div>`;
+    if (rec.done) body += `<div class="expl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng."}</b> Đáp số: <b>${num(it.v)} ${unitTxt(it.u)}</b>${rec.note ? "<br>" + esc(rec.note) : ""}<br>${T(it.why)}</div>`;
+  } else if (it.k === "gd") {
+    const sts = rec.st || [], k = sts.length;
+    body = `<div class="expl"><b>Cô dẫn từng bước</b> — mỗi bước gõ kết quả ${it.lvl === 2 ? "(lần này không có gợi ý — chỉ hiện gợi ý khi sai)" : "(có gợi ý công thức)"}. Kết quả gõ kèm đơn vị, ví dụ <i>31,4 cm</i> hoặc <i>78,5 cm²</i>.</div>`;
+    it.steps.forEach((x, i) => {
+      if (i > k) return;
+      const a = sts[i];
+      if (a) body += `<div class="gstep ${a.ok ? "ok" : "no"}"><div class="say">Bước ${i + 1} · ${esc(x.say)}</div><div class="exp">Em gõ: <b>${esc(a.val)}</b> — ${a.ok ? "đúng ✓" : "chưa đúng ✗"}</div>${a.note && a.ok ? `<div class="meta">${esc(a.note)}</div>` : ""}<div class="exp">Cô viết: ${esc(x.say)} <b>${esc(x.expr)} = ${num(x.n)}</b> (${esc(unitTxt(x.u))})</div>${!a.ok && x.hint ? `<div class="hint">Gợi ý: ${esc(x.hint)}</div>` : ""}${!a.ok && x.trap ? `<div class="expl bad" style="margin:6px 0 0">${esc(x.trap)}</div>` : ""}</div>`;
+      else body += `<div class="gstep"><div class="say">Bước ${i + 1} · ${esc(x.say)}</div>${it.lvl !== 2 && x.hint ? `<div class="hint">Gợi ý của cô: ${esc(x.hint)}</div>` : ""}<div class="row2"><input type="text" id="gi" autocomplete="off" placeholder="Kết quả${x.u ? " + " + unitTxt(x.u) : ""}" onkeydown="if(event.key==='Enter')answerGd()"><button class="btn sm" onclick="answerGd()">Kiểm tra</button></div></div>`;
+    });
+    if (rec.done) {
+      body += `<div class="model"><b style="color:var(--gold)">Bài giải mẫu — trình bày đúng như cô</b>${it.steps.map(x => `<div>${esc(x.say)} ${esc(x.expr)} = ${num(x.n)} (${esc(unitTxt(x.u))})</div>`.replace(" ()", "")).join("")}<div style="margin-top:6px"><b>${esc(it.ans)}</b></div></div>
+        <div class="expl ${rec.e === it.max ? "good" : "bad"}"><b>${fmt(rec.e)}/${it.max} bước đúng.</b>${it.tip ? "<br>" + T(it.tip) : ""}</div>
+        <div class="chk">Soi lại bài giải trong vở của em: ☐ mỗi bước có câu lời giải  ☐ phép tính và kết quả rõ ràng  ☐ đơn vị trong ngoặc (chu vi: cm, dm, m — diện tích: cm², dm², m²)  ☐ dòng «Đáp số» có số và đơn vị.</div>`;
+    }
   } else {
     const ticks = rec.ticks || it.steps.map(() => 0);
     const sum = it.steps.reduce((a, s, i) => a + (ticks[i] ? s[0] : 0), 0);
@@ -229,17 +280,32 @@ function answerMC(i) {
   const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
   rec.done = true; rec.pick = i; rec.e = i === it.c ? 1 : 0; Snd.play(rec.e ? "right" : "wrong"); award(ch, it, rec); save(); render();
 }
+// chấm một đáp số gõ tay: số đúng + đơn vị đúng (bỏ dấu tiếng Việt, khoảng trắng, ², dấu phẩy = dấu chấm)
+function judge(raw, n, u) {
+  const s = raw.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/\s+/g, "").replace(/²/g, "2").replace(/\^/g, "").replace(/,/g, "."), m = s.match(/^(-?\d+(?:\.\d+)?)(.*)$/);
+  let ok = false, note = "";
+  if (m && Math.abs(parseFloat(m[1]) - n) < 1e-9) {
+    if (!m[2]) { ok = true; note = u ? "Đúng số — nhớ ghi đơn vị " + unitTxt(u) + " vào đáp số (cô hay trừ điểm chỗ này)." : ""; }
+    else if (m[2] === u) ok = true;
+    else note = "Đúng số nhưng sai đơn vị: đề cần " + unitTxt(u) + ", em ghi «" + raw + "».";
+  } else note = m ? "Số chưa đúng." : "Chưa đọc được đáp số.";
+  return { ok, note };
+}
 function answerFill() {
   const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
   const raw = (document.getElementById("fi").value || "").trim(); if (!raw) { toast("Gõ đáp số trước đã nhé"); return; }
-  const s = raw.toLowerCase().replace(/\s+/g, "").replace(/²/g, "2").replace(/\^/g, "").replace(/,/g, "."), m = s.match(/^(-?\d+(?:\.\d+)?)(.*)$/);
-  let ok = false, note = "";
-  if (m && Math.abs(parseFloat(m[1]) - it.n) < 1e-9) {
-    if (!m[2]) { ok = true; note = "Đúng số — nhớ ghi đơn vị " + unitTxt(it.u) + " vào đáp số (cô hay trừ điểm chỗ này)."; }
-    else if (m[2] === it.u) ok = true;
-    else note = "Đúng số nhưng sai đơn vị: đề hỏi " + unitTxt(it.u) + ", em ghi «" + raw + "».";
-  } else note = m ? "Số chưa đúng." : "Chưa đọc được đáp số.";
-  rec.done = true; rec.val = raw; rec.e = ok ? 1 : 0; rec.note = note; Snd.play(ok ? "right" : "wrong"); award(ch, it, rec); save(); render();
+  const r = judge(raw, it.v, it.u);
+  rec.done = true; rec.val = raw; rec.e = r.ok ? 1 : 0; rec.note = r.note; Snd.play(r.ok ? "right" : "wrong"); award(ch, it, rec); save(); render();
+}
+// giải theo bước (kiểu "gd"): mỗi bước 1 điểm, chấm tự động; sai thì hiện bài giải đúng của bước đó rồi đi tiếp
+function answerGd() {
+  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  rec.st = rec.st || []; const k = rec.st.length, stp = it.steps[k], el = document.getElementById("gi");
+  const raw = (el && el.value || "").trim(); if (!raw) { toast("Gõ kết quả của bước này trước đã nhé"); return; }
+  const r = judge(raw, stp.n, stp.u);
+  rec.st.push({ val: raw, ok: r.ok ? 1 : 0, note: r.note }); Snd.play(r.ok ? "right" : "wrong");
+  if (rec.st.length === it.steps.length) { rec.done = true; rec.e = rec.st.reduce((a, x) => a + x.ok, 0); award(ch, it, rec); if (rec.e === it.max) Snd.play("done"); }
+  save(); render();
 }
 function saveNotes(v) { const [ch, it] = cur(); recOf(ch, it).notes = v; save(); }
 function showAns() { const [ch, it] = cur(), rec = recOf(ch, it); rec.shown = true; rec.ticks = rec.ticks || it.steps.map(() => 0); Snd.play("pick"); save(); render(); }
@@ -297,9 +363,53 @@ function copyText(txt) {
   try { navigator.clipboard.writeText(txt).then(() => toast("Đã sao chép — dán vào chat nhé"), fall); } catch (e) { fall(); }
 }
 
+// ---------- tải PDF (file sinh sẵn từ chính dữ liệu game bằng tools/make-pdf.js, nằm ở pdf/<id>-de.pdf và pdf/<id>-da.pdf) ----------
+async function dlPdf(id, kind) {
+  const f = "pdf/" + id + "-" + kind + ".pdf", name = "TinhVanTamGiac-" + id + (kind === "de" ? "-phieu-lam-bai.pdf" : "-dap-an.pdf");
+  try {
+    const dl = window.claude && await window.claude.use("downloads");
+    if (dl) { const r = await fetch(f); if (!r.ok) throw new Error("fetch " + r.status); await dl.save({ filename: name, data: await r.blob() }); toast("Đã gửi file — kiểm tra thư mục Tải xuống"); return; }
+  } catch (e) { if (e && e.code === "declined") return; }
+  const a = document.createElement("a"); a.href = f; a.download = name; a.target = "_blank"; a.rel = "noopener"; document.body.appendChild(a); a.click(); a.remove();
+  toast("Đang mở file PDF…");
+}
+
+// ---------- bản in (?print=<id chặng>&ans=1) — dùng để sinh PDF và cũng xem được ngay trên trình duyệt ----------
+function vPrint(ch, ans) {
+  const blank = n => Array.from({ length: n }, () => '<div class="ln"></div>').join("");
+  const one = it => {
+    const sec = ch.sections.find(x => it.n - 1 >= x[1] && it.n - 1 < x[2]);
+    let h = `<div class="pi"><div class="t">Câu ${it.n}. ${T(it.q)}</div><div class="rf">${esc(it.ref || "")} · ${fmt(it.max)} điểm</div>${figHtml(it.fig, "#666", true)}`;
+    if (it.k === "mc") {
+      h += it.o.map((o, i) => `<span class="opt">${ans && i === it.c ? "☑" : "☐"} <b>${"ABCD"[i]}.</b> ${T(o)}</span>`).join("");
+      if (ans) h += `<div class="an">Đáp án: <b>${"ABCD"[it.c]}</b> — ${T(it.why)}</div>`;
+    } else if (it.k === "fill") {
+      h += ans ? `<div class="an">Đáp số: <b>${num(it.v)} ${esc(unitTxt(it.u))}</b> — ${T(it.why)}</div>` : `<div class="ds">Đáp số: ................................ ${it.u ? "(đơn vị: " + esc(unitTxt(it.u)) + ")" : ""}</div>`;
+    } else if (it.k === "gd") {
+      if (ans) h += `<div class="an">${it.steps.map(x => `${esc(x.say)} ${esc(x.expr)} = <b>${num(x.n)}</b> (${esc(unitTxt(x.u))})`).join("<br>")}<br><b>${esc(it.ans)}</b>${it.tip ? "<br>" + T(it.tip) : ""}</div>`;
+      else h += it.steps.map((x, i) => `<div class="gs"><span class="s">${i + 1}) ${esc(x.say)}</span>${it.lvl !== 2 && x.hint ? ` <span class="h">(gợi ý: ${esc(x.hint)})</span>` : ""}<div class="ln"></div></div>`).join("") + `<div class="ds">Đáp số: ......................................................................</div>`;
+    } else {
+      h += ans ? `<div class="an"><b>Thang điểm:</b><br>${it.steps.map(x => `• ${T(x[1])} <b>(${fmt(x[0])}đ)</b>`).join("<br>")}<br><b>${esc(it.ans)}</b>${it.tip ? "<br>" + T(it.tip) : ""}</div>` : `<div class="meta" style="font-size:10pt">Bài giải (ghi đủ: câu lời giải · phép tính · đơn vị · Đáp số):</div>${blank(Math.max(5, Math.round(it.max * 2)))}`;
+    }
+    return { h: h + "</div>", sec };
+  };
+  let out = `<div class="pv"><h1>Tinh Vân Tam Giác — ${esc(ch.name)}</h1><div class="pl">MathSpace · Chuyên đề 3 · ${esc(ch.date)} · ${ans ? "ĐÁP ÁN + BÀI GIẢI MẪU (cho bố mẹ)" : "PHIẾU LÀM BÀI"}</div>`;
+  out += ans ? `<div class="hd">Đáp án dựa trên lời giải MathX và bảng cô. Câu có nhãn «AI» do vault tự giải và đã kiểm bằng máy. Chấm bài giải theo 4 điểm cô hay trừ: câu lời giải · phép tính · đơn vị · «Đáp số».</div>`
+    : `<div class="hd">Họ tên: ................................ Ngày: ............ &nbsp; Điểm: ........ / ${ch.items.reduce((a, x) => a + x.max, 0)}<br><b>Nhớ trình bày như cô:</b> ① câu lời giải ② phép tính = kết quả ③ đơn vị trong ngoặc (chu vi: cm · diện tích: cm²) ④ dòng «Đáp số». Đề cho <i>đường kính</i> hay <i>bán kính</i>? Đọc kỹ rồi mới tính.</div>`;
+  let lastSec = null;
+  ch.items.forEach(it => { const r = one(it); if (r.sec && r.sec !== lastSec) { out += `<div class="sc">${esc(r.sec[0])}</div>`; lastSec = r.sec; } out += r.h; });
+  return out + "</div>";
+}
+
 // ---------- khởi động ----------
-document.body.style.background = K.spaceGlowBg([K.PALETTE.gold, K.PALETTE.blue]);
-document.body.style.backgroundAttachment = "fixed";
-document.addEventListener("pointerdown", function once() { document.removeEventListener("pointerdown", once); }, { once: true });
-render(true);
+const PQ = (() => { try { return new URLSearchParams(location.search); } catch (e) { return new URLSearchParams(""); } })();
+if (PQ.get("print") && chOf(PQ.get("print"))) {
+  document.body.className = "pm"; document.title = "Phiếu " + PQ.get("print");
+  app.className = ""; app.innerHTML = vPrint(chOf(PQ.get("print")), PQ.get("ans") === "1"); window.__printReady = true;
+} else {
+  document.body.style.background = K.spaceGlowBg([K.PALETTE.gold, K.PALETTE.blue]);
+  document.body.style.backgroundAttachment = "fixed";
+  document.addEventListener("pointerdown", function once() { document.removeEventListener("pointerdown", once); }, { once: true });
+  render(true);
+}
 </script>

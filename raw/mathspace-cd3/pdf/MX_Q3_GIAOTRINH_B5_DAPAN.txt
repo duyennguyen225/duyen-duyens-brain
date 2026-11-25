@@ -1,0 +1,291 @@
+MathX – Trung tâm Toán học & Phát triển tư duy                  Quyển 3 – 5G
+
+                          BUỔI 5. (Ngày …… tháng …… năm ………)
+                               CÁC BÀI TOÁN VỀ HÌNH TRÒN
+
+     A. TÓM TẮT LÝ THUYẾT
+1. Hình tròn và đường tròn
+ ✓ Đường tròn là đường bao quanh hình tròn
+ ✓ Mỗi hình tròn chỉ có một tâm. Tâm là điểm
+
+     cách đều tất cả các điểm trên đường tròn.
+
+✓ Bán kính là đoạn thẳng nối tâm với một điểm                   Hình tròn
+    bất kì trên đường tròn. Hình tròn có rất nhiều
+    bán kính, các bán kính đều bằng nhau.           Đường tròn tâm O bán kính r,
+                                                              đường kính d
+✓ Đường kính là đoạn thẳng đi qua tâm và nối
+    hai điểm của đường tròn. Đường kính dài gấp
+    đôi bán kính.
+                           d=2 r
+
+2. Chu vi và diện tích hình tròn
+✓ Muốn tính chu vi hình tròn ta lấy đường kính nhân với số 3,14 hoặc lấy 2 lần
+
+    bán kính nhân 3,14.
+                           C = d  3,14
+                           C = 2  r  3,14
+
+✓ Muốn tính diện tích hình tròn ta lấy bán kính nhân với bán kính rồi nhân với số
+    3,14.
+                           S = r  r  3,14
+
+ mathx.vn  0984 886 277                                       Trang 1
+MathX – Trung tâm Toán học & Phát triển tư duy                       Quyển 3 – 5G
+
+B. BÀI TẬP VÍ DỤ
+
+Ví dụ 1: Tính diện tích hình tròn có chu vi bằng:
+
+a) C = 6,908m                  b) C = 25,12dm
+
+Hướng dẫn giải:
+
+a) Bán kính hình tròn là: 6,908 : (2 x 3,14) = 1,1 (m)
+
+Suy ra, diện tích hình tròn là: S = 3,14 x 1,1 x 1,1 = 3,7994 (m2)
+
+b) Bán kính hình tròn là: 25,12 : (2 x 3,14) = 4 (dm)
+
+Suy ra, diện tích hình tròn là: S = 3,14 x 4 x 4 = 50,24 (dm2)
+
+Đáp số: a) 3,7994 m2
+
+b) 50,24 dm2
+
+Ví dụ 2: Hình vuông ABCD có diện tích là 20cm2. Tính diện tích phần tô đậm.
+
+                           Hướng dẫn giải:
+
+                           Gọi độ dài cạnh của hình vuông là: a (cm)
+
+                           Ta có: a x a = 20 (cm2)
+
+                           Diện tích hình tròn màu trắng là:
+
+                           a  a  3,14 = 20  3,14 = 15,7 (cm2)
+                           22                      4
+
+                           Diện tích phần tô đậm là: 20 – 15,7 = 4,3 (cm2)
+
+                           Đáp số: 4,3 cm2.
+
+    C. BÀI TẬP VẬN DỤNG
+Bài 1. Tìm chu vi và diện tích của hình tròn có:
+
+a) r = 5cm                 b) d = 1,6cm                 c) r = 3 dm
+                                                                5
+
+Hướng dẫn:
+a) Chu vi là: C = 2 x 3,14 x 5 = 31,4 (cm)
+
+   Diện tích là: S = 3,14 x 5 x 5 = 78,5 (cm2)
+b) Bán kính là: r = 1,6 : 2 = 0,8 (cm)
+
+   Chu vi là: C = 2 x 3,14 x 0,8 = 5,024 (cm)
+   Diện tích là: S = 3,14 x 0,8 x 0,8 = 2,0096 (cm2)
+
+ mathx.vn  0984 886 277                                                    Trang 2
+MathX – Trung tâm Toán học & Phát triển tư duy                     Quyển 3 – 5G
+
+c) Chu vi là: C = 2 x 3,14 x 3 = 3,768 (dm)
+                                   5
+
+   Diện tích là: S = 3,14 x 3 x 3 = 1,1304 (dm2)
+                                 5 5
+
+Bài 2. Một bảng chỉ đường hình tròn có đường kính 50cm.
+a) Tính diện tích bảng chỉ đường đó theo mét vuông.
+b) Người ta sơn 2 mặt của tấm bảng đó. Mỗi mét vuông hết 170 000 đồng. Hỏi sơn
+tấm bảng đó hết tất cả bao nhiêu tiền?
+Hướng dẫn:
+a) Bán kính bảng chỉ đường đó là: 50 : 2 = 25 (cm)
+
+   Diện tích bảng chỉ đường đó là: 3,14 x 25 x 25 = 1962,5 (cm2) = 0,19625 (m2)
+b) Diện tích 2 mặt bảng chỉ đường đó là: 0,19625 x 2 = 0,3925 (m2)
+
+   Sơn tấm bảng đó hết số tiền là: 0,3925 x 170 000 = 66 725 (đồng)
+Đáp số: a) 0,19625m2
+
+           b) 66 725 đồng
+Bài 3. Cho hình H dưới đây được tạo bởi một hình chữ nhật và hai nửa hình tròn
+có đường kính bằng chiều rộng của hình chữ nhật. Hãy tính diện tích hình H.
+
+Hướng dẫn:                                                         Trang 3
+Chiều rộng của hình chữ nhật là: 6 x 2 = 12 (cm)
+Diện tích hình chữ nhật là: 12 x 18 = 216 (cm2)
+Hai nửa hình tròn ghép lại được một hình tròn có bán kính 6 cm.
+Diện tích hình tròn là: 3,14 x 6 x 6 = 113,04 (cm2)
+Diện tích hình H là: 216 + 113,04 = 329,04 (cm2)
+Đáp số: 329,04 cm2
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy                     Quyển 3 – 5G
+
+Bài 4. Cho hình vuông ABCD có chu vi 48dm. Tính diện tích phần bôi xám trong
+hình dưới đây.
+
+                                   Hướng dẫn:
+                                   Độ dài 1 cạnh của hình vuông là: 48 ∶ 4 = 12 (dm)
+
+                           Diện tích hình vuông là: 12 × 12 = 144 (dm2)
+
+                           Bán kính hình tròn là: 12 : 2 = 6 (dm)
+
+                           Diện tích hình tròn là: 3,14 × 6 × 6 = 113,04 (dm2)
+
+                           Diện tích phần bôi xám là: 144 − 113,04 = 30,96 (dm2)
+
+                                   Đáp số: 30,96 dm2
+Bài 5. Tính diện tích của phần tô đậm trong hình tròn dưới đây, biết 2 hình tròn có
+cùng tâm O và bán kính lần lượt là 0,85m và 0,5m.
+
+                                    Hướng dẫn:
+
+                           Diện tích hình tròn to là:
+                           3,14 × 0,85 × 0,85 = 2,26865 (m2)
+
+                           Diện tích hình tròn nhỏ là:
+                           3,14 × 0,5 × 0,5 = 0,785 (m2)
+
+                           Diện tích phần tô màu là:
+                           2,26865 − 0,785 = 1,48365 (m2)
+
+                           Đáp số: 𝟏, 𝟒𝟖𝟑𝟔𝟓 m2
+
+Bài 6. Sân trường hình chữ nhật có chiều dài 45m và chiều rộng kém chiều dài 6,5m.
+Ở chính giữa sân, có một bồn hoa hình tròn đường kính 3,2m. Tính diện tích phần
+còn lại của sân trường?
+Hướng dẫn:
+
+Chiều rộng sân trường hình chữ nhật là: 45 – 6,5 = 38,5 (m)
+
+Diện tích sân trường hình chữ nhật là: 45 x 38,5 = 1732,5 (m2)
+
+Bán kính bồn hoa hình tròn là: 3,2 : 2 = 1,6 (m)
+
+Diện tích bồn hoa hình tròn là: 3,14 x 1,6 x 1,6 = 8,0384 (m2)
+
+Diện tích phần còn lại của sân trường là: 1732,5 – 8,0384 = 1724,4616 (m2)
+
+Đáp số: 1724,4616 m2                                                        Trang 4
+
+ mathx.vn  0984 886 277
+MathX – Trung tâm Toán học & Phát triển tư duy  Quyển 3 – 5G
+
+Bài 7. Cho hình vuông ABCD có cạnh 4cm. Tính diện tích phần tô đậm của hình
+vuông (xem hình vẽ dưới đây).
+Hướng dẫn:
+
+                                         Diện tích hình vuông là: 4 × 4 = 16 (cm2)
+                                         Bốn phần trắng ở bốn góc hình vuông ghép lại được
+                                         một hình tròn có bán kính: 4 : 2 = 2 (cm)
+                                         Diện tích phần hình tròn trắng là:
+                                         3,14 × 2 × 2 = 12,56 (cm2)
+                                         Diện tích phần tô đậm là: 16 − 12,56 = 3,44 (cm2)
+                                         Đáp số: 𝟑, 𝟒𝟒 cm2
+Bài 8. Cho hình tròn tâm O, đường kính AB = 8 cm.
+a) Tính chu vi các hình tròn sau:
+        - Hình tròn tâm O, đường kính AB.
+        - Hình tròn tâm M, đường kính OA.
+        - Hình tròn tâm N, đường kính OB.
+b) So sánh tổng chu vi của hình tròn tâm M và hình tròn tâm N với chu vi hình tròn
+tâm O.
+
+Hướng dẫn:
+Ta có: OA = OB = 8 : 2 = 4 (cm)
+a) Chu vi hình tròn tâm O, đường kính AB là: 3,14 × 8 = 25,12 (cm)
+
+   Chu vi hình tròn tâm M, đường kính OA là: 3,14 × 4 = 12,56 (cm)
+   Chu vi hình tròn tâm N, đường kính OB là: 3,14 × 4 = 12,56 (cm)
+b) Tổng chu vi hình tròn tâm M và hình tròn tâm N là: 12,56 + 12, 56 = 25,12 (cm)
+Vậy tổng chu vi hình tròn tâm M và hình tròn tâm N bằng chu vi hình tròn tâm O.
+
+ mathx.vn  0984 886 277                       Trang 5
+MathX – Trung tâm Toán học & Phát triển tư duy     Quyển 3 – 5G
+
+Bài 9. Cho hình vuông có cạnh 10cm và các phần hình tròn như hình vẽ dưới đây.
+Tính diện tích phần tô đậm.
+
+                                  Hướng dẫn:
+                                  Diện tích hình vuông là: 10 × 10 = 100 (cm2)
+                                  Diện tích hình tròn là: 3,14 × 5 × 5 = 78,5 (cm2)
+                                  Diện tích phần trắng là: 2 × (100 − 78,5) = 43 (cm2)
+                                  Diện tích phần tô màu là: 100 − 43 = 57 (cm2)
+                                  Đáp số: 57 cm2
+Bài 10. Cho cạnh hình vuông là 4 cm như hình vẽ. Tính diện tích phần tô đậm?
+
+Hướng dẫn:
+
+Ghép hình như hình vẽ → diện tích phần gạch chéo bằng diện tích phần bôi đen.
+
+1 diện tích hình tròn tâm B bán kính BA là: 1 × 3,14 × 4 × 4 = 12,56 (cm2)
+4                          4
+
+Diện tích tam giác ABC là: 4 × 4 ∶ 2 = 8 (cm2)
+
+Diện tích phần bôi đen là: 12,56 − 8 = 4,56 (cm2)
+
+Đáp số: 𝟒, 𝟓𝟔 cm2
+
+ mathx.vn  0984 886 277                          Trang 6
+MathX – Trung tâm Toán học & Phát triển tư duy                          Quyển 3 – 5G
+
+     D. BÀI THỬ THÁCH
+Các bài toán thuộc phần này là các bài toán bổ sung và nâng cao dành cho các học sinh khá,
+giỏi đã làm xong các bài toán ở phần trên. Giáo viên có thể lựa chọn một số bài toán ở phần
+này cho học sinh lớp mình làm, phù hợp với năng lực của học sinh.
+Bài 11. (Thi chuyên cấp 2 Hà Nội Amsterdam 2007)
+Cho hình vuông ABCD có cạnh 8 cm, AC cắt BD tại O. Vẽ đường tròn tâm O bán
+kính OA như hình vẽ. Tính diện tích phần gạch chéo.
+
+                           Hướng dẫn:
+
+                           SABC = AB × BC = 32 (cm2)
+                                         2
+
+                           Mà:
+
+                           SABC = OB × AC = OB × 2 × OA = OA × OA = 32 (cm2)
+                                       2                  2
+
+Diện tích hình tròn là: 3,14 × OA × OA = 3,14 × 32 = 100,48 (cm2)
+Diện tích hình vuông là: 8 × 8 = 64 (cm2)
+Diện tích phần gạch chéo là: 100,48 − 64 = 36,48 (cm2)
+Đáp số: 𝟑𝟔, 𝟒𝟖 cm2
+Bài 12. Tìm tỉ số diện tích của hình tròn nhỏ và hình tròn to trong hình dưới đây?
+
+                           Hướng dẫn:
+
+                           Gọi độ dài 1 cạnh hình vuông là: a
+                           → a là đường kính của hình tròn nhỏ
+
+                           Gọi R là bán kính của đường tròn to, R bằng 1 nửa độ dài
+
+                           đường chéo của hình vuông.
+
+Diện tích hình tròn nhỏ là: a  a  3,14 = a  a  3,14
+                           22             4
+
+Diện tích hình vuông là: a  a = 2  R  R → R  R = a  a
+                                                                     2
+
+ mathx.vn  0984 886 277                                               Trang 7
+MathX – Trung tâm Toán học & Phát triển tư duy              Quyển 3 – 5G
+
+Diện tích hình tròn to là: R  R  3,14 = a  a  3,14
+                                                     2
+
+Tỉ số diện tích của hình tròn nhỏ so với hình tròn to là:
+
+                           a  a  3,14  =1
+                           4
+
+                           a  a  3,14 2
+                           2
+
+Đáp số: 1
+           2
+
+ mathx.vn  0984 886 277                                   Trang 8
+

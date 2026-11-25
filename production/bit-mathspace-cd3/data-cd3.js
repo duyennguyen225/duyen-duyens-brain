@@ -19,7 +19,8 @@ const GEMS = {
 
 // ----- hàm dựng câu hỏi -----
 const mc = (q, o, c, why, ref, fig) => ({ k: "mc", g: "tinhtao", max: 1, q, o, c, why, ref, fig });
-const fill = (q, n, u, why, ref, src, fig) => ({ k: "fill", g: "canthan", max: 1, q, n, u, why, ref, src: src || "MathX", fig });
+// LƯU Ý: đáp số câu điền lưu ở `v` (KHÔNG phải `n` — `n` là số thứ tự câu, dòng cuối file gán it.n = i + 1; từng đè mất đáp số, sửa 26/11/2026)
+const fill = (q, v, u, why, ref, src, fig) => ({ k: "fill", g: "canthan", max: 1, q, v, u, why, ref, src: src || "MathX", fig });
 const es = (g, ref, q, max, steps, ans, tip, src, fig) => ({ k: "es", g, max, ref, q, steps, ans, tip, src: src || "MathX", fig });
 // sơ đồ hình: P điểm, L đoạn ("AB BC"), D đoạn nét đứt, S vùng tô (chuỗi điểm theo thứ tự), T chữ [x,y,text], R góc vuông [đỉnh, điểm1, điểm2], nl điểm không gắn nhãn
 const F = (w, h, P, L, o = {}) => Object.assign({ w, h, P, L, D: "", S: [], T: [], R: [], nl: "" }, o);

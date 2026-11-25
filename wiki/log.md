@@ -111,3 +111,11 @@ Duyên up 6 ảnh phiếu (`5CI8_Math/Week 11/Revision term test 1, 2`). Đọc 
 
 https://claude.ai/artifact/2Xu61WLdD7QCdh3ZSwfG3o (riêng tư). Chặng 1 = Term Test 1 (2 cổng), Chặng 2 = Term Test 2 (3 cổng), Chặng 3 = Tổng hợp thử thách; 104 câu (46 từ phiếu, 58 câu mới vault soạn), 47 hình SVG. Khung Trạm Thí Nghiệm Quark + gom 3 khu; thiếu đơn vị = sai; đồng hồ tắt mặc định (chưa có giờ thi Toán). check-data tính lại đáp án bằng máy khớp 100%, real-test đạt, đã xem ảnh các hình (sửa nhãn bị cắt, số ①–④ quá nhỏ). Code `production/bit-math-hk1-revision/`; artifacts.json đã thêm dòng.
 
+
+## [2026-11-26] ingest | MathSpace CĐ3 buổi 5 (hình tròn) + đáp án BTVN buổi 4
+
+Folder `Buổi 5_20112026` (phẳng, không Doc nhận xét): 2 PDF MathX (giáo trình B5 hình tròn, đáp án BTVN B4) + 8 ảnh (5 bảng cô + 3 trang sách Bit làm). Raw `raw/mathspace-cd3/2026-11-26-nguon-buoi-5-hinh-tron.md`, wiki [[bit-mathspace-cd3-hinh-tron-kien-thuc]] + [[bit-mathspace-cd3-buoi-5-hinh-tron-tien-do]]. Bit sai bài 2 (đổi cm²→m² chia 100 thay vì 10 000) và bài 6 (45×38,5); đúng bài 3,4,5,7.
+
+## [2026-11-26] production | Tinh Vân Tam Giác v4: 4 chặng + bài giải theo bước + PDF in làm bổ
+
+Cùng link https://claude.ai/artifact/CW8xVVYXhFwUoPTN9Yaajm: chặng `hn1` (cô cầm tay), `hn2` (tự trình bày), `hn3` (đề mới nhắm lỗi Bit), `ht4` (BTVN buổi 4). Kiểu câu mới `gd` (từng bước theo cách cô viết) + nút tải PDF (26 file A4, `tools/make-pdf.js`). **Tìm & sửa lỗi cũ**: đáp số câu «điền» bị `it.n = i+1` ghi đè (game cũ chấm theo số thứ tự câu) → trường `v`; hiển thị làm tròn 3,7994→3,8 → `num()`. Tầng 3: skill `mathspace-ingest-buoi` mục 7.
