@@ -131,3 +131,7 @@ Rà git: mọi việc 25–26/11 đã commit + push (HEAD = origin/master `71601
 ## [2026-11-26] lint | Bật git pre-commit hook kiểm tra nhất quán (thay quyết định 30/9)
 
 Duyên duyệt xem lại việc bỏ hook sau lần tri thức rơi rớt thứ 2 (Bản Đồ Game). Thiết kế khác đề xuất 30/9: chỉ kiểm chính xác 2 file lệch nhau, không đoán theo đường dẫn. `production/check-vault.py` qua `.githooks/pre-commit` (`core.hooksPath`). Chạy lần đầu bắt đúng 3 lệch có thật, không báo sai; 6 ca thử (sạch, game giả, giữ chỗ hash 1 commit, game thiếu kit…) đúng hết. Duyên rút ngắn mốc đánh giá từ 2 tuần đề xuất xuống **29/11 và 3/12**, để nếu hook có lỗi thì tri thức không rơi rớt suốt mùa thi. Cập nhật CLAUDE.md, skill `dong-phien-ban-giao`, memory.
+
+## [2026-11-26] lint | Skill dong-phien-ban-giao bước 5b: xác nhận đã publish Artifact
+
+Duyên đề xuất thêm bước "hỏi lại AI đã publish chưa" vào quy trình kết phiên, để bịt điểm mù của hook (hook không thấy claude.ai). Chốt dạng phép kiểm có bằng chứng thay cho câu tự hỏi: lấy danh sách file sửa từ git, tìm kết quả publish sau lần sửa cuối, không chắc thì `read` bản trên link để so, ghi "đã publish: link vN" vào ban-giao.
