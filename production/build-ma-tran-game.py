@@ -30,8 +30,9 @@ BIT = {
                        6: g("Tinh Vân Tam Giác"), 7: g("Tinh Vân Tam Giác"), 9: g("Tinh Vân Tam Giác"),
                        10: g("Tinh Vân Tam Giác"), 11: g("Hành Tinh Tròn")},
     "Văn Next Nobel": {6: g("Phòng Thi Văn - Next Nobel"), 7: g("Phòng Thi Văn - Next Nobel")},
-    "Science 5CI8": {12: g("Trạm Thí Nghiệm Quark")},
-    "Math Cambridge 5CI8": {},
+    "Science 5CI8": {9: g("Mỏ Đá Thiên Thạch"), 11: g("Tàu Cẩm Nang Tinh Vân", "Trạm Y Tế Vũ Trụ"),
+                     12: g("Trạm Thí Nghiệm Quark")},
+    "Math Cambridge 5CI8": {11: g("Cổng Không-Thời Gian")},
     "ĐGNL DGS": {4: g("Speed Rounds #1"), 6: g("Phòng Thi DGS")},
 }
 KB = ("Kho Báu Hoàng Gia Toán", "Kho Báu Hoàng Gia (Math Cambridge)")
@@ -39,7 +40,7 @@ BOOL = {
     "English": {1: g("Nữ Hoàng Unit 2"), 2: g("Nữ Hoàng Unit 2"), 3: g("Người Bạn Bí Ẩn"), 6: g("Lâu Đài Tiếng Anh"),
                 7: g("Lâu Đài Tiếng Anh"), 8: g("Lâu Đài Tiếng Anh", "Cỗ Máy Thời Gian"), 9: g("Cỗ Máy Thời Gian"),
                 10: g("Phi Thuyền Mặt Trăng"), 11: g("Thị Trấn Hàng Xóm"), 12: g("Speaking Star Cards")},
-    "Math (Cam + VN)": {5: g(KB[0]), 6: g(*KB), 7: g(*KB), 8: g(*KB), 9: g("Đảo Ngọc Thuyền Giấy"),
+    "Math (Cam + VN)": {5: g(KB[0]), 6: g(*KB), 7: g(*KB), 8: g(*KB), 9: g("Đảo Ngọc Thuyền Giấy"), 11: g("Sở Thú Biểu Đồ"),
                         13: g("Vương Miện Giữa Kì")},
     "Tiếng Việt": {6: g("Thư Viện Bút Màu"), 7: g("Thư Viện Bút Màu"), 8: g("Tiệm Chữ Ngọt Ngào"),
                    9: g("Tiệm Chữ Ngọt Ngào"), 13: g("Giỏ Than Kỳ Diệu")},

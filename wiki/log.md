@@ -123,3 +123,7 @@ Cùng link https://claude.ai/artifact/CW8xVVYXhFwUoPTN9Yaajm: chặng `hn1` (cô
 ## [2026-11-26] production | Tách buổi 5 thành game mới «Hành Tinh Tròn» (level 2); game cũ về 9 chặng
 
 Duyên phản đối việc nối vào game cũ (game dài mãi → Bit chán; game cũ có thể đã có kết quả). Game mới https://claude.ai/artifact/7yszdTikFcNpy1xxPqmGmv (4 chặng 59 câu, khung «Lên trình: LEVEL 2»); game cũ v5 = 9 chặng + sửa lỗi + PDF. Skill `mathspace-ingest-buoi` mục 8, memory `feedback-add-not-modify-game`.
+
+## [2026-11-26] lint | Kết phiên: rà phiên 25–26/11, đúc skill `bit-ingest-cambridge-tuan`, Bản Đồ Game v2
+
+Rà git: mọi việc 25–26/11 đã commit + push (HEAD = origin/master `71601e6`). Lỗ hổng tìm thấy: (1) ingest 5CI8 của Bit lặp 5 lần mà không có skill → đúc `bit-ingest-cambridge-tuan`; (2) Bản Đồ Game sót 5 game (3 Science + Cổng Không-Thời Gian của Bit, Sở Thú Biểu Đồ của Bool) và chưa publish lại từ 25/11, đúng loại "quy tắc chỉ nằm trong mô tả" → thêm bước 9c vào skill `game-hoa-bai-hoc`, sửa dict, publish v2 cùng link; (3) trên Drive có `5CI8_Toán Văn/Tuần 10–12` + `Science/Enquery` chưa ingest → ghi vào Chờ Duyên. Theo dõi quyết định bỏ git hook: lần (2) là thêm 1 ca tri thức rơi rớt (đã ghi lý do "chưa đúc vì SKILL.md đang có thay đổi của phiên khác") — báo Duyên.

@@ -352,6 +352,12 @@ khác). Trước khi kết phiên hoặc khi Duyên nói "tạm dừng ở đây
   `bool-ket-qua-kiem-tra`). *Lý do*: danh sách gõ tay ở 3 nơi (Sheet, 2 trang wiki) từng lệch nhau
   và thiếu game. *Verify*: gen.py in số dòng, không có cảnh báo "id trùng"; số dòng khớp số game
   thật; mở 1-2 link ngẫu nhiên.
+- **9c. Bản Đồ Game môn × tuần** (đúc 26/11/2026, chờ từ 25/11): game mới → thêm vào dict
+  `BIT`/`BOOL` trong `production/build-ma-tran-game.py` (đúng môn + tuần) → chạy script → publish
+  lại Artifact https://claude.ai/artifact/4XmeuQQTut6mQi1N2dCEf5 **cùng link**. *Lý do*: Duyên dùng
+  bảng này để thấy ngay tuần nào còn thiếu game; ngày 26/11 dict đã thêm Hành Tinh Tròn nhưng
+  Artifact chưa được publish lại, nên bảng Duyên xem bị cũ. *Verify*: mở Artifact sau khi publish, ô
+  tuần/môn của game mới có ✓ + link.
 - Ghi 1 mục vào `wiki/log.md` (loại `production`) theo đúng bài học ở bước 8 — kể cả khi lười, mục
   log này giúp lần sau không phải dò lại từ đầu.
 - Trả lời Duyên ngắn gọn: link game, danh sách đề, gợi ý thời lượng/thứ tự làm nếu không đủ thời
