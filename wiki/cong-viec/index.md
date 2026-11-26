@@ -21,6 +21,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-lich-tuan-2026-11-09-v3.md](bit-lich-tuan-2026-11-09-v3.md) — **Lịch 9–15/11 v3 (9/11)**: thêm video IB (viết T2, quay T3, nộp T4), T6 nghỉ Toán Bà, T4 nghỉ Karate; trang bảng dán tường (Artifact).
 - [bit-lich-tuan-2026-11-09-v2.md](bit-lich-tuan-2026-11-09-v2.md) — **Lịch 9–15/11 v2 (9/11)**: thay v1 từ T2; lịch thi PET thật, bóng rổ nghỉ cả tuần, PET 4h45/tuần + taper T5–T6.
 - [bit-lich-tuan-2026-11-09.md](bit-lich-tuan-2026-11-09.md) — **Lịch CN 8/11 + tuần 9–15/11 (v1, 8/11)**: PET 14/11 + ôn phỏng vấn kể tự nhiên, khối "Xem lại & tự kiểm tra" hằng ngày, Văn từ vựng/đoạn ngắn.
+- [bit-lich-tuan-2026-11-02.md](bit-lich-tuan-2026-11-02.md) — **Lịch tuần 2/11–8/11 (v1, 4/11)**: tuần thi giữa kì Toán + Tiếng Việt (T5 5/11, T6 6/11), nghỉ UP-ENG T7.
 - [bit-lich-tuan-2026-10-26.md](bit-lich-tuan-2026-10-26.md) — **Lịch tuần 26/10-1/11 (sơ bộ, 21/10)**, có bảng đối chiếu với tuần 19/10.
 - [bit-moc-chay-den-het-thang-11-2026.md](bit-moc-chay-den-het-thang-11-2026.md) — **Mốc chạy đến hết T11/2026**: giữa kì, Scratch, PET 14/11, bộ PV nền, Cambridge.
 - [bit-lich-tuan-2026-10-19.md](bit-lich-tuan-2026-10-19.md) — Lịch tuần 19-25/10 (hạ nhịp sau ĐGNL).
@@ -52,6 +53,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bool-chien-luoc-on-hk1-cam-17-11-9-12.md](bool-chien-luoc-on-hk1-cam-17-11-9-12.md) — **Chiến lược ôn HK1 Cam** (17/11): mục tiêu TOP 1% = 0 lỗi ngớ ngẩn, 5 pha đến thi Toán–Văn 4/1/2027, phân bổ khối, đề xuất game (chờ duyệt).
 - [bool-lich-tuan-2026-11-16-v2.md](bool-lich-tuan-2026-11-16-v2.md) — Lịch tuần 16–22/11 **bản 2** (áp từ 18/11, ngủ 22h, Sổ lỗi ngớ ngẩn); [trang dán tường](https://claude.ai/artifact/EUp5JQsc6jFz52gJT9RJM6).
 - [bool-lich-tuan-2026-11-16-v3.md](bool-lich-tuan-2026-11-16-v3.md) — Lịch tuần 16–22/11 **bản 3** (áp từ T5 19/11): đối chiếu KHHT tuần 11 (BTVN cụ thể, hạn phiếu Đọc mở rộng 27/11), gán game Science tuần 10–11, long /i/, Statistics Math Cam.
+- [bool-lich-tuan-2026-11-23-v1.md](bool-lich-tuan-2026-11-23-v1.md) — Lịch tuần 23–29/11 **bản 1**, pha B "Tuần thi Nói" (dựng lại 24/11 ít chữ, mỗi tuần một Artifact lịch, in A4).
 - [bool-math-tuan-6-7-8-tien-do-va-game.md](bool-math-tuan-6-7-8-tien-do-va-game.md) — Bool Math tuần 6–8: điểm phiếu, lỗi thật, game Kho Báu Hoàng Gia (2 chặng). Xem thêm: [hub Bool](../bool.md).
 - [bool-english-tuan-6-7-8-tien-do-va-game.md](bool-english-tuan-6-7-8-tien-do-va-game.md) — Bool English tuần 6–8: điểm phiếu, lỗi thật, game Lâu Đài Tiếng Anh (4 chặng, 300 câu).
 - [bool-english-tuan-8-9-tien-do-va-game.md](bool-english-tuan-8-9-tien-do-va-game.md) — Bool English tuần 8–9 (cập nhật 23/11: Week 9 đã chữa, sai III.4 + IV.3): phiếu past simple, lỗi thật, game Cỗ Máy Thời Gian (9 chặng, 176 câu).

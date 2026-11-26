@@ -114,7 +114,21 @@ làm ví dụ: không phải mọi tri thức tầng 2/3 cần thành skill riê
 lặp lại được cho nhiều đối tượng khác nhau (ở đây là "nhiều người chơi khác nhau", sau này còn thêm
 người mới/Minewise).
 
-**Trạng thái thử nghiệm (chốt 30/9)**: cơ chế này dựa hoàn toàn vào việc agent tự giác đọc mục này +
+**Git hook kiểm tra nhất quán (chốt 26/11/2026, thay quyết định 30/9 bên dưới)**: tái diễn lần 2 —
+Bản Đồ Game sót 5 game, chưa publish lại từ 25/11 dù quy tắc đã ghi trong wiki. Lần này lỗi là **2
+file lệch nhau** nên máy kiểm chính xác được, không cần đoán theo đường dẫn → đã bật hook
+`.githooks/pre-commit` chạy [`production/check-vault.py`](production/check-vault.py): **chặn** khi
+(B1) game trong `artifacts.json` thiếu trên Bản Đồ Game, (B2) file Bản Đồ Game chưa sinh lại, (B3)
+`ban-giao.md` còn dòng "chưa commit"/giữ chỗ từ commit trước; **cảnh báo** khi (C1) trang wiki mồ côi,
+(C2) game Bit/Bool không nhúng kit màu. Luật mới thêm vào script chỉ khi kiểm được chính xác.
+Giới hạn: hook không thấy claude.ai → "quên bấm publish" vẫn dựa vào skill. Không dùng
+`--no-verify` khi chưa hỏi Duyên. Clone vault sang máy khác: chạy 1 lần
+`git config core.hooksPath .githooks`. Nhật ký mỗi lần chạy: `.git/check-vault.log`.
+**Đánh giá: CN 29/11 (nhanh) và T5 3/12 (chốt, trước kỳ thi 7/12)** — đếm bắt đúng / báo sai /
+`--no-verify` / lọt lưới; báo sai ≥2 lần ở một luật → hạ luật đó thành cảnh báo; lọt lưới kiểm được
+→ thêm luật.
+
+**Trạng thái thử nghiệm (chốt 30/9, ĐÃ THAY bởi đoạn trên)**: cơ chế này dựa hoàn toàn vào việc agent tự giác đọc mục này +
 câu tự hỏi ở `wiki/ban-giao.md` — Duyên cân nhắc thêm 1 git pre-commit hook để chặn cơ học nhưng
 quyết định **chưa làm**, vì hook chỉ đoán được bằng heuristic đường dẫn file (không phán đoán ngữ
 nghĩa được) và dễ báo động giả với phần lớn commit thuần wiki. **Cần đánh giá lại sau vài phiên có

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Kiem tra nhat quan vault (xem production/check-vault.py). Bat bang: git config core.hooksPath .githooks
+exec python -I "$(git rev-parse --show-toplevel)/production/check-vault.py"

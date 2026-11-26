@@ -35,6 +35,8 @@ BIT = {
     "Math Cambridge 5CI8": {11: g("Cổng Không-Thời Gian")},
     "ĐGNL DGS": {4: g("Speed Rounds #1"), 6: g("Phòng Thi DGS")},
 }
+# Game có trong artifacts.json nhưng cố ý KHÔNG xếp vào bảng (kèm lý do). check-vault.py đọc dict này.
+KHONG_XEP = {"Ki Meter (Mini Speak)": "luyện Speaking PET 14/11, không thuộc môn/tuần ở trường"}
 KB = ("Kho Báu Hoàng Gia Toán", "Kho Báu Hoàng Gia (Math Cambridge)")
 BOOL = {
     "English": {1: g("Nữ Hoàng Unit 2"), 2: g("Nữ Hoàng Unit 2"), 3: g("Người Bạn Bí Ẩn"), 6: g("Lâu Đài Tiếng Anh"),
@@ -74,6 +76,8 @@ def tbl(M):
 
 
 bn, bt, brow = tbl(BIT)
+last = max(r["sort"] for k in ("bit", "bool") for r in J[k])
+NGAY = f"{int(last[8:10])}/{int(last[5:7])}/{last[:4]}"
 on, ot, orow = tbl(BOOL)
 TH = '<thead><tr><th>Môn</th><th>Tuần</th><th>Game</th><th>Đã làm</th></tr></thead>'
 CSS = """
@@ -111,7 +115,7 @@ doc = f"""<title>Bản Đồ Game Bit Bool</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
 <style>{CSS}</style>
 <div class="wrap">
-<header><h1>Bản Đồ Game Bit và Bool</h1><p class="sub">Môn × tuần. Ô có tên game và dấu ✓ là đã làm. Ô nền vàng, để trống tên game, là tuần chưa có game để Duyên bổ sung. T1 = 7/9/2026. Cập nhật 25/11/2026.</p></header>
+<header><h1>Bản Đồ Game Bit và Bool</h1><p class="sub">Môn × tuần. Ô có tên game và dấu ✓ là đã làm. Ô nền vàng, để trống tên game, là tuần chưa có game để Duyên bổ sung. T1 = 7/9/2026. Cập nhật {NGAY} (ngày game mới nhất).</p></header>
 <div class="tabs"><button id="tb" aria-pressed="true">Bit</button><button id="tl" aria-pressed="false">Bool</button><button id="ff" aria-pressed="false">Chỉ hiện ô còn trống</button></div>
 <section class="card" id="sb"><h2>Bit (5CI8)</h2><p class="sum"><b>{bn}</b> / {bt} ô đã có game</p><div class="tw"><table>{TH}<tbody>{brow}</tbody></table></div></section>
 <section class="card" id="sl" hidden><h2>Bool (2CI3)</h2><p class="sum"><b>{on}</b> / {ot} ô đã có game</p><div class="tw"><table>{TH}<tbody>{orow}</tbody></table></div></section>
@@ -119,5 +123,7 @@ doc = f"""<title>Bản Đồ Game Bit Bool</title>
 </div>
 <script>{JS}</script>
 """
-io.open(os.path.join(H, "ma-tran-game-bit-bool.html"), "w", encoding="utf8", newline="").write(doc)
+import sys
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(H, "ma-tran-game-bit-bool.html")  # check-vault.py truyền file tạm
+io.open(OUT, "w", encoding="utf8", newline="").write(doc)
 print("bit", bn, bt, "bool", on, ot)

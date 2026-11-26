@@ -18,6 +18,8 @@ Lý do: git log cho thấy ≥5 commit chỉ để "điền hash thật vào ban
 7. **Ghi bàn giao rõ ràng + điền hash**: trong `ban-giao.md`, cột Commit và dòng "Trạng thái Git" phải ghi **hash thật + liệt kê từng nhóm việc đã commit** (vd "1. MathSpace CĐ3: … 2. Văn Next Nobel: … 3. Lịch tuần …") — **cấm** ghi chung chung kiểu "commit phiên <ngày>" (Duyên nhắc 29/10). Vì hash chỉ có sau khi commit: commit nội dung → điền hash vào ban-giao → commit bổ sung nhỏ (lần này được phép, vì Duyên yêu cầu ghi hash rõ) hoặc `--amend` nếu chưa push → rồi `git push`. Sau push, sửa dòng git thành "đã push, `origin/master` = <hash>" và kiểm bằng `git rev-parse --short HEAD origin/master` (hai hash phải giống nhau).
 8. **Verify cuối**: đọc lại `ban-giao.md` đầu trang — mọi mốc/hạn trong "Đang chờ" còn đúng với ngày hôm nay không? Hạn đã qua thì đánh dấu, đừng để nguyên.
 
+**Hook pre-commit** (từ 26/11/2026): commit có thể bị `production/check-vault.py` chặn (⛔ B1/B2/B3). Sửa đúng mục nó báo rồi commit lại, **không** `--no-verify` khi chưa hỏi Duyên. Dòng giữ chỗ hash (`COMMIT_HASH`, "chưa commit") được phép tồn tại đúng 1 commit, tức là commit nội dung rồi commit điền hash ngay sau. Nếu hook báo sai, ghi vào `wiki/log.md` để phục vụ đợt đánh giá 29/11 và 3/12.
+
 ## Không làm
 - Không sửa `raw/`; không xoá `config/`, `.env`, `requirements.txt`; không bỏ qua hook.
 - Không commit/push khi còn điều cần Duyên xác nhận (xem bước 6); không `push --force`, không bỏ qua hook; không push lên nhánh khác `master` nếu chưa được nói.

@@ -127,3 +127,7 @@ Duyên phản đối việc nối vào game cũ (game dài mãi → Bit chán; g
 ## [2026-11-26] lint | Kết phiên: rà phiên 25–26/11, đúc skill `bit-ingest-cambridge-tuan`, Bản Đồ Game v2
 
 Rà git: mọi việc 25–26/11 đã commit + push (HEAD = origin/master `71601e6`). Lỗ hổng tìm thấy: (1) ingest 5CI8 của Bit lặp 5 lần mà không có skill → đúc `bit-ingest-cambridge-tuan`; (2) Bản Đồ Game sót 5 game (3 Science + Cổng Không-Thời Gian của Bit, Sở Thú Biểu Đồ của Bool) và chưa publish lại từ 25/11, đúng loại "quy tắc chỉ nằm trong mô tả" → thêm bước 9c vào skill `game-hoa-bai-hoc`, sửa dict, publish v2 cùng link; (3) trên Drive có `5CI8_Toán Văn/Tuần 10–12` + `Science/Enquery` chưa ingest → ghi vào Chờ Duyên. Theo dõi quyết định bỏ git hook: lần (2) là thêm 1 ca tri thức rơi rớt (đã ghi lý do "chưa đúc vì SKILL.md đang có thay đổi của phiên khác") — báo Duyên.
+
+## [2026-11-26] lint | Bật git pre-commit hook kiểm tra nhất quán (thay quyết định 30/9)
+
+Duyên duyệt xem lại việc bỏ hook sau lần tri thức rơi rớt thứ 2 (Bản Đồ Game). Thiết kế khác đề xuất 30/9: chỉ kiểm chính xác 2 file lệch nhau, không đoán theo đường dẫn. `production/check-vault.py` qua `.githooks/pre-commit` (`core.hooksPath`). Chạy lần đầu bắt đúng 3 lệch có thật, không báo sai; 6 ca thử (sạch, game giả, giữ chỗ hash 1 commit, game thiếu kit…) đúng hết. Duyên rút ngắn mốc đánh giá từ 2 tuần đề xuất xuống **29/11 và 3/12**, để nếu hook có lỗi thì tri thức không rơi rớt suốt mùa thi. Cập nhật CLAUDE.md, skill `dong-phien-ban-giao`, memory.
