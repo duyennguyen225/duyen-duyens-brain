@@ -13,6 +13,7 @@ Hub theo chủ đề (cắt ngang 4 danh mục trên, dùng khi một chủ đ�
 - [Bool](bool.md) — con gái của Duyên (7 tuổi, lớp 2CI3 Nguyễn Siêu), ôn thi & học Tiếng Anh Cambridge.
 - [Gen](gen.md) — hồ sơ giải mã gen (GMG) của 11 thành viên gia đình: gen đáng chú ý, khuyến nghị lối sống, ghi chú sức khoẻ.
 - [Văn Next Nobel](van-next-nobel.md) — lớp Văn G1C của Bit tại Next Nobel: kho kiến thức 16 buổi + tăng cường + game ôn tập có đồng hồ.
+- [JF](jf.md) — tập huấn giáo viên tiếng Nhật tại Nhật của Japan Foundation (NC2027: 5 chương trình, hạn nộp 1/12/2026).
 - [Game Tác tạo](game-tac-tao.md) — dòng game "sáng tác → tạo thành quả" (Nhận-Luyện-Tạo-Trao-Soi), cá nhân hoá, lồng giá trị sống Vietwise; thử Bit/Bool → nhân rộng bạn bè, Minewise.
 
 Nhật ký hoạt động: [log.md](log.md)

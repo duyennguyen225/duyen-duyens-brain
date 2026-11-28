@@ -135,3 +135,7 @@ Duyên duyệt xem lại việc bỏ hook sau lần tri thức rơi rớt thứ 
 ## [2026-11-26] lint | Skill dong-phien-ban-giao bước 5b: xác nhận đã publish Artifact
 
 Duyên đề xuất thêm bước "hỏi lại AI đã publish chưa" vào quy trình kết phiên, để bịt điểm mù của hook (hook không thấy claude.ai). Chốt dạng phép kiểm có bằng chứng thay cho câu tự hỏi: lấy danh sách file sửa từ git, tìm kết quả publish sau lần sửa cuối, không chắc thì `read` bản trên link để so, ghi "đã publish: link vN" vào ban-giao.
+
+## [2026-11-28] ingest | JF NC2027 — tập huấn giáo viên tiếng Nhật tại Nhật (chủ đề gom nhóm mới `jf-`)
+
+Duyên up bộ hồ sơ NC2027 bản tiếng Nhật (12 file: hướng dẫn chung + 5 hướng dẫn riêng BT/JT/MT/FN-M/FN-J, đơn PDF, 4 mẫu Word, bài tự kiểm tra trình độ) từ `D:/DuyenNT/JP/NC-2027_j/NC-2027_ja`, nhờ tổng hợp input–output. Chép nguyên bản vào `raw/jf/nc2027/` + text trích ở `_text/` (PyMuPDF; `pdftotext` thiếu CMap tiếng Nhật). Tạo hub [jf.md](jf.md), [san-pham/jf-nc2027-5-chuong-trinh.md](san-pham/jf-nc2027-5-chuong-trinh.md) (input–output, bảng so sánh 5 chương trình), [quy-trinh/jf-nc2027-bo-ho-so-ung-tuyen.md](quy-trinh/jf-nc2027-bo-ho-so-ung-tuyen.md) (checklist 6 thành phần). Điểm then chốt: cơ sở giáo dục nộp (không nhận cá nhân); hạn 1/12/2026 13:00 JST; Việt Nam được JF chi vé máy bay; nhánh FN chỉ cho cơ sở dạy người sang Nhật theo Kỹ năng đặc định/Ikusei Shūrō. Chưa biết cơ sở/ứng viên nào nộp — chờ Duyên.
