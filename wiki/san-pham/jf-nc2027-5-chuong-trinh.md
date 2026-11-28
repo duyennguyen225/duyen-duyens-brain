@@ -29,7 +29,7 @@ Ghi chú:
 - Số năm dạy **không tính** dạy kèm cá nhân và thời gian kiến tập/thực tập sư phạm.
 - **NC-JT, NC-MT**: không được đã dự tập huấn GV tiếng Nhật tại Nhật ≥1 tháng (JF hoặc đại học Nhật) từ 4/2021 trở đi.
 - **NC-FN-M**: không được đã dự các khoá FN/Tokutei Ginou (phương pháp dạy) tại Urawa từ 4/2020 trở đi.
-  **NC-FN-J**: chưa từng dự bất kỳ khoá FN/Tokutei Ginou nào tại Urawa.
+  **NC-FN-J**: chưa từng dự (không giới hạn năm) khoá Tokutei Ginou (phương pháp dạy), FN (phương pháp dạy) hoặc FN (tiếng Nhật) tại Urawa.
 - **NC-FN-M/J chỉ dành cho 15 nước**, có **Việt Nam** (cùng Mông Cổ, Indonesia, Campuchia, Thái Lan, Philippines,
   Malaysia, Myanmar, Lào, Ấn Độ, Sri Lanka, Nepal, Pakistan, Bangladesh, Uzbekistan). Cơ sở nộp phải **đang dạy tiếng
   Nhật cho người sẽ sang Nhật theo visa Kỹ năng đặc định (特定技能) hoặc Ikusei Shūrō (育成就労 — chế độ "đào tạo & làm việc" thay thực tập
