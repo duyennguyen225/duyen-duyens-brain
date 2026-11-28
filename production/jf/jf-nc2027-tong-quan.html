@@ -1,0 +1,272 @@
+<title>JF NC2027 — Tập huấn GV tiếng Nhật</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+JP:wght@500;700&display=swap">
+<style>
+/* Layout: 1 cột đọc, thanh mục lục dính trên cùng, bảng so sánh cuộn ngang riêng */
+:root{
+  --bg:#f6f7fb; --surface:#ffffff; --fg:#1b2238; --muted:#5b6380; --line:#dde1ec;
+  --ai:#2b3f8f;        /* 藍 chàm — màu chính */
+  --ai-soft:#e8ecf8;
+  --shu:#c2412d;       /* 朱 son — chỉ dùng cho hạn chót */
+  --shu-soft:#fbe9e5;
+  --ok:#2f7a4f; --ok-soft:#e5f3ea;
+  --f-body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-jp:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111420; --surface:#1a1e2e; --fg:#e7e9f2; --muted:#a2a8c3; --line:#2c3249;
+  --ai:#93a6f0; --ai-soft:#222a48; --shu:#f08a74; --shu-soft:#3a201c; --ok:#7fcf9c; --ok-soft:#1b3326; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111420; --surface:#1a1e2e; --fg:#e7e9f2; --muted:#a2a8c3; --line:#2c3249;
+  --ai:#93a6f0; --ai-soft:#222a48; --shu:#f08a74; --shu-soft:#3a201c; --ok:#7fcf9c; --ok-soft:#1b3326; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15.5px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:920px;margin:0 auto;padding-block:28px 64px;display:flex;flex-direction:column;gap:36px}
+h1,h2,h3{text-wrap:balance;line-height:1.25;margin:0}
+h1{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700}
+h2{font-size:1.35rem;font-weight:700;color:var(--ai)}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0}
+.jp{font-family:var(--f-jp);font-weight:500}
+.eyebrow{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.muted{color:var(--muted)}
+a{color:var(--ai)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
+
+header.top{display:flex;flex-direction:column;gap:10px}
+.deadline{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;background:var(--shu-soft);
+  border:1px solid color-mix(in srgb,var(--shu) 35%,transparent);border-radius:10px;padding:14px 18px}
+.deadline .big{font-size:1.15rem;font-weight:700;color:var(--shu)}
+.deadline .count{font-variant-numeric:tabular-nums;font-weight:600}
+
+nav.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);
+  border-bottom:1px solid var(--line);margin-inline:-4px;padding:8px 4px;display:flex;gap:6px;overflow-x:auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav.toc a{white-space:nowrap;text-decoration:none;font-size:.88rem;font-weight:500;padding:5px 12px;border-radius:999px;
+  color:var(--fg);background:var(--surface);border:1px solid var(--line)}
+nav.toc a:hover{border-color:var(--ai);color:var(--ai)}
+
+section{display:flex;flex-direction:column;gap:14px;scroll-margin-top:60px}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch}
+.flow .box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.flow .box.mid{background:var(--ai-soft);border-color:transparent}
+.flow .arrow{align-self:center;color:var(--muted);font-size:1.3rem}
+@media (max-width:680px){.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg);justify-self:center}}
+
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px}
+
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:780px;font-size:.9rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--bg)}
+tbody tr:last-child td{border-bottom:none}
+td.code{font-weight:700;color:var(--ai);white-space:nowrap}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-block;font-size:.78rem;font-weight:600;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.chip.lo{background:var(--ai-soft);color:var(--ai)}
+.chip.hi{background:var(--ok-soft);color:var(--ok)}
+.chip.vn{background:var(--shu-soft);color:var(--shu)}
+.rate{display:flex;align-items:center;gap:8px}
+.bar{height:6px;border-radius:3px;background:var(--line);width:70px;overflow:hidden;flex:none}
+.bar i{display:block;height:100%;background:var(--ai)}
+
+ol.docs{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;counter-reset:d}
+ol.docs>li{counter-increment:d;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:0}
+details{padding:12px 16px}
+summary{cursor:pointer;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:counter(d);font-weight:700;color:var(--ai);min-width:1.2em}
+summary .meta{font-size:.82rem;color:var(--muted)}
+details[open] summary{margin-bottom:10px}
+details .body{padding-left:2em;display:flex;flex-direction:column;gap:8px}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.topic{border-left:3px solid var(--ai);padding:4px 0 4px 12px}
+.topic b{display:block}
+.warn{background:var(--shu-soft);border-radius:8px;padding:10px 14px}
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+<div class="wrap">
+<header class="top">
+  <span class="eyebrow">Japan Foundation · Trung tâm Urawa (Saitama) · <span class="jp">海外日本語教師研修 NC2027</span></span>
+  <h1>Tập huấn giáo viên tiếng Nhật tại Nhật 2027</h1>
+  <p class="muted">Tổng hợp input → output từ bộ hồ sơ 12 file bản tiếng Nhật. Trung tâm/trường đứng tên nộp, cử 1 giáo viên đang làm cho mình sang Nhật tập huấn. Cá nhân tự nộp thì không được nhận.</p>
+  <div class="deadline">
+    <div><div class="eyebrow">Hạn nộp</div><div class="big">1/12/2026 · 11:00 giờ VN</div><div class="muted" style="font-size:.85rem">= 13:00 giờ Nhật · nộp online tại <a href="https://www.apply.jpf.go.jp" target="_blank" rel="noopener">apply.jpf.go.jp</a></div></div>
+    <div class="count" id="count">Còn vài ngày</div>
+    <div class="muted" style="font-size:.88rem">Kết quả: tháng 3/2027 (JT, MT) · tháng 4/2027 (BT, FN-M, FN-J)</div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Mục lục">
+  <a href="#tong-quan">Tổng quan</a>
+  <a href="#so-sanh">5 chương trình</a>
+  <a href="#input">Input</a>
+  <a href="#output">Output</a>
+  <a href="#ho-so">Hồ sơ 6 phần</a>
+  <a href="#de-luan">Đề luận</a>
+  <a href="#cho">Cần cậu trả lời</a>
+</nav>
+
+<section id="tong-quan">
+  <h2>Tổng quan</h2>
+  <div class="flow">
+    <div class="box"><span class="eyebrow">Input</span><b>Trung tâm + 1 giáo viên</b><span class="muted">Đủ số năm dạy, đúng trình độ tiếng Nhật, nộp 6 phần hồ sơ trước 1/12.</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="box mid"><span class="eyebrow">Tập huấn tại Urawa</span><b>5 tuần – 6 tháng</b><span class="muted">Học tiếng Nhật và/hoặc phương pháp dạy, văn hoá – xã hội Nhật.</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="box"><span class="eyebrow">Output</span><b>GV nâng trình độ, JF lo chi phí</b><span class="muted">Ăn ở, giáo trình, bảo hiểm, vé máy bay (Việt Nam được chi). GV về tiếp tục dạy ở trung tâm.</span></div>
+  </div>
+</section>
+
+<section id="so-sanh">
+  <h2>5 chương trình — so sánh</h2>
+  <p class="muted">Hai nhánh trình độ loại trừ nhau: <span class="chip lo">chỉ N4–N5</span> thì người từ B1/N3 trở lên bị loại; <span class="chip hi">từ N3 trở lên</span>. Được nộp nhiều chương trình, nhưng chỉ trúng tối đa 1.</p>
+  <div class="tablebox">
+  <table>
+    <thead><tr><th>Mã</th><th>Chương trình</th><th>Thời gian (dự kiến)</th><th>Học gì</th><th>Số năm dạy*</th><th>Trình độ</th><th>Ưu tiên tuổi</th><th>Đỗ / nộp 2026</th></tr></thead>
+    <tbody>
+      <tr><td class="code">BT</td><td>Cơ bản <span class="jp muted">基礎研修</span></td><td class="num">~6 tháng<br>31/8/2027 – 24/2/2028</td><td>Tiếng Nhật + phương pháp dạy + văn hoá</td><td>6 tháng – dưới 5 năm</td><td><span class="chip hi">từ A2 / N4</span></td><td class="num">≤ 35</td><td><div class="rate"><span class="num">44/137</span><span class="bar"><i style="width:32%"></i></span></div></td></tr>
+      <tr><td class="code">JT</td><td>Tiếng Nhật <span class="jp muted">日本語研修</span></td><td class="num">7 tuần<br>1/6 – 22/7/2027</td><td>Chỉ tiếng Nhật + văn hoá, có thăm trường</td><td>Từ 6 tháng</td><td><span class="chip lo">chỉ N4–N5</span></td><td class="num">≤ 55</td><td><div class="rate"><span class="num">33/146</span><span class="bar"><i style="width:23%"></i></span></div></td></tr>
+      <tr><td class="code">MT</td><td>Phương pháp dạy <span class="jp muted">教授法研修</span></td><td class="num">~6 tuần<br>13/7 – 26/8/2027</td><td>Chỉ phương pháp dạy + văn hoá</td><td><b>Từ 5 năm</b></td><td><span class="chip hi">từ B1 / N3</span></td><td class="num">≤ 55</td><td><div class="rate"><span class="num">65/283</span><span class="bar"><i style="width:23%"></i></span></div></td></tr>
+      <tr><td class="code">FN-M</td><td>GV cho lao động sang Nhật — phương pháp dạy <span class="chip vn">có VN</span></td><td class="num">~5 tuần · Đợt 1: 14/9 – 21/10<br>Đợt 2: 16/11 – 21/12/2027</td><td>Dạy theo giáo trình <i>Irodori</i> + đời sống, xã hội Nhật</td><td>Từ 1 năm</td><td><span class="chip hi">từ B1 / N3</span></td><td class="num">≤ 55</td><td><div class="rate"><span class="num">64/170</span><span class="bar"><i style="width:38%"></i></span></div></td></tr>
+      <tr><td class="code">FN-J</td><td>GV cho lao động sang Nhật — tiếng Nhật <span class="chip vn">có VN</span></td><td class="num">~5 tuần<br>13/10 – 18/11/2027</td><td>Học tiếng theo <i>Irodori</i> + đời sống, xã hội Nhật</td><td>Từ 1 năm</td><td><span class="chip lo">chỉ N4–N5</span></td><td class="num">≤ 55</td><td><div class="rate"><span class="num">32/71</span><span class="bar"><i style="width:45%"></i></span></div></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted" style="font-size:.86rem">* Tính đến 1/12/2026, không tính dạy kèm cá nhân và thời gian thực tập sư phạm. JT, MT: chưa dự khoá tập huấn GV ≥1 tháng tại Nhật từ 4/2021. FN-M: chưa dự khoá FN/Tokutei Ginou (phương pháp dạy) tại Urawa từ 4/2020. FN-J: chưa từng dự khoá FN nào tại Urawa. Số liệu MT năm 2026 gộp cả 2 đợt hè + đông.</p>
+</section>
+
+<section id="input">
+  <h2>Input — cần có gì để nộp</h2>
+  <div class="grid2">
+    <div class="card"><h3>Trung tâm (đứng tên nộp)</h3>
+      <ul>
+        <li>Đang dạy tiếng Nhật ở nước ngoài.</li>
+        <li><b>Nhánh FN (15 nước, có Việt Nam):</b> phải đang dạy người sẽ sang Nhật làm việc theo visa Kỹ năng đặc định <span class="jp">特定技能</span> hoặc Ikusei Shūrō <span class="jp">育成就労</span> (chế độ thay thực tập sinh kỹ năng).</li>
+        <li>Nhánh FN: không được là cơ quan nhà nước Nhật, chính phủ nước ngoài hay tổ chức quốc tế do Nhật góp vốn.</li>
+      </ul></div>
+    <div class="card"><h3>Giáo viên ứng viên</h3>
+      <ul>
+        <li>Đang có hợp đồng với trung tâm, sẽ tiếp tục làm sau khi về.</li>
+        <li>Chưa từng học hết 9 năm giáo dục bắt buộc ở Nhật; đủ sức khoẻ.</li>
+        <li>Đủ số năm dạy và đúng trình độ theo bảng trên.</li>
+        <li>Chưa thi JLPT (đăng ký BT, JT, FN-J): <b>bắt buộc</b> tự làm bài kiểm tra 65 điểm đi kèm, ghi điểm vào hồ sơ.</li>
+      </ul></div>
+  </div>
+  <div class="card"><h3>Tiêu chí chấm (chung cho cả 5)</h3>
+    <ul>
+      <li>Nhu cầu tập huấn giáo viên ở nước và ở trung tâm đó.</li>
+      <li>Trình độ tiếng Nhật và kinh nghiệm dạy của giáo viên.</li>
+      <li>Vị trí toàn thời gian hay bán thời gian, và tầm ảnh hưởng của giáo viên.</li>
+      <li>Riêng FN: kết quả cụ thể trung tâm kỳ vọng sau tập huấn.</li>
+    </ul>
+    <p class="muted" style="font-size:.88rem">JF không giải thích lý do đỗ/trượt. BT, JT, MT có thể bị thu hẹp số nước tuyển do ngân sách.</p></div>
+</section>
+
+<section id="output">
+  <h2>Output — nhận được gì</h2>
+  <div class="grid2">
+    <div class="card"><h3>Giáo viên</h3>
+      <ul>
+        <li>Phòng đơn trong ký túc Trung tâm (đi thực tế địa phương có thể ở chung).</li>
+        <li>Ăn uống suốt khoá (một phần phát tiền mặt).</li>
+        <li>Giáo trình, chi phí học phát bằng hiện vật.</li>
+        <li>Bảo hiểm du lịch quốc tế (có trần, không gồm bệnh có sẵn, nha khoa). BT có thêm bảo hiểm y tế Nhật.</li>
+        <li><b>Vé máy bay khứ hồi hạng phổ thông, thuế sân bay, tiền đi lại tự học: JF chi.</b> Việt Nam không thuộc danh sách nước phải tự trả.</li>
+      </ul></div>
+    <div class="card"><h3>Trung tâm</h3>
+      <ul>
+        <li>1 giáo viên được nâng trình độ tiếng Nhật và/hoặc phương pháp dạy, mang về cải tiến khoá học.</li>
+        <li>Tên trung tâm và tóm tắt dự án được JF công bố nếu đỗ.</li>
+      </ul>
+      <h3>Nghĩa vụ của giáo viên</h3>
+      <ul>
+        <li>Không làm thêm, không hoạt động tôn giáo, chính trị.</li>
+        <li>Không sang trước ngày khai giảng, không về giữa khoá (riêng BT được về dịp Tết dương lịch).</li>
+        <li>Không đưa gia đình đi cùng, về nước ngay khi kết thúc.</li>
+      </ul></div>
+  </div>
+</section>
+
+<section id="ho-so">
+  <h2>Hồ sơ 6 phần — tất cả bắt buộc</h2>
+  <p class="muted">Tên ghi đúng như hộ chiếu. Đơn viết bằng tiếng Nhật, trừ ô yêu cầu tiếng Anh. Phần của giáo viên phải tự viết. Ô tick chương trình phải khớp nhau trên mọi mẫu.</p>
+  <ol class="docs">
+    <li><details open><summary><b>Đơn đăng ký</b> <span class="jp muted">申請書</span><span class="meta">PDF · gõ bằng Adobe Acrobat Reader · viết tay không hợp lệ</span></summary><div class="body">
+      <p><b>Trung tâm:</b> tên (Nhật + Anh), khoa/bộ phận, địa chỉ, URL, cấp học, loại pháp nhân, mã trên CSDL JF (tra ở japanese24.jpf.go.jp/search, chưa có thì bỏ trống), có thuộc Sakura Network không.</p>
+      <p><b>Giáo viên:</b> họ tên Nhật + Anh, quốc tịch, ngày sinh, tuổi tính đến 1/12/2026, <b>email + điện thoại dùng để báo kết quả</b>, chức danh, bằng cấp cao nhất, tổng thời gian dạy, toàn thời gian hay bán thời gian, đã sang Nhật chưa, cấp JLPT, đã dự khoá ở Urawa/Kansai chưa.</p>
+      <p>Trang cuối: tick 2 ô cam kết đã đọc hướng dẫn và hồ sơ đúng sự thật.</p></div></details></li>
+    <li><details><summary><b>Bảng thông tin trung tâm</b> <span class="jp muted">申請機関概要</span><span class="meta">Word · câu 1–5 mọi chương trình, thêm 6–9 cho FN</span></summary><div class="body">
+      <ul>
+        <li>Lịch sử trung tâm và khoá tiếng Nhật; lịch năm học.</li>
+        <li>Đội ngũ GV: tổng số, toàn thời gian / bán thời gian, GV Việt / GV Nhật; danh sách GV từng dự tập huấn Urawa.</li>
+        <li>Số học viên; bảng khoá học (thời lượng, số học viên, giáo trình, giờ/tuần).</li>
+        <li><b>FN:</b> chương trình khoá chính và cách đánh giá đầu ra; có giấy phép phái cử lao động không; số học viên muốn sang Nhật làm việc 1 năm qua; số người đã thực sự sang.</li>
+      </ul></div></details></li>
+    <li><details><summary><b>Tài liệu giới thiệu trung tâm</b><span class="meta">PDF/Word tự do</span></summary><div class="body"><p>Brochure, bản in website…</p></div></details></li>
+    <li><details><summary><b>Năng lực tiếng Nhật + kinh nghiệm dạy</b> <span class="jp muted">候補者の日本語運用力…</span><span class="meta">Word · giáo viên tự điền</span></summary><div class="body">
+      <ul>
+        <li>Quá trình học tiếng Nhật, JLPT (năm thi, cấp, số chứng nhận), điểm bài tự kiểm tra (/25 + /40 = /65).</li>
+        <li>Tự đánh giá 5 kỹ năng (Nghe, Đọc, Nói, Hội thoại, Viết), mỗi kỹ năng chọn 1 trong 5 mức có mô tả sẵn.</li>
+        <li>Kinh nghiệm dạy từng giai đoạn; lớp đang dạy (trình độ, số học viên, giờ/tuần, giáo trình).</li>
+        <li>Các khoá tập huấn GV đã dự ngoài Nhật; các lần sang Nhật.</li>
+        <li>Đóng góp ngoài giờ dạy: hội giáo viên, giáo trình tự soạn, báo cáo hội thảo.</li>
+      </ul></div></details></li>
+    <li><details><summary><b>Bài luận tiếng Nhật</b> <span class="jp muted">作文</span><span class="meta">~400 chữ · viết tay bút bi · 1 tiếng · nộp bản scan</span></summary><div class="body">
+      <p class="warn"><b>Không được dùng AI hay nhờ người khác.</b> Mỗi chương trình một đề, nộp nhiều chương trình thì viết nhiều bài. Xem <a href="#de-luan">đề luận</a>.</p></div></details></li>
+    <li><details><summary><b>Thư giới thiệu</b> <span class="jp muted">推薦書</span><span class="meta">tiếng Nhật hoặc Anh · có chữ ký đại diện trung tâm</span></summary><div class="body">
+      <ul>
+        <li>Lý do trung tâm cử giáo viên này (dựa trên định hướng gì).</li>
+        <li>Hiệu quả trung tâm kỳ vọng sau khi giáo viên dự tập huấn.</li>
+        <li>Cam kết giáo viên đang làm cho trung tâm và sẽ tiếp tục sau khi về.</li>
+      </ul></div></details></li>
+  </ol>
+  <p class="muted" style="font-size:.88rem">Đi kèm (không nộp): bài tự kiểm tra trình độ, khoảng N5–N4. Chữ–Từ vựng 15 phút /25, Đọc–Ngữ pháp 20 phút /40. Làm 1 lần, không tra cứu, tự chấm, chỉ ghi điểm vào phần 4.</p>
+</section>
+
+<section id="de-luan">
+  <h2>4 đề luận</h2>
+  <div class="topics">
+    <div class="topic"><b>BT — Cơ bản</b>Vấn đề trong giờ dạy của mình, muốn cải thiện thế nào, và/hoặc muốn học gì ở Trung tâm.</div>
+    <div class="topic"><b>JT và FN-J — Tiếng Nhật</b>Vấn đề về tiếng Nhật và hiểu biết văn hoá của bản thân, muốn cải thiện thế nào, muốn học gì.</div>
+    <div class="topic"><b>MT — Phương pháp dạy</b>Lý do muốn dự, dựa trên thực trạng và vấn đề của khoá tiếng Nhật ở trung tâm mình.</div>
+    <div class="topic"><b>FN-M — Phương pháp dạy cho lao động</b>Như MT, nhưng gắn với việc dạy người sang Nhật làm việc.</div>
+  </div>
+</section>
+
+<section id="cho">
+  <h2>Cần cậu trả lời để chọn chương trình</h2>
+  <div class="card"><ul>
+    <li>Trung tâm nào đứng tên nộp?</li>
+    <li>Giáo viên ứng viên là ai: đã dạy bao nhiêu năm, đỗ JLPT cấp nào (hay chưa thi)?</li>
+    <li>Trung tâm có đang dạy người sẽ sang Nhật làm việc không? Có thì vào được nhánh FN, nơi tỷ lệ đỗ cao nhất (38–45%).</li>
+  </ul></div>
+</section>
+
+<footer>
+  <span>Nguồn: bộ hồ sơ <span class="jp">海外日本語教師研修 申請要領 令和9年度用 [NC 2027]</span>, Japan Foundation. Ingest 28/11/2026.</span>
+  <span>Liên hệ ở Nhật: <span class="jp">日本語国際センター 教師研修チーム</span> · urawakenshu@jpf.go.jp · +81-48-834-1182 · Tải mẫu: <a href="https://www.jpf.go.jp/j/program/japanese.html" target="_blank" rel="noopener">jpf.go.jp</a></span>
+</footer>
+</div>
+
+<script>
+(function(){
+  var el=document.getElementById('count'); if(!el) return;
+  var dl=Date.UTC(2026,11,1,4,0,0); // 13:00 JST = 04:00 UTC
+  function tick(){
+    var ms=dl-Date.now();
+    if(ms<=0){el.textContent='Đã quá hạn nộp';return;}
+    var h=Math.floor(ms/3600000), d=Math.floor(h/24);
+    el.textContent='Còn '+d+' ngày '+(h%24)+' giờ';
+  }
+  tick(); setInterval(tick,60000);
+})();
+</script>

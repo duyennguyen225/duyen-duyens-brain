@@ -13,6 +13,7 @@ Nguồn gốc: Duyên up bộ hồ sơ NC2027 (bản tiếng Nhật) từ `D:\Du
 - Kết quả: tháng 3/2027 (JT, MT) / tháng 4/2027 (BT, FN-M, FN-J).
 
 ## Trang
+- **Xem nhanh (Artifact)** — [JF NC2027 tổng quan](https://claude.ai/artifact/B5ektcxjZtS8SgpcHj35w4) — gom nội dung 2 trang dưới thành 1 trang xem trên claude.ai (có đếm ngược hạn nộp). File nguồn: [`production/jf/jf-nc2027-tong-quan.html`](../production/jf/jf-nc2027-tong-quan.html).
 - **Sản phẩm** — [jf-nc2027-5-chuong-trinh.md](san-pham/jf-nc2027-5-chuong-trinh.md) — Input → Output của 5
   chương trình NC2027 (BT, JT, MT, FN-M, FN-J): bảng so sánh thời gian/điều kiện/tỷ lệ đỗ, quyền lợi, nghĩa vụ.
 - **Quy trình** — [jf-nc2027-bo-ho-so-ung-tuyen.md](quy-trinh/jf-nc2027-bo-ho-so-ung-tuyen.md) — Checklist 6
