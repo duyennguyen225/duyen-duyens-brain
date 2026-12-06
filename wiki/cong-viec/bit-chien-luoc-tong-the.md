@@ -15,6 +15,8 @@ Thay đổi so với bản 1 (theo góp ý của Duyên cùng ngày):
   cao); trục lõi phục vụ cả các kỳ thi nền (mục 3.4); dự án "Game lan toả đam mê" (mục 3.5); câu hỏi
   hạn cọc hoãn tới G3; thêm "Lịch nhắc Duyên" (mục 10). Duyên đã duyệt hướng trục lõi.
 
+**Cập nhật 29/11:** G2 **đã qua**, Bit được mời phỏng vấn DGS **7/12 19:30** ([[bit-dgs-phong-van-vong-2]]).
+
 Nhãn độ tin cậy: **[CT]** văn bản chính thức · **[CS]** lời người trong cuộc · **[SL]** suy luận.
 
 ---

@@ -59,7 +59,7 @@ Một tập A4/clearfile 6–8 trang, mỗi trang 1 hoạt động: **ảnh/gi�
 | 14/11 | PET sáng (ưu tiên khác) |
 | 15–26/11 | Dựng portfolio, kể chuyện nền cho phỏng vấn |
 | **27/11** | Lịch phỏng vấn chi tiết về |
-| **12/12 (T7)** | Phỏng vấn 15' |
+| **12/12 (T7)** | Phỏng vấn 15', **14:30–14:45, phòng thi 2** (Duyên gửi 29/11, [raw](../../raw/bit/2026-11-29-duyen-bao-pv-dgs-vong-2-va-lich-ib-vong-3.md)). PV DGS là 7/12, không trùng: [bit-dgs-phong-van-vong-2](bit-dgs-phong-van-vong-2.md) |
 | 18/1/2027 | Kết quả cuối |
 | 26/5/2027 | Lễ trao (dự kiến) |
 

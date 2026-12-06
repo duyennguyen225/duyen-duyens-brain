@@ -45,6 +45,8 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 
 - [van-next-nobel.md](van-next-nobel.md) — **Hub Văn Next Nobel** (lớp Văn G1C, 26/10): kho kiến thức 16 buổi + tăng cường + game Phòng Thi Văn (buổi 15, buổi 16, kể chuyện sáng tạo) có đồng hồ.
 - ⭐ [bit-chien-luoc-tong-the.md](cong-viec/bit-chien-luoc-tong-the.md) — **Tầng trên cùng (bản 2, 27/9)**: 2 mũi nhọn song song DGS + CLC, trục lõi "Tư duy & Giọng riêng" (Speed Rounds, nhật ký, câu chuyện chữ ký), 5 giai đoạn + 5 cổng quyết định, chỉ số từng giai đoạn, ngân sách tải, sổ rủi ro, phân vai/model agent. Các trang dưới là kho dữ kiện.
+- **[bit-dgs-phong-van-vong-2.md](cong-viec/bit-dgs-phong-van-vong-2.md) — Phỏng vấn DGS vòng 2, T2 7/12 19:30** (Bit qua vòng 1) · lịch [30/11](cong-viec/bit-lich-tuan-2026-11-30.md), [7/12](cong-viec/bit-lich-tuan-2026-12-07.md).
+- **[bit-dgs-cau-hoi-truoc-khi-ngu.md](cong-viec/bit-dgs-cau-hoi-truoc-khi-ngu.md) — Bộ câu hỏi trước khi ngủ, 3 chặng** (5/12): luận đã viết · gia đình/người thân · tưởng tượng-nhìn ra thế giới. Artifact dùng mỗi tối: [Trước Khi Ngủ, Hỏi Bit](https://claude.ai/artifact/UpQE9T6A7RQB3L7U9DWBjE).
 - [bit-ke-hoach-thi-lop-6-clc.md](cong-viec/bit-ke-hoach-thi-lop-6-clc.md) — Mục tiêu thi lớp 6 CLC, hồ sơ Bit + 5 trường mục tiêu đã có, đang chờ xác nhận phạm vi trước khi dựng roadmap.
 - [bit-tkb-tuan-chuan.md](cong-viec/bit-tkb-tuan-chuan.md) — TKB tuần đã dọn gọn (khung cố định + lịch mốc thi tổng hợp), bản nháp chờ Duyên verify.
 - [bit-roadmap-on-luyen.md](cong-viec/bit-roadmap-on-luyen.md) — Roadmap ôn luyện chia theo 8 chặng thi (neo vào mốc thi thật, mức dồn sức 1-5/chặng), dùng làm nguồn cho lịch tự động.
@@ -109,7 +111,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-luan-q6-buoi-hoi-uoc-mo.md](quy-trinh/bit-luan-q6-buoi-hoi-uoc-mo.md) — Kịch bản buổi hỏi Bit cho câu 6 luận DGS (ước mơ, tháp, việc đã làm): chấm ~6/10, nhận bàn giao Q2 + Q4, câu "fight" cần Bit tự giải thích
 - [bit-luan-6-cau-cau-hoi-lam-sau-tuan-12-10.md](quy-trinh/bit-luan-6-cau-cau-hoi-lam-sau-tuan-12-10.md) — Tổng hợp cả 6 câu luận DGS: việc còn mở trong bài + câu hỏi làm sâu cho phỏng vấn tuần 12/10 (13/10)
 - [bit-luan-q5-buoi-hoi-kho-khan.md](quy-trinh/bit-luan-q5-buoi-hoi-kho-khan.md) — Kịch bản buổi hỏi Bit cho câu 5 luận DGS (khó khăn/Covid, 9/10): đào cảnh thật, chọn 1 chuyện, dọn trùng với Q4
-- [bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md](quy-trinh/bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md) — Giai đoạn "tương tác tạo giá trị thật" từ 8/10 (phần trò chuyện bố mẹ–Bit): 8 cổng chủ đề từ giá trị DGS, xếp vào các tối 8-18/10, bản đề xuất chờ Duyên.
+- [bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md](quy-trinh/bit-tuong-tac-gia-tri-that-tro-chuyen-bo-me.md) — Giai đoạn "tương tác tạo giá trị thật" từ 8/10 (phần trò chuyện bố mẹ–Bit): 8 cổng chủ đề từ giá trị DGS, xếp vào các tối 8-18/10, bản đề xuất chưa từng chạy/chưa duyệt. Bản dùng thật, gộp lại theo 3 chặng: [bit-dgs-cau-hoi-truoc-khi-ngu.md](../cong-viec/bit-dgs-cau-hoi-truoc-khi-ngu.md) (5/12).
 - [gia-dinh-giao-tiep-cam-xuc.md](quy-trinh/gia-dinh-giao-tiep-cam-xuc.md) — Bản nháp quy tắc giao tiếp/cảm xúc giữa Bit-Bool-ba mẹ, chờ Duyên góp ý. Xem thêm: [hub Bool](bool.md).
 
 ## Production (thành phẩm chia sẻ ra ngoài)

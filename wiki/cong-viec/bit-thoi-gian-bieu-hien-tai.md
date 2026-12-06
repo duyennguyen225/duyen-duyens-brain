@@ -12,6 +12,14 @@ Duyên báo thay đổi. Tầng trên cùng: [[bit-chien-luoc-tong-the]] (mâu t
 > *tương tác tạo giá trị thật* (game cho bố mẹ + game cho Bit tự chơi), TIMO 10/10 (online 90', 20h-21h30) cân nhắc thi.
 > Lịch các ngày đã qua (1/10–6/10) đã chuyển sang [[bit-lich-tuan-luu-tru]].
 
+## Hiện hành 29/11 (lần 22) — đọc trước mọi mục bên dưới
+
+- **Bit qua vòng 1 DGS.** Phỏng vấn **T2 7/12 19:30–20:00** tại trường, đã xác nhận mail: [[bit-dgs-phong-van-vong-2]].
+- **Mốc**: Nói Cambridge (chưa được gọi) · 7/12 sáng Toán + tối PV DGS · 8/12 Science · 9/12 English · **12/12 14:30 PV IB, phòng 2**. TIMO 6/12 không đăng ký.
+- **Lịch đang dùng**: [[bit-lich-tuan-2026-11-30]] · nháp tuần sau: [[bit-lich-tuan-2026-12-07]].
+- **Ưu tiên**: phỏng vấn DGS (Present T2 30/11 + T6 4/12) > thi Cambridge > PV IB.
+- **⏰ Nhắc Duyên**: hồ sơ tài chính sẵn trước 7/12 (nộp sau phỏng vấn, kèm gọi hotline DGS) · portfolio IB trước 11/12.
+
 ## Đang ở đâu
 
 | | |
