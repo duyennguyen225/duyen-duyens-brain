@@ -43,7 +43,7 @@ BOOL = {
                 7: g("Lâu Đài Tiếng Anh"), 8: g("Lâu Đài Tiếng Anh", "Cỗ Máy Thời Gian"), 9: g("Cỗ Máy Thời Gian"),
                 10: g("Phi Thuyền Mặt Trăng"), 11: g("Thị Trấn Hàng Xóm"), 12: g("Speaking Star Cards")},
     "Math (Cam + VN)": {5: g(KB[0]), 6: g(*KB), 7: g(*KB), 8: g(*KB), 9: g("Đảo Ngọc Thuyền Giấy"), 11: g("Sở Thú Biểu Đồ"),
-                        13: g("Vương Miện Giữa Kì")},
+                        13: g("Vương Miện Giữa Kì"), 14: g("Vương Miện Cuối Kì")},
     "Tiếng Việt": {6: g("Thư Viện Bút Màu"), 7: g("Thư Viện Bút Màu"), 8: g("Tiệm Chữ Ngọt Ngào"),
                    9: g("Tiệm Chữ Ngọt Ngào"), 13: g("Giỏ Than Kỳ Diệu")},
     "Science": {8: g("Smile Clinic"), 9: g("Smile Clinic"), 10: g("Sprout Lab"), 11: g("Rocket Launch Pad")},
@@ -53,6 +53,8 @@ BOOL = {
 def lab(t):
     if t == 13:
         return "Giữa kì / ôn tổng"
+    if t == 14:
+        return "Cuối kì I (ôn thi)"
     d = datetime.date(2026, 9, 7) + datetime.timedelta(days=7 * (t - 1))
     e = d + datetime.timedelta(days=6)
     return f"T{t} ({d.day}/{d.month}–{e.day}/{e.month})"
@@ -62,7 +64,7 @@ def tbl(M):
     n = tot = 0
     rows = []
     for mon, wk in M.items():
-        for t in list(range(1, 13)) + ([13] if 13 in wk else []):
+        for t in list(range(1, 13)) + ([13] if 13 in wk else []) + ([14] if 14 in wk else []):
             gs = wk.get(t, [])
             tot += 1
             n += bool(gs)
