@@ -13,6 +13,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-pet-chien-luoc-on-1-tuan-9-14-11.md](bit-pet-chien-luoc-on-1-tuan-9-14-11.md) — **Chiến lược ôn PET 1 tuần (9/11)**: mục tiêu đỗ B1 có đệm (R≥26/W≥28/L≥20/S≥21), chỉ Test 1–2, mỗi ngày 1 kỹ năng bấm giờ, luật điều chỉnh sau T2–T3.
 - [bit-pet-noi-dung-tung-ngay-theo-sach.md](bit-pet-noi-dung-tung-ngay-theo-sach.md) — **PET: từng ngày làm đúng trang nào** (Simply PET Test 1–2, audio, đáp án), thẻ nhắc 6 ô video IB, Mini Speak 5' (Ki Meter).
 - [bit-phong-noi-cambridge-game.md](bit-phong-noi-cambridge-game.md) — **Game Phòng Nói Cambridge (19/11)**: 13 phòng Speaking HK1 + 2 mock, ba/mẹ chấm Ki.
+- [bit-profile-hoc-bong-nguyen-lieu.md](bit-profile-hoc-bong-nguyen-lieu.md) — **Portfolio PV học bổng IB 12/12**: PDF 10 trang, Sheet 53 giải, folder PNG, hướng dẫn nói 3–5'.
 - [bit-dgs-phong-van-vong-2.md](bit-dgs-phong-van-vong-2.md) — **PV DGS vòng 2: 7/12 19:30** (Bit qua vòng 1).
 - [bit-dgs-cau-hoi-truoc-khi-ngu.md](bit-dgs-cau-hoi-truoc-khi-ngu.md) — **Bộ câu hỏi trước khi ngủ, 3 chặng** (bài luận · gia đình/người thân · tưởng tượng-nhìn ra thế giới), gộp từ 8 cổng giá trị DGS + câu hỏi làm sâu luận + ví dụ phụ huynh khác (5/12). Artifact dùng mỗi tối: [Trước Khi Ngủ, Hỏi Bit](https://claude.ai/artifact/UpQE9T6A7RQB3L7U9DWBjE).
 - [bit-lich-tuan-2026-11-30.md](bit-lich-tuan-2026-11-30.md) — **Lịch 30/11–6/12** (đệm trước thi Cam + PV DGS).

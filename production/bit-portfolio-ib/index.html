@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Portfolio – Ngo Nhat Minh</title>
+<meta name="claude:search" content="A printable A4 student portfolio for a primary school student applying for an IB MYP scholarship interview. Nine pages cover a cover sheet, a profile summary, a robotics spotlight, academics, English certificates, karate, arts and community activities, plus a full index of certificates. Styled with a deep navy, gold, blue, green and red palette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12132b;--navy2:#22254d;--line:#d9dbef;--ink:#1d1e33;--muted:#5b5e86;--gold:#ffc940;--goldD:#b3771a;--blue:#3fa7f5;--green:#41d99b;--red:#ff5a5f;--purple:#a58bff;--orange:#ff9147;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{background:#e7e8f3}
+body{margin:0;font:10.5pt/1.5 "Be Vietnam Pro","Segoe UI",system-ui,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;margin:10mm auto;background:#fff;position:relative;overflow:hidden;box-shadow:0 6px 30px rgba(18,19,43,.18);padding:16mm 15mm 14mm;display:flex;flex-direction:column}
+@media screen and (max-width:820px){.page{transform-origin:top left;margin:4mm 0}}
+@page{size:A4;margin:0}
+@media print{html{background:#fff}.page{margin:0;box-shadow:none;break-after:page}.page:last-child{break-after:auto}.noprint{display:none!important}}
+h1,h2,h3,.disp{font-family:"Bungee","Arial Black",sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05;margin:0}
+h2{font-size:21pt;color:var(--navy)}
+h3{font-size:11pt;color:var(--navy);margin:0 0 2mm}
+p{margin:0 0 2.2mm}
+.band{position:absolute;left:0;right:0;top:0;height:7mm;background:var(--c)}
+.band::after{content:"";position:absolute;left:15mm;top:7mm;width:42mm;height:2.2mm;background:var(--gold)}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:6mm;margin:4mm 0 5mm;padding-bottom:3mm;border-bottom:1.2px solid var(--line)}
+.kicker{font-weight:700;font-size:8.5pt;color:var(--c);margin-bottom:1.5mm}
+.pno{font-family:Bungee;font-size:9pt;color:var(--muted)}
+.foot{margin-top:auto;padding-top:3mm;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:7.5pt;color:var(--muted)}
+.grid{display:grid;gap:4.5mm}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{border:1.2px solid var(--line);border-radius:3.5mm;padding:4mm;background:#fff;position:relative}
+.card.c{border-color:color-mix(in srgb,var(--c) 55%,white);background:color-mix(in srgb,var(--c) 7%,white)}
+.ph{border-radius:2.5mm;overflow:hidden;border:1px solid var(--line);background:#f4f4fa}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.cap{font-size:7.5pt;color:var(--muted);margin-top:1.2mm;line-height:1.3}
+.tag{display:inline-block;font-size:7.5pt;font-weight:700;padding:.6mm 2.4mm;border-radius:9mm;background:color-mix(in srgb,var(--c) 18%,white);color:color-mix(in srgb,var(--c) 70%,black)}
+.big{font-family:Bungee;font-size:22pt;line-height:1;color:var(--navy)}
+.big small{font-size:9pt;color:var(--muted);font-family:"Be Vietnam Pro";font-weight:600}
+.quote{border-left:3px solid var(--c);padding:1mm 0 1mm 4mm;font-style:italic;color:#34365a}
+.steps{counter-reset:s;display:grid;gap:2.5mm}
+.steps div{counter-increment:s;padding-left:10mm;position:relative}
+.steps div::before{content:counter(s);position:absolute;left:0;top:0;width:7mm;height:7mm;border-radius:50%;background:var(--c);color:#fff;font:9pt Bungee;display:grid;place-items:center}
+.refl{border:1.5px dashed color-mix(in srgb,var(--c) 70%,white);border-radius:3mm;padding:3mm 4mm}
+.refl b{font-size:8.5pt;color:color-mix(in srgb,var(--c) 70%,black)}
+.lines{height:15mm;background:repeating-linear-gradient(transparent 0 6.6mm,#c9cbe3 6.6mm 6.9mm)}
+ul.tick{list-style:none;padding:0;margin:0;display:grid;gap:1.6mm}
+ul.tick li{padding-left:5mm;position:relative}
+ul.tick li::before{content:"";position:absolute;left:0;top:1.9mm;width:2.4mm;height:2.4mm;border-radius:50%;background:var(--c)}
+.medal{display:inline-grid;place-items:center;width:6mm;height:6mm;border-radius:50%;font:7pt Bungee;color:#3a2a00;margin-right:1.5mm;vertical-align:-1.5mm}
+.au{background:radial-gradient(circle at 35% 30%,#fff3c4,#ffc940 55%,#b3771a)}.ag{background:radial-gradient(circle at 35% 30%,#fff,#c9ccd9 55%,#7d8197)}.cu{background:radial-gradient(circle at 35% 30%,#ffe0c4,#e08a4a 55%,#8a4a1e)}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;vertical-align:top;padding:1.1mm 1.6mm;border-bottom:1px solid var(--line)}
+th{font-size:7.5pt;color:var(--muted);font-weight:700}
+.score td{font-size:9pt}
+/* cover */
+.cover{padding:0;background:var(--navy);color:#f3f1ff}
+.cover .sky{position:absolute;inset:0;background:radial-gradient(60% 45% at 85% 12%,rgba(63,167,245,.35),transparent 70%),radial-gradient(50% 40% at 10% 70%,rgba(255,201,64,.22),transparent 70%),radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 60%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 85%,#fff,transparent),radial-gradient(1px 1px at 88% 40%,#fff,transparent),radial-gradient(1px 1px at 55% 15%,#fff,transparent),radial-gradient(1.5px 1.5px at 12% 12%,#fff,transparent)}
+.cover .in{position:relative;padding:20mm 16mm 16mm;height:100%;display:flex;flex-direction:column}
+.cover h1{font-size:40pt;color:#fff;text-shadow:0 0 18px rgba(255,201,64,.35)}
+.cover .sub{color:#a3a6d4;font-weight:600}
+.portrait{width:62mm;height:86mm;border-radius:4mm;overflow:hidden;border:2.5px solid var(--gold);box-shadow:0 0 30px -4px rgba(255,201,64,.6)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.chip{display:flex;gap:3mm;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(163,166,212,.35);border-radius:3mm;padding:3mm 3.5mm}
+.chip i{flex:none;width:3.2mm;height:3.2mm;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.chip b{display:block;color:#fff;font-size:10pt}.chip span{font-size:8pt;color:#a3a6d4}
+.attr{display:inline-flex;align-items:center;gap:3mm;background:var(--gold);color:var(--navy);border-radius:3mm;padding:2.5mm 5mm;font:13pt Bungee;box-shadow:0 0 24px -4px rgba(255,201,64,.7)}
+.idx td{font-size:7.4pt;padding:.75mm 1.3mm;line-height:1.3}
+.idx tr.cat td{background:var(--navy);color:#fff;font-weight:700;font-size:7.6pt}
+.toolbar{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px}
+.toolbar a{color:var(--gold);font-weight:700}
+</style>
+</head>
+<body>
+<div class="toolbar noprint">Student Portfolio · Ngo Nhat Minh · 10 A4 pages <span style="color:#a3a6d4">— in bản PDF A4 từ link Drive kèm theo, hoặc mở trang này trên máy tính rồi chọn In (Ctrl+P, khổ A4, lề 0, bật "Hình nền").</span></div>
+
+<!-- 1 COVER -->
+<section class="page cover">
+ <div class="sky"></div>
+ <div class="in">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8mm">
+   <div>
+    <div class="disp" style="color:var(--gold);font-size:12pt;margin-bottom:5mm">Student Portfolio</div>
+    <h1>Ngo Nhat<br>Minh</h1>
+    <div class="disp" style="font-size:15pt;color:#a3a6d4;margin-top:3mm">“Bit”</div>
+    <p class="sub" style="margin-top:7mm;font-size:11pt;line-height:1.6">Grade 5 · Class 5CI8<br>Nguyen Sieu Primary School, Hanoi<br>Vietnamese National + Cambridge Primary programme<br>Born 28 November 2016</p>
+   </div>
+   <div class="portrait"><img src="img/bit.jpg" alt="Portrait of Ngo Nhat Minh"></div>
+  </div>
+  <div style="margin-top:12mm">
+   <div class="sub" style="font-size:9pt;margin-bottom:3mm">My IB Learner Profile attribute</div>
+   <div class="attr">★ Inquirer</div>
+   <p style="margin-top:4mm;color:#d9dbf5;max-width:150mm">I keep asking “why?” and “how?” — and I keep going until I find the answer.</p>
+  </div>
+  <div class="grid g2" style="margin-top:10mm;gap:3.5mm">
+   <div class="chip" style="--c:var(--green)"><i></i><div><b>B1 English · PET 145</b><span>Cambridge B1 Preliminary, Speaking 153 (Nov 2026)</span></div></div>
+   <div class="chip" style="--c:var(--blue)"><i></i><div><b>1st Place · Robot Challenge</b><span>Grade 5 Robotics competition (Oct 2026)</span></div></div>
+   <div class="chip" style="--c:var(--red)"><i></i><div><b>12 Karate medals · Brown belt</b><span>Top of the brown-belt grading exam (Jan 2026)</span></div></div>
+   <div class="chip" style="--c:var(--gold)"><i></i><div><b>Excellent Student · 4 years</b><span>Grades 1–4, Top 3% in Semester I, Grade 4</span></div></div>
+   <div class="chip" style="--c:var(--purple)"><i></i><div><b>3rd Place Asia · Music Composition</b><span>MYC Sunbeams 2 (2024)</span></div></div>
+   <div class="chip" style="--c:var(--orange)"><i></i><div><b>Food Hero · Electrolux Food Foundation</b><span>Community programme (Oct 2026)</span></div></div>
+  </div>
+  <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid rgba(163,166,212,.35);padding-top:4mm;font-size:8.5pt;color:#a3a6d4">
+   <div><b style="color:#fff">IB MYP Scholarship 2027–2028 · Round 3 Interview</b><br>The Dewey Schools – Tay Ho Tay · Saturday 12 December 2026</div>
+   <div class="disp" style="color:var(--gold);font-size:9pt">01</div>
+  </div>
+ </div>
+</section>
+
+<!-- 2 ABOUT -->
+<section class="page" style="--c:var(--navy)">
+ <div class="band"></div>
+ <div class="head"><div><div class="kicker">About me</div><h2>Hello, I’m Bit</h2></div><div class="pno">02</div></div>
+ <div class="grid" style="grid-template-columns:1.25fr 1fr;gap:7mm">
+  <div>
+   <p style="font-size:11pt">My name is Ngo Nhat Minh, and everyone calls me Bit. I am in Grade 5 at Nguyen Sieu Primary School, where I study both the Vietnamese programme and Cambridge Maths, Science and English.</p>
+   <p>I love science — especially space and robotics. I like watching how things work, finding the rule behind them, and asking questions until I understand. I learn best by doing: building, testing and trying again.</p>
+   <p>Outside the classroom I train Karate (brown belt), swim and play basketball, read every day, and I have tried composing music on the piano.</p>
+   <p>This portfolio shows the activities, competitions and community projects I have taken part in from Grade 1 to Grade 5, and what they taught me.</p>
+   <h3 style="margin-top:5mm">Inside this portfolio</h3>
+   <table style="font-size:9.5pt">
+    <tr><td>03</td><td><b>Inquirer in action</b> — Robot Challenge</td></tr>
+    <tr><td>04</td><td><b>Learning &amp; Maths</b></td></tr>
+    <tr><td>05</td><td><b>English &amp; Communication</b></td></tr>
+    <tr><td>06</td><td><b>Karate &amp; Sport</b> — never giving up</td></tr>
+    <tr><td>07</td><td><b>Arts &amp; Creativity</b></td></tr>
+    <tr><td>08</td><td><b>Community &amp; Character</b></td></tr>
+    <tr><td>09–10</td><td><b>Full list</b> of certificates</td></tr>
+   </table>
+  </div>
+  <div class="grid" style="gap:3.5mm;align-content:start">
+   <div class="card c" style="--c:var(--gold)"><div class="big">53 <small>certificates &amp; awards</small></div><div class="cap">across 7 areas, 2022 – 2026</div></div>
+   <div class="card c" style="--c:var(--green)"><div class="big">B1 <small>English level</small></div><div class="cap">PET 145 · TOEFL Primary 113/115 · Lexile 750L</div></div>
+   <div class="card c" style="--c:var(--red)"><div class="big">12 <small>Karate medals</small></div><div class="cap"><span class="medal au">4</span>gold <span class="medal ag">2</span>silver <span class="medal cu">6</span>bronze</div></div>
+   <div class="card c" style="--c:var(--blue)"><div class="big">4 <small>years Excellent Student</small></div><div class="cap">Grades 1, 2, 3 and 4 · Top 3% Semester I, Grade 4</div></div>
+  </div>
+ </div>
+ <h3 style="margin-top:7mm">My journey</h3>
+ <div class="grid g4" style="gap:3mm">
+  <div class="card c" style="--c:var(--red);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2023</div><div class="cap" style="color:var(--ink)">First Karate medals · Book Buzz English Festival · Excellent Student</div></div><div class="card c" style="--c:var(--purple);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2024</div><div class="cap" style="color:var(--ink)">3rd in Asia, MYC Music Composition · Gold, Yama Sport Karate Cup · Oxbridge Summer Camp</div></div><div class="card c" style="--c:var(--gold);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2025</div><div class="cap" style="color:var(--ink)">Silver &amp; bronze, Hai Duong Karate open · Creative Star, summer camp · TIMO Bronze</div></div><div class="card c" style="--c:var(--blue);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2026</div><div class="cap" style="color:var(--ink)">TOEFL Primary B1 · KET · Top of brown-belt exam · Robot Challenge 1st · PET B1 · Food Hero</div></div>
+ </div>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>IB MYP Scholarship 2027–2028</span></div>
+</section>
+
+<!-- 3 ROBOTICS -->
+<section class="page" style="--c:var(--blue)">
+ <div class="band"></div>
+ <div class="head"><div><div class="kicker">Inquirer in action · Spotlight</div><h2>Robot Challenge — 1st Place</h2></div><div class="pno">03</div></div>
+ <div class="grid" style="grid-template-columns:1fr 1.1fr;gap:6mm">
+  <div>
+   <div class="ph" style="height:62mm"><img src="img/2584.jpg" alt="Robotics first place certificate"></div>
+   <div class="cap">First Prize, Grade 5 Robotics Competition “Robot Challenge”, school year 2026–2027 · Nguyen Sieu Primary School, 20 Oct 2026</div>
+   <div class="card c" style="margin-top:4mm"><h3>The challenge</h3><p style="margin:0">Our team of four, from class 5CI8, competed against other classes. Our robot had three missions: carry two small balls to the start, push four blocks to the right places, and push the big yellow ball to the other side.</p></div>
+  </div>
+  <div>
+   <h3>My question</h3>
+   <p class="quote">“How can we control the robot smoothly to win?”</p>
+   <h3 style="margin-top:4mm">How we found the answer</h3>
+   <div class="steps">
+    <div><b>Study.</b> We learned the rules and analysed how the robot moves, so we could steer it exactly.</div>
+    <div><b>Practise &amp; analyse.</b> We drove and analysed each case at the same time, and found the best way to do every mission — and that we had to work together.</div>
+    <div><b>Competition day.</b> I drove the robot in the first matches. In the last match our navigator forgot his role, so I drove <i>and</i> told my teammates what to do, using what I had analysed.</div>
+   </div>
+   <h3 style="margin-top:4mm">Still curious</h3>
+   <p>As a prize, I received a marble-run building kit and assembled it myself. I noticed that if I change one curve a little, the marble falls straight away — because it has nowhere to keep rolling. Now I test each part to see why.</p>
+  </div>
+ </div>
+ <div class="grid g2" style="margin-top:5mm">
+  <div class="card c" style="--c:var(--green)"><h3>Inquirer every day</h3><ul class="tick" style="--c:var(--green)"><li>About 4 years of reading on Kids A–Z by myself, with challenges I set: from 7 days up to <b>180 days</b> in a row.</li><li>School Reading Challenge 2026: I wrote about characters, a new ending and a letter to a book character.</li></ul></div>
+  <div class="refl"><b>In my own words — what I learned from Robotics</b><div class="lines"></div></div>
+ </div>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>IB Learner Profile: Inquirer</span></div>
+</section>
+
+<!-- 4 ACADEMIC -->
+<section class="page" style="--c:var(--goldD)">
+ <div class="band"></div>
+ <div class="head"><div><div class="kicker">Learning &amp; Maths</div><h2>Learning every day</h2></div><div class="pno">04</div></div>
+ <div class="grid g4" style="gap:3mm">
+  <div><div class="ph" style="height:30mm"><img src="img/2612.jpg" alt=""></div><div class="cap">Excellent Student · Grade 1 (2022–23)</div></div>
+  <div><div class="ph" style="height:30mm"><img src="img/2611.jpg" alt=""></div><div class="cap">Excellent Student · Grade 2 (2023–24)</div></div>
+  <div><div class="ph" style="height:30mm"><img src="img/2610.jpg" alt=""></div><div class="cap">Excellent Student · Grade 3 (2024–25)</div></div>
+  <div><div class="ph" style="height:30mm"><img src="img/2594.jpg" alt="" style="object-position:center 40%"></div><div class="cap">Excellent Student · Grade 4 (2025–26)</div></div>
+ </div>
+ <div class="grid" style="grid-template-columns:1fr 1.25fr;gap:5mm;margin-top:5mm">
+  <div>
+   <div class="ph" style="height:58mm"><img src="img/2623.jpg" alt="" style="object-position:center 35%"></div>
+   <div class="cap">Top 3% Outstanding Students, Semester I, 2025–2026 (23 Jan 2026). Also a letter of praise from my Grade 4 homeroom teacher for high end-of-semester test scores.</div>
+  </div>
+  <div class="card c" style="--c:var(--gold)">
+   <h3>What my Cambridge teachers wrote (Grade 4 report, 2025–2026)</h3>
+   <p class="quote" style="--c:var(--goldD)">“He produces well-organised work… He responds well to feedback and applies it effectively.” <span style="font-style:normal" class="cap">— English</span></p>
+   <p class="quote" style="--c:var(--goldD)">“He completes tasks accurately and independently. He demonstrates strong problem-solving skills… He is an outstanding student.” <span style="font-style:normal" class="cap">— Maths</span></p>
+   <p class="quote" style="--c:var(--goldD);margin:0">“He demonstrates a good understanding of scientific concepts and applies his knowledge effectively.” <span style="font-style:normal" class="cap">— Science</span></p>
+   <p class="cap" style="margin-top:2mm">Test results: English 10 (L, R, W) and 9 (Speaking); Maths and Science 9–10.</p>
+  </div>
+ </div>
+ <h3 style="margin-top:5mm">Maths competitions</h3>
+ <div class="grid" style="grid-template-columns:1fr 1.4fr;gap:5mm">
+  <div><div class="ph" style="height:44mm"><img src="img/2588.jpg" alt=""></div><div class="cap">Bronze Award · TIMO (Thailand International Mathematical Olympiad) Heat Round 2025–2026, Primary 4</div></div>
+  <div class="card"><ul class="tick" style="--c:var(--goldD)"><li><b>TIMO Bronze Award</b> — Heat Round, Primary 4 (Dec 2025)</li><li><b>IKMC Kangaroo Maths 2025</b> — Top 20%</li><li>Kangaroo Maths in Grades 2, 3 and 4</li><li><b>Robot Challenge 1st Place</b> — maths and logic used to plan each robot mission (page 03)</li></ul></div>
+ </div>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>Academic</span></div>
+</section>
+
+<!-- 5 ENGLISH -->
+<section class="page" style="--c:var(--green)">
+ <div class="band"></div>
+ <div class="head"><div><div class="kicker">English &amp; Communication</div><h2>Speaking to the world</h2></div><div class="pno">05</div></div>
+ <div class="grid g3" style="gap:4mm">
+  <div class="card c"><span class="tag">Cambridge · Nov 2026</span><div class="big" style="margin-top:2mm">B1 <small>PET · 145</small></div><table class="score" style="margin-top:2mm"><tr><td>Speaking</td><td><b>153</b></td></tr><tr><td>Writing</td><td>145</td></tr><tr><td>Listening</td><td>143</td></tr><tr><td>Reading</td><td>137</td></tr></table><div class="cap">B1 Preliminary, Pass at Grade C</div></div>
+  <div class="card c"><span class="tag">Cambridge · Apr 2026</span><div class="big" style="margin-top:2mm">A2 <small>KET · 138</small></div><table class="score" style="margin-top:2mm"><tr><td>Speaking</td><td><b>145</b></td></tr><tr><td>Writing</td><td>143</td></tr><tr><td>Listening</td><td>133</td></tr><tr><td>Reading</td><td>132</td></tr></table><div class="cap">A2 Key, Pass at Grade B</div></div>
+  <div class="card c"><span class="tag">ETS · Jan 2026</span><div class="big" style="margin-top:2mm">B1 <small>TOEFL Primary</small></div><table class="score" style="margin-top:2mm"><tr><td>Reading</td><td><b>113</b>/115</td></tr><tr><td>Listening</td><td><b>113</b>/115</td></tr><tr><td>Badges</td><td>5/5 each</td></tr><tr><td>Lexile</td><td>750L</td></tr></table><div class="cap">Reading &amp; Listening, Step 2</div></div>
+ </div>
+ <h3 style="margin-top:6mm">On stage and in projects</h3>
+ <div class="grid" style="grid-template-columns:1fr 1fr 1.15fr;gap:4mm">
+  <div><div class="ph" style="height:40mm"><img src="img/2595.jpg" alt=""></div><div class="cap">Consolation Prize · Kidzone Voice 2026 (English shadowing contest, final round), with a 300,000 VND honour scholarship</div></div>
+  <div><div class="ph" style="height:40mm"><img src="img/2585.jpg" alt=""></div><div class="cap">English Talent Show 2026 · Nguyen Sieu Primary School (Nov 2026)</div></div>
+  <div class="card"><ul class="tick"><li>English Festival “Book Buzz”, class round (2023)</li><li>Projects “Book Review” (excellent performance) and “Little Reporter” (2023)</li><li>Oxbridge Summer Camp 2024 — certificate of appreciation</li><li>Vietnamese: Trang Nguyen Tieng Viet, school round 7 (2025) and the project “My Vietnamese Dictionary” (Grade 1)</li></ul></div>
+ </div>
+ <div class="card c" style="margin-top:5mm"><h3>How I built my English</h3><p style="margin:0">I started English at 4. For about 4 years I have read and listened on Kids A–Z by myself every day, recording my voice and listening again. My speaking score is my highest score in both Cambridge exams.</p></div>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>Communicator</span></div>
+</section>
+
+<!-- 6 KARATE -->
+<section class="page" style="--c:var(--red)">
+ <div class="band"></div>
+ <div class="head"><div><div class="kicker">Karate &amp; Sport</div><h2>Never giving up</h2></div><div class="pno">06</div></div>
+ <div class="grid" style="grid-template-columns:.9fr 1.3fr;gap:6mm">
+  <div>
+   <div class="ph" style="height:80mm"><img src="img/2589.jpg" alt="" style="object-position:center 30%"></div>
+   <div class="cap">Top of the exam (Thủ khoa), Brown Belt level 1 · Uy Son Dojo grading, 18 Jan 2026 · Karatedo Vietnam</div>
+  </div>
+  <div>
+   <p>I have trained Karate for more than 3 years and compete for my club in Kata (forms) and Kumite (sparring). Some years were hard and I wanted to stop — but I kept training, and now I am a brown belt, waiting until I am old enough to test for black belt.</p>
+   <table>
+    <tr><th>Year</th><th>Medals</th><th>Competitions</th></tr>
+    <tr><td><b>2026</b></td><td><span class="medal au"></span><span class="medal cu"></span></td><td class='cap' style='margin:0'>Hoai Duc open</td></tr><tr><td><b>2025</b></td><td><span class="medal ag"></span><span class="medal cu"></span><span class="medal ag"></span><span class="medal cu"></span></td><td class='cap' style='margin:0'>Yama Sport Cup VII, Hai Duong city open</td></tr><tr><td><b>2024</b></td><td><span class="medal cu"></span><span class="medal au"></span><span class="medal au"></span><span class="medal cu"></span></td><td class='cap' style='margin:0'>Vietnam Maritime Univ. open, Hai Duong city open, Yama Sport Cup VI</td></tr><tr><td><b>2023</b></td><td><span class="medal cu"></span><span class="medal au"></span></td><td class='cap' style='margin:0'>Hanoisme Cup, Thach That open</td></tr>
+   </table>
+   <p class="cap" style="margin-top:2mm">Plus 3 merit certificates from the Uy Son Dojo for outstanding results in 2023, 2024 and 2025.</p>
+  </div>
+ </div>
+ <div class="grid" style="grid-template-columns:1fr 1fr 1.2fr;gap:4mm;margin-top:5mm">
+  <div><div class="ph" style="height:38mm"><img src="img/2592.jpg" alt=""></div><div class="cap">Gold · Kata, boys 10–11, Hoai Duc open (Mar 2026)</div></div>
+  <div><div class="ph" style="height:38mm"><img src="img/2602.jpg" alt="" style="object-position:center 45%"></div><div class="cap">Gold · Kata, boys up to 8, Yama Sport Cup (Jun 2024)</div></div>
+  <div class="card c"><h3>More sport</h3><ul class="tick"><li><b>Bronze medal</b> · Breaststroke, Grade 5 boys, school swimming meet (Aug 2026)</li><li>School basketball team</li></ul></div>
+ </div>
+ <div class="refl" style="margin-top:5mm"><b>In my own words — a time I wanted to give up, and why I kept going</b><div class="lines"></div></div>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>Risk-taker · Balanced</span></div>
+</section>
+
+<!-- 7 ARTS -->
+<section class="page" style="--c:var(--purple)">
+ <div class="band"></div>
+ <div class="head"><div><div class="kicker">Arts &amp; Creativity</div><h2>Making new things</h2></div><div class="pno">07</div></div>
+ <div class="grid g3" style="gap:4mm">
+  <div><div class="ph" style="height:46mm"><img src="img/2629.jpg" alt=""></div><div class="cap"><b>Third Place, Asia</b> · Excellence in Music Composition, MYC Sunbeams 2 (2024)</div></div>
+  <div><div class="ph" style="height:46mm"><img src="img/2596.jpg" alt=""></div><div class="cap"><b>First Place</b> · Personal Celebration Poster Project Challenge, for creativity, originality and communication (Aug 2026)</div></div>
+  <div><div class="ph" style="height:46mm"><img src="img/2630.jpg" alt=""></div><div class="cap"><b>Creative Star</b> (“Innovation without limits”) · Summer Camp 2025 “Young Vietnamese Explorers” (Jul 2025)</div></div>
+ </div>
+ <div class="grid" style="grid-template-columns:1fr 1.3fr;gap:5mm;margin-top:5mm">
+  <div><div class="ph" style="height:48mm"><img src="img/2593.jpg" alt=""></div><div class="cap">Piano · successful performance at Fairy Concert “Symphony of Spring” (Apr 2026)</div></div>
+  <div class="card c">
+   <h3>Music, design and projects</h3>
+   <ul class="tick"><li>Composed my own piano piece for the MYC international composition awards — <b>3rd in Asia</b></li><li>Performed piano at the MYC Concert 2023 and Fairy Concert 2026</li><li>Class design projects: “Talented Designer” and “I Love My Homeland” (Grade 2)</li><li>Reading Challenge 2026: I invented a new ending for a story, with a teleport spell of my own</li></ul>
+  </div>
+ </div>
+ <div class="card" style="margin-top:5mm;--c:var(--purple)"><h3>What creativity means to me</h3><p style="margin:0">I like to take something I already know — a story, a melody, a poster — and change one part to see what new thing appears. It is the same feeling as testing my marble run.</p></div>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>Thinker · Creative</span></div>
+</section>
+
+<!-- 8 COMMUNITY -->
+<section class="page" style="--c:var(--green)">
+ <div class="band"></div>
+ <div class="head"><div><div class="kicker">Community &amp; Character</div><h2>Caring for others</h2></div><div class="pno">08</div></div>
+ <div class="grid" style="grid-template-columns:1fr 1fr;gap:5mm">
+  <div><div class="ph" style="height:56mm"><img src="img/2587.jpg" alt=""></div><div class="cap"><b>“I am a Food Hero”</b> · certified by Electrolux Food Foundation with Nguyen Sieu Primary School (Oct 2026)</div></div>
+  <div><div class="ph" style="height:56mm"><img src="img/2627.jpg" alt="" style="object-position:center 40%"></div><div class="cap"><b>“Good Child of Uncle Ho – Master of Thang Long”</b> · Hanoi Young Pioneers Council, awarded <b>3 years in a row</b> (2023–24, 2024–25, 2025–26)</div></div>
+ </div>
+ <div class="grid g2" style="margin-top:5mm">
+  <div class="card c">
+   <h3>At school and in my community</h3>
+   <ul class="tick"><li>“I am a Food Hero” programme with Electrolux Food Foundation</li><li>Drug-prevention drawing for my class (Sep 2026)</li><li>Class project “I Am Tidy” — completed well (Grade 3)</li><li>Reading Culture Ambassador presentation (Grade 4)</li></ul>
+  </div>
+  <div class="card c" style="--c:var(--blue)">
+   <h3>At home</h3>
+   <p style="margin:0">During Covid our family was apart for a while. I stayed with my little sister and helped look after her. I still help her today — and I share my books and comics with my friends.</p>
+  </div>
+ </div>
+ <div class="refl" style="margin-top:5mm"><b>In my own words — one way I want to help my community at a new school</b><div class="lines"></div></div>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>Caring · Principled</span></div>
+</section>
+
+<!-- 9 INDEX -->
+<section class="page" style="--c:var(--navy);padding-top:14mm">
+ <div class="band"></div>
+ <div class="head" style="margin-bottom:3mm"><div><div class="kicker">Appendix</div><h2 style="font-size:17pt">Full list of certificates (1/2)</h2></div><div class="pno">09</div></div>
+ <table class="idx"><tr><th>#</th><th>Result</th><th>Competition / activity (original title)</th><th>Date</th></tr><tr class="cat"><td colspan="4">English certificates · Chứng chỉ tiếng Anh quốc tế</td></tr><tr><td>1</td><td><b>Pass Grade C · 145 · CEFR B1</b></td><td>Cambridge B1 Preliminary (PET) — R137 · W145 · L143 · S153</td><td>14/11/2026</td></tr><tr><td>2</td><td><b>Pass Grade B · 138 · CEFR A2</b></td><td>Cambridge A2 Key (KET) — R132 · W143 · L133 · S145</td><td>11/04/2026</td></tr><tr><td>3</td><td><b>113/115 cả 2 kỹ năng · CEFR B1 · 5/5 badges · Lexile 750L</b></td><td>TOEFL Primary Step 2 — Reading &amp; Listening</td><td>25/01/2026</td></tr><tr class="cat"><td colspan="4">Learning · Học tập</td></tr><tr><td>4</td><td><b>Điểm 9–10; GV: &quot;outstanding student&quot;</b></td><td>Cambridge End-of-Year Report lớp 4 (English · Maths · Science)</td><td>05/2026</td></tr><tr><td>5</td><td><b>Giấy khen</b></td><td>Danh hiệu Học sinh Xuất sắc năm học 2025-2026 (lớp 4CI8)</td><td>22/05/2026</td></tr><tr><td>6</td><td><b>Chứng nhận</b></td><td>Top 3% học sinh xuất sắc tiêu biểu học kỳ I năm học 2025-2026 (4CI8)</td><td>23/01/2026</td></tr><tr><td>7</td><td><b>Thư khen</b></td><td>Thư khen GVCN 4CI8 — điểm cao các bài kiểm tra cuối học kì I</td><td>2025-2026</td></tr><tr><td>8</td><td><b>Giấy khen</b></td><td>Danh hiệu Học sinh Xuất sắc năm học 2024-2025 (lớp 3CI8)</td><td>23/05/2025</td></tr><tr><td>9</td><td><b>Giấy khen</b></td><td>Danh hiệu Học sinh Xuất sắc năm học 2023-2024 (lớp 2CI8)</td><td>24/05/2024</td></tr><tr><td>10</td><td><b>Giấy khen</b></td><td>Danh hiệu Học sinh Xuất sắc năm học 2022-2023 (lớp 1CI8)</td><td>18/05/2023</td></tr><tr class="cat"><td colspan="4">Maths &amp; STEM · Toán &amp; STEM</td></tr><tr><td>11</td><td><b>Giải Nhất</b></td><td>Cuộc thi Robotics khối 5 &quot;Robot Challenge&quot; năm học 2026-2027</td><td>20/10/2026</td></tr><tr><td>12</td><td><b>Bronze Award</b></td><td>TIMO Heat Round 2025-2026, Primary 4</td><td>14/12/2025</td></tr><tr><td>13</td><td><b>Top 20%</b></td><td>IKMC 2025 — Kangaroo Math</td><td>2025</td></tr><tr class="cat"><td colspan="4">Language, reading &amp; performance · Ngôn ngữ, đọc &amp; biểu diễn</td></tr><tr><td>14</td><td><b>Chứng nhận tham gia</b></td><td>English Talent Show 2026</td><td>12/11/2026</td></tr><tr><td>15</td><td><b>Giải Khuyến khích</b></td><td>Kidzone Voice 2026</td><td>02/08/2026</td></tr><tr><td>16</td><td><b>Học bổng 300.000 VNĐ</b></td><td>Kidzone Voice 2026 — Học bổng vinh danh</td><td>08/2026</td></tr><tr><td>17</td><td><b>Hoàn thành</b></td><td>Thử Thách Đọc Sách năm 2026 (bài viết TT 2, 3, 5)</td><td>08/2026</td></tr><tr><td>18</td><td><b>Hoàn thành</b></td><td>Trạng Nguyên Tiếng Việt — Vòng 7 kì sơ khảo cấp trường</td><td>17/12/2025</td></tr><tr><td>19</td><td><b>Certificate of Appreciation</b></td><td>Summer Camp 2024 — Oxbridge Education Group &amp; EPVS</td><td>2024</td></tr><tr><td>20</td><td><b>Certificate of Appreciation (Great Effort)</b></td><td>English Festival &quot;Book Buzz&quot; — Class Round</td><td>16/10/2023</td></tr><tr><td>21</td><td><b>Certificate of Completion — excellent performance</b></td><td>Project &quot;Book Review&quot; (English)</td><td>08/2023</td></tr><tr><td>22</td><td><b>Certificate of Appreciation</b></td><td>Project &quot;Little Reporter&quot; (English)</td><td>2023</td></tr><tr><td>23</td><td><b>Khen tặng hoàn thành tốt</b></td><td>Dự án &quot;Từ điển Tiếng Việt của em&quot; — lớp 1CI8</td><td>2022-2023</td></tr><tr class="cat"><td colspan="4">Arts &amp; creativity · Nghệ thuật &amp; sáng tạo</td></tr><tr><td>24</td><td><b>First Place</b></td><td>Personal Celebration Poster Project Challenge</td><td>08/2026</td></tr><tr><td>25</td><td><b>Chứng nhận biểu diễn thành công</b></td><td>Fairy Concert — Symphony of Spring (Piano)</td><td>04/2026</td></tr><tr><td>26</td><td><b>Ngôi Sao Sáng Tạo (&quot;Đổi mới không giới hạn&quot;)</b></td><td>Summer Camp 2025 &quot;Hành trình tỏa sáng — Nhà thám hiểm Việt Nam&quot;</td><td>12-13/07/2025</td></tr><tr><td>27</td><td><b>Third Place · Asia</b></td><td>MYC Excellence in Music Composition — Sunbeams 2</td><td>2024</td></tr><tr><td>28</td><td><b>Khen ngợi hoàn thành dự án</b></td><td>Dự án &quot;Nhà thiết kế tài ba&quot; — lớp 2CI8 (Mrs. Thu Thảo)</td><td>2023-2024</td></tr><tr><td>29</td><td><b>Khen ngợi hoàn thành tốt</b></td><td>Dự án &quot;Em yêu quê hương&quot; — lớp 2CI8 (Mrs. Thu Thảo)</td><td>10/2023</td></tr><tr><td>30</td><td><b>Chứng nhận tham gia</b></td><td>MYC Concert 2023 (Music for Young Children)</td><td>2023</td></tr></table>
+ <div class="foot"><span>Original certificates are kept in the student’s folder and can be shown on request.</span><span>53 items</span></div>
+</section>
+<section class="page" style="--c:var(--navy);padding-top:14mm">
+ <div class="band"></div>
+ <div class="head" style="margin-bottom:3mm"><div><div class="kicker">Appendix</div><h2 style="font-size:17pt">Full list of certificates (2/2)</h2></div><div class="pno">10</div></div>
+ <table class="idx"><tr><th>#</th><th>Result</th><th>Competition / activity (original title)</th><th>Date</th></tr><tr class="cat"><td colspan="4">Sport · Thể thao</td></tr><tr><td>31</td><td><b>Huy chương Đồng</b></td><td>Giải Bơi truyền thống năm học 2026-2027 — Bơi ếch nam khối 5</td><td>25/08/2026</td></tr><tr><td>32</td><td><b>Huy chương Vàng</b></td><td>Giải Karate xã Hoài Đức — Kata cá nhân nam 10-11 tuổi</td><td>29/03/2026</td></tr><tr><td>33</td><td><b>Huy chương Đồng</b></td><td>Giải Karate xã Hoài Đức — Kumite cá nhân nam 10-11 tuổi, dưới 30kg</td><td>29/03/2026</td></tr><tr><td>34</td><td><b>Thủ khoa đai Nâu cấp 1</b></td><td>Kỳ thi nâng cấp đai Võ đường Uy Sơn lần 1 năm 2026</td><td>18/01/2026</td></tr><tr><td>35</td><td><b>Giấy khen</b></td><td>Giấy khen Chủ tịch Võ đường Uy Sơn — thành tích xuất sắc tại các giải Karate năm 2025</td><td>25/12/2025</td></tr><tr><td>36</td><td><b>Huy chương Bạc</b></td><td>Giải VĐ Karate Cup Yama Sport mở rộng lần VII 2025 — Kata đồng đội nam nhóm 1</td><td>01/06/2025</td></tr><tr><td>37</td><td><b>Huy chương Đồng</b></td><td>Giải VĐ Karate Cup Yama Sport mở rộng lần VII 2025 — Kata cá nhân nam bảng 5, 9-10t</td><td>01/06/2025</td></tr><tr><td>38</td><td><b>Huy chương Bạc</b></td><td>Giải VĐ Karate TP Hải Dương mở rộng — Cup Hải Long Sport 2025, Kata cá nhân nam 9-11t</td><td>18/05/2025</td></tr><tr><td>39</td><td><b>Huy chương Đồng</b></td><td>Giải VĐ Karate TP Hải Dương mở rộng — Cup Hải Long Sport 2025, Kumite nam 9-11t 30kg</td><td>18/05/2025</td></tr><tr><td>40</td><td><b>Huy chương Đồng</b></td><td>Giải VĐ Karate Đại học Hàng Hải Việt Nam 2024 (VMU Open) — Kata cá nhân nam 7-8t</td><td>08/12/2024</td></tr><tr><td>41</td><td><b>Giấy khen</b></td><td>Giấy khen Chủ tịch Võ đường Uy Sơn — thành tích xuất sắc tại các giải Karate năm 2024</td><td>26/11/2024</td></tr><tr><td>42</td><td><b>Huy chương Vàng</b></td><td>Giải VĐ Karate TP Hải Dương mở rộng — Cup Hải Long Sport 2024, Kata cá nhân nam 6-8t</td><td>20/10/2024</td></tr><tr><td>43</td><td><b>Huy chương Vàng</b></td><td>Giải VĐ Karate Cup Yama Sport mở rộng lần VI 2024 — Kata cá nhân nam bảng 4, đến 8t</td><td>02/06/2024</td></tr><tr><td>44</td><td><b>Huy chương Đồng</b></td><td>Giải VĐ Karate Cup Yama Sport mở rộng lần VI 2024 — Kata đồng đội hỗn hợp nam-nữ dưới 15t</td><td>02/06/2024</td></tr><tr><td>45</td><td><b>Giấy khen</b></td><td>Giấy khen Chủ tịch Võ đường Uy Sơn — nhiều thành tích cao tại các giải Karate phong trào mở rộng khu vực miền Bắc 2023</td><td>10/01/2024</td></tr><tr><td>46</td><td><b>Huy chương Đồng</b></td><td>Giải VĐ Karate Cup Hanoisme mở rộng 2023 — Kata cá nhân nam đến 11t (phong trào)</td><td>27-28/05/2023</td></tr><tr><td>47</td><td><b>Huy chương Vàng</b></td><td>Giải VĐ Karate huyện Thạch Thất mở rộng 2023 — Kata cá nhân nam</td><td>2023</td></tr><tr class="cat"><td colspan="4">Community &amp; character · Cộng đồng &amp; phẩm chất</td></tr><tr><td>48</td><td><b>Chứng nhận</b></td><td>I am a Food Hero — Electrolux Food Foundation</td><td>10/2026</td></tr><tr><td>49</td><td><b>Tác phẩm tham gia</b></td><td>Vẽ tranh Phòng chống Ma tuý (5CI8)</td><td>28/09/2026</td></tr><tr><td>50</td><td><b>Chứng nhận</b></td><td>Danh hiệu &quot;Cháu ngoan Bác Hồ — Chủ nhân Thăng Long&quot; năm học 2025-2026 (4CI8)</td><td>07/05/2026</td></tr><tr><td>51</td><td><b>Chứng nhận</b></td><td>Danh hiệu &quot;Cháu ngoan Bác Hồ — Chủ nhân Thăng Long&quot; năm học 2024-2025 (3CI8)</td><td>14/05/2025</td></tr><tr><td>52</td><td><b>Hoàn thành tốt</b></td><td>Dự án &quot;Tôi gọn gàng&quot; — Đợt 2 (3CI8)</td><td>2024-2025</td></tr><tr><td>53</td><td><b>Chứng nhận</b></td><td>Danh hiệu &quot;Cháu ngoan Bác Hồ — Chủ nhân Thăng Long&quot; năm học 2023-2024 (2CI8)</td><td>24/05/2024</td></tr></table>
+ <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>53 items</span></div>
+</section>
+</body>
+</html>

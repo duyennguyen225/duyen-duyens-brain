@@ -45,6 +45,11 @@ Chi tiết 3 đường: [wiki/bit.md](../../../wiki/bit.md) mục "Nguồn Drive
 - **Ảnh/file nằm trong `G:\My Drive` thì đọc bản cục bộ** (copy vào `raw/<chủ-đề>/assets/` rồi Read ảnh) — không tải qua connector, vì base64 của ảnh vài trăm KB làm nổ context.
 - **Agent tải nguyên văn thì được, nhưng trích dẫn đưa vào wiki phải do phiên chính tự đọc từ file nguyên văn** (vd `sed -n` đúng các dòng). Lý do: 15/10 bản trích của agent Haiku có chỗ diễn giải thành "nguyên văn" và suy luận quá đà ("không khó nhưng không làm được" → "yêu cầu tư duy cao"). **Verify**: mỗi trích dẫn trong wiki có số dòng trong file `raw/` và khớp chữ khi grep.
 
+### Ảnh HEIC từ iPhone (bổ sung 12/12/2026, Duyên chốt)
+- **Trước khi chuyển đổi, tìm folder PNG có sẵn** cạnh folder gốc (tên dạng `PNG - <tên folder gốc> (đã chuyển từ HEIC)`). Có rồi thì dùng luôn, không chuyển lại. Lý do: Duyên yêu cầu "lưu PNG thành folder trên Drive để lần sau không cần convert nữa".
+- Chưa có thì: chép HEIC từ `G:\My Drive` về một folder làm việc trên **ổ D:** (đọc qua G: cần cache ổ C:, mà ổ C: từng đầy chỉ còn 0,19 GB, gây lỗi ENOSPC); chuyển bằng `pillow_heif` + `ImageOps.exif_transpose`, PNG cạnh dài tối đa 2000px; đặt tên `IMG_xxxx - <thành tích> - <tên giải không dấu>.png`; tải lên folder PNG mới bằng `create_file` với tham chiếu `sha256:<hash>:<đường dẫn>` (không dán base64).
+- Folder tải lên Drive thường có ảnh trùng (cùng tên + cùng dung lượng): lọc trùng trước khi chuyển. **Verify**: số file PNG trên Drive = số ảnh khác nhau.
+
 ## B. Ghi lên Drive (chỉ khi thật sự cần)
 
 - Không có tool sửa nội dung Sheet đã tồn tại → "cập nhật" = tạo mới + trash cũ (ID đổi, mất chỉnh tay của Duyên). Vì vậy Sheet chỉ cho dữ liệu ít đổi (danh sách link); dữ liệu hay thêm dòng đặt trong vault.
