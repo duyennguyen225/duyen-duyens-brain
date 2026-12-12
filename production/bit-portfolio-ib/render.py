@@ -5,7 +5,7 @@ journey = [("2023","var(--red)","First Karate medals · Book Buzz English Festiv
  ("2024","var(--purple)","3rd in Asia, MYC Music Composition · Gold, Yama Sport Karate Cup · Oxbridge Summer Camp"),
  ("2025","var(--gold)","Silver &amp; bronze, Hai Duong Karate open · Creative Star, summer camp · TIMO Bronze"),
  ("2026","var(--blue)","TOEFL Primary B1 · KET · Top of brown-belt exam · Robot Challenge 1st · PET B1 · Food Hero")]
-J = "".join(f'<div class="card c" style="--c:{c};padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">{y}</div><div class="cap" style="color:var(--ink)">{t}</div></div>' for y,c,t in journey)
+J = "".join(f'<div class="card c" style="--c:{c};padding:5mm 4mm;display:flex;gap:4mm;align-items:center"><div class="disp" style="flex:none;width:20mm;font-size:15pt;color:var(--navy)">{y}</div><div style="font-size:9.5pt;line-height:1.45">{t}</div></div>' for y,c,t in journey)
 kar = {}
 for r in rows:
     if r["danh_muc"].startswith("6") and "Karate" in r["ten"] and "Huy chương" in r["thanh_tich"]:

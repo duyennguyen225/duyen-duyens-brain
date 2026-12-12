@@ -1,6 +1,6 @@
 # Profile & portfolio của Bit cho phỏng vấn học bổng IB MYP (12/12/2026)
 
-**Trạng thái (12/12, 11:40): đã dựng xong portfolio PDF 10 trang + Sheet 53 giải + hướng dẫn nói 3–5'.**
+**Trạng thái (12/12, 13:12 — bản v2: bìa nền sáng, 4 con số lên trang 1, Inquirer thu thành nhãn + lời Bit ở trang 3): đã dựng xong portfolio PDF 10 trang + Sheet 53 giải + hướng dẫn nói 3–5'.**
 PV **Học bổng IB-MYP Dewey Tây Hồ Tây, T7 12/12/2026 14:30–14:45**; **check-in phòng B101, tòa B, tầng 1
 trước 15 phút** (thông báo trường Duyên dán 12/12 — khác "phòng thi 2" ở thư 29/11; B101 là nơi
 check-in). Chiến lược: [[bit-hoc-bong-ib-dewey-chien-luoc-va-moc]]. Hub: [Bit](../bit.md).
@@ -8,7 +8,7 @@ check-in). Chiến lược: [[bit-hoc-bong-ib-dewey-chien-luoc-va-moc]]. Hub: [B
 ## Sản phẩm
 | Sản phẩm | Nơi | Ghi chú |
 |---|---|---|
-| Portfolio PDF A4, 10 trang, tiếng Anh, bộ màu Bit | [Drive, folder Học Bổng IB](https://drive.google.com/file/d/11NxQ_BlVbyw7jxADOX7dZHoXESyNDFYL/view) | Nguồn: [production/bit-portfolio-ib/](../../production/bit-portfolio-ib/) (`build_data.py` → `render.py` → Edge headless in PDF). Ảnh không commit (ảnh trẻ em, nằm ở `.work-bit-portfolio/`, đã loại khỏi git) |
+| Portfolio PDF A4, 10 trang, tiếng Anh, bộ màu Bit | [Drive, folder Học Bổng IB](https://drive.google.com/file/d/1QGrhOSItW1BrvlW2M37SbVKDQwq3EIUh/view) | Nguồn: [production/bit-portfolio-ib/](../../production/bit-portfolio-ib/) (`build_data.py` → `render.py` → Edge headless in PDF). Ảnh không commit (ảnh trẻ em, nằm ở `.work-bit-portfolio/`, đã loại khỏi git) |
 | Google Sheet "Bit - Danh sách Giải thưởng & Chứng chỉ (cập nhật 12/12/2026)" | [Sheet](https://docs.google.com/spreadsheets/d/1c9-1kZDaxwXs_KirVJAU5701PFiAlv58xL1nr4-12hs/edit) | 53 dòng × 9 cột, 7 danh mục, sắp theo ngày mới → cũ; link file gốc từng giấy |
 | Folder PNG (47 ảnh, đã chuyển từ HEIC) | [Drive](https://drive.google.com/drive/folders/1K50eDjiKtH8nhQk2oaP60cjGKTIaBceJ) | Tên file có sẵn thành tích + tên giải |
 | Hướng dẫn Bit nói 3–5' + 10 câu hỏi tiếp | [production/bit-ib-portfolio-chia-se-3-5-phut.md](../../production/bit-ib-portfolio-chia-se-3-5-phut.md) | Khung, không học thuộc |

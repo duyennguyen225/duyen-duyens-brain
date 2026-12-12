@@ -52,6 +52,27 @@ table{border-collapse:collapse;width:100%}
 td,th{text-align:left;vertical-align:top;padding:1.1mm 1.6mm;border-bottom:1px solid var(--line)}
 th{font-size:7.5pt;color:var(--muted);font-weight:700}
 .score td{font-size:9pt}
+/* cover (light) */
+.cv{padding:0}
+.hero{position:relative;display:flex;gap:8mm;align-items:center;padding:16mm 15mm 13mm;background:radial-gradient(70% 120% at 12% 20%,rgba(255,255,255,.35),transparent 55%),radial-gradient(60% 90% at 95% 100%,rgba(255,201,64,.45),transparent 60%),linear-gradient(120deg,#2f8fe6 0%,#3fa7f5 40%,#41d99b 100%);box-shadow:0 10px 30px -10px rgba(63,167,245,.6)}
+.hero .stars{position:absolute;inset:0;background:radial-gradient(1.2px 1.2px at 30% 25%,#fff,transparent),radial-gradient(1px 1px at 62% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 85% 35%,#fff,transparent),radial-gradient(1px 1px at 72% 80%,#fff,transparent),radial-gradient(1.2px 1.2px at 48% 70%,#fff,transparent);opacity:.8}
+.hero>*{position:relative}
+.hero h1{font-size:34pt;color:#fff;text-shadow:0 2px 0 rgba(18,19,43,.18),0 0 22px rgba(255,255,255,.35)}
+.portrait{flex:none;width:40mm;height:53mm;border-radius:3.5mm;overflow:hidden;border:2.5px solid #fff;box-shadow:0 0 0 2px var(--gold),0 8px 24px -6px rgba(18,19,43,.45)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.attr{display:inline-block;margin-top:4.5mm;background:var(--gold);color:var(--navy);border-radius:2.5mm;padding:1.6mm 3.5mm;font:9pt Bungee;box-shadow:0 0 18px -3px rgba(255,201,64,.9)}
+.cvbody{padding:10mm 15mm 0;flex:1}
+.stat{border-radius:4mm;padding:5mm 4mm 4mm;text-align:center;background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--c) 22%,white),color-mix(in srgb,var(--c) 7%,white) 70%);border:1.5px solid color-mix(in srgb,var(--c) 60%,white);box-shadow:0 0 22px -8px var(--c)}
+.stat b{display:block;font:34pt/1 Bungee;color:color-mix(in srgb,var(--c) 55%,#12132b)}
+.stat span{display:block;font-weight:700;font-size:9pt;margin-top:2mm;color:var(--ink)}
+.stat small{display:block;font-size:7.5pt;color:var(--muted);margin-top:.8mm}
+.hl{display:flex;gap:3mm;align-items:flex-start;padding:2.5mm 0;border-bottom:1px solid var(--line)}
+.hl i{flex:none;width:3.2mm;height:3.2mm;border-radius:50%;margin-top:1.3mm;background:var(--c);box-shadow:0 0 8px var(--c)}
+.hl b{display:block;font-size:10pt;color:var(--navy)}.hl span{font-size:8pt;color:var(--muted)}
+.toc{display:flex;flex-wrap:wrap;gap:2.5mm}
+.toc span{font-size:8.5pt;font-weight:700;padding:1.2mm 3mm;border-radius:9mm;border:1.3px solid color-mix(in srgb,var(--c) 60%,white);color:color-mix(in srgb,var(--c) 75%,black)}
+.cvfoot{display:flex;justify-content:space-between;align-items:flex-end;background:var(--navy);color:#a3a6d4;font-size:8pt;padding:5mm 15mm}
+.cvfoot b{color:#fff}
 /* cover */
 .cover{padding:0;background:var(--navy);color:#f3f1ff}
 .cover .sky{position:absolute;inset:0;background:radial-gradient(60% 45% at 85% 12%,rgba(63,167,245,.35),transparent 70%),radial-gradient(50% 40% at 10% 70%,rgba(255,201,64,.22),transparent 70%),radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 60%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 85%,#fff,transparent),radial-gradient(1px 1px at 88% 40%,#fff,transparent),radial-gradient(1px 1px at 55% 15%,#fff,transparent),radial-gradient(1.5px 1.5px at 12% 12%,#fff,transparent)}
@@ -74,36 +95,41 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
 <div class="toolbar noprint">Student Portfolio · Ngo Nhat Minh · 10 A4 pages <span style="color:#a3a6d4">— in bản PDF A4 từ link Drive kèm theo, hoặc mở trang này trên máy tính rồi chọn In (Ctrl+P, khổ A4, lề 0, bật "Hình nền").</span></div>
 
 <!-- 1 COVER -->
-<section class="page cover">
- <div class="sky"></div>
- <div class="in">
-  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8mm">
-   <div>
-    <div class="disp" style="color:var(--gold);font-size:12pt;margin-bottom:5mm">Student Portfolio</div>
-    <h1>Ngo Nhat<br>Minh</h1>
-    <div class="disp" style="font-size:15pt;color:#a3a6d4;margin-top:3mm">“Bit”</div>
-    <p class="sub" style="margin-top:7mm;font-size:11pt;line-height:1.6">Grade 5 · Class 5CI8<br>Nguyen Sieu Primary School, Hanoi<br>Vietnamese National + Cambridge Primary programme<br>Born 28 November 2016</p>
-   </div>
-   <div class="portrait"><img src="img/bit.jpg" alt="Portrait of Ngo Nhat Minh"></div>
-  </div>
-  <div style="margin-top:12mm">
-   <div class="sub" style="font-size:9pt;margin-bottom:3mm">My IB Learner Profile attribute</div>
-   <div class="attr">★ Inquirer</div>
-   <p style="margin-top:4mm;color:#d9dbf5;max-width:150mm">I keep asking “why?” and “how?” — and I keep going until I find the answer.</p>
-  </div>
-  <div class="grid g2" style="margin-top:10mm;gap:3.5mm">
-   <div class="chip" style="--c:var(--green)"><i></i><div><b>B1 English · PET 145</b><span>Cambridge B1 Preliminary, Speaking 153 (Nov 2026)</span></div></div>
-   <div class="chip" style="--c:var(--blue)"><i></i><div><b>1st Place · Robot Challenge</b><span>Grade 5 Robotics competition (Oct 2026)</span></div></div>
-   <div class="chip" style="--c:var(--red)"><i></i><div><b>12 Karate medals · Brown belt</b><span>Top of the brown-belt grading exam (Jan 2026)</span></div></div>
-   <div class="chip" style="--c:var(--gold)"><i></i><div><b>Excellent Student · 4 years</b><span>Grades 1–4, Top 3% in Semester I, Grade 4</span></div></div>
-   <div class="chip" style="--c:var(--purple)"><i></i><div><b>3rd Place Asia · Music Composition</b><span>MYC Sunbeams 2 (2024)</span></div></div>
-   <div class="chip" style="--c:var(--orange)"><i></i><div><b>Food Hero · Electrolux Food Foundation</b><span>Community programme (Oct 2026)</span></div></div>
-  </div>
-  <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid rgba(163,166,212,.35);padding-top:4mm;font-size:8.5pt;color:#a3a6d4">
-   <div><b style="color:#fff">IB MYP Scholarship 2027–2028 · Round 3 Interview</b><br>The Dewey Schools – Tay Ho Tay · Saturday 12 December 2026</div>
-   <div class="disp" style="color:var(--gold);font-size:9pt">01</div>
+<section class="page cv">
+ <div class="hero">
+  <div class="stars"></div>
+  <div class="portrait"><img src="img/bit.jpg" alt="Portrait of Ngo Nhat Minh"></div>
+  <div>
+   <div class="disp" style="font-size:10pt;color:#fff;opacity:.9;margin-bottom:2.5mm">Student Portfolio</div>
+   <h1>Ngo Nhat Minh</h1>
+   <div class="disp" style="font-size:13pt;color:var(--gold);margin-top:1.5mm;text-shadow:0 1px 0 rgba(0,0,0,.25)">“Bit”</div>
+   <p style="margin:4mm 0 0;color:#fff;font-weight:600;font-size:10pt;line-height:1.55">Grade 5 · Class 5CI8 · Nguyen Sieu Primary School, Hanoi<br>Vietnamese National + Cambridge Primary programme · Born 28 Nov 2016</p>
+   <div class="attr">★ IB Learner Profile: Inquirer</div>
   </div>
  </div>
+ <div class="cvbody">
+  <div class="disp" style="font-size:10pt;color:var(--muted);margin-bottom:3.5mm">At a glance</div>
+  <div class="grid g4" style="gap:4mm">
+   <div class="stat" style="--c:var(--gold)"><b>53</b><span>certificates &amp; awards</span><small>7 areas · 2022–2026</small></div>
+   <div class="stat" style="--c:var(--green)"><b>B1</b><span>English level</span><small>PET 145 · Speaking 153</small></div>
+   <div class="stat" style="--c:var(--red)"><b>12</b><span>Karate medals</span><small>4 gold · 2 silver · 6 bronze</small></div>
+   <div class="stat" style="--c:var(--blue)"><b>4</b><span>years Excellent Student</span><small>Grades 1–4 · Top 3%</small></div>
+  </div>
+  <div class="disp" style="font-size:10pt;color:var(--muted);margin:9mm 0 3.5mm">Highlights</div>
+  <div class="grid g2" style="gap:3.5mm 6mm">
+   <div class="hl" style="--c:var(--blue)"><i></i><div><b>1st Place · Robot Challenge</b><span>Grade 5 Robotics competition, Oct 2026</span></div></div>
+   <div class="hl" style="--c:var(--green)"><i></i><div><b>Cambridge B1 Preliminary · 145</b><span>Speaking 153 — highest skill, Nov 2026</span></div></div>
+   <div class="hl" style="--c:var(--red)"><i></i><div><b>Top of the brown-belt exam</b><span>Karate grading, Uy Son Dojo, Jan 2026</span></div></div>
+   <div class="hl" style="--c:var(--gold)"><i></i><div><b>Top 3% Outstanding Students</b><span>Semester I, Grade 4 (2025–2026)</span></div></div>
+   <div class="hl" style="--c:var(--purple)"><i></i><div><b>3rd Place Asia · Music Composition</b><span>MYC Sunbeams 2, 2024</span></div></div>
+   <div class="hl" style="--c:var(--orange)"><i></i><div><b>Food Hero · Electrolux Food Foundation</b><span>Community programme, Oct 2026</span></div></div>
+  </div>
+  <div class="disp" style="font-size:10pt;color:var(--muted);margin:9mm 0 3.5mm">Inside</div>
+  <div class="toc">
+   <span style="--c:var(--blue)">03 Robotics</span><span style="--c:var(--goldD)">04 Learning</span><span style="--c:var(--green)">05 English</span><span style="--c:var(--red)">06 Karate</span><span style="--c:var(--purple)">07 Arts</span><span style="--c:var(--green)">08 Community</span><span style="--c:var(--navy)">09 Full list</span>
+  </div>
+ </div>
+ <div class="cvfoot"><div><b>IB MYP Scholarship 2027–2028 · Round 3 Interview</b><br>The Dewey Schools – Tay Ho Tay · Saturday 12 December 2026</div><div class="disp" style="color:var(--gold)">01</div></div>
 </section>
 
 <!-- 2 ABOUT -->
@@ -127,17 +153,10 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
     <tr><td>09–10</td><td><b>Full list</b> of certificates</td></tr>
    </table>
   </div>
-  <div class="grid" style="gap:3.5mm;align-content:start">
-   <div class="card c" style="--c:var(--gold)"><div class="big">53 <small>certificates &amp; awards</small></div><div class="cap">across 7 areas, 2022 – 2026</div></div>
-   <div class="card c" style="--c:var(--green)"><div class="big">B1 <small>English level</small></div><div class="cap">PET 145 · TOEFL Primary 113/115 · Lexile 750L</div></div>
-   <div class="card c" style="--c:var(--red)"><div class="big">12 <small>Karate medals</small></div><div class="cap"><span class="medal au">4</span>gold <span class="medal ag">2</span>silver <span class="medal cu">6</span>bronze</div></div>
-   <div class="card c" style="--c:var(--blue)"><div class="big">4 <small>years Excellent Student</small></div><div class="cap">Grades 1, 2, 3 and 4 · Top 3% Semester I, Grade 4</div></div>
-  </div>
+  <div><h3>My journey</h3><div class="grid" style="gap:3.5mm"><div class="card c" style="--c:var(--red);padding:5mm 4mm;display:flex;gap:4mm;align-items:center"><div class="disp" style="flex:none;width:20mm;font-size:15pt;color:var(--navy)">2023</div><div style="font-size:9.5pt;line-height:1.45">First Karate medals · Book Buzz English Festival · Excellent Student</div></div><div class="card c" style="--c:var(--purple);padding:5mm 4mm;display:flex;gap:4mm;align-items:center"><div class="disp" style="flex:none;width:20mm;font-size:15pt;color:var(--navy)">2024</div><div style="font-size:9.5pt;line-height:1.45">3rd in Asia, MYC Music Composition · Gold, Yama Sport Karate Cup · Oxbridge Summer Camp</div></div><div class="card c" style="--c:var(--gold);padding:5mm 4mm;display:flex;gap:4mm;align-items:center"><div class="disp" style="flex:none;width:20mm;font-size:15pt;color:var(--navy)">2025</div><div style="font-size:9.5pt;line-height:1.45">Silver &amp; bronze, Hai Duong Karate open · Creative Star, summer camp · TIMO Bronze</div></div><div class="card c" style="--c:var(--blue);padding:5mm 4mm;display:flex;gap:4mm;align-items:center"><div class="disp" style="flex:none;width:20mm;font-size:15pt;color:var(--navy)">2026</div><div style="font-size:9.5pt;line-height:1.45">TOEFL Primary B1 · KET · Top of brown-belt exam · Robot Challenge 1st · PET B1 · Food Hero</div></div></div></div>
  </div>
- <h3 style="margin-top:7mm">My journey</h3>
- <div class="grid g4" style="gap:3mm">
-  <div class="card c" style="--c:var(--red);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2023</div><div class="cap" style="color:var(--ink)">First Karate medals · Book Buzz English Festival · Excellent Student</div></div><div class="card c" style="--c:var(--purple);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2024</div><div class="cap" style="color:var(--ink)">3rd in Asia, MYC Music Composition · Gold, Yama Sport Karate Cup · Oxbridge Summer Camp</div></div><div class="card c" style="--c:var(--gold);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2025</div><div class="cap" style="color:var(--ink)">Silver &amp; bronze, Hai Duong Karate open · Creative Star, summer camp · TIMO Bronze</div></div><div class="card c" style="--c:var(--blue);padding:3mm"><div class="disp" style="font-size:12pt;color:var(--navy)">2026</div><div class="cap" style="color:var(--ink)">TOEFL Primary B1 · KET · Top of brown-belt exam · Robot Challenge 1st · PET B1 · Food Hero</div></div>
- </div>
+ <h3 style="margin-top:8mm">Things I love</h3>
+ <div class="grid g3" style="gap:3.5mm"><div class="card c" style="--c:var(--blue);display:flex;gap:3.5mm;align-items:center;padding:3.5mm"><div style="flex:none;width:11mm;height:11mm;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;box-shadow:0 0 14px -2px var(--blue)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2 5 5.5 5 10l-2 4H9l-2-4c0-4.5 2-8 5-10z"/><circle cx="12" cy="9" r="2"/><path d="M9 16l-3 3M15 16l3 3M12 17v4"/></svg></div><div><b style="font-size:9.5pt;color:var(--navy)">Space science</b><div class="cap" style="margin:0">Planets, stars and how the universe works</div></div></div><div class="card c" style="--c:var(--green);display:flex;gap:3.5mm;align-items:center;padding:3.5mm"><div style="flex:none;width:11mm;height:11mm;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;box-shadow:0 0 14px -2px var(--green)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1.2"/><circle cx="9.5" cy="13" r="1.3"/><circle cx="14.5" cy="13" r="1.3"/><path d="M10 16.5h4M3 12v3M21 12v3"/></svg></div><div><b style="font-size:9.5pt;color:var(--navy)">Robotics</b><div class="cap" style="margin:0">Building, coding and testing machines</div></div></div><div class="card c" style="--c:var(--red);display:flex;gap:3.5mm;align-items:center;padding:3.5mm"><div style="flex:none;width:11mm;height:11mm;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;box-shadow:0 0 14px -2px var(--red)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h20v3.5H2z"/><rect x="9.5" y="7.5" width="5" height="6.5" rx="1"/><path d="M10.5 14l-2.5 7M13.5 14l2.5 7"/></svg></div><div><b style="font-size:9.5pt;color:var(--navy)">Karate</b><div class="cap" style="margin:0">Brown belt · Kata and Kumite</div></div></div><div class="card c" style="--c:var(--goldD);display:flex;gap:3.5mm;align-items:center;padding:3.5mm"><div style="flex:none;width:11mm;height:11mm;border-radius:50%;display:grid;place-items:center;background:var(--goldD);color:#fff;box-shadow:0 0 14px -2px var(--goldD)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 10.5h5"/></svg></div><div><b style="font-size:9.5pt;color:var(--navy)">Reading</b><div class="cap" style="margin:0">Every day — stories, science and comics</div></div></div><div class="card c" style="--c:var(--purple);display:flex;gap:3.5mm;align-items:center;padding:3.5mm"><div style="flex:none;width:11mm;height:11mm;border-radius:50%;display:grid;place-items:center;background:var(--purple);color:#fff;box-shadow:0 0 14px -2px var(--purple)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M7.5 6v12M12 6v12M16.5 6v12"/><path d="M6.3 6h2.4v6.5H6.3zM10.8 6h2.4v6.5h-2.4zM15.3 6h2.4v6.5h-2.4z" fill="currentColor"/></svg></div><div><b style="font-size:9.5pt;color:var(--navy)">Music</b><div class="cap" style="margin:0">Piano and composing my own pieces</div></div></div><div class="card c" style="--c:var(--orange);display:flex;gap:3.5mm;align-items:center;padding:3.5mm"><div style="flex:none;width:11mm;height:11mm;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:#fff;box-shadow:0 0 14px -2px var(--orange)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg></div><div><b style="font-size:9.5pt;color:var(--navy)">Basketball & swimming</b><div class="cap" style="margin:0">Team play and staying active</div></div></div></div>
  <div class="foot"><span>Ngo Nhat Minh · Student Portfolio</span><span>IB MYP Scholarship 2027–2028</span></div>
 </section>
 
@@ -152,7 +171,9 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
    <div class="card c" style="margin-top:4mm"><h3>The challenge</h3><p style="margin:0">Our team of four, from class 5CI8, competed against other classes. Our robot had three missions: carry two small balls to the start, push four blocks to the right places, and push the big yellow ball to the other side.</p></div>
   </div>
   <div>
-   <h3>My question</h3>
+   <h3>Why I chose Inquirer</h3>
+   <p class="quote">“I chose the inquirer because I’m curious about a lot of things, and each time I am curious about something, I spend a lot of time finding the answer for that question.”<br><span class="cap" style="font-style:normal">— from my IB scholarship video, Nov 2026</span></p>
+   <h3 style="margin-top:4mm">My question</h3>
    <p class="quote">“How can we control the robot smoothly to win?”</p>
    <h3 style="margin-top:4mm">How we found the answer</h3>
    <div class="steps">
