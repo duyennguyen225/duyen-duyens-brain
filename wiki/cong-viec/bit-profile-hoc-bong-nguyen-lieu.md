@@ -8,7 +8,7 @@ check-in). Chiến lược: [[bit-hoc-bong-ib-dewey-chien-luoc-va-moc]]. Hub: [B
 ## Sản phẩm
 | Sản phẩm | Nơi | Ghi chú |
 |---|---|---|
-| Portfolio PDF A4, 10 trang, tiếng Anh, bộ màu Bit | [Drive, folder Học Bổng IB](https://drive.google.com/file/d/1-2Y-07kmIxmltCqvfDiJjHU_IbVtcnii/view) | Nguồn: [production/bit-portfolio-ib/](../../production/bit-portfolio-ib/) (`build_data.py` → `render.py` → Edge headless in PDF). Ảnh không commit (ảnh trẻ em, nằm ở `.work-bit-portfolio/`, đã loại khỏi git) |
+| Portfolio PDF A4, 10 trang, tiếng Anh, bộ màu Bit | [Drive, folder Học Bổng IB](https://drive.google.com/file/d/124RULBrayD1kfNmGnpIgzg-NiCEdgo3o/view) | Nguồn: [production/bit-portfolio-ib/](../../production/bit-portfolio-ib/) (`build_data.py` → `render.py` → Edge headless in PDF). Ảnh không commit (ảnh trẻ em, nằm ở `.work-bit-portfolio/`, đã loại khỏi git) |
 | Google Sheet "Bit - Danh sách Giải thưởng & Chứng chỉ (cập nhật 12/12/2026)" | [Sheet](https://docs.google.com/spreadsheets/d/1c9-1kZDaxwXs_KirVJAU5701PFiAlv58xL1nr4-12hs/edit) | 53 dòng × 9 cột, 7 danh mục, sắp theo ngày mới → cũ; link file gốc từng giấy |
 | Folder PNG (47 ảnh, đã chuyển từ HEIC) | [Drive](https://drive.google.com/drive/folders/1K50eDjiKtH8nhQk2oaP60cjGKTIaBceJ) | Tên file có sẵn thành tích + tên giải |
 | Folder PNG ảnh có mặt Bit (IMG_0019 Top 3% + huy chương) | [Drive](https://drive.google.com/drive/folders/1bee7N8ExTPEqYCvQLYPg_-3_zxCHjy2A) | Folder gốc "Bổ sung Ảnh có mặt Bit": ảnh JPG dùng thẳng, không cần chuyển |

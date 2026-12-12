@@ -1,7 +1,7 @@
 # Bit chia sẻ portfolio 3–5 phút — PV học bổng IB MYP (12/12/2026)
 
 Dành cho: Bit (luyện nói) + ba mẹ (nghe, hỏi nối). Portfolio PDF 10 trang:
-[Drive](https://drive.google.com/file/d/1-2Y-07kmIxmltCqvfDiJjHU_IbVtcnii/view).
+[Drive](https://drive.google.com/file/d/124RULBrayD1kfNmGnpIgzg-NiCEdgo3o/view).
 Nguồn: [[bit-profile-hoc-bong-nguyen-lieu]], [[bit-hoc-bong-ib-dewey-chien-luoc-va-moc]].
 
 **Nguyên tắc**: không học thuộc. Mỗi trang = **1 câu mở + 1 chuyện thật + 1 điều con học được**.
@@ -11,7 +11,7 @@ Tay chỉ vào ảnh/giấy khi nói. Câu gợi ý dưới đây là *khung*, B
 
 | Thời gian | Trang | Bit nói gì (gợi ý tiếng Anh) |
 |---|---|---|
-| 0:00–0:20 | 01 Bìa | "Good afternoon. My name is Nhat Minh — you can call me Bit. This is my portfolio. The IB attribute I chose is **Inquirer**, because I always ask *why* and *how*, and I don't stop until I find the answer." |
+| 0:00–0:20 | 01 Bìa | "Good afternoon. My name is Ngo Nhat Minh. This is my portfolio. The IB attribute I chose is **Inquirer**, because I always ask *why* and *how*, and I don't stop until I find the answer." |
 | 0:20–1:30 | 03 Robotics ⭐ | Câu hỏi của con: *"How can we control the robot smoothly to win?"* → 3 bước (study → practise & analyse → competition). **Cảnh chính**: trận cuối bạn chỉ đường quên vai → con vừa lái vừa chỉ đường. Kết: bộ marble run — *"If I change one curve, the marble falls. Why? Because it has nowhere to roll."* |
 | 1:30–2:10 | 04–05 Học tập & Anh | 1 câu: Excellent Student 4 năm, thích Maths & Science. 1 câu: PET B1 — **Speaking là điểm cao nhất (153)** nhờ 4 năm tự đọc Kids A–Z, thử thách 180 ngày liên tục. |
 | 2:10–3:00 | 06 Karate | **Chuyện thật của Bit**: lúc nào con muốn bỏ Karate, vì sao con tiếp tục? → giờ đai nâu, thủ khoa kỳ thi đai 1/2026, 12 huy chương. Điều học được: *"I learned to keep going when it's hard."* |
