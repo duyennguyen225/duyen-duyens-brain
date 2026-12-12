@@ -1,7 +1,7 @@
 # Bit chia sẻ portfolio 3–5 phút — PV học bổng IB MYP (12/12/2026)
 
 Dành cho: Bit (luyện nói) + ba mẹ (nghe, hỏi nối). Portfolio PDF 10 trang:
-[Drive](https://drive.google.com/file/d/1QGrhOSItW1BrvlW2M37SbVKDQwq3EIUh/view).
+[Drive](https://drive.google.com/file/d/1-2Y-07kmIxmltCqvfDiJjHU_IbVtcnii/view).
 Nguồn: [[bit-profile-hoc-bong-nguyen-lieu]], [[bit-hoc-bong-ib-dewey-chien-luoc-va-moc]].
 
 **Nguyên tắc**: không học thuộc. Mỗi trang = **1 câu mở + 1 chuyện thật + 1 điều con học được**.

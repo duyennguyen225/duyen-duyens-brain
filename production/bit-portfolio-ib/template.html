@@ -54,7 +54,7 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
 .score td{font-size:9pt}
 /* cover (light) */
 .cv{padding:0}
-.hero{position:relative;display:flex;gap:8mm;align-items:center;padding:16mm 15mm 13mm;background:radial-gradient(70% 120% at 12% 20%,rgba(255,255,255,.35),transparent 55%),radial-gradient(60% 90% at 95% 100%,rgba(255,201,64,.45),transparent 60%),linear-gradient(120deg,#2f8fe6 0%,#3fa7f5 40%,#41d99b 100%);box-shadow:0 10px 30px -10px rgba(63,167,245,.6)}
+.hero{position:relative;display:flex;gap:8mm;align-items:center;padding:16mm 15mm 13mm;background:radial-gradient(60% 110% at 18% 30%,rgba(63,167,245,.45),transparent 60%),radial-gradient(55% 90% at 95% 100%,rgba(65,217,155,.45),transparent 60%),linear-gradient(120deg,#12132b 0%,#1c3f86 48%,#0e6b52 100%);box-shadow:0 10px 30px -10px rgba(18,19,43,.6)}
 .hero .stars{position:absolute;inset:0;background:radial-gradient(1.2px 1.2px at 30% 25%,#fff,transparent),radial-gradient(1px 1px at 62% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 85% 35%,#fff,transparent),radial-gradient(1px 1px at 72% 80%,#fff,transparent),radial-gradient(1.2px 1.2px at 48% 70%,#fff,transparent);opacity:.8}
 .hero>*{position:relative}
 .hero h1{font-size:34pt;color:#fff;text-shadow:0 2px 0 rgba(18,19,43,.18),0 0 22px rgba(255,255,255,.35)}
@@ -66,6 +66,7 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
 .stat b{display:block;font:34pt/1 Bungee;color:color-mix(in srgb,var(--c) 55%,#12132b)}
 .stat span{display:block;font-weight:700;font-size:9pt;margin-top:2mm;color:var(--ink)}
 .stat small{display:block;font-size:7.5pt;color:var(--muted);margin-top:.8mm}
+.stat.dk{background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--c) 70%,white),var(--c) 70%);border-color:var(--c);box-shadow:0 0 24px -6px var(--c)}.stat.dk b,.stat.dk span{color:#fff}.stat.dk small{color:rgba(255,255,255,.8)}
 .hl{display:flex;gap:3mm;align-items:flex-start;padding:2.5mm 0;border-bottom:1px solid var(--line)}
 .hl i{flex:none;width:3.2mm;height:3.2mm;border-radius:50%;margin-top:1.3mm;background:var(--c);box-shadow:0 0 8px var(--c)}
 .hl b{display:block;font-size:10pt;color:var(--navy)}.hl span{font-size:8pt;color:var(--muted)}
@@ -111,9 +112,9 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
   <div class="disp" style="font-size:10pt;color:var(--muted);margin-bottom:3.5mm">At a glance</div>
   <div class="grid g4" style="gap:4mm">
    <div class="stat" style="--c:var(--gold)"><b>53</b><span>certificates &amp; awards</span><small>7 areas · 2022–2026</small></div>
-   <div class="stat" style="--c:var(--green)"><b>B1</b><span>English level</span><small>PET 145 · Speaking 153</small></div>
+   <div class="stat dk" style="--c:#0e6b52"><b>B1</b><span>English level</span><small>PET 145 · Speaking 153</small></div>
    <div class="stat" style="--c:var(--red)"><b>12</b><span>Karate medals</span><small>4 gold · 2 silver · 6 bronze</small></div>
-   <div class="stat" style="--c:var(--blue)"><b>4</b><span>years Excellent Student</span><small>Grades 1–4 · Top 3%</small></div>
+   <div class="stat dk" style="--c:#1c3f86"><b>4</b><span>years Excellent Student</span><small>Grades 1–4 · Top 3%</small></div>
   </div>
   <div class="disp" style="font-size:10pt;color:var(--muted);margin:9mm 0 3.5mm">Highlights</div>
   <div class="grid g2" style="gap:3.5mm 6mm">
@@ -166,8 +167,9 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
  <div class="head"><div><div class="kicker">Inquirer in action · Spotlight</div><h2>Robot Challenge — 1st Place</h2></div><div class="pno">03</div></div>
  <div class="grid" style="grid-template-columns:1fr 1.1fr;gap:6mm">
   <div>
-   <div class="ph" style="height:62mm"><img src="img/2584.jpg" alt="Robotics first place certificate"></div>
-   <div class="cap">First Prize, Grade 5 Robotics Competition “Robot Challenge”, school year 2026–2027 · Nguyen Sieu Primary School, 20 Oct 2026</div>
+   <div class="ph" style="height:52mm"><img src="img/IMG_2638.jpg" alt="Robot Challenge award ceremony"></div>
+   <div class="cap">Award ceremony of the Grade 5 “Robot Challenge” — our class lifting the first-place cup</div>
+   <div style="display:flex;gap:3mm;align-items:center;margin-top:2.5mm"><div class="ph" style="flex:none;width:30mm;height:22mm"><img src="img/2584.jpg" alt=""></div><div class="cap" style="margin:0">Certificate: First Prize, Robotics Competition Grade 5, 2026–2027 · Nguyen Sieu Primary School, 20 Oct 2026</div></div>
    <div class="card c" style="margin-top:4mm"><h3>The challenge</h3><p style="margin:0">Our team of four, from class 5CI8, competed against other classes. Our robot had three missions: carry two small balls to the start, push four blocks to the right places, and push the big yellow ball to the other side.</p></div>
   </div>
   <div>
@@ -204,8 +206,8 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
  </div>
  <div class="grid" style="grid-template-columns:1fr 1.25fr;gap:5mm;margin-top:5mm">
   <div>
-   <div class="ph" style="height:58mm"><img src="img/2623.jpg" alt="" style="object-position:center 35%"></div>
-   <div class="cap">Top 3% Outstanding Students, Semester I, 2025–2026 (23 Jan 2026). Also a letter of praise from my Grade 4 homeroom teacher for high end-of-semester test scores.</div>
+   <div class="ph" style="height:58mm"><img src="img/IMG_0019.jpg" alt="" style="object-position:center 88%"></div>
+   <div class="cap">Top 3% Outstanding Students, Semester I, 2025–2026, with the Excellent Student medal (23 Jan 2026). Also a letter of praise from my Grade 4 homeroom teacher for high end-of-semester test scores.</div>
   </div>
   <div class="card c" style="--c:var(--gold)">
    <h3>What my Cambridge teachers wrote (Grade 4 report, 2025–2026)</h3>
@@ -261,8 +263,8 @@ th{font-size:7.5pt;color:var(--muted);font-weight:700}
   </div>
  </div>
  <div class="grid" style="grid-template-columns:1fr 1fr 1.2fr;gap:4mm;margin-top:5mm">
-  <div><div class="ph" style="height:38mm"><img src="img/2592.jpg" alt=""></div><div class="cap">Gold · Kata, boys 10–11, Hoai Duc open (Mar 2026)</div></div>
-  <div><div class="ph" style="height:38mm"><img src="img/2602.jpg" alt="" style="object-position:center 45%"></div><div class="cap">Gold · Kata, boys up to 8, Yama Sport Cup (Jun 2024)</div></div>
+  <div><div class="ph" style="height:38mm"><img src="img/DATG2301.jpg" alt="" style="object-position:20% center"></div><div class="cap">Team Kata final — Cung Thieu Nhi Hanoi club, Yama Sport Karate Cup</div></div>
+  <div><div class="ph" style="height:38mm"><img src="img/DATG2635.jpg" alt="" style="object-position:center 60%"></div><div class="cap">On the podium — medal ceremony, Yama Sport Karate Cup</div></div>
   <div class="card c"><h3>More sport</h3><ul class="tick"><li><b>Bronze medal</b> · Breaststroke, Grade 5 boys, school swimming meet (Aug 2026)</li><li>School basketball team</li></ul></div>
  </div>
  <div class="refl" style="margin-top:5mm"><b>In my own words — a time I wanted to give up, and why I kept going</b><div class="lines"></div></div>

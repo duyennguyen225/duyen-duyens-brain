@@ -8,7 +8,7 @@ check-in). Chiến lược: [[bit-hoc-bong-ib-dewey-chien-luoc-va-moc]]. Hub: [B
 ## Sản phẩm
 | Sản phẩm | Nơi | Ghi chú |
 |---|---|---|
-| Portfolio PDF A4, 10 trang, tiếng Anh, bộ màu Bit | [Drive, folder Học Bổng IB](https://drive.google.com/file/d/1QGrhOSItW1BrvlW2M37SbVKDQwq3EIUh/view) | Nguồn: [production/bit-portfolio-ib/](../../production/bit-portfolio-ib/) (`build_data.py` → `render.py` → Edge headless in PDF). Ảnh không commit (ảnh trẻ em, nằm ở `.work-bit-portfolio/`, đã loại khỏi git) |
+| Portfolio PDF A4, 10 trang, tiếng Anh, bộ màu Bit | [Drive, folder Học Bổng IB](https://drive.google.com/file/d/1-2Y-07kmIxmltCqvfDiJjHU_IbVtcnii/view) | Nguồn: [production/bit-portfolio-ib/](../../production/bit-portfolio-ib/) (`build_data.py` → `render.py` → Edge headless in PDF). Ảnh không commit (ảnh trẻ em, nằm ở `.work-bit-portfolio/`, đã loại khỏi git) |
 | Google Sheet "Bit - Danh sách Giải thưởng & Chứng chỉ (cập nhật 12/12/2026)" | [Sheet](https://docs.google.com/spreadsheets/d/1c9-1kZDaxwXs_KirVJAU5701PFiAlv58xL1nr4-12hs/edit) | 53 dòng × 9 cột, 7 danh mục, sắp theo ngày mới → cũ; link file gốc từng giấy |
 | Folder PNG (47 ảnh, đã chuyển từ HEIC) | [Drive](https://drive.google.com/drive/folders/1K50eDjiKtH8nhQk2oaP60cjGKTIaBceJ) | Tên file có sẵn thành tích + tên giải |
 | Hướng dẫn Bit nói 3–5' + 10 câu hỏi tiếp | [production/bit-ib-portfolio-chia-se-3-5-phut.md](../../production/bit-ib-portfolio-chia-se-3-5-phut.md) | Khung, không học thuộc |
