@@ -28,6 +28,7 @@ Ví dụ đang dùng:
 - [Bit](wiki/bit.md) — kế hoạch học tập & ôn thi lớp 6 CLC cho Bit (con trai lớn của Duyên, lớp 5). Nguồn thô: `raw/bit/`.
 - [Gen](wiki/gen.md) — hồ sơ giải mã gen (GMG) của 11 thành viên gia đình, nguồn từ 1 folder Google Drive riêng (tài khoản khác tài khoản công ty, kết nối qua Composio entity riêng). Nguồn thô: `raw/giai-ma-gen/`.
 - [JF](wiki/jf.md) — tập huấn giáo viên tiếng Nhật tại Nhật của Japan Foundation (bộ hồ sơ NC2027, 5 chương trình). Nguồn thô: `raw/jf/` (mỗi đợt 1 thư mục con).
+- [Tài chính](wiki/tai-chinh.md) — kiến thức tài chính đã học (`tai-chinh-kt-<nguồn>-`, mỗi trang ghi rõ học từ ai) tách khỏi số liệu cá nhân của Duyên (`tai-chinh-cn-`, để ở `tai-chinh-rieng/`, git bỏ qua). Nguồn thô: `raw/tai-chinh/`.
 
 ### Danh sách sub-brain hiện có
 

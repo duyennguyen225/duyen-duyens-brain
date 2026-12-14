@@ -11,3 +11,5 @@ Thumbs.db
 __pycache__/
 *.pyc
 
+# Số liệu tài chính cá nhân của Duyên — chỉ giữ trên máy, không đẩy lên GitHub
+tai-chinh-rieng/

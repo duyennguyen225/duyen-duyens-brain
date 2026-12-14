@@ -173,3 +173,7 @@ Duyên bổ sung 5 lần Thủ khoa đai (raw mới, trang hồ sơ, bản tóm 
 ## [2026-12-14] lint | Đúc skill `portfolio-hoc-sinh`, sổ sản phẩm theo phiên, sửa skill kết phiên
 
 Duyên yêu cầu. Lỗi tìm thấy ở skill kết phiên: lệnh `git rev-parse --short` hai tham số không chạy; không có bước rà phiên khác; không lưu danh sách sản phẩm. AI trước đó đánh giá portfolio chưa cần skill; Duyên chốt cần.
+
+## [2026-12-14] ingest | Kiến thức tài chính: dòng tiền khi thu nhập không đều (kt-quyen)
+
+Chép gói `dtkd` từ `AI agent/output/ban-giao/` (trừ `nguon/`) → [[tai-chinh]] + 3 trang `tai-chinh-kt-quyen-*` + poster vào `raw/tai-chinh/`. Giữ nguyên thông tin đầu file và lưu ý chưa kiểm chứng. Số liệu cá nhân để ở `tai-chinh-rieng/` (git bỏ qua).
