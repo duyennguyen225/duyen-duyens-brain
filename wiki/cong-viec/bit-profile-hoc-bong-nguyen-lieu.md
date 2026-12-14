@@ -34,3 +34,17 @@ Ba ô "In my own words" (trang 03, 06, 08) để Bit tự viết tay. Không vi�
 2. "Reading Culture Ambassador presentation (Grade 4)" (trang 08) suy từ tên folder `4CI8_ Đại sứ VH Đọc`, chưa đọc file pptx.
 3. "School basketball team" lấy từ hồ sơ cũ (vào đội tuyển trường) — không có giấy.
 4. Kết quả PV DGS 7/12 và PV IB hôm nay → ghi lại câu Bit được hỏi để dùng cho các vòng sau.
+
+## Dùng lại cho học bổng Newton (14/12/2026)
+Duyên hỏi câu trong form đăng ký học bổng Newton: "Tóm tắt các thành tích, giải thưởng con đã đạt
+được trong cấp Tiểu học". Bản trả lời (chỉ gồm mục có giấy, bỏ bớt chứng nhận tham gia):
+[production/bit-hoc-bong-newton-tom-tat-thanh-tich.md](../../production/bit-hoc-bong-newton-tom-tat-thanh-tich.md).
+Chưa biết: Duyên đã nộp chưa, giới hạn số chữ, hạn form, lịch xét tuyển.
+
+## Quy tắc khi sửa hoặc dùng lại hồ sơ (Duyên chốt qua 4 bản v1→v4, 12/12)
+- Văn bản gửi ra ngoài (portfolio, form, bài nói) dùng tên **Nhật Minh / Ngô Nhật Minh**, không dùng biệt danh "Bit". Kiểm: tìm chữ "Bit" trong bản cuối trước khi gửi.
+- Trang 1 phải thấy ngay các con số tổng quan (số giải, trình độ Anh, huy chương, năm xuất sắc).
+- Cân đối sắc độ sáng và tối (xanh đậm, xanh lá sẫm xen ô sáng), giữ màu nhận diện của Bit; không để cả trang tối hay cả trang nhạt.
+- Ưu tiên ảnh có mặt con hơn ảnh chỉ chụp giấy khen.
+- Kết nối Drive không ghi đè được file: tạo bản mới rồi đổi tên bản cũ thành "(BAN CU vN - khong dung)".
+

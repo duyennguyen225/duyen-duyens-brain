@@ -157,3 +157,12 @@ Duyên báo `Bool/2CI3/Toán/4. Cuối Kỳ 1` có file mới: chỉ 1 file `To�
 ## [2026-12-12] ingest + production | Bit: chứng chỉ bổ sung + Sheet 53 giải + portfolio PV học bổng IB
 
 Ingest folder Drive `Bit_Chứng Chỉ_Giải Thưởng/Bổ sung 12122026` (48 HEIC, 47 khác nhau, + PET result B1 145) và các giấy cũ (KET, TOEFL Primary, IKMC, MYC, báo cáo Cambridge lớp 4) → [raw bổ sung](../raw/bit/2026-12-12-chung-chi-bo-sung-12122026-drive-snapshot.md), [raw chứng chỉ](../raw/bit/2026-12-12-chung-chi-giai-thuong-drive-snapshot.md). Đọc qua G: lỗi ENOSPC (ổ C: đầy) → đọc qua connector + chép về ổ D:. Sản phẩm: Google Sheet 53 giải/7 danh mục, folder PNG 47 ảnh trên Drive, portfolio PDF 10 trang A4 (tiếng Anh, bộ màu Bit), hướng dẫn nói 3–5'. Artifact bị chặn (thông tin cá nhân trẻ). Tri thức tầng 3: quy tắc HEIC→PNG lưu folder Drive dùng lại → skill `drive-doc-ghi-nguon`. Trang: [[bit-profile-hoc-bong-nguyen-lieu]].
+
+## [2026-12-14] production | Form học bổng Newton: tóm tắt thành tích của Bit
+
+Duyên hỏi một câu trong form đăng ký học bổng Newton. Bản trả lời lấy từ kho 53 giải → `production/bit-hoc-bong-newton-tom-tat-thanh-tich.md`, ghi vào [[bit-profile-hoc-bong-nguyen-lieu]] cùng quy tắc sửa hồ sơ rút từ 4 bản portfolio (tên thật trong văn bản gửi ngoài, số tổng quan ở trang 1, cân đối sáng tối, ảnh có mặt con).
+
+## [2026-12-14] lint | Kết phiên: rà phiên 5–14/12 + đánh giá chốt git hook (trễ hạn 3/12)
+
+Bổ sung việc chưa vào vault: script xoá chữ viết tay (phiên 8/12, trước đó chỉ nằm trong thư mục tạm) → `production/tools/` + [[xoa-chu-viet-tay-tren-phieu-de-in]]. Skill: không tạo skill mới (portfolio và xoá chữ mới làm một lần). Git hook (`.git/check-vault.log`, 26/11 → 12/12, 18 lần chạy): lần chạy đầu 26/11 bắt đúng 3 lệch + 2 trang mồ côi (ghi trong ban-giao); log sau đó 0 lần chặn, cảnh báo C2 xuất hiện 4 lần ngày 12/12 (chưa xác định đúng hay sai vì log không ghi file); `--no-verify`: không thấy trong các phiên đã rà; lọt lưới: chưa rà có hệ thống. Đề xuất giữ hook như hiện tại, chờ Duyên chốt.
+

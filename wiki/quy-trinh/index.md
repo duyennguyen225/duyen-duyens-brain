@@ -14,3 +14,4 @@ Các bước, quy trình vận hành, checklist, cách làm (how-to) dùng chung
 - [bit-luan-q4-buoi-hoi-gia-dinh.md](bit-luan-q4-buoi-hoi-gia-dinh.md) — Kịch bản buổi hỏi Bit cho câu 4 luận DGS (gia đình): chấm 4→6/10, hướng Karate đồng hành, kho câu hỏi, Covid chuyển Q5 (9/10)
 - [gia-dinh-giao-tiep-cam-xuc.md](gia-dinh-giao-tiep-cam-xuc.md) — Bản nháp quy tắc giao tiếp/cảm xúc giữa Bit-Bool-ba mẹ, chờ Duyên góp ý. Xem thêm: [hub Bit](../bit.md), [hub Bool](../bool.md).
 - [jf-nc2027-bo-ho-so-ung-tuyen.md](jf-nc2027-bo-ho-so-ung-tuyen.md) — Checklist 6 thành phần hồ sơ JF NC2027: từng mẫu điền gì, 4 đề luận, bài tự kiểm tra trình độ. Xem thêm: [hub JF](../jf.md).
+- [xoa-chu-viet-tay-tren-phieu-de-in.md](xoa-chu-viet-tay-tren-phieu-de-in.md) — Xoá chữ viết tay trên ảnh phiếu bài, ghép PDF để in (Gemini / script / ghép thẳng).
