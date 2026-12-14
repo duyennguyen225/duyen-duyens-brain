@@ -39,7 +39,7 @@ Ba ô "In my own words" (trang 03, 06, 08) để Bit tự viết tay. Không vi�
 Duyên hỏi câu trong form đăng ký học bổng Newton: "Tóm tắt các thành tích, giải thưởng con đã đạt
 được trong cấp Tiểu học". Bản trả lời (chỉ gồm mục có giấy, bỏ bớt chứng nhận tham gia):
 [production/bit-hoc-bong-newton-tom-tat-thanh-tich.md](../../production/bit-hoc-bong-newton-tom-tat-thanh-tich.md).
-Chưa biết: Duyên đã nộp chưa, giới hạn số chữ, hạn form, lịch xét tuyển.
+Duyên xác nhận 14/12: đã điền form theo bản gợi ý này. Chưa biết lịch xét tuyển.
 
 ## Quy tắc khi sửa hoặc dùng lại hồ sơ (Duyên chốt qua 4 bản v1→v4, 12/12)
 - Văn bản gửi ra ngoài (portfolio, form, bài nói) dùng tên **Nhật Minh / Ngô Nhật Minh**, không dùng biệt danh "Bit". Kiểm: tìm chữ "Bit" trong bản cuối trước khi gửi.

@@ -179,7 +179,7 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 
 ## ❓ Đang chờ Duyên quyết (gộp từ mọi chủ đề)
 
-- **🟢 Mới (14/12)** — (1) kết quả PV DGS 7/12 và PV IB 12/12, câu Bit được hỏi; (2) form Newton: đã nộp chưa, giới hạn chữ, hạn và lịch xét; (3) git hook: đánh giá chốt đã làm 14/12 (trễ), đề xuất giữ nguyên — đồng ý không (số liệu ở `log.md` 14/12).
+- **🟢 Mới (14/12)** — (1) kết quả PV DGS 7/12 và PV IB 12/12, câu Bit được hỏi (Duyên 14/12: sẽ cập nhật sau); (2) ~~form Newton~~ đã điền theo gợi ý (14/12), lịch xét chưa biết; (3) git hook: đánh giá chốt đã làm 14/12 (trễ), đề xuất giữ nguyên — đồng ý không (số liệu ở `log.md` 14/12).
 - **JF NC2027**: hạn nộp 1/12/2026 đã qua — đã nộp chưa, hay chờ đợt sau? Xem [hub JF](jf.md).
 - **🎓 Portfolio IB (12/12)** — xác nhận: (1) giấy Karate Thạch Thất 2023 viết tay có phải HCV (đang tính 4 HCV/12 HC); (2) Bit có làm Đại sứ Văn hoá Đọc lớp 4 không (trang 08); (3) ổ C: gần đầy — đồng ý dọn bản cập nhật Windows đã tải + Temp (~1,3 GB)?; (4) sau PV ghi lại câu Bit được hỏi (DGS 7/12 + IB 12/12). Chi tiết [[bit-profile-hoc-bong-nguyen-lieu]].
 - **🕯️ Bộ câu hỏi trước khi ngủ (5/12)** — Duyên xem [[bit-dgs-cau-hoi-truoc-khi-ngu]] + [artifact](https://claude.ai/artifact/UpQE9T6A7RQB3L7U9DWBjE) có đúng ý không: (1) 3 cặp từ liên tưởng AI nghĩ thêm (key-question, seed-idea, mirror-friend) — giữ, sửa, hay bỏ; (2) 2 câu Duyên nhớ "trái đất huỷ diệt"/"mang 3 thứ hiện tại→tương lai" không tìm thấy nguyên văn trong vault, đã viết lại theo trí nhớ — đúng ý chưa hay Duyên nhớ khác; (3) có cần dựng thêm bản in giấy (giống Speed Rounds) để dùng khi không có điện thoại không.
