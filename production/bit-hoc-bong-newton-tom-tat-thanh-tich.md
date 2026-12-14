@@ -17,7 +17,7 @@
 - Giải Khuyến khích kèm học bổng vinh danh cuộc thi Kidzone Voice 2026.
 
 **4. Thể thao**
-- Karate: đai Nâu cấp 1, **Thủ khoa** kỳ thi nâng đai tháng 1/2026.
+- Karate: hiện đai Nâu cấp 1; **5 lần Thủ khoa** kỳ thi nâng đai (xanh lá, xanh nhạt, xanh đậm, nâu cấp 3, nâu cấp 1).
 - **12 huy chương** Karate tại các giải mở rộng 2023–2026 (4 Vàng, 2 Bạc, 6 Đồng), trong đó có Huy chương Vàng Kata cá nhân tại Cup Yama Sport 2024, Cup Hải Long Sport 2024 và giải Hoài Đức 2026.
 - Giấy khen của Võ đường Uy Sơn cho thành tích thi đấu xuất sắc 3 năm liền (2023, 2024, 2025).
 - Huy chương Đồng bơi ếch nam khối 5, Giải Bơi truyền thống của trường (2026).

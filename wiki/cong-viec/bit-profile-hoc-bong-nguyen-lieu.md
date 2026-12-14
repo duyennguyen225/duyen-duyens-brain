@@ -48,3 +48,10 @@ Duyên xác nhận 14/12: đã điền form theo bản gợi ý này. Chưa bi�
 - Ưu tiên ảnh có mặt con hơn ảnh chỉ chụp giấy khen.
 - Kết nối Drive không ghi đè được file: tạo bản mới rồi đổi tên bản cũ thành "(BAN CU vN - khong dung)".
 
+## Thủ khoa đai Karate (Duyên bổ sung 14/12/2026)
+Đai mới nhất: **nâu cấp 1**. **5 lần Thủ khoa** kỳ thi đai: nâu cấp 1 · nâu cấp 3 · xanh đậm · xanh nhạt · xanh lá.
+Nguồn: [lời Duyên 14/12](../../raw/bit/2026-12-14-duyen-bo-sung-thu-khoa-dai-karate.md). Vault mới có giấy của lần nâu cấp 1
+(18/1/2026); ngày của 4 lần còn lại chưa có.
+
+**Chưa đưa vào**: portfolio PDF v4, Sheet 53 giải, `awards.csv` (mới ghi 1 lần Thủ khoa). Bản form Newton nộp 14/12
+theo gợi ý cũ cũng chỉ ghi nâu cấp 1. Lần dựng hồ sơ sau phải dùng đủ 5.

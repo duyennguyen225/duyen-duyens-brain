@@ -166,3 +166,10 @@ Duyên hỏi một câu trong form đăng ký học bổng Newton. Bản trả l
 
 Bổ sung việc chưa vào vault: script xoá chữ viết tay (phiên 8/12, trước đó chỉ nằm trong thư mục tạm) → `production/tools/` + [[xoa-chu-viet-tay-tren-phieu-de-in]]. Skill: không tạo skill mới (portfolio và xoá chữ mới làm một lần). Git hook (`.git/check-vault.log`, 26/11 → 12/12, 18 lần chạy): lần chạy đầu 26/11 bắt đúng 3 lệch + 2 trang mồ côi (ghi trong ban-giao); log sau đó 0 lần chặn, cảnh báo C2 xuất hiện 4 lần ngày 12/12 (chưa xác định đúng hay sai vì log không ghi file); `--no-verify`: không thấy trong các phiên đã rà; lọt lưới: chưa rà có hệ thống. Đề xuất giữ hook như hiện tại, chờ Duyên chốt.
 
+## [2026-12-14] ingest | Thủ khoa đai của Bit (5 lần); JF NC2027 dừng
+
+Duyên bổ sung 5 lần Thủ khoa đai (raw mới, trang hồ sơ, bản tóm tắt thành tích). Chưa đưa vào PDF v4/Sheet. JF: Duyên không nộp vì không phải giáo viên đang dạy tại trung tâm nào, nhờ trung tâm khác đứng tên là không trung thực.
+
+## [2026-12-14] lint | Đúc skill `portfolio-hoc-sinh`, sổ sản phẩm theo phiên, sửa skill kết phiên
+
+Duyên yêu cầu. Lỗi tìm thấy ở skill kết phiên: lệnh `git rev-parse --short` hai tham số không chạy; không có bước rà phiên khác; không lưu danh sách sản phẩm. AI trước đó đánh giá portfolio chưa cần skill; Duyên chốt cần.
