@@ -45,3 +45,4 @@
 - [bit-english-hk1-ma-tran-phu-kien-thuc.md](bit-english-hk1-ma-tran-phu-kien-thuc.md) — **Ma trận phủ English HK1 Cambridge** (19/11): ngữ pháp từng thì × tuần dạy × sách Cam × phiếu × chặng game; từ vựng Unit 4–8 (224 từ); kỹ năng; khoảng trống (Nghe/Viết/Đọc, phiếu Past perfect/điều kiện 1–2).
 - [tai-chinh-kt-quyen-dong-tien-khong-deu.md](tai-chinh-kt-quyen-dong-tien-khong-deu.md) — 📚 KT tài chính (chị Quyên, 30/11): 5 sai lầm, 4 bước, lương tự trả, quỹ điều hòa. Xem thêm: [hub Tài chính](../tai-chinh.md).
 - [tai-chinh-kt-quyen-luu-y.md](tai-chinh-kt-quyen-luu-y.md) — 📚 KT tài chính (chị Quyên, 30/11): điều chưa kiểm chứng, đọc trước khi áp dụng số liệu. Xem thêm: [hub Tài chính](../tai-chinh.md).
+- [tai-chinh-kt-quyen-chi-tieu-gia-dinh.md](tai-chinh-kt-quyen-chi-tieu-gia-dinh.md) — 📚 KT tài chính (chị Quyên, 20/9): chia thiết yếu/hưởng thụ, mức tham khảo, quỹ dự phòng. Xem thêm: [hub Tài chính](../tai-chinh.md).

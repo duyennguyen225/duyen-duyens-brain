@@ -177,3 +177,7 @@ Duyên yêu cầu. Lỗi tìm thấy ở skill kết phiên: lệnh `git rev-par
 ## [2026-12-14] ingest | Kiến thức tài chính: dòng tiền khi thu nhập không đều (kt-quyen)
 
 Chép gói `dtkd` từ `AI agent/output/ban-giao/` (trừ `nguon/`) → [[tai-chinh]] + 3 trang `tai-chinh-kt-quyen-*` + poster vào `raw/tai-chinh/`. Giữ nguyên thông tin đầu file và lưu ý chưa kiểm chứng. Số liệu cá nhân để ở `tai-chinh-rieng/` (git bỏ qua).
+
+## [2026-12-14] ingest | Tài chính: phương pháp chi tiêu gia đình (kt-quyen 20/9) + dữ liệu cá nhân
+
+Trang mới [[tai-chinh-kt-quyen-chi-tieu-gia-dinh]] (chỉ phương pháp). Số liệu và bài tập cá nhân ghi ở `tai-chinh-rieng/` (git bỏ qua, không chép số vào wiki).

@@ -21,6 +21,7 @@ do_tin_cay: "ý kiến diễn giả, chưa kiểm độc lập"
 |---|---|---|
 | [Kiến thức](khai-niem/tai-chinh-kt-quyen-dong-tien-khong-deu.md) | 5 sai lầm, 4 bước, lương tự trả, quỹ, tài khoản | Luôn đọc trước |
 | [6 bài tập](quy-trinh/tai-chinh-kt-quyen-6-bai-tap.md) | 6 bài tập: input, output, bảng trống | Khi làm bài hoặc áp dụng |
+| [Chi tiêu gia đình](khai-niem/tai-chinh-kt-quyen-chi-tieu-gia-dinh.md) | Thiết yếu, hưởng thụ, quỹ dự phòng (buổi 20/9) | Khi chia chi phí trong nhà |
 | [Lưu ý khi dùng](khai-niem/tai-chinh-kt-quyen-luu-y.md) | Điều chưa kiểm chứng | Trước khi áp dụng số liệu hoặc chia sẻ |
 | [poster-bai-tap.png](../raw/tai-chinh/kt-quyen-2026-11-30/poster-bai-tap.png) | Poster Input và Output | Xem nhanh |
 | `d:\Sieu Thi VW Online\AI agent\output\ban-giao\ban-giao-dong-tien-khong-deu-2026-11-30\nguon\ban-chep-loi.md` (không chép vào Brain) | Bản chép lời nguyên văn | Chỉ khi cần tra lại |
