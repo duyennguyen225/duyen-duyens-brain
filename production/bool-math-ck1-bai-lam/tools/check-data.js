@@ -28,8 +28,8 @@ CHANGS.forEach(ch => {
     if (!it.why) bad.push(tag + ' thiếu lời giải');
     if (it.chk) { const v = Function('return ' + it.chk[0])(); if (v !== it.chk[1]) bad.push(`${tag} chk ${it.chk[0]} = ${v} ≠ ${it.chk[1]}`); }
     if (it.sep && !it.accept.every(a => /[A-Z],\s*[A-Z],\s*[A-Z]/.test(a))) bad.push(`${tag} sep: accept thiếu dấu phẩy`);
-    if (it.pairs) { const [s, want] = it.pairs, got = pairsCount(s); if (got !== want || ansText(it) !== String(want)) bad.push(`${tag} pairs tổng ${s}: máy ${got} ≠ ${want}/${ansText(it)}`); }
-    if (it.dowq) { const [y, m, d, name] = it.dowq, w = VN[dow(y, m, d)]; if (w !== name) bad.push(`${tag} dowq ${d}/${m}/${y} là ${w} ≠ ${name}`); if (!it.accept.concat(it.o || []).includes(name)) bad.push(`${tag} dowq đáp án ≠ ${name}`); }
+    if (it.pairs) { const [s, want] = it.pairs, got = pairsCount(s); if (got !== want || parseInt(ansText(it)) !== want) bad.push(`${tag} pairs tổng ${s}: máy ${got} ≠ ${want}/${ansText(it)}`); }
+    if (it.dowq) { const [y, m, d, name] = it.dowq, w = VN[dow(y, m, d)]; if (w !== name) bad.push(`${tag} dowq ${d}/${m}/${y} là ${w} ≠ ${name}`); if (!(it.k === "mc" ? it.o[it.c] === name : it.accept.includes(name))) bad.push(`${tag} dowq đáp án ≠ ${name}`); }
     if (it.vplus) { const [[y, m, d], k, [d2, m2]] = it.vplus, dt = new Date(y, m - 1, d + k); if (dt.getDate() !== d2 || dt.getMonth() + 1 !== m2) bad.push(`${tag} vplus ${d}/${m} +${k} = ${dt.getDate()}/${dt.getMonth() + 1} ≠ ${d2}/${m2}`); if (!it.accept.some(a => a.includes(d2 + ' tháng ' + m2))) bad.push(`${tag} vplus đáp án`); }
     if (it.sun) { const [y, m, want] = it.sun; let c = 0; for (let d = 1; d <= new Date(y, m, 0).getDate(); d++) if (dow(y, m, d) === 0) c++; if (c !== want || ansText(it) !== String(want)) bad.push(`${tag} sun: máy ${c} ≠ ${want}/${ansText(it)}`); }
     if (it.fig) { const [fid, ask] = it.fig, F = FIGS[fid]; const want = ask === 'seg' ? FC.segOnLine(F) : ask === 'tri' ? FC.triCount(F) : FC.quadCount(F); if (String(want) !== ansText(it)) bad.push(`${tag} fig ${fid}/${ask}: máy ${want} ≠ ${ansText(it)}`); }

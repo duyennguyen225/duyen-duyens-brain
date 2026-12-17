@@ -26,6 +26,9 @@ Trung bình 4 đề: 8,75/10. Tất cả lỗi đều là **lỗi nhỏ, lặp l
 - **6 nút tải PDF** trong game (A4): Đề 7, Đề 8, Đề 10, Phiếu lẻ A+B, LEVEL UP 1+2, Đáp án cho mẹ. PDF thật sinh bằng Chrome headless từ cùng nguồn `EXAMS` với game; nút dùng capability `downloads` (người ngoài tổ chức/không có capability sẽ không tải được → PDF cùng tên nằm sẵn trong Drive `Bool/2CI3/Toán/4. Cuối Kỳ 1/Bộ đề luyện/`).
 - Hình giống phiếu: đồng hồ kim, lịch (tháng 1/2020, tháng 12/2026), túi cam, ốc sên, đường kiến, bảng CLB, bánh ngọt, bi bậc thang… **vault vẽ lại** bằng SVG; câu nào hình được dựng theo đáp án cô chấm (không đọc được nét vẽ) có nhãn «Hình vault vẽ lại từ ảnh» ngay trong game.
 
+## Bổ sung: Đề 1 vào game (Duyên hỏi 17/12)
+Ban đầu game mới thiếu Đề 1 và PDF của nó (Đề 1 chỉ ở game cũ). Đã thêm **chặng 1–2 = Đề 1 làm lại** (23 câu, hình côn trùng vẽ lại với số đếm thật: bọ rùa 11, ong 6, kiến 5, chuồn chuồn 3) + nút PDF «Đề 1» + đáp án. Nay game có **10 chặng, 139 câu**: C1–2 Đề 1 · C3 Đề 7 · C4 Đề 8 · C5–6 Đề 10 · C7–8 phiếu lẻ · **C9–10 LEVEL UP**; **7 nút PDF**. Các chỗ nhắc «8 chặng, 116 câu, 6 PDF» ở trên là bản đầu.
+
 ## Cách làm bài trong game (Duyên yêu cầu sửa 17/12)
 Mỗi câu **sửa được đáp án và máy kiểm tra ngay** (không khoá sau lần đầu, không đợi cuối chặng). Câu sai chỉ báo «chưa đúng», chưa lộ đáp án; Bool sửa lại tới khi đúng thì nhận ngọc (sửa đúng→sai thì thu hồi ngọc). Nút «Xem đáp án & lời giải» hiện ra khi sai; đã xem thì câu đó **không tính điểm**. Điểm chặng tính theo đáp án cuối cùng của từng câu. Thay quy tắc cũ «không đổi đáp án sau khi trả lời» trong real-test.
 

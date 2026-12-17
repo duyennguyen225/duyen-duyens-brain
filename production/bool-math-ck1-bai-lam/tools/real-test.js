@@ -24,7 +24,7 @@ const PRINTS_N = t => t.split(' | ').filter(x => /:application\/pdf$/.test(x) &&
   const load = async () => { await send('Page.navigate', { url }); await sleep(900); };
   await load(); await ev('localStorage.clear()'); await load();
   const out = []; const ok = (name, cond, extra) => out.push((cond ? 'OK   ' : 'FAIL ') + name + (extra ? ' — ' + extra : ''));
-  ok('home: 8 chặng', (await ev(`document.querySelectorAll('.mgate').length`)) === 8);
+  ok('home: 8 chặng', (await ev(`document.querySelectorAll('.mgate').length`)) === 10);
   ok('home: có bảng lỗi thật + chữ LEVEL UP ở chặng 7, 8', (await ev(`document.body.innerText.includes('LEVEL UP 1')&&document.body.innerText.includes('LEVEL UP 2')&&document.body.innerText.includes('cô chấm')`)));
   ok('home: 5 Châu Ngọc', (await ev(`document.querySelectorAll('.mgem').length`)) === 5);
   ok('không tràn ngang (home)', await ev(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`));
@@ -42,7 +42,7 @@ const PRINTS_N = t => t.split(' | ').filter(x => /:application\/pdf$/.test(x) &&
   }));return bad.join('; ')||'ok'})()`);
   ok('fill: mọi accept đúng / HOA+chấm / sai / thiếu đơn vị = sai', fillRes === 'ok', fillRes);
   await load(); await ev('localStorage.clear()'); await load();
-  for (const cid of ['c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'c8']) {
+  for (const cid of ['e1a', 'e1b', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'c8']) {
     const info = await ev(`(()=>{const ch=chOf('${cid}');let nMC=0,nF=0,navLocked=0,g0=Object.values(S.gems).reduce((a,b)=>a+b,0);
       ch.items.forEach((it,i)=>{view={v:'item',id:ch.id,i};render();
         const nxt=[...document.querySelectorAll('.mnav .btn')].pop(); if(nxt.disabled)navLocked++;
@@ -71,7 +71,7 @@ const PRINTS_N = t => t.split(' | ').filter(x => /:application\/pdf$/.test(x) &&
   // chốt lượt + lịch sử không ghi đè + reload
   await ev(`(()=>{view={v:'ch',id:'c1'};render();finishAttempt('c1');finishAttempt('c1');})()`);
   const h1 = await ev(`chState('c1').hist.length`);
-  await ev(`(()=>{const fi0=CHANGS[0].items.findIndex(x=>x.k==='fill');view={v:'item',id:'c1',i:fi0};render();document.getElementById('fi').value=CHANGS[0].items[fi0].accept[0];answerFill();view={v:'ch',id:'c1'};render();finishAttempt('c1');finishAttempt('c1');})()`);
+  await ev(`(()=>{const fi0=chOf('c1').items.findIndex(x=>x.k==='fill');view={v:'item',id:'c1',i:fi0};render();document.getElementById('fi').value=chOf('c1').items[fi0].accept[0];answerFill();view={v:'ch',id:'c1'};render();finishAttempt('c1');finishAttempt('c1');})()`);
   ok('chốt lượt: lịch sử cộng dồn không ghi đè', h1 === 1 && (await ev(`chState('c1').hist.length`)) === 2);
   await shot('boolbl-result.png');
   await load();
@@ -84,9 +84,9 @@ const PRINTS_N = t => t.split(' | ').filter(x => /:application\/pdf$/.test(x) &&
   const SH = [['flower', byRef('Đề 7 · câu 5', 'cây hoa')], ['hex', byRef('Đề 7 · câu 7', 'hình tứ giác')], ['snail', byRef('Đề 7 · câu 10', 'đều là đường gấp khúc')], ['ant', byRef('Đề 8 · câu 9a', 'NGẮN NHẤT')], ['clocks', byRef('Đề 8 · câu 8', 'bắt đầu')], ['clubs', byRef('Đề 10 · câu 11', 'Khối Hai')], ['stairs', byRef('Đề 10 · câu 12b', 'Bạn Hải')], ['chain', byRef('Phiếu lẻ A · câu 8', '43')], ['donuts', byRef('Phiếu lẻ B · câu 11', 'nhiều bánh nhất')], ['lu-ladder', byRef('Level Up 1 · bài 1', 'tam giác ABC')], ['lu-insects', byRef('Level Up 1 · bài 4', 'loại côn trùng')], ['lu-buy', byRef('Level Up 2 · bài 1', 'que kem')]];
   for (const [nm, cond] of SH) { const f = await find(cond); ok('có câu mẫu ' + nm, !!f); if (f) { await goI(f); await shot('boolbl-' + nm + '.png'); await noX(nm); } }
   await ev(`go('home')`); await sleep(250); await shot('boolbl-home2.png'); await noX('home');
-  ok('home: có 6 nút tải PDF', (await ev(`document.querySelectorAll('button[onclick^="dlPrint"]').length`)) === 6);
+  ok('home: có 7 nút tải PDF', (await ev(`document.querySelectorAll('button[onclick^="dlPrint"]').length`)) === 7);
   const pdfs = await ev(`(async()=>{const o=[];for(const p of PRINTS){try{const r=await fetch(p.file);const b=await r.blob();o.push(p.file+':'+b.size+':'+b.type)}catch(e){o.push(p.file+':LỖI')}}return o.join(' | ')})()`);
-  ok('mỗi nút PDF tải được file (fetch) và là PDF', !/LỖI/.test(pdfs) && PRINTS_N(pdfs) === 6, pdfs);
+  ok('mỗi nút PDF tải được file (fetch) và là PDF', !/LỖI/.test(pdfs) && PRINTS_N(pdfs) === 7, pdfs);
   ok('nút PDF bấm không lỗi JS (không có runtime downloads → báo lấy bản Drive)', await ev(`(async()=>{try{await dlPrint('d7');return true}catch(e){return false}})()`));
   ok('không lỗi JS', logs.length === 0, logs.join(' | '));
   console.log(out.join('\n')); ws.close(); p.kill(); process.exit(out.some(l => l.startsWith('FAIL')) ? 1 : 0);

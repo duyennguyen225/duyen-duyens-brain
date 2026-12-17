@@ -133,6 +133,7 @@ const lp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 const _hb = [190, 8], _he = [80, 116], _lA = [150, 6], _lB = [30, 112], _lC = [270, 112];
 const _pE = [80, 30], _pC = [230, 90], _pB = lp(_pE, _pC, 0.45), _pA = [20, 100];
 const FIGS = {
+  f0: { P: { A: [130, 10], B: [10, 112], C: [140, 112], D: [290, 112], E: [210, 61] }, L: [["A", "B"], ["A", "E", "D"], ["B", "C", "D"], ["A", "C"], ["C", "E"]] },
   hx7: { P: { A: [80, 8], B: _hb, C: [250, 62], D: [190, 116], E: _he, F: [20, 62], I: lp(_hb, _he, 0.55) }, L: [["A", "B"], ["B", "C"], ["C", "D"], ["D", "E"], ["E", "F"], ["F", "A"], ["B", "I", "E"], ["I", "C"], ["I", "A"]] },
   f8d: { P: { A: [20, 10], B: [250, 10], C: [250, 112], D: [20, 112], E: [150, 112] }, L: [["A", "B"], ["B", "C"], ["D", "E", "C"], ["A", "D"], ["B", "D"], ["B", "E"]] },
   f10: { P: { A: [60, 10], B: [250, 10], C: [290, 112], D: [10, 112], M: [150, 10], N: [200, 112] }, L: [["A", "M", "B"], ["B", "C"], ["D", "N", "C"], ["A", "D"], ["D", "M"], ["M", "N"]] },
@@ -225,6 +226,8 @@ const CHICK = [["🐥", "gà con mặt trước", 5], ["🐤", "gà con mặt ng
 const FARM = [["🦆", "vịt", 7], ["🐔", "gà", 5], ["🐖", "lợn", 5], ["🐄", "bò", 2]];
 const INS_A = [["🐞", "bọ rùa", 7], ["🐝", "ong", 4], ["🦋", "bướm", 3], ["🐜", "kiến", 5]];
 const INS_B = [["🐞", "bọ rùa", 6], ["🐝", "ong", 3], ["🦋", "bướm", 4], ["🐜", "kiến", 2], ["🦗", "châu chấu", 5]];
+const INS_1 = [["🐞", "bọ rùa", 11], ["🐝", "ong", 6], ["🐜", "kiến", 5], ["🪰", "chuồn chuồn", 3]];
+const CAL_D1 = calSvg([[2024, 12, false]]), TRAIL1 = trailSvg([[6, 2, 3, 2, 1, 4], [9, 6], [14]]), SACKS1 = sacksSvg([6, 7, 5], 10);
 const CAL_2020 = calSvg([[2020, 1, false]]), CAL_2026 = calSvg([[2026, 12, false]]);
 const permNames = (a, b, c) => permList([a, b, c]);
 const CLUBANS = ["bóng rổ và vẽ", "vẽ và bóng rổ", "bóng rổ, vẽ", "vẽ, bóng rổ", "bóng rổ vẽ", "vẽ bóng rổ"];
@@ -235,6 +238,34 @@ const CLUBANS = ["bóng rổ và vẽ", "vẽ và bóng rổ", "bóng rổ, vẽ
 //  Đề 7, 8, 10 + 2 phiếu lẻ = bài Bool đã làm, cô đã chấm (ảnh IMG_2742–2750, 17/12/2026). Level Up = đề mới nhắm lỗi thật.
 // =====================================================================
 const EXAMS = [
+  { id: "d1", short: "Đề 1", title: "ĐỀ SỐ 1 (đề của trường — Bool được 8)", sumPts: 10, note: "Nguồn: ảnh bài Bool IMG_2739–2741 (đủ 12 câu) và Toán_Đề 1.pdf. Hình côn trùng (câu 7) vault vẽ lại: số con đếm lại từ ảnh (bọ rùa 11, ong 6, kiến 5, chuồn chuồn 3); số đo hình nhím đọc từ ảnh.", qs: [
+    { no: 1, pts: 0.5, k: "mc", stem: "Số lẻ nhỏ nhất có hai chữ số là:", o: ["10", "11", "9", "99"], c: 1, why: "Số có hai chữ số nhỏ nhất là 10 nhưng 10 là số CHẴN. Số lẻ kế tiếp là 11. (9 chỉ có một chữ số, 99 là số lẻ LỚN nhất.)" },
+    { no: 2, pts: 0.5, k: "mc", stem: "Trong phép tính: 9 = 16 − 7, số 9 được gọi là:", o: ["Số bị trừ", "Số trừ", "Hiệu", "Số hạng"], c: 2, why: "16 − 7 = 9: 16 là số bị trừ, 7 là số trừ, 9 là HIỆU." },
+    { no: 3, pts: 0.5, k: "mc", stem: "Có 10 miếng bìa ghi 10 chữ số: 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, cứ ghép 2 miếng bìa với nhau em được một số có hai chữ số. Hỏi có thể ghép được nhiều nhất bao nhiêu số có hai chữ số mà tổng hai chữ số của số đó là 9?", o: ["9 số", "10 số", "15 số", "8 số"], c: 0, why: "Cặp chữ số khác nhau có tổng 9: 0+9, 1+8, 2+7, 3+6, 4+5. Cặp (0,9) chỉ ghép được 90 (09 không phải số có hai chữ số); 4 cặp còn lại mỗi cặp ghép 2 số: 18,81, 27,72, 36,63, 45,54. Tổng 1 + 8 = 9 số. (Bool khoanh cả 9 số và 8 số, cô chấm 8 số là sai — đáp án đầu mới đúng.)", x: { pairs: [9, 9], g: "thongminh" } },
+    { no: 4, pts: 0.5, k: "mc", stem: "Mẹ đưa cho Nga 2 tờ tiền 500 đồng. Nga dùng số tiền đó để mua 3 chiếc kẹp tóc nhỏ, mỗi chiếc kẹp tóc có giá là 200 đồng. Vậy người bán hàng cần trả lại cho Nga:", o: ["1 tờ tiền 400 đồng", "1 tờ 300 đồng và 1 tờ 100 đồng", "3 tờ 200 đồng", "2 tờ tiền 200 đồng"], c: 3, why: "Có 2 × 500 = 1000 đồng. Kẹp tóc 3 × 200 = 600 đồng. Trả lại 1000 − 600 = 400 đồng = 2 tờ 200 đồng. (Không có tờ 400 đồng, tờ 300 đồng; 3 tờ 200 là 600 đồng.)", x: { chk: ["2*500-3*200", 400], g: "thongminh" } },
+    { no: 5, pts: 0.5, k: "mc", stem: "Xem tờ lịch bên và cho biết: Ngày đầu tiên của năm 2025 là thứ mấy?", o: ["Thứ Tư", "Thứ Ba", "Thứ Hai", "Thứ Năm"], c: 0, svg: CAL_D1, why: "Tờ lịch tháng 12/2024: 31 tháng 12 là Thứ Ba. Ngày kế tiếp (1 tháng 1 năm 2025) là THỨ TƯ.", x: { dowq: [2025, 1, 1, "Thứ Tư"], g: "tinhmat" } },
+    { no: 6, pts: 0.5, k: "parts", stem: "Hình bên có:", svg: figSvg("f0"), parts: [
+      { lab: "___ hình tam giác", a: "5", why: "Tam giác: ABC, ACD, ACE, CDE và ABD (cạnh BD gồm B, C, D) → 5 hình.", x: { fig: ["f0", "tri"], g: "tinhmat" } },
+      { lab: "Bộ 3 điểm thẳng hàng có điểm B: ___", a: "B, C, D", acc: perm3("BCD"), why: "B, C, D cùng nằm trên một đường thẳng (đáy). Viết cách nhau bằng dấu phẩy.", x: { sep: true, colset: ["f0", "BCD"], g: "tinhmat" } },
+      { lab: "Bộ 3 điểm thẳng hàng có điểm E: ___", a: "A, E, D", acc: perm3("AED"), why: "A, E, D cùng nằm trên một đường thẳng (cạnh AD). Viết cách nhau bằng dấu phẩy.", x: { sep: true, colset: ["f0", "AED"], g: "tinhmat" } }] },
+    { no: 7, pts: 0.5, k: "parts", rb: true, stem: "Quan sát hình côn trùng (🪰 là chuồn chuồn):", svg: insectSvg(INS_1), parts: [
+      { lab: "Trong hình bên có ___ loại côn trùng.", a: "4", why: "Bọ rùa, ong, kiến, chuồn chuồn → 4 loại. (Bool ghi 3 — cô sửa 4. Đếm LOẠI, gạch từng loại khi đã gặp.)", x: { inskinds: [INS_1, 4], g: "tinhmat" } },
+      { lab: "Loại côn trùng có ít nhất là: ___", a: "chuồn chuồn", acc: ["chuồn chuồn", "con chuồn chuồn", "chuon chuon", "🪰"], why: "Bọ rùa 11, ong 6, kiến 5, chuồn chuồn 3 → ít nhất là CHUỒN CHUỒN (Bool trả lời đúng ý này).", x: { insmin: INS_1, g: "tinhmat" } }] },
+    { no: 8, pts: 1.5, k: "calc", stem: "Đặt tính rồi tính:", parts: [{ e: "58 + 15", a: 73 }, { e: "82 - 77", a: 5 }, { e: "91 - 56", a: 35 }] },
+    { no: 9, pts: 1.5, k: "parts", stem: "Vào thứ Ba hằng tuần, Linh tham gia học đàn từ 6 giờ tối đến 20 giờ. Hỏi Linh dành bao nhiêu giờ để học đàn? Rồi tính:", parts: [
+      { lab: "a) Linh dành ___ giờ để học đàn.", a: "2", acc: ["2", "2 giờ"], why: "6 giờ tối = 18 giờ. Từ 18 giờ đến 20 giờ là 2 giờ. (Đề cố ý lẫn «giờ tối» với «20 giờ»: đổi hết sang một cách gọi trước khi trừ. Bool làm đúng.)", x: { chk: ["20-(6+12)", 2], g: "thongminh" } },
+      { lab: "b) 63 cm − 15 cm = ___", a: "48 cm", acc: UNITS(48, "cm"), why: "63 − 15 = 48. Nhớ ghi cm (thiếu đơn vị bị trừ 0,5đ).", x: { unit: true, chk: ["63-15", 48], g: "canthan" } },
+      { lab: "b) 29 cm + 62 cm = ___", a: "91 cm", acc: UNITS(91, "cm"), why: "29 + 62 = 91. Nhớ ghi cm.", x: { unit: true, chk: ["29+62", 91], g: "canthan" } }] },
+    { no: 10, pts: 1, k: "work", stem: "Trong kì thi Olympic Toán học quốc tế TIMO (vòng loại) vừa qua, An và Hùng cùng tham gia. Kết quả thi của An là 97 điểm và cao hơn số điểm của Hùng là 8 điểm. Hỏi Hùng đạt được bao nhiêu điểm?", a: "89 điểm", acc: UNITS(89, "điểm"), unit: true, chk: ["97-8", 89], why: "An cao hơn Hùng 8 điểm → Hùng ÍT hơn: 97 − 8 = 89 (điểm). Đáp số: 89 điểm.", x: { g: "thongminh" } },
+    { no: 11, pts: 1, k: "ds", stem: "Quan sát hình vẽ và ghi Đ hoặc S: (đường đi từ A đến B của 3 chú nhím; số đo đọc từ ảnh)", svg: TRAIL1, parts: [
+      { lab: "Chú nhím số (1) đi đoạn đường dài nhất.", ok: true, why: "(1): 6 + 2 + 3 + 2 + 1 + 4 = 18 cm. (2): 9 + 6 = 15 cm. (3): 14 cm. 18 lớn nhất → ĐÚNG. (Bool viết S rồi đổi, cô chấm sai: cộng cả đường rồi so, và tính lại bằng cách thứ hai trước khi đổi đáp án.)", x: { chk: ["(6+2+3+2+1+4)>(9+6)&&(6+2+3+2+1+4)>14", true] } },
+      { lab: "Đường đi của chú nhím số (2) và chú nhím số (3) dài bằng nhau.", ok: false, why: "(2) = 9 + 6 = 15 cm, (3) = 14 cm. 15 ≠ 14 → SAI.", x: { chk: ["(9+6)===14", false] } }] },
+    { no: 12, pts: 1.5, k: "parts", stem: "Dưới đây là số quả cam mà cửa hàng nhập về và chứa vào các kho. Biết mỗi túi biểu thị 10 quả cam. Quan sát biểu đồ tranh dưới đây và điền số vào chỗ chấm cho thích hợp:", svg: SACKS1, parts: [
+      { lab: "a) Kho số 1 chứa nhiều hơn kho số 3 ___ quả", a: "10", acc: ["10", "10 quả"], why: "Kho 1: 6 túi = 60 quả; kho 3: 5 túi = 50 quả. 60 − 50 = 10 quả.", x: { chk: ["6*10-5*10", 10], g: "tinhmat" } },
+      { lab: "a) … và ít hơn kho số 2 ___ quả.", a: "10", acc: ["10", "10 quả"], why: "Kho 2: 7 túi = 70 quả. 70 − 60 = 10 quả. (Bool điền 20 — cô sửa 10: lấy 70 − 60, không phải 70 − 50.)", x: { chk: ["7*10-6*10", 10], g: "tinhmat" } },
+      { lab: "b) Kho số 2 cần cho kho số 1 ___ quả để hai kho chứa được số cam như nhau.", a: "5", acc: ["5", "5 quả"], why: "Hai kho hơn kém nhau 70 − 60 = 10 quả. Cho đi một nửa chênh lệch: 10 : 2 = 5 quả → mỗi kho 65 quả. (Bool điền 10 — cô sửa 5.)", x: { chk: ["(70-60)/2", 5], g: "thongminh" } },
+      { lab: "c) Nếu mỗi túi bớt đi 1 quả thì số quả cam ở kho thứ 3 là ___ quả.", a: "45", acc: ["45", "45 quả"], why: "Mỗi túi còn 10 − 1 = 9 quả. Kho 3 có 5 túi: 5 × 9 = 45 quả.", x: { chk: ["5*(10-1)", 45], g: "thongminh" } }] }
+  ] },
   { id: "d7", short: "Đề 7", title: "ĐỀ SỐ 7 (đề của trường — Bool được 9,25)", sumPts: 9, printNote: "Câu 12 (1đ) của đề thật chưa có ảnh nên không in ở đây.", note: "Nguồn: ảnh bài Bool IMG_2744–2745. Chưa có ảnh câu 12 (1đ). Hình câu 5 (số trên cánh hoa), câu 7 (lục giác), câu 10 (ốc sên) vault vẽ lại; số liệu theo đáp án cô chấm.", qs: [
     { no: 1, pts: 0.5, k: "mc", stem: "Dãy số được viết theo thứ tự tăng dần là:", o: ["24; 57; 58; 73; 91", "57; 58; 91; 73; 24", "57; 58; 24; 73; 91", "91; 57; 58; 73; 24"], c: 0, why: "Tăng dần = từ bé đến lớn: 24 < 57 < 58 < 73 < 91." },
     { no: 2, pts: 0.5, k: "mc", stem: "Số bị trừ bằng 63, số trừ bằng 28. Hiệu là:", o: ["91", "81", "45", "35"], c: 3, why: "Hiệu = số bị trừ − số trừ = 63 − 28 = 35. (91 là 63 + 28: cộng nhầm.)", x: { chk: ["63-28", 35], g: "thongminh" } },
@@ -403,31 +434,37 @@ function examItems(ex, nos, isNew) {
   return out;
 }
 // ======================= LẮP CHẶNG =======================
-const CH1 = chang({ id: "c1", name: "Cổng Đề 7", short: "Chặng 1 · Đề 7 của trường", date: "Y HỆT ĐỀ 7 Bool đã làm (cô chấm 9,25)", color: "#ff3fa4", icon: "gem",
+const CH1a = chang({ id: "e1a", name: "Cổng Đề 1 · nửa đầu", short: "Chặng 1 · Đề 1 (câu 1–7)", date: "Y HỆT ĐỀ 1 Bool đã làm (cô chấm 8)", color: "#ff7ac0", icon: "gem",
+  blurb: "Nửa đầu Đề 1: số lẻ, tên gọi, ghép bìa (Bool từng đổi đáp án đúng sang sai), tiền, lịch qua năm, đếm tam giác và đếm LOẠI côn trùng.",
+  secs: [["Trắc nghiệm (câu 1–5)", examItems(EX("d1"), [1, 2, 3, 4, 5]), false], ["Hình & côn trùng (câu 6–7)", examItems(EX("d1"), [6, 7]), false]] });
+const CH1b = chang({ id: "e1b", name: "Cổng Đề 1 · nửa sau", short: "Chặng 2 · Đề 1 (câu 8–12)", date: "Y HỆT ĐỀ 1 Bool đã làm (cô chấm 8)", color: "#c9a0ff", icon: "gem",
+  blurb: "Nửa sau Đề 1: đặt tính, giờ tối → 24 giờ và cm, bài giải «cao hơn», ba chú nhím, biểu đồ túi cam («ít hơn» và «cần cho để bằng nhau»).",
+  secs: [["Đặt tính, giờ, cm (câu 8–9)", examItems(EX("d1"), [8, 9]), false], ["Bài giải, nhím, túi cam (câu 10–12)", examItems(EX("d1"), [10, 11, 12]), false]] });
+const CH1 = chang({ id: "c1", name: "Cổng Đề 7", short: "Chặng 3 · Đề 7 của trường", date: "Y HỆT ĐỀ 7 Bool đã làm (cô chấm 9,25)", color: "#ff3fa4", icon: "gem",
   blurb: "Làm lại từng câu của Đề 7. Hai chỗ Bool mất điểm: đếm bông hoa có tổng cánh = nhụy (câu 5) và đếm tứ giác (câu 7).",
   secs: [["Số, tuổi, giờ, lịch (câu 1–6)", examItems(EX("d7"), [1, 2, 3, 4, 5, 6]), false], ["Hình & đặt tính (câu 7–8)", examItems(EX("d7"), [7, 8]), false], ["So sánh, ốc sên, bài giải (câu 9–11)", examItems(EX("d7"), [9, 10, 11]), false]] });
-const CH2 = chang({ id: "c2", name: "Cổng Đề 8", short: "Chặng 2 · Đề 8 của trường", date: "Y HỆT ĐỀ 8 Bool đã làm (cô chấm 8,25)", color: "#b98cff", icon: "gem",
+const CH2 = chang({ id: "c2", name: "Cổng Đề 8", short: "Chặng 4 · Đề 8 của trường", date: "Y HỆT ĐỀ 8 Bool đã làm (cô chấm 8,25)", color: "#b98cff", icon: "gem",
   blurb: "Làm lại Đề 8. Chú ý «mua nhiều nhất» (câu 3: còn dư 1 đô-la), tên gọi «số trừ» (câu 1b), giờ trên đồng hồ và cộng cả đường đi của kiến.",
   secs: [["Số & tên gọi (câu 1)", examItems(EX("d8"), ["1a", "1b"]), false], ["Suy luận (câu 3–5)", examItems(EX("d8"), [3, 4, 5]), false], ["Hình & đặt tính (câu 6–7)", examItems(EX("d8"), [6, 7]), false], ["Giờ & đường đi (câu 8–9)", examItems(EX("d8"), [8, "9a", "9b"]), false]] });
-const CH3 = chang({ id: "c3", name: "Cổng Đề 10 · nửa đầu", short: "Chặng 3 · Đề 10 (câu 1–7)", date: "Y HỆT ĐỀ 10 Bool đã làm (cô chấm 9,5)", color: "#ffd166", icon: "gem",
+const CH3 = chang({ id: "c3", name: "Cổng Đề 10 · nửa đầu", short: "Chặng 5 · Đề 10 (câu 1–7)", date: "Y HỆT ĐỀ 10 Bool đã làm (cô chấm 9,5)", color: "#ffd166", icon: "gem",
   blurb: "Nửa đầu Đề 10: tên gọi phép tính, so sánh kết quả, giờ có ghi SÁNG/CHIỀU, bài giải, phân loại và đặt tính.",
   secs: [["Trắc nghiệm & giờ (câu 1–4)", examItems(EX("d10"), [1, 2, 3, 4]), false], ["Bài giải, phân loại, đặt tính (câu 5–7)", examItems(EX("d10"), [5, 6, 7]), false]] });
-const CH4 = chang({ id: "c4", name: "Cổng Đề 10 · nửa sau", short: "Chặng 4 · Đề 10 (câu 8–12)", date: "Y HỆT ĐỀ 10 Bool đã làm (cô chấm 9,5)", color: "#ff8a5b", icon: "gem",
+const CH4 = chang({ id: "c4", name: "Cổng Đề 10 · nửa sau", short: "Chặng 6 · Đề 10 (câu 8–12)", date: "Y HỆT ĐỀ 10 Bool đã làm (cô chấm 9,5)", color: "#ff8a5b", icon: "gem",
   blurb: "Nửa sau Đề 10: lịch, đường gấp khúc, đếm tứ giác, bảng câu lạc bộ, bài viết PHÉP TÍNH (cô thêm phép tính cho Bool), quy luật bi.",
   secs: [["Lịch & đường gấp khúc (câu 8–9)", examItems(EX("d10"), [8, 9]), false], ["Hình, bảng, quy luật (câu 10–12)", examItems(EX("d10"), [10, 11, "12a", "12b"]), false]] });
-const CH5 = chang({ id: "c5", name: "Phiếu Lẻ A", short: "Chặng 5 · Phiếu lẻ A (trang 2)", date: "Trang 2 của một đề trường (chưa rõ số đề)", color: "#5eead4", icon: "gem",
+const CH5 = chang({ id: "c5", name: "Phiếu Lẻ A", short: "Chặng 7 · Phiếu lẻ A (trang 2)", date: "Trang 2 của một đề trường (chưa rõ số đề)", color: "#5eead4", icon: "gem",
   blurb: "Dãy số bướm, tiền «bốn tờ», đếm vật nuôi và «đúng hay sai». Chỉ có trang 2 nên câu đầu của đề này chưa có.",
   secs: [["Dãy số & tiền (câu 8–9)", examItems(EX("pa"), [8, 9]), false], ["Bảng vật nuôi (câu 11)", examItems(EX("pa"), [11, "11c"]), false]] });
-const CH6 = chang({ id: "c6", name: "Phiếu Lẻ B", short: "Chặng 6 · Phiếu lẻ B (trang 2)", date: "Trang 2 của một đề trường (chưa rõ số đề)", color: "#6ec6ff", icon: "gem",
+const CH6 = chang({ id: "c6", name: "Phiếu Lẻ B", short: "Chặng 8 · Phiếu lẻ B (trang 2)", date: "Trang 2 của một đề trường (chưa rõ số đề)", color: "#6ec6ff", icon: "gem",
   blurb: "Đặt tính, lịch tháng 12, đếm tam giác và đoạn thẳng (Bool đếm thiếu 1 đoạn), biểu đồ tranh bánh.",
   secs: [["Đặt tính & lịch (câu 8–9)", examItems(EX("pb"), [8, 9]), false], ["Hình & biểu đồ tranh (câu 10–11)", examItems(EX("pb"), [10, 11]), false]] });
-const CH7 = chang({ id: "c7", name: "LEVEL UP 1 · Mắt Đại Bàng", short: "Chặng 7 · LEVEL UP 1", date: "LEVEL UP — đếm KHÔNG SÓT (đề mới)", color: "#ff5ea0", icon: "crown",
+const CH7 = chang({ id: "c7", name: "LEVEL UP 1 · Mắt Đại Bàng", short: "Chặng 9 · LEVEL UP 1", date: "LEVEL UP — đếm KHÔNG SÓT (đề mới)", color: "#ff5ea0", icon: "crown",
   blurb: "Chỗ Bool dễ sai nhất: ĐẾM. Bốn lần mất điểm vì đếm thiếu (tứ giác ×2, đoạn thẳng, loại côn trùng). Hình mới, mỗi hình đếm tam giác, tứ giác, đoạn thẳng; rồi đếm loài, đếm hoa, ghép bìa.",
   secs: [["Đếm hình (hình 1–3)", examItems(EX("lu1"), [1, 2, 3], true), true], ["Đếm loài, đếm hoa, ghép bìa (bài 4–8)", examItems(EX("lu1"), [4, 5, 6, 7, 8], true), true]] });
-const CH8 = chang({ id: "c8", name: "LEVEL UP 2 · Bình Tĩnh Đọc Kỹ", short: "Chặng 8 · LEVEL UP 2", date: "LEVEL UP — đọc kỹ, suy luận, trình bày (đề mới)", color: "#ff2d6b", icon: "crown",
+const CH8 = chang({ id: "c8", name: "LEVEL UP 2 · Bình Tĩnh Đọc Kỹ", short: "Chặng 10 · LEVEL UP 2", date: "LEVEL UP — đọc kỹ, suy luận, trình bày (đề mới)", color: "#ff2d6b", icon: "crown",
   blurb: "Các lỗi còn lại: «mua nhiều nhất» (quên tiền dư), «cần cho để bằng nhau» (chia đôi chênh lệch), số trừ / số bị trừ, ghi SÁNG/CHIỀU, ghi phép tính trong bài giải, cộng cả đường rồi so.",
   secs: [["Mua nhiều nhất", examItems(EX("lu2"), [1], true), true], ["Chênh lệch & cho để bằng nhau", examItems(EX("lu2"), [2], true), true], ["Tên gọi & giờ có buổi", examItems(EX("lu2"), ["3a", "3b", 4], true), true], ["Viết phép tính & đường đi", examItems(EX("lu2"), [5, 6], true), true]] });
-const CHANGS = [CH1, CH2, CH3, CH4, CH5, CH6, CH7, CH8];
+const CHANGS = [CH1a, CH1b, CH1, CH2, CH3, CH4, CH5, CH6, CH7, CH8];
 
 // lỗi thật Bool (cô chấm) — hiển thị ở trang chủ. Cột: bài · điểm · chuyện gì xảy ra
 const REPORT = [
@@ -439,12 +476,13 @@ const REPORT = [
   ["Nhận ra", "mẫu chung", "Hay mất điểm ở ĐẾM (hình, loài), chuyện «cần cho / mua nhiều nhất» và các chi tiết nhỏ (buổi, đơn vị, phép tính). Hai lần đáp án đúng bị đổi thành sai."]
 ];
 const PRINTS = [
+  { id: "d1", file: "Bool-Toan-De-1-ban-in-lam-lai.pdf", ids: ["d1"], label: "Đề 1 (đề trường) — in" },
   { id: "d7", file: "Bool-Toan-De-7-ban-in.pdf", ids: ["d7"], label: "Đề 7 (đề trường) — in" },
   { id: "d8", file: "Bool-Toan-De-8-ban-in.pdf", ids: ["d8"], label: "Đề 8 (đề trường) — in" },
   { id: "d10", file: "Bool-Toan-De-10-ban-in.pdf", ids: ["d10"], label: "Đề 10 (đề trường) — in" },
   { id: "pl", file: "Bool-Toan-Phieu-le-A-B-ban-in.pdf", ids: ["pa", "pb"], label: "Phiếu lẻ A + B — in" },
   { id: "lu", file: "Bool-Toan-Level-Up-1-2-ban-in.pdf", ids: ["lu1", "lu2"], label: "LEVEL UP 1 + 2 — in" },
-  { id: "key", file: "Bool-Toan-Dap-an-cuoi-ky-bai-lam.pdf", ids: ["d7", "d8", "d10", "pa", "pb", "lu1", "lu2"], label: "Đáp án + lời giải (cho mẹ)" }
+  { id: "key", file: "Bool-Toan-Dap-an-cuoi-ky-bai-lam.pdf", ids: ["d1", "d7", "d8", "d10", "pa", "pb", "lu1", "lu2"], label: "Đáp án + lời giải (cho mẹ)" }
 ];
 
 // ---------- bộ dựng chặng ----------
