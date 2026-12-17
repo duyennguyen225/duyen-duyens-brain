@@ -43,7 +43,7 @@ BOOL = {
                 7: g("Lâu Đài Tiếng Anh"), 8: g("Lâu Đài Tiếng Anh", "Cỗ Máy Thời Gian"), 9: g("Cỗ Máy Thời Gian"),
                 10: g("Phi Thuyền Mặt Trăng"), 11: g("Thị Trấn Hàng Xóm"), 12: g("Speaking Star Cards")},
     "Math (Cam + VN)": {5: g(KB[0]), 6: g(*KB), 7: g(*KB), 8: g(*KB), 9: g("Đảo Ngọc Thuyền Giấy"), 11: g("Sở Thú Biểu Đồ"),
-                        13: g("Vương Miện Giữa Kì"), 14: g("Vương Miện Cuối Kì")},
+                        13: g("Vương Miện Giữa Kì"), 14: g("Vương Miện Cuối Kì", "Đài Quan Sát Mười Điểm")},
     "Tiếng Việt": {6: g("Thư Viện Bút Màu"), 7: g("Thư Viện Bút Màu"), 8: g("Tiệm Chữ Ngọt Ngào"),
                    9: g("Tiệm Chữ Ngọt Ngào"), 13: g("Giỏ Than Kỳ Diệu")},
     "Science": {8: g("Smile Clinic"), 9: g("Smile Clinic"), 10: g("Sprout Lab"), 11: g("Rocket Launch Pad")},

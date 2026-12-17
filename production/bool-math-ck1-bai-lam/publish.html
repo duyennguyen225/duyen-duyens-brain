@@ -1,0 +1,234 @@
+<title>Đài Quan Sát Mười Điểm — Toán cuối kì</title>
+<meta name="claude:search" content="Game ôn Toán cuối học kì I lớp 2 theo từng chặng: làm lại các đề của trường có hình giống phiếu bài, rồi hai chặng LEVEL UP luyện những chỗ hay làm sai (đếm hình, mua nhiều nhất, ghi buổi và phép tính). Có thang điểm, Châu Ngọc, nhạc nền và nút tải đề PDF để in. Giao diện tối, hồng và tím, kiểu game phiêu lưu.">
+<meta name="claude:search" content="Game ôn tập Toán lớp 2 cuối học kì I: gõ lại đề ôn của trường, luyện các bẫy hay sai, thi thử hai đề mới. 8 chặng nhỏ có hình, nhận châu ngọc khi trả lời đúng, có nút tải đề để in làm bằng tay. Giao diện tối, hồng tím, giống game phiêu lưu chấm điểm.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="bool-game-kit.css">
+<style>
+/* Phần riêng của game này — màu, nền, nút lấy từ bool-game-kit.css (--pink, --lilac, --gold, .btn-primary...). Mọi lớp riêng bắt đầu bằng "m". */
+:root{color-scheme:dark;--ac:#ff3fa4;--acs:#ffb3e0}
+#app{max-width:640px;gap:14px}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50}
+.mtitle{font-family:var(--font-display);font-weight:800;font-size:clamp(26px,7.5vw,38px);line-height:1.05;margin:0;text-transform:uppercase;background:linear-gradient(135deg,#fff 10%,var(--pink-soft) 45%,var(--lilac-soft) 90%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(255,63,164,.35))}
+.msub{color:var(--ink-dim);font-size:14px;margin-top:2px}
+.mtop{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.mtools{display:flex;gap:8px;flex-wrap:wrap}
+.mtog{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font:inherit;font-size:13px;min-height:38px;color:var(--ink-dim);cursor:pointer}
+.mtog.on{color:var(--gold);border-color:var(--gold);box-shadow:0 0 14px -4px rgba(255,209,102,.6)}
+.mpanel{background:linear-gradient(160deg,var(--bg-panel-2),var(--bg-panel));border:1px solid var(--line);border-radius:20px;padding:16px}
+.mpanel.glow{border-color:var(--ac);box-shadow:0 0 28px -8px var(--ac),0 12px 30px -16px rgba(0,0,0,.7)}
+.mgate{background:linear-gradient(150deg,color-mix(in srgb,var(--ac) 30%,var(--bg-panel-2)),var(--bg-panel) 75%);border:1.5px solid var(--ac);border-radius:22px;padding:16px;box-shadow:0 0 30px -8px var(--ac),0 14px 30px -16px rgba(0,0,0,.7);display:flex;flex-direction:column;gap:8px}
+.mgate h3{font-family:var(--font-display);font-size:23px;margin:0;color:var(--acs);text-shadow:0 0 18px var(--ac)}
+.mic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--ac),var(--lilac));color:#1c0a26;box-shadow:0 0 24px -4px var(--ac)}
+.mic svg{width:32px;height:32px;fill:currentColor}
+.mmeta{color:var(--ink-dim);font-size:13.5px}
+.mbar{height:10px;border-radius:8px;background:rgba(0,0,0,.35);border:1px solid var(--line);overflow:hidden}
+.mbar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--lilac));box-shadow:0 0 12px var(--ac)}
+.mgems{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
+.mgem{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:16px;padding:10px 6px;text-align:center;font-size:12.5px}
+.mgem b{display:block;color:var(--gc);font-size:12.5px}
+.mstone{width:44px;height:44px;margin:0 auto 4px;border-radius:50%;display:grid;place-items:center;color:#2a0f3a;flex:none;background:radial-gradient(circle at 30% 28%,#fff,var(--gc) 55%,color-mix(in srgb,var(--gc) 55%,black));box-shadow:0 0 20px -2px var(--gc)}
+.mstone svg{width:22px;height:22px;fill:currentColor}
+.mgem.zero .mstone{filter:grayscale(1) brightness(.45);box-shadow:none}
+.msec{font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--acs);margin:14px 0 8px}
+.mtiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px}
+.mtile{border:1px solid var(--line);background:rgba(0,0,0,.28);border-radius:14px;min-height:58px;font:inherit;font-weight:800;font-size:17px;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer}
+.mtile small{font-size:10.5px;font-weight:600;color:var(--ink-dim)}
+.mtile.done{border-color:var(--ok);background:linear-gradient(160deg,rgba(94,234,212,.22),rgba(0,0,0,.25));box-shadow:0 0 14px -4px var(--ok)}
+.mtile.done small{color:var(--ok)}
+.mtile.bad{border-color:var(--bad);background:linear-gradient(160deg,rgba(255,107,107,.2),rgba(0,0,0,.25))}
+.mtile.bad small{color:var(--bad)}
+.mqtxt{font-size:18px;font-weight:600;margin:10px 0;line-height:1.5}
+.mctx{background:rgba(0,0,0,.3);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:14.5px;line-height:1.6;color:#eadcff}
+.mpre{background:rgba(0,0,0,.35);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:10px 12px;margin:8px 0;font:13px/1.35 ui-monospace,Consolas,monospace;white-space:pre;overflow-x:auto;color:#fff4d6;max-height:300px;overflow-y:auto}
+.mfig{background:#fff;border-radius:14px;padding:6px;margin:8px 0;display:flex;justify-content:center;overflow-x:auto}
+.mfig svg{max-width:100%;height:auto;max-height:240px}
+.mopt{display:block;width:100%;text-align:left;background:rgba(255,255,255,.05);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;min-height:50px;font:inherit;font-size:16.5px;color:var(--ink);cursor:pointer}
+.mopt b{color:var(--ac);margin-right:8px}
+.mopt.right{border-color:var(--ok);background:rgba(94,234,212,.13)}
+.mopt.wrong{border-color:var(--bad);background:rgba(255,107,107,.13)}
+.minput{width:100%;background:rgba(0,0,0,.35);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:18px;margin:6px 0}
+.minput.right{border-color:var(--ok)}.minput.wrong{border-color:var(--bad)}
+.mexpl{background:rgba(255,209,102,.1);border-left:4px solid var(--gold);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:15px}
+.mexpl.good{background:rgba(94,234,212,.12);border-color:var(--ok)}
+.mexpl.bad{background:rgba(255,107,107,.12);border-color:var(--bad)}
+.mgemget{display:flex;align-items:center;gap:12px;background:linear-gradient(160deg,color-mix(in srgb,var(--gc) 25%,var(--bg-panel-2)),var(--bg-panel));border:1px solid var(--gc);border-radius:16px;padding:10px 14px;margin:10px 0;box-shadow:0 0 22px -6px var(--gc);font-size:14px}
+.mgemget.pending{opacity:.7;border-style:dashed}
+.mbadge{display:inline-block;font-size:11.5px;border-radius:8px;padding:1px 8px;border:1px solid var(--line);color:var(--ink-dim)}
+.mbadge.ok{border-color:var(--ok);color:var(--ok)}.mbadge.ai{border-color:var(--gold);color:var(--gold)}.mbadge.u{border-color:var(--pink);color:var(--pink-soft)}
+.mnav{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(0deg,var(--bg-deep) 70%,transparent);padding:10px 14px calc(14px + env(safe-area-inset-bottom,0px));z-index:20}
+.mnav .in{max-width:640px;margin:0 auto;display:flex;gap:8px}.mnav .btn{flex:1}
+.mrow{display:flex;gap:8px;flex-wrap:wrap}.mrow .btn{flex:1 1 130px}
+.mtbl{width:100%;border-collapse:collapse;font-size:14px}.mtbl td,.mtbl th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.mhist div{border-left:3px solid var(--ac);padding-left:8px;margin:3px 0;font-size:13.5px;color:var(--ink-dim)}
+.mtoast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:var(--bg-panel-2);border:1px solid var(--gold);border-radius:12px;padding:8px 14px;z-index:60;font-size:14.5px}
+.mqhead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+#app{padding-bottom:110px}
+</style>
+<canvas id="fx"></canvas>
+<div id="app"></div>
+<script src="bit-game-kit.js"></script>
+<script src="data-math-ck1-bl.js"></script>
+<script>
+"use strict";
+// ============================================================
+// ĐÀI QUAN SÁT MƯỜI ĐIỂM — Toán cuối kì I của Bool (bài làm Đề 1/7/8/10 + Level Up). Dữ liệu ở data-math-ck1-bl.js (CHANGS, GEMS). Khung từ game Đạo Tràng Ninja (Bit),
+// giao diện từ bool-game-kit.css. Âm thanh/pháo hoa dùng module trung tính của bit-game-kit.js (Web Audio thuần, không gắn màu Bit).
+// Lưu: localStorage khoá KEY (bọc try/catch). Mỗi chặng có `cur` (lượt đang làm) và `hist` (lượt đã chốt, không ghi đè).
+// ============================================================
+const KEY = "bool.math.ck1bl.v1";
+const app = document.getElementById("app");
+const K = window.BitKit, Snd = K.Sound, burst = K.makeBurst("fx");
+if (Snd.setTrack) Snd.setTrack("quest");
+const blank = () => ({ gems: {}, ch: {} });
+let S = (() => { try { const r = localStorage.getItem(KEY); if (r) { const o = JSON.parse(r); if (o && typeof o === "object") return Object.assign(blank(), o); } } catch (e) {} return blank(); })();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function chState(id) { const c = (S.ch[id] = S.ch[id] || { hist: [], cur: null }); if (!c.cur) c.cur = { t: Date.now(), items: {} }; if (!c.hist) c.hist = []; return c; }
+const chOf = id => CHANGS.find(c => c.id === id);
+let view = { v: "home" }, armed = false, toastT = null;
+
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const T = s => esc(s).replace(/\n/g, "<br>");
+const fmt = n => String(Math.round(n * 100) / 100).replace(".", ",");
+const dstr = ts => { const d = new Date(ts); return d.getDate() + "/" + (d.getMonth() + 1) + " " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); };
+// so khớp: HOA/thường, gạch nối giữa chữ = khoảng trắng, bỏ mọi khoảng trắng và dấu . , ( ) ! ? :, × → x, − → -
+const cmp = s => String(s).toLowerCase().replace(/[’‘`´]/g, "'").replace(/[–—−]/g, "-").replace(/[×*]/g, "x").replace(/([a-z])-(?=[a-z])/g, "$1 ").replace(/[().,!?:]/g, "").replace(/\s+/g, "");
+function toast(msg) { document.querySelectorAll(".mtoast").forEach(e => e.remove()); const d = document.createElement("div"); d.className = "mtoast"; d.textContent = msg; document.body.appendChild(d); clearTimeout(toastT); toastT = setTimeout(() => d.remove(), 2600); }
+const ICON = {
+  gem: '<svg viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9z"/></svg>',
+  crown: '<svg viewBox="0 0 24 24"><path d="M3 18 2 7l5 4 5-7 5 7 5-4-1 11z"/></svg>',
+  star: '<svg viewBox="0 0 24 24"><path d="m12 2 3 7 7 .6-5.4 4.8L18.2 22 12 18l-6.2 4 1.6-7.6L2 9.6 9 9z"/></svg>'
+};
+const ic = n => ICON[n] || ICON.star;
+const stone = g => `<span class="mstone" style="--gc:${GEMS[g].color}">${ICON.star}</span>`;
+const theme = c => `--ac:${c};--acs:${c}`;
+const answerOf = it => it.k === "mc" ? "ABCDEF"[it.c] + ". " + it.o[it.c] : it.accept[0];
+
+function totals(ch, cur) { let e = 0, max = 0, done = 0; ch.items.forEach(it => { max += it.max; const r = cur.items[it.id]; if (r && r.done) { e += r.e; done++; } }); return { e, max, done, n: ch.items.length, s10: max ? Math.round(e / max * 1000) / 100 : 0 }; }
+function award(it, rec) { if (rec.gem || !rec.e) return; rec.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1; Snd.play("coin"); burst(innerWidth / 2, innerHeight * .35, [GEMS[it.g].color, "#fff", "#ffd166"], 55); }
+function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = c.cur.items[it.id] || {}); }
+
+function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
+function render(top) { app.innerHTML = view.v === "home" ? vHome() : view.v === "ch" ? vCh() : view.v === "item" ? vItem() : vRes(); if (top) window.scrollTo(0, 0); }
+const hdr = right => `<div class="mtop"><div><div class="mtitle">Đài Quan Sát Mười Điểm</div><div class="msub">Toán cuối kì I · Bool · 6 chặng đề trường + 2 chặng LEVEL UP · 6 bản PDF in được</div></div><div class="mtools">${right || ""}<button class="mtog ${Snd.musicOn ? "on" : ""}" onclick="Snd.toggleMusic();render()">Nhạc nền</button><button class="mtog ${Snd.sfxOn ? "on" : ""}" onclick="Snd.toggleSfx();render()">Hiệu ứng</button></div></div>`;
+
+function vHome() {
+  const allHist = [];
+  const gates = CHANGS.map(ch => {
+    const c = chState(ch.id), t = totals(ch, c.cur); c.hist.forEach((h, i) => allHist.push({ ch, h, i }));
+    const last = c.hist.length ? c.hist[c.hist.length - 1] : null, best = c.hist.reduce((m, h) => Math.max(m, h.s10), 0);
+    return `<div class="mgate" style="${theme(ch.color)}"><div class="mic">${ic(ch.icon)}</div><h3>${esc(ch.name)}</h3><div class="mmeta">${esc(ch.date)} · ${ch.items.length} câu</div><div style="font-size:14.5px">${esc(ch.blurb)}</div>
+      <div class="mbar"><i style="width:${t.done / t.n * 100}%"></i></div><div class="mmeta">Lượt đang làm: ${t.done}/${t.n} câu · đúng ${fmt(t.e)}</div>
+      <div class="mmeta">${last ? `Lượt gần nhất: <b>${fmt(last.s10)}/10</b> · tốt nhất: <b>${fmt(best)}/10</b> (${c.hist.length} lượt)` : "Chưa chốt lượt nào"}</div>
+      <button class="btn btn-primary btn-block" onclick="go('ch','${ch.id}')">${t.done ? "Làm tiếp chặng" : "Vào chặng"}</button></div>`;
+  }).join("");
+  allHist.sort((a, b) => a.h.ts - b.h.ts);
+  const gemHtml = Object.keys(GEMS).map(g => { const G = GEMS[g], n = S.gems[g] || 0; return `<div class="mgem ${n ? "" : "zero"}" style="--gc:${G.color}">${stone(g)}<b>${esc(G.name)}</b><span class="mmeta">${n ? "× " + n : "chưa có"}</span></div>`; }).join("");
+  const total = Object.values(S.gems).reduce((a, b) => a + b, 0);
+  const histHtml = allHist.length ? `<table class="mtbl"><tr><th>Chặng</th><th>Lần</th><th>Lúc</th><th>Đúng</th><th>/10</th></tr>${allHist.map(x => `<tr><td>${esc(x.ch.short)}</td><td>${x.i + 1}</td><td>${dstr(x.h.ts)}</td><td>${fmt(x.h.e)}/${x.h.max}</td><td><b>${fmt(x.h.s10)}</b></td></tr>`).join("")}</table>` : `<div class="mmeta">Chưa có lượt nào được chốt. Làm tới đâu cũng được, rồi bấm «Chốt điểm lượt này» trong chặng.</div>`;
+  const repHtml = `<div class="mpanel glow" style="${theme("#ffd166")}"><h3 style="font-family:var(--font-display);color:var(--gold);margin:0">Bool đã làm 4 đề của trường — cô chấm</h3><div class="mmeta" style="margin:4px 0 8px">Chặng 1–6 làm lại y hệt các đề này (có hình giống phiếu). Chặng 7–8 là <b>LEVEL UP</b>: đề mới nhắm đúng những chỗ Bool dễ làm sai dưới đây.</div><table class="mtbl">${REPORT.map(r => `<tr><td><b>${esc(r[0])}</b></td><td style="color:var(--gold)"><b>${esc(r[1])}</b></td><td>${esc(r[2])}</td></tr>`).join("")}</table></div>
+  <div class="mpanel glow" style="${theme("#6ec6ff")}"><h3 style="font-family:var(--font-display);color:#6ec6ff;margin:0">In ra làm bằng tay (PDF)</h3><div class="mmeta" style="margin:4px 0 10px">Bấm để tải file PDF (A4), in ra làm trên giấy rồi vào game gõ lại để máy chấm, hoặc làm trong game trước. Đáp án chỉ dành cho mẹ.</div><div class="mrow">${PRINTS.map(p => `<button class="btn btn-ghost" onclick="dlPrint('${p.id}')">⬇ ${esc(p.label.replace(/ — in$/, ""))}</button>`).join("")}</div><div class="mmeta" style="margin-top:8px">Nếu nút không tải được trên máy này: các file PDF giống hệt nằm trong Drive Bool/2CI3/Toán/4. Cuối Kỳ 1/Bộ đề luyện.</div></div>`;
+  return hdr() + `${repHtml}${gates}
+  <div class="mpanel glow" style="${theme("#ffd166")}"><h3 style="font-family:var(--font-display);color:var(--gold);margin:0">Bộ sưu tập Châu Ngọc (${total})</h3><div class="mmeta" style="margin:4px 0 10px">Trả lời ĐÚNG một câu → nhận một Châu Ngọc hợp với kiểu câu đó.</div><div class="mgems">${gemHtml}</div></div>
+  <div class="mpanel"><h3 style="font-family:var(--font-display);color:var(--gold);margin:0 0 8px">Điểm từng lần làm</h3>${histHtml}<button class="btn btn-copy" style="margin-top:10px" onclick="copyAll()">Sao chép toàn bộ kết quả</button></div>`;
+}
+
+function vCh() {
+  const ch = chOf(view.id), c = chState(ch.id), t = totals(ch, c.cur);
+  const secs = ch.sections.map(([name, a, b]) => `<div class="msec">${esc(name)}</div><div class="mtiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; return `<button class="mtile ${d ? (r.e ? "done" : "bad") : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (r.e ? "đúng" : "sai") : it.k === "mc" ? "chọn" : "gõ"}</small></button>`; }).join("")}</div>`).join("");
+  const hist = c.hist.length ? `<div class="mhist">${c.hist.map((h, i) => `<div>Lần ${i + 1} · ${dstr(h.ts)} · đúng ${fmt(h.e)}/${h.max} = <b>${fmt(h.s10)}/10</b> (${h.done}/${h.total} câu)</div>`).join("")}</div>` : `<div class="mmeta">Chưa có lượt nào được chốt.</div>`;
+  return hdr(`<button class="mtog" onclick="go('home')">← Trang chủ</button>`) + `<div style="${theme(ch.color)}"><div class="mpanel glow"><h2 style="font-family:var(--font-display);color:var(--acs);font-size:24px;margin:0">${esc(ch.name)}</h2><div class="mmeta">${esc(ch.date)}</div><p>${esc(ch.blurb)}</p>
+    <div class="mbar"><i style="width:${t.done / t.n * 100}%"></i></div><div style="margin-top:6px">Lượt này: <b>${t.done}/${t.n}</b> câu · đúng <b>${fmt(t.e)}</b>${t.done ? ` = <b>${fmt(t.s10)}/10</b>` : ""}</div>${hist}</div>
+    ${secs}
+    <div class="mpanel" style="margin-top:18px"><div class="mmeta">Chốt lượt = ghi điểm lượt này vào lịch sử rồi mở lượt mới (lịch sử không bị ghi đè). Câu chưa làm tính 0 điểm.</div>
+    <button class="btn btn-primary btn-block" style="margin-top:10px" onclick="finishAttempt('${ch.id}')">${armed ? "Chắc chắn? Bấm lần nữa để chốt" + (t.done < t.n ? " (còn " + (t.n - t.done) + " câu chưa làm)" : "") : "Chốt điểm lượt này"}</button></div></div>`;
+}
+
+function vItem() {
+  const ch = chOf(view.id), it = ch.items[view.i], rec = recOf(ch, it), sec = ch.sections.find(s => view.i >= s[1] && view.i < s[2]);
+  const src = it.isNew ? `<span class="mbadge ai">Đề mới · vault tự tính, máy kiểm lại</span>` : `<span class="mbadge ok">Giống đề thi thật</span>`;
+  const unitB = it.unit ? ` <span class="mbadge u">Nhớ ghi đơn vị!</span>` : "";
+  const G = GEMS[it.g];
+  const gemBox = rec.done && rec.e ? `<div class="mgemget" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">Nhận ${esc(G.name)}</b><div class="mmeta">${esc(G.why)}</div></div></div>` : `<div class="mgemget pending" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">${rec.done ? "Câu này chưa được ngọc — làm lại ở lượt sau nhé" : "Trả lời đúng → " + esc(G.name)}</b><div class="mmeta">${esc(G.why)}</div></div></div>`;
+  let body = "";
+  if (it.k === "mc") {
+    body = it.o.map((o, i) => { let cl = ""; if (rec.done) cl = i === it.c ? "right" : i === rec.pick ? "wrong" : ""; return `<button class="mopt ${cl}" ${rec.done ? "disabled" : ""} onclick="answerMC(${i})"><b>${"ABCDEF"[i]}</b>${T(o)}</button>`; }).join("");
+    if (rec.done) body += `<div class="mexpl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng — đáp án là " + "ABCDEF"[it.c] + "."}</b><br>${T(it.why)}</div>`;
+  } else {
+    const cl = rec.done ? (rec.e ? "right" : "wrong") : "";
+    const w = String(it.accept[0]).replace(/[^A-Za-z]/g, "");
+    const hint = it.sp ? `<div class="mmeta">Gợi ý: bắt đầu bằng chữ “${esc(w[0].toUpperCase())}”, có ${w.length} chữ cái.</div>` : "";
+    body = `${hint}<input type="text" id="fi" class="minput ${cl}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ đáp án" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} onkeydown="if(event.key==='Enter')answerFill()">
+      ${rec.done ? "" : `<button class="btn btn-primary btn-block" onclick="answerFill()">Kiểm tra</button>`}`;
+    if (rec.done) body += `<div class="mexpl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : rec.sepFail ? "Chưa đúng — các điểm phải cách nhau bằng DẤU PHẨY, ví dụ «D, E, C» (viết liền như một chữ thì không được)." : "Chưa đúng."}</b> Đáp án: <b>${esc(it.accept[0])}</b>${it.accept.length > 1 && it.accept.length < 8 ? " <span class='mmeta'>(cũng nhận: " + esc(it.accept.slice(1).join(" · ")) + ")</span>" : ""}<br>${T(it.why)}</div>`;
+  }
+  const last = view.i === ch.items.length - 1;
+  return hdr(`<button class="mtog" onclick="go('ch','${ch.id}')">← Danh sách</button>`) + `<div style="${theme(ch.color)}"><div class="mpanel glow">
+    <div class="mqhead"><b style="color:var(--acs)">${esc(ch.short)} · câu ${it.n}/${ch.items.length}</b><span class="mmeta">${esc(sec ? sec[0] : "")}</span></div>
+    ${it.ref ? `<div class="mmeta">${esc(it.ref)}</div>` : ""}<div style="margin-top:4px">${src}${it.rb ? ' <span class="mbadge ai">Hình vault vẽ lại từ ảnh</span>' : ""}${unitB}</div>
+    ${it.ctx ? `<div class="mctx">${T(it.ctx)}</div>` : ""}${it.ctxPre ? `<div class="mpre">${esc(it.ctxPre)}</div>` : ""}<div class="mqtxt">${T(it.q)}</div>${it.svg ? `<div class="mfig">${it.svg}</div>` : ""}${body}${gemBox}</div></div>
+    <div class="mnav" style="${theme(ch.color)}"><div class="in"><button class="btn btn-ghost" ${view.i ? "" : "disabled"} onclick="go('item','${ch.id}',${view.i - 1})">← Trước</button><button class="btn btn-primary" onclick="${last ? `go('ch','${ch.id}')` : `go('item','${ch.id}',${view.i + 1})`}">${last ? "Về danh sách" : "Câu tiếp →"}</button></div></div>`;
+}
+
+function cur() { const ch = chOf(view.id); return [ch, ch.items[view.i]]; }
+function answerMC(i) { const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return; rec.done = true; rec.pick = i; rec.e = i === it.c ? 1 : 0; Snd.play(rec.e ? "right" : "wrong"); award(it, rec); save(); render(); }
+function answerFill() {
+  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  const raw = (document.getElementById("fi").value || "").trim(); if (!raw) { toast("Gõ đáp án trước đã nhé"); return; }
+  if (it.sep && !/[A-Za-z]\s*[,;]\s*[A-Za-z]/.test(raw)) { rec.done = true; rec.val = raw; rec.e = 0; rec.sepFail = 1; Snd.play("wrong"); save(); render(); return; }   // ba điểm phải ngăn cách bằng dấu phẩy
+  const ok = it.accept.some(a => cmp(a) === cmp(raw));
+  rec.done = true; rec.val = raw; rec.e = ok ? 1 : 0; Snd.play(ok ? "right" : "wrong"); award(it, rec); save(); render();
+}
+
+function finishAttempt(id) {
+  const ch = chOf(id), c = chState(id), t = totals(ch, c.cur);
+  if (!armed) { armed = true; render(); return; }
+  const s10all = t.n ? Math.round(t.e / t.n * 1000) / 100 : 0;   // chấm trên TOÀN BỘ câu của chặng (câu chưa làm = 0)
+  const rec = { ts: Date.now(), e: Math.round(t.e * 100) / 100, max: t.n, s10: s10all, done: t.done, total: t.n, items: {} };
+  ch.items.forEach(it => { const r = c.cur.items[it.id]; rec.items[it.id] = r && r.done ? r.e : null; });
+  c.hist.push(rec); c.last = { cur: c.cur, rec }; c.cur = null; chState(id); save();
+  Snd.play(s10all >= 8 ? "level" : "done"); if (s10all >= 8) burst(innerWidth / 2, innerHeight * .3, ["#ff3fa4", "#b98cff", "#ffd166", "#fff"], 90);
+  view = { v: "res", id }; armed = false; render(true);
+}
+function vRes() {
+  const ch = chOf(view.id), c = chState(ch.id), rec = c.hist[c.hist.length - 1], old = c.last ? c.last.cur : { items: {} };
+  const rows = ch.sections.map(([name, a, b]) => { let e = 0, mx = 0; ch.items.slice(a, b).forEach(it => { mx += it.max; const r = old.items[it.id]; if (r && r.done) e += r.e; }); return `<tr><td>${esc(name)}</td><td><b>${fmt(e)}</b>/${mx}</td></tr>`; }).join("");
+  const redo = ch.items.filter(it => { const r = old.items[it.id]; return !r || !r.done || r.e < it.max; });
+  const gemsGot = {}; ch.items.forEach(it => { const r = old.items[it.id]; if (r && r.gem) gemsGot[r.gem] = (gemsGot[r.gem] || 0) + 1; });
+  return hdr() + `<div style="${theme(ch.color)}"><div class="mpanel glow"><h2 style="font-family:var(--font-display);color:var(--acs);margin:0">Lượt ${c.hist.length} — ${esc(ch.short)}</h2>
+    <div style="font-size:30px;font-weight:800;margin:6px 0">đúng ${fmt(rec.e)}/${rec.max} = <span style="color:var(--gold)">${fmt(rec.s10)}/10</span></div><div class="mmeta">Làm ${rec.done}/${rec.total} câu</div>
+    <table class="mtbl" style="margin-top:8px">${rows}</table>
+    <div class="msec">Châu Ngọc lượt này</div><div class="mgems">${Object.keys(gemsGot).map(g => `<div class="mgem" style="--gc:${GEMS[g].color}">${stone(g)}<b>${esc(GEMS[g].name)}</b><span class="mmeta">× ${gemsGot[g]}</span></div>`).join("") || '<div class="mmeta">Chưa có</div>'}</div>
+    <div class="msec">Nên làm lại / xem lại</div>${redo.length ? `<div class="mmeta">${redo.map(it => `Câu ${it.n}`).join(" · ")}</div>` : "<div>Không có — đúng hết cả chặng!</div>"}
+    <div class="mrow" style="margin-top:14px"><button class="btn btn-primary" onclick="copyAttempt('${ch.id}')">Sao chép kết quả</button><button class="btn btn-ghost" onclick="go('ch','${ch.id}')">Làm lượt mới</button><button class="btn btn-ghost" onclick="go('home')">Trang chủ</button></div></div></div>`;
+}
+
+function attemptText(ch, rec) {
+  let s = `${ch.name} — lượt ${dstr(rec.ts)}: đúng ${fmt(rec.e)}/${rec.max} = ${fmt(rec.s10)}/10 (làm ${rec.done}/${rec.total} câu)\n`;
+  ch.items.forEach(it => { const v = rec.items[it.id]; if (v === null || v === undefined) s += `  Câu ${it.n}: chưa làm\n`; else if (v < it.max) s += `  Câu ${it.n} (${it.ref || ""}): SAI — đáp án ${answerOf(it)}\n`; });
+  return s;
+}
+function gemLine() { return "Châu Ngọc tích luỹ: " + Object.keys(GEMS).map(g => GEMS[g].name + " " + (S.gems[g] || 0)).join(", ") + "\n"; }
+function copyAttempt(id) { const ch = chOf(id), c = chState(id); copyText("DAI QUAN SAT MUOI DIEM (Bool, Toan cuoi ki I) — kết quả\n" + attemptText(ch, c.hist[c.hist.length - 1]) + gemLine()); }
+function copyAll() {
+  let s = "DAI QUAN SAT MUOI DIEM (Bool, Toan cuoi ki I) — toàn bộ kết quả\n";
+  CHANGS.forEach(ch => { const c = chState(ch.id); s += `\n[${ch.name}]\n`; if (!c.hist.length) s += "  (chưa chốt lượt nào)\n"; c.hist.forEach((h, i) => { s += `Lần ${i + 1}: ` + attemptText(ch, h); }); });
+  copyText(s + "\n" + gemLine());
+}
+async function dlPrint(id) {
+  const P = PRINTS.find(p => p.id === id);
+  try {
+    const d = window.claude && window.claude.use ? await window.claude.use("downloads") : null;
+    if (!d) { toast("Máy này chưa tải được PDF — lấy bản trong Drive nhé"); return; }
+    const r = await fetch(P.file); if (!r.ok) throw new Error("fetch " + r.status);
+    const blob = await r.blob();
+    try { await d.save({ filename: P.file, data: blob }); }
+    catch (e) { if (e && e.code === "declined") { toast("Bạn đã huỷ tải"); return; } if (e && (e.code === "bad_request" || /type|data|blob/i.test(String(e.message || e)))) await d.save({ filename: P.file, data: new Uint8Array(await blob.arrayBuffer()) }); else throw e; }
+    toast("Đã tải PDF — mở file rồi in A4");
+  } catch (e) { toast("Không tải được PDF — lấy bản trong Drive nhé"); }
+}
+function copyText(txt) {
+  const fall = () => { const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} ta.remove(); toast(ok ? "Đã sao chép — dán vào chat nhé" : "Không sao chép được, hãy chụp màn hình"); };
+  try { navigator.clipboard.writeText(txt).then(() => toast("Đã sao chép — dán vào chat nhé"), fall); } catch (e) { fall(); }
+}
+render(true);
+</script>

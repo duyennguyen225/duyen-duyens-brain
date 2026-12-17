@@ -2,6 +2,8 @@
 
 Ingest 10/12/2026 (Duyên báo "`Toán/4. Cuối Kỳ 1` có up file mới nhất"). Nguồn: [snapshot](../../raw/bool/2026-12-10-math-cuoi-ky-1-de1-drive-snapshot.md). Hub: [Bool](../bool.md). Đề trước cùng khuôn: [[bool-math-giua-ky-1-ket-qua-va-game]].
 
+> **Cập nhật 17/12/2026:** Bool đã làm giấy Đề 1 (**8/10**) cùng Đề 7, 8, 10 → lỗi thật và game mới ở [[bool-math-cuoi-ky-1-bai-lam-tien-do-va-game]]. Bảng «bẫy dự đoán» dưới đây giữ nguyên làm lịch sử; các bẫy đã đúng: ghép bìa (câu 3), nhím (11) và biểu đồ túi (12); lịch qua năm, 6 giờ tối → 18 giờ, đơn vị cm, số lẻ nhỏ nhất **Bool làm đúng**.
+
 ## Nguồn
 - 1 file `Toán_Đề 1.pdf`: **Đề ôn tập Toán cuối HK1 26-27, đề số 1** của trường (12 câu, 10 điểm, 4 trang). Chưa làm, chưa chấm → **chưa có lỗi thật** của Bool.
 - Khuôn đề: 5 câu trắc nghiệm → hình (đếm tam giác, thẳng hàng, côn trùng) → đặt tính → giờ/cm → bài giải → Đ/S đường đi → biểu đồ tranh. Giống khuôn đề giữa kì (nhiều bẫy nhỏ, mỗi câu 0,5–1,5 điểm).

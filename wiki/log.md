@@ -181,3 +181,7 @@ Chép gói `dtkd` từ `AI agent/output/ban-giao/` (trừ `nguon/`) → [[tai-ch
 ## [2026-12-14] ingest | Tài chính: phương pháp chi tiêu gia đình (kt-quyen 20/9) + dữ liệu cá nhân
 
 Trang mới [[tai-chinh-kt-quyen-chi-tieu-gia-dinh]] (chỉ phương pháp). Số liệu và bài tập cá nhân ghi ở `tai-chinh-rieng/` (git bỏ qua, không chép số vào wiki).
+
+## [2026-12-17] ingest | Bool Toán cuối kì I: 12 ảnh bài làm (Đề 1, 7, 8, 10 + 2 trang lẻ) + game Đài Quan Sát Mười Điểm
+
+Duyên up folder `2CI3` (thực chất nằm trong `Bộ đề luyện/`). Ingest → [snapshot](../raw/bool/2026-12-17-math-cuoi-ky-1-bai-lam-drive-snapshot.md) + [[bool-math-cuoi-ky-1-bai-lam-tien-do-va-game]]. Điểm 8 · 9,25 · 8,25 · 9,5; lỗi: đếm thiếu (tứ giác/đoạn thẳng/loại/hoa), «mua nhiều nhất» và «cần cho để bằng nhau», thiếu «sáng»/phép tính; 2 lần nghi đổi đáp án đúng→sai. Game mới https://claude.ai/artifact/2ueyKqVQ78HjXzKp4WgATZ (8 chặng 116 câu: Đề 7, Đề 8, Đề 10 ×2, 2 phiếu lẻ, 2 LEVEL UP) + 6 PDF in (cùng nguồn `EXAMS`; PDF cũng trong Drive `Bộ đề luyện`). Mã `production/bool-math-ck1-bai-lam/` (thêm `tools/figcount.js` đếm tứ giác bằng máy). artifacts.json + Bản Đồ Game publish lại (cùng link).
