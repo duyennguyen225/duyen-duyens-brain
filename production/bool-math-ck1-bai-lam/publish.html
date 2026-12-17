@@ -104,7 +104,7 @@ const theme = c => `--ac:${c};--acs:${c}`;
 const answerOf = it => it.k === "mc" ? "ABCDEF"[it.c] + ". " + it.o[it.c] : it.accept[0];
 
 function totals(ch, cur) { let e = 0, max = 0, done = 0; ch.items.forEach(it => { max += it.max; const r = cur.items[it.id]; if (r && r.done) { e += r.e; done++; } }); return { e, max, done, n: ch.items.length, s10: max ? Math.round(e / max * 1000) / 100 : 0 }; }
-function award(it, rec) { if (rec.gem || !rec.e) return; rec.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1; Snd.play("coin"); burst(innerWidth / 2, innerHeight * .35, [GEMS[it.g].color, "#fff", "#ffd166"], 55); }
+function award(it, rec) { if (rec.gem && !rec.e) { S.gems[rec.gem] = Math.max(0, (S.gems[rec.gem] || 1) - 1); delete rec.gem; return; } if (rec.gem || !rec.e) return; rec.gem = it.g; S.gems[it.g] = (S.gems[it.g] || 0) + 1; Snd.play("coin"); burst(innerWidth / 2, innerHeight * .35, [GEMS[it.g].color, "#fff", "#ffd166"], 55); }
 function recOf(ch, it) { const c = chState(ch.id); return (c.cur.items[it.id] = c.cur.items[it.id] || {}); }
 
 function go(v, id, i) { view = { v, id, i }; armed = false; render(true); }
@@ -148,18 +148,18 @@ function vItem() {
   const src = it.isNew ? `<span class="mbadge ai">Đề mới · vault tự tính, máy kiểm lại</span>` : `<span class="mbadge ok">Giống đề thi thật</span>`;
   const unitB = it.unit ? ` <span class="mbadge u">Nhớ ghi đơn vị!</span>` : "";
   const G = GEMS[it.g];
-  const gemBox = rec.done && rec.e ? `<div class="mgemget" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">Nhận ${esc(G.name)}</b><div class="mmeta">${esc(G.why)}</div></div></div>` : `<div class="mgemget pending" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">${rec.done ? "Câu này chưa được ngọc — làm lại ở lượt sau nhé" : "Trả lời đúng → " + esc(G.name)}</b><div class="mmeta">${esc(G.why)}</div></div></div>`;
+  const gemBox = rec.done && rec.e ? `<div class="mgemget" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">Nhận ${esc(G.name)}</b><div class="mmeta">${esc(G.why)}</div></div></div>` : `<div class="mgemget pending" style="--gc:${G.color}">${stone(it.g)}<div><b style="color:${G.color}">${rec.done ? "Chưa có ngọc — sửa lại cho đúng để nhận ngọc" : "Trả lời đúng → " + esc(G.name)}</b><div class="mmeta">${esc(G.why)}</div></div></div>`;
   let body = "";
   if (it.k === "mc") {
-    body = it.o.map((o, i) => { let cl = ""; if (rec.done) cl = i === it.c ? "right" : i === rec.pick ? "wrong" : ""; return `<button class="mopt ${cl}" ${rec.done ? "disabled" : ""} onclick="answerMC(${i})"><b>${"ABCDEF"[i]}</b>${T(o)}</button>`; }).join("");
-    if (rec.done) body += `<div class="mexpl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : "Chưa đúng — đáp án là " + "ABCDEF"[it.c] + "."}</b><br>${T(it.why)}</div>`;
+    body = it.o.map((o, i) => { let cl = ""; if (rec.done) cl = rec.e ? (i === it.c ? "right" : "") : (rec.peek && i === it.c ? "right" : i === rec.pick ? "wrong" : ""); return `<button class="mopt ${cl}" onclick="answerMC(${i})"><b>${"ABCDEF"[i]}</b>${T(o)}</button>`; }).join("");
+    if (rec.done) body += feedback(it, rec, "Chưa đúng — đáp án là " + "ABCDEF"[it.c] + ".") + `<div class="mmeta">Muốn đổi? Bấm chọn đáp án khác, máy kiểm tra ngay.</div>`;
   } else {
     const cl = rec.done ? (rec.e ? "right" : "wrong") : "";
     const w = String(it.accept[0]).replace(/[^A-Za-z]/g, "");
     const hint = it.sp ? `<div class="mmeta">Gợi ý: bắt đầu bằng chữ “${esc(w[0].toUpperCase())}”, có ${w.length} chữ cái.</div>` : "";
-    body = `${hint}<input type="text" id="fi" class="minput ${cl}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ đáp án" value="${rec.val ? esc(rec.val) : ""}" ${rec.done ? "disabled" : ""} onkeydown="if(event.key==='Enter')answerFill()">
-      ${rec.done ? "" : `<button class="btn btn-primary btn-block" onclick="answerFill()">Kiểm tra</button>`}`;
-    if (rec.done) body += `<div class="mexpl ${rec.e ? "good" : "bad"}"><b>${rec.e ? "Đúng rồi!" : rec.sepFail ? "Chưa đúng — các điểm phải cách nhau bằng DẤU PHẨY, ví dụ «D, E, C» (viết liền như một chữ thì không được)." : "Chưa đúng."}</b> Đáp án: <b>${esc(it.accept[0])}</b>${it.accept.length > 1 && it.accept.length < 8 ? " <span class='mmeta'>(cũng nhận: " + esc(it.accept.slice(1).join(" · ")) + ")</span>" : ""}<br>${T(it.why)}</div>`;
+    body = `${hint}<input type="text" id="fi" class="minput ${cl}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ đáp án" value="${rec.val ? esc(rec.val) : ""}" onkeydown="if(event.key==='Enter')answerFill()">
+      <button class="btn btn-primary btn-block" onclick="answerFill()">${rec.done ? "Sửa xong — kiểm tra lại" : "Kiểm tra"}</button>`;
+    if (rec.done) body += feedback(it, rec, rec.sepFail ? "Chưa đúng — các điểm phải cách nhau bằng DẤU PHẨY, ví dụ «D, E, C» (viết liền như một chữ thì không được)." : "Chưa đúng.");
   }
   const last = view.i === ch.items.length - 1;
   return hdr(`<button class="mtog" onclick="go('ch','${ch.id}')">← Danh sách</button>`) + `<div style="${theme(ch.color)}"><div class="mpanel glow">
@@ -169,14 +169,20 @@ function vItem() {
     <div class="mnav" style="${theme(ch.color)}"><div class="in"><button class="btn btn-ghost" ${view.i ? "" : "disabled"} onclick="go('item','${ch.id}',${view.i - 1})">← Trước</button><button class="btn btn-primary" onclick="${last ? `go('ch','${ch.id}')` : `go('item','${ch.id}',${view.i + 1})`}">${last ? "Về danh sách" : "Câu tiếp →"}</button></div></div>`;
 }
 
+function feedback(it, rec, wrongMsg) {
+  if (rec.e) return `<div class="mexpl good"><b>Đúng rồi!</b>${rec.peek ? ' <span class="mmeta">(đã xem đáp án nên không tính điểm câu này)</span>' : ""}${it.k === "fill" && it.accept.length > 1 && it.accept.length < 8 ? " <span class='mmeta'>(cũng nhận: " + esc(it.accept.slice(1).join(" · ")) + ")</span>" : ""}<br>${T(it.why)}</div>`;
+  if (rec.peek) return `<div class="mexpl bad"><b>${esc(wrongMsg)}</b>${it.k === "fill" ? " Đáp án: <b>" + esc(it.accept[0]) + "</b>" : ""} <span class="mmeta">(đã xem đáp án nên câu này không tính điểm)</span><br>${T(it.why)}</div>`;
+  return `<div class="mexpl bad"><b>${rec.sepFail ? esc(wrongMsg) : "Chưa đúng — xem lại đề rồi sửa đáp án nhé."}</b><div class="mrow" style="margin-top:8px"><button class="btn btn-ghost" onclick="peekAns()">Xem đáp án &amp; lời giải (câu này sẽ không tính điểm)</button></div></div>`;
+}
+function peekAns() { const [ch, it] = cur(), rec = recOf(ch, it); rec.peek = 1; if (rec.done) { rec.e = 0; award(it, rec); } save(); render(); }
 function cur() { const ch = chOf(view.id); return [ch, ch.items[view.i]]; }
-function answerMC(i) { const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return; rec.done = true; rec.pick = i; rec.e = i === it.c ? 1 : 0; Snd.play(rec.e ? "right" : "wrong"); award(it, rec); save(); render(); }
+function answerMC(i) { const [ch, it] = cur(), rec = recOf(ch, it); rec.tries = (rec.tries || 0) + 1; rec.done = true; rec.pick = i; rec.e = i === it.c && !rec.peek ? 1 : 0; Snd.play(rec.e ? "right" : "wrong"); award(it, rec); save(); render(); }
 function answerFill() {
-  const [ch, it] = cur(), rec = recOf(ch, it); if (rec.done) return;
+  const [ch, it] = cur(), rec = recOf(ch, it);
   const raw = (document.getElementById("fi").value || "").trim(); if (!raw) { toast("Gõ đáp án trước đã nhé"); return; }
-  if (it.sep && !/[A-Za-z]\s*[,;]\s*[A-Za-z]/.test(raw)) { rec.done = true; rec.val = raw; rec.e = 0; rec.sepFail = 1; Snd.play("wrong"); save(); render(); return; }   // ba điểm phải ngăn cách bằng dấu phẩy
+  if (it.sep && !/[A-Za-z]\s*[,;]\s*[A-Za-z]/.test(raw)) { rec.tries = (rec.tries || 0) + 1; rec.done = true; rec.val = raw; rec.e = 0; rec.sepFail = 1; award(it, rec); Snd.play("wrong"); save(); render(); return; }   // ba điểm phải ngăn cách bằng dấu phẩy
   const ok = it.accept.some(a => cmp(a) === cmp(raw));
-  rec.done = true; rec.val = raw; rec.e = ok ? 1 : 0; Snd.play(ok ? "right" : "wrong"); award(it, rec); save(); render();
+  rec.tries = (rec.tries || 0) + 1; rec.sepFail = 0; rec.done = true; rec.val = raw; rec.e = ok && !rec.peek ? 1 : 0; Snd.play(ok ? "right" : "wrong"); award(it, rec); save(); render();
 }
 
 function finishAttempt(id) {

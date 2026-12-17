@@ -49,14 +49,25 @@ const PRINTS_N = t => t.split(' | ').filter(x => /:application\/pdf$/.test(x) &&
         if(it.k==='mc'){answerMC(i%2?it.c:(it.c+1)%it.o.length);nMC++;}
         else{document.getElementById('fi').value=i%2?it.accept[0]:'zzz';answerFill();nF++;}
         const nxt2=[...document.querySelectorAll('.mnav .btn')].pop(); if(nxt2.disabled)navLocked++;
-        const before=JSON.stringify(chState(ch.id).cur.items[it.id]); if(it.k==='mc')answerMC(it.c);
-        if(JSON.stringify(chState(ch.id).cur.items[it.id])!==before) throw new Error('đổi đáp án sau khi đã trả lời '+it.id);
       });
       const t=totals(ch,chState(ch.id).cur), g1=Object.values(S.gems).reduce((a,b)=>a+b,0);
       return JSON.stringify({nMC,nF,navLocked,done:t.done,n:t.n,e:t.e,s10:t.s10,gemsGained:g1-g0});})()`);
     const o = JSON.parse(info); out.push('chặng ' + cid + ' ' + info);
     ok(cid + ': Next không khoá, ghi đủ câu, ngọc = số câu đúng', o.navLocked === 0 && o.done === o.n && o.gemsGained === o.e);
   }
+  // sửa lại đáp án từng câu: sai → đúng nhận ngọc; đúng → sai thu hồi ngọc; xem đáp án → không tính điểm
+  await load(); await ev('localStorage.clear()'); await load();
+  const ed = await ev(`(()=>{const o={};const ch=chOf('c1');const i=ch.items.findIndex(x=>x.k==='mc');const it=ch.items[i];const g=()=>Object.values(S.gems).reduce((a,b)=>a+b,0);
+    view={v:'item',id:'c1',i};render();const wrong=(it.c+1)%it.o.length;
+    answerMC(wrong);o.s1=chState('c1').cur.items[it.id].e;o.noAnsLeak=!document.querySelector('.mexpl').textContent.includes(it.why);o.optsClickable=![...document.querySelectorAll('.mopt')].some(b=>b.disabled);
+    answerMC(it.c);o.s2=chState('c1').cur.items[it.id].e;o.g2=g();
+    answerMC(wrong);o.s3=chState('c1').cur.items[it.id].e;o.g3=g();
+    peekAns();answerMC(it.c);o.s4=chState('c1').cur.items[it.id].e;o.g4=g();
+    const fi=ch.items.findIndex(x=>x.k==='fill');const f=ch.items[fi];view={v:'item',id:'c1',i:fi};render();
+    document.getElementById('fi').value='zzz';answerFill();o.f1=chState('c1').cur.items[f.id].e;o.inputOn=!document.getElementById('fi').disabled;
+    document.getElementById('fi').value=f.accept[0];answerFill();o.f2=chState('c1').cur.items[f.id].e;return JSON.stringify(o)})()`);
+  out.push('sửa đáp án ' + ed); const E = JSON.parse(ed);
+  ok('sửa lại đáp án từng câu (mc + fill), ngọc theo kết quả mới nhất, xem đáp án = không điểm, không lộ lời giải khi sai', E.s1 === 0 && E.noAnsLeak && E.optsClickable && E.s2 === 1 && E.g2 === 1 && E.s3 === 0 && E.g3 === 0 && E.s4 === 0 && E.g4 === 0 && E.f1 === 0 && E.inputOn && E.f2 === 1);
   // chốt lượt + lịch sử không ghi đè + reload
   await ev(`(()=>{view={v:'ch',id:'c1'};render();finishAttempt('c1');finishAttempt('c1');})()`);
   const h1 = await ev(`chState('c1').hist.length`);

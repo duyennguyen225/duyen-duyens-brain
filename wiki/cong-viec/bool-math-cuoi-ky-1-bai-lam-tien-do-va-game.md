@@ -26,6 +26,9 @@ Trung bình 4 đề: 8,75/10. Tất cả lỗi đều là **lỗi nhỏ, lặp l
 - **6 nút tải PDF** trong game (A4): Đề 7, Đề 8, Đề 10, Phiếu lẻ A+B, LEVEL UP 1+2, Đáp án cho mẹ. PDF thật sinh bằng Chrome headless từ cùng nguồn `EXAMS` với game; nút dùng capability `downloads` (người ngoài tổ chức/không có capability sẽ không tải được → PDF cùng tên nằm sẵn trong Drive `Bool/2CI3/Toán/4. Cuối Kỳ 1/Bộ đề luyện/`).
 - Hình giống phiếu: đồng hồ kim, lịch (tháng 1/2020, tháng 12/2026), túi cam, ốc sên, đường kiến, bảng CLB, bánh ngọt, bi bậc thang… **vault vẽ lại** bằng SVG; câu nào hình được dựng theo đáp án cô chấm (không đọc được nét vẽ) có nhãn «Hình vault vẽ lại từ ảnh» ngay trong game.
 
+## Cách làm bài trong game (Duyên yêu cầu sửa 17/12)
+Mỗi câu **sửa được đáp án và máy kiểm tra ngay** (không khoá sau lần đầu, không đợi cuối chặng). Câu sai chỉ báo «chưa đúng», chưa lộ đáp án; Bool sửa lại tới khi đúng thì nhận ngọc (sửa đúng→sai thì thu hồi ngọc). Nút «Xem đáp án & lời giải» hiện ra khi sai; đã xem thì câu đó **không tính điểm**. Điểm chặng tính theo đáp án cuối cùng của từng câu. Thay quy tắc cũ «không đổi đáp án sau khi trả lời» trong real-test.
+
 ## Kiểm máy (đã chạy)
 `tools/check-data.js` "khớp 100%": đếm tam giác/**tứ giác**/đoạn thẳng từ toạ độ (`tools/figcount.js`, mọi giao điểm đều có tên), thẳng hàng, bông hoa (tổng cánh = nhụy), mua nhiều nhất (duyệt mọi cách chia gói), loài, bảng CLB, biểu đồ bánh, thứ ngày (Date), phép tính; mỗi lỗi thật ≥2–3 câu Level Up. `tools/real-test.js 400`: 46 mục OK (mọi accept đúng, HOA/chấm, sai, thiếu đơn vị = sai, Next không khoá, ngọc = số câu đúng, lịch sử không ghi đè, reload, không tràn ngang, 12 màn hình có hình, 6 PDF fetch được, không lỗi JS); đã xem ảnh chụp.
 
