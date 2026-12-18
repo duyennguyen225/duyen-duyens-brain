@@ -194,3 +194,6 @@ Duyên yêu cầu (lớp Học chắc, buổi 2). Nạp 4 tài liệu (Tầm nh�
 
 Duyên chốt phương án chuyển. Chuyển `raw/giai-ma-gen/`, `wiki/gen.md` và 11 trang `wiki/khai-niem/gen-*.md` vào `rieng-tu/` (cùng cấu trúc), thêm `rieng-tu/` vào `.gitignore`, bỏ khỏi chỉ mục git, sửa link ở bit/bool/ban-giao/index/CLAUDE.md. Không chuyển `raw/tai-chinh/` (kiến thức đã học) và ảnh bài làm của Bit, Bool. Duyên chốt giá trị cốt lõi thứ 5 là **Tĩnh Lặng** (thay Thông Thái/Hợp Nhất) và ngân sách nội dung "500M/tháng" là mục tiêu; cập nhật các trang `nhan-hieu-*`. Lịch sử git cũ vẫn chứa các tệp gen (repo private theo Duyên).
 
+
+## [2026-12-18] production | Lịch đăng Facebook 3 bài/ngày (22–28/12) + skill lich-dang-facebook-3-bai
+Duyên chốt: chỉ đăng trang cá nhân Nhat Duyen Nguyen (fanpage Siêu thị chỉ tham khảo); 06:30 Nhân hiệu, 12:15 Sản phẩm, 20:30 Mẹ Bit Bool. Ra `production/facebook/lich-dang-facebook-3-bai-ngay_2026-12-22.xlsx` (21 bài nháp, khung 30 ngày, phân tích 6 phương án tự động hoá, khuyến nghị B). Skill mới `.claude/skills/lich-dang-facebook-3-bai/`. Lịch chạy tuần: đề xuất, chưa tạo.

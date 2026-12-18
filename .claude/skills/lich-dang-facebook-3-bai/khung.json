@@ -1,0 +1,199 @@
+{
+ "huong_dan": [
+  [
+   "File này là gì",
+   "Lịch đăng 3 bài/ngày lên Facebook cá nhân Nhat Duyen Nguyen, 7 ngày 22–28/12/2026, kèm nội dung nháp đầy đủ. Claude soạn, Duyên duyệt rồi mới đăng."
+  ],
+  [
+   "3 khung giờ × 3 vai",
+   "06:30 Nhân hiệu (Gen, năng lượng, AI, Global) · 12:15 Sản phẩm Siêu thị (how-to, chuyện người làm) · 20:30 Mẹ Bit Bool (story thật, kết nối)"
+  ],
+  [
+   "Cách duyệt",
+   "Đọc cột 'Nội dung nháp', điền chỗ [Duyên điền: ...] bằng chuyện thật, sửa thoải mái, rồi đổi cột 'Trạng thái' sang 'Đã duyệt'."
+  ],
+  [
+   "Trạng thái",
+   "Nháp → Duyên sửa → Đã duyệt → Đã hẹn giờ → Đã đăng"
+  ],
+  [
+   "Link sản phẩm",
+   "Không để link trong thân bài (Facebook giảm hiển thị). Đăng xong, dán link trang CTV https://sieuthivietwise.vn/2/ vào bình luận đầu."
+  ],
+  [
+   "Giọng",
+   "Theo Brand Voice DNA trong 2nd brain: mình – bạn, kể thật, hỏi gợi mở, không FOMO, không nói như chuyên gia y khoa."
+  ],
+  [
+   "Nguồn đã dùng",
+   "2nd brain: wiki/nhan-hieu.md, wiki/quy-trinh/nhan-hieu-brand-voice-dna.md, wiki/cong-viec/nhan-hieu-tru-cot-noi-dung-gen-root.md, wiki/khai-niem/nhan-hieu-hanh-trinh-va-chat-lieu-story.md · Repo Siêu thị: skill giong-van-sieu-thi, hồ sơ wiki/san-pham-*.md · Trang CTV sieuthivietwise.vn/2/ (đọc 18/12/2026)"
+  ],
+  [
+   "Fanpage Siêu thị",
+   "Chỉ để tham khảo, không đăng lên đó."
+  ]
+ ],
+ "khung_30_ngay": [
+  [
+   "Tuần 1 (22–28/12)",
+   "Bắt đầu: kỷ luật 5h sáng, kỹ sư cầu nối, AI, Gen là khuynh hướng, biết ơn cuối năm",
+   "Umikai, Mười Quý, Set Noel, Gạo Rươi, Coboté, Tinh Hoa Vị",
+   "Game ôn bài, Bool đếm thiếu, Noel, tiếng Anh, câu hỏi trước khi ngủ, 30 giờ gia đình"
+  ],
+  [
+   "Tuần 2 (29/12–4/1)",
+   "Nhìn lại 2026, mục tiêu 2027 (3 nguồn thu, 2 nước, sách), một ngày của 'doanh nghiệp 1 người'",
+   "Ưu đãi tháng, Gói dịch chuyển tiêu dùng, đồ Mẹ & bé, tinh dầu Mộc Hương",
+   "Con đặt mục tiêu năm mới, lịch nghỉ Tết dương, ông bà nội ngoại"
+  ],
+  [
+   "Tuần 3 (5–11/1)",
+   "Gen + cách làm việc của mẹ, AI cho mẹ hiện đại (1 việc/tuần), tiếng Nhật và BrSE thành khoá học",
+   "Lá Mori, Fuwa, Hoa Bản, thực phẩm & đồ uống",
+   "Con học bằng game, Global Kid, homeschooling từng bước"
+  ],
+  [
+   "Tuần 4 (12–18/1)",
+   "Gương Thần, Tĩnh Lặng, cộng đồng mẹ, mời workshop 'Gen + AI cho mẹ hiện đại' (CTA rõ, Format B)",
+   "Chuẩn bị quà Tết: set quà, gạo, mắm, mật ong",
+   "Con chuẩn bị Tết, việc nhà cùng con, câu hỏi trước khi ngủ"
+  ]
+ ],
+ "tu_dong_hoa_tieu_chi": [
+  "Phương án",
+  "Cách chạy",
+  "Máy làm gì",
+  "Duyên làm gì",
+  "Tự động",
+  "Giờ Duyên/tuần (ước)",
+  "Chi phí",
+  "Rủi ro",
+  "Khó dựng",
+  "Hợp hiến chương",
+  "Đề xuất"
+ ],
+ "tu_dong_hoa": [
+  [
+   "A. Làm tay + Claude soạn trong phiên",
+   "Mỗi tuần Duyên mở phiên, nhờ Claude soạn 21 bài, tự đăng tay đúng giờ",
+   "Soạn nháp",
+   "Mở phiên, duyệt, đăng tay 21 lần",
+   "~30%",
+   "4–5 giờ",
+   "0đ (gói Claude sẵn có)",
+   "Thấp; dễ quên giờ đăng",
+   "Không cần dựng",
+   "Có",
+   "Chỉ dùng tuần đầu"
+  ],
+  [
+   "B. Lịch chạy soạn tuần + Duyên hẹn giờ trên app Facebook",
+   "Tối CN, lịch chạy Claude tự soạn 21 bài tuần sau vào file Excel/Google Sheet trong 2nd brain, nhắn Duyên. Duyên duyệt rồi hẹn giờ trên app Facebook điện thoại (trang cá nhân bật Chế độ chuyên nghiệp có nút Lên lịch)",
+   "Soạn, đối chiếu sản phẩm/giá, nhắc duyệt",
+   "Duyệt + điền chuyện thật, hẹn giờ 21 bài một lần (~1 giờ)",
+   "~70%",
+   "2–2,5 giờ",
+   "0đ",
+   "Thấp; hẹn giờ trên app chỉ có ở điện thoại, sửa bài đã hẹn phải xoá tạo lại",
+   "Thấp (1 skill + 1 lịch chạy)",
+   "Có: Duyên duyệt trước mỗi bài",
+   "KHUYẾN NGHỊ bắt đầu"
+  ],
+  [
+   "C. Như B + Claude bấm hẹn giờ giúp qua trình duyệt trên máy",
+   "Sau khi Duyên đổi trạng thái 'Đã duyệt', Claude dùng trình duyệt trong app Claude trên máy Duyên để dán bài và hẹn giờ",
+   "Soạn + điền bài vào Facebook",
+   "Duyệt, xem lại bài đã hẹn",
+   "~85%",
+   "1,5 giờ",
+   "0đ",
+   "Trung bình: hẹn giờ trên web cho trang cá nhân chưa kiểm chứng; Facebook có thể nghi tài khoản bị tự động hoá; cần máy mở",
+   "Trung bình",
+   "Có nếu Duyên duyệt từng bài trước",
+   "Thử sau 2 tuần chạy B ổn"
+  ],
+  [
+   "D. Công cụ lên lịch bên thứ 3 (SocialBee, OneUp, RecurPost)",
+   "Lên lịch trên web; tới giờ app điện thoại nhắc, Duyên bấm đăng",
+   "Nhắc giờ, chép sẵn chữ và ảnh",
+   "Bấm đăng 21 lần/tuần",
+   "~50%",
+   "3 giờ",
+   "Khoảng 15–30 USD/tháng (chưa kiểm giá)",
+   "Thấp; vẫn phải bấm tay vì Meta không cho tự đăng trang cá nhân",
+   "Thấp",
+   "Có",
+   "Không cần nếu đã dùng B"
+  ],
+  [
+   "E. Lập Fanpage nhân hiệu 'Duyên Nguyễn' + tự đăng hoàn toàn",
+   "Bài đã duyệt trong Google Sheet → Make/n8n → Meta Graph API tự đăng đúng giờ lên Fanpage; trang cá nhân chỉ chia sẻ lại",
+   "Soạn, đăng, ghi link bài đã đăng",
+   "Duyệt trong Sheet (~1 giờ)",
+   "~95%",
+   "1 giờ",
+   "Make miễn phí–9 USD/tháng; n8n tự chạy 0đ",
+   "Trung bình: phải xây lại người theo dõi trên Fanpage; trang cá nhân không được tự đăng",
+   "Cao (app Meta, token, kịch bản)",
+   "Có nếu chỉ đăng bài 'Đã duyệt'",
+   "Duyên quyết vì đổi chiến lược kênh"
+  ],
+  [
+   "F. Bot tự đăng nhập Facebook cá nhân",
+   "Script đăng nhập tài khoản cá nhân và tự bấm đăng",
+   "Tất cả",
+   "Không",
+   "100%",
+   "0,5 giờ",
+   "0đ",
+   "CAO: trái điều khoản Facebook, dễ khoá nick; phải lưu mật khẩu",
+   "Trung bình",
+   "Không (vi phạm nguyên tắc mật khẩu)",
+   "KHÔNG làm"
+  ]
+ ],
+ "tu_dong_hoa_ghi_chu": [
+  "Sự thật nền: từ 01/08/2018 Meta bỏ quyền publish_actions nên không công cụ nào được tự đăng lên trang cá nhân; chỉ Fanpage tự đăng được qua API. Nguồn: developers.facebook.com/blog/post/2018/07/31/platform-update-publish-permission/ ; loomly.com/blog/facebook-profiles-publishing",
+  "Trang cá nhân bật Chế độ chuyên nghiệp hẹn giờ được trên app điện thoại (Bạn đang nghĩ gì → Tiếp → Tuỳ chọn lên lịch). Nguồn: meta.com/help/subscriptions/1978812524283985/ (trang trợ giúp Meta, đọc 18/12/2026)",
+  "Công cụ bên thứ 3 với trang cá nhân chỉ nhắc qua điện thoại, không tự đăng. Nguồn: help.socialbee.com (bài 'How to schedule posts on a Facebook personal account')",
+  "Giờ Duyên/tuần là ước lượng của Claude, chưa đo thật; đo sau 2 tuần chạy."
+ ],
+ "skill_lich": [
+  [
+   "Skill (cách làm)",
+   "lich-dang-facebook-3-bai",
+   "DUYEN'S BRAIN/.claude/skills/lich-dang-facebook-3-bai/SKILL.md",
+   "Quy trình soạn 21 bài/tuần: đọc nhân hiệu → chọn sản phẩm từ trang CTV + hồ sơ → viết theo 3 giờ × 3 vai → soát luật → xuất Excel → chờ Duyên duyệt. Gọi bằng câu: 'soạn lịch đăng Facebook tuần sau'."
+  ],
+  [
+   "Cấu hình kênh",
+   "cau-hinh.json",
+   "DUYEN'S BRAIN/.claude/skills/lich-dang-facebook-3-bai/cau-hinh.json",
+   "Tên kênh, 3 giờ đăng, 3 vai, link CTV, hashtag ký tên. Đổi file này là đổi kênh/giờ, không sửa SKILL.md."
+  ],
+  [
+   "Công cụ xuất Excel",
+   "tao-lich-dang-fb.py",
+   "DUYEN'S BRAIN/.claude/skills/lich-dang-facebook-3-bai/tao-lich-dang-fb.py",
+   "Đọc file bài đăng JSON + khung.json, xuất file Excel này. Chạy: python tao-lich-dang-fb.py <bai-dang.json> <khung.json> <file.xlsx>"
+  ],
+  [
+   "Dữ liệu từng tuần",
+   "bai-dang-<ngày bắt đầu>.json",
+   "DUYEN'S BRAIN/production/facebook/",
+   "Nội dung 21 bài của tuần. Excel cùng tên nằm cạnh."
+  ],
+  [
+   "Lịch chạy (đề xuất, CHƯA tạo)",
+   "Soạn lịch đăng FB tuần",
+   "Lịch chạy Claude trên đám mây (claude.ai/code, mục Scheduled)",
+   "Chủ nhật 20:00 giờ VN: chạy skill cho tuần sau, nhắn Duyên link file để duyệt. Chỉ tạo khi Duyên đồng ý."
+  ],
+  [
+   "Cách nhân bản",
+   "Kênh khác / người khác",
+   "Chép cả thư mục lich-dang-facebook-3-bai sang .claude/skills/ của kho mới",
+   "1) Chép thư mục, đổi tên (ví dụ lich-dang-facebook-anh-thanh). 2) Sửa cau-hinh.json: tên kênh, giờ, vai, link CTV. 3) Trỏ phần 'Đọc nhân hiệu' sang trang Brand Voice của người đó. 4) Tạo lịch chạy mới tên riêng. Không cần sửa code."
+  ]
+ ]
+}

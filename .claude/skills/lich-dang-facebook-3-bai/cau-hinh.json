@@ -1,0 +1,14 @@
+{
+  "kenh": "Facebook cá nhân Nhat Duyen Nguyen",
+  "link_kenh": "https://www.facebook.com/share/1CYQUB9pUu/",
+  "tham_khao_khong_dang": ["Fanpage Siêu thị Vietwise"],
+  "link_ctv": "https://sieuthivietwise.vn/2/",
+  "khung": [
+    {"gio": "06:30", "vai": "Nhân hiệu", "noi_dung": "Gen + năng lượng, AI, Global, BrSE/tiếng Nhật, Gương Thần"},
+    {"gio": "12:15", "vai": "Sản phẩm", "noi_dung": "Sản phẩm Siêu thị Vietwise: how-to + chuyện người làm, 6 Wins"},
+    {"gio": "20:30", "vai": "Mẹ Bit Bool", "noi_dung": "Đồng hành con, Global Kid, học bằng game/AI, gia đình"}
+  ],
+  "so_ngay": 7,
+  "hashtag_ky_ten": "#DuyenNoiThiet",
+  "manifesto_moi_tuan": 1
+}
