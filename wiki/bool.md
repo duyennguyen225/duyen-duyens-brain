@@ -120,4 +120,4 @@ Quy trình đúc/vá kit này đã đóng gói thành skill
 - [bool-science-tuan-11-tien-do-va-game.md](cong-viec/bool-science-tuan-11-tien-do-va-game.md) — Science tuần 11 (18/11): ôn Unit 2 Forces (chưa chấm), game **Rocket Launch Pad** (8 chặng, 133 câu).
 - [bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9.md](khai-niem/bool-science-keeping-healthy-teeth-kien-thuc-tuan-8-9.md) — Kiến thức chuẩn 4.4 + 4.5: tháp thức ăn, ốm đau/giữ sạch, 3 loại răng, danh sách từ vựng HK1.
 - [bool-math-phep-chia-tien-viet-thoi-gian-kien-thuc-tuan-5-8.md](khai-niem/bool-math-phep-chia-tien-viet-thoi-gian-kien-thuc-tuan-5-8.md) — Toán lớp 2 tuần 5–8: phép chia, thứ tự phép tính, tiền Việt Nam (100–1000 đồng), thời gian/lịch, cộng trừ.
-- [gen-bool.md](khai-niem/gen-bool.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bool](../bool.md).
+- gen-bool.md (riêng tư, `rieng-tu/`) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bool](../bool.md).

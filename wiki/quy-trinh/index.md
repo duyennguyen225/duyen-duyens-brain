@@ -16,3 +16,4 @@ Các bước, quy trình vận hành, checklist, cách làm (how-to) dùng chung
 - [jf-nc2027-bo-ho-so-ung-tuyen.md](jf-nc2027-bo-ho-so-ung-tuyen.md) — Checklist 6 thành phần hồ sơ JF NC2027: từng mẫu điền gì, 4 đề luận, bài tự kiểm tra trình độ. Xem thêm: [hub JF](../jf.md).
 - [xoa-chu-viet-tay-tren-phieu-de-in.md](xoa-chu-viet-tay-tren-phieu-de-in.md) — Xoá chữ viết tay trên ảnh phiếu bài, ghép PDF để in (Gemini / script / ghép thẳng).
 - [tai-chinh-kt-quyen-6-bai-tap.md](tai-chinh-kt-quyen-6-bai-tap.md) — 📚 KT tài chính (chị Quyên, 30/11): 6 bài tập dòng tiền, bảng trống. Xem thêm: [hub Tài chính](../tai-chinh.md).
+- [nhan-hieu-brand-voice-dna.md](nhan-hieu-brand-voice-dna.md) — **Nhân hiệu**: giọng, xưng hô, cấu trúc bài A/B, CTA, thuật ngữ riêng. Đọc trước khi soạn nội dung mang tên Duyên. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).

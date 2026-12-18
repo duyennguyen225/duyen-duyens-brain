@@ -8,3 +8,4 @@ Thông tin sản phẩm/dịch vụ, tính năng, thông số, so sánh dùng ch
 - [bit-tai-nguyen-luyen-thi-up-english.md](bit-tai-nguyen-luyen-thi-up-english.md) — Đề luyện online + bài tập bổ trợ ngữ pháp đi kèm khoá Up English. Xem thêm: [hub Bit](../bit.md).
 - [jf-nc2027-5-chuong-trinh.md](jf-nc2027-5-chuong-trinh.md) — Input → Output 5 chương trình tập huấn GV tiếng Nhật của Japan Foundation năm 2027 (BT/JT/MT/FN-M/FN-J): điều kiện, quyền lợi, tỷ lệ đỗ. Hạn nộp 1/12/2026. Xem thêm: [hub JF](../jf.md).
 - [so-san-pham-theo-phien.md](so-san-pham-theo-phien.md) — **Sổ sản phẩm theo phiên**: danh sách skill + chức năng, sản phẩm mỗi phiên (Artifact, Sheet, PDF, script).
+- [nhan-hieu-dinh-vi-doanh-nghiep-san-pham.md](nhan-hieu-dinh-vi-doanh-nghiep-san-pham.md) — **Nhân hiệu**: vai trò, khách mục tiêu, điểm khác biệt, offer lõi, số liệu theo dõi. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).

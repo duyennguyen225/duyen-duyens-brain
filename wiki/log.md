@@ -185,3 +185,12 @@ Trang mới [[tai-chinh-kt-quyen-chi-tieu-gia-dinh]] (chỉ phương pháp). S�
 ## [2026-12-17] ingest | Bool Toán cuối kì I: 12 ảnh bài làm (Đề 1, 7, 8, 10 + 2 trang lẻ) + game Đài Quan Sát Mười Điểm
 
 Duyên up folder `2CI3` (thực chất nằm trong `Bộ đề luyện/`). Ingest → [snapshot](../raw/bool/2026-12-17-math-cuoi-ky-1-bai-lam-drive-snapshot.md) + [[bool-math-cuoi-ky-1-bai-lam-tien-do-va-game]]. Điểm 8 · 9,25 · 8,25 · 9,5; lỗi: đếm thiếu (tứ giác/đoạn thẳng/loại/hoa), «mua nhiều nhất» và «cần cho để bằng nhau», thiếu «sáng»/phép tính; 2 lần nghi đổi đáp án đúng→sai. Game mới https://claude.ai/artifact/2ueyKqVQ78HjXzKp4WgATZ (8 chặng 116 câu: Đề 7, Đề 8, Đề 10 ×2, 2 phiếu lẻ, 2 LEVEL UP) + 6 PDF in (cùng nguồn `EXAMS`; PDF cũng trong Drive `Bộ đề luyện`). Mã `production/bool-math-ck1-bai-lam/` (thêm `tools/figcount.js` đếm tứ giác bằng máy). artifacts.json + Bản Đồ Game publish lại (cùng link).
+
+## [2026-12-18] ingest | Nhân hiệu của Duyên (thư mục Drive "Nhân hiệu") + gộp hiến chương lớp Học chắc vào CLAUDE.md gốc
+
+Duyên yêu cầu (lớp Học chắc, buổi 2). Nạp 4 tài liệu (Tầm nhìn–Sứ mệnh–Giá trị; Brand Voice DNA; Doanh nghiệp–Sản phẩm; Trụ cột nội dung + 20 câu hỏi) thành snapshot trong `raw/nhan-hieu/`, cộng bản ghi kênh mạng xã hội; **tài liệu "Hành trình cuộc đời" chỉ lưu con trỏ** (nhiều chuyện riêng tư, không chép vào vault vì vault có remote GitHub). Tạo hub [[nhan-hieu]] + 5 trang `nhan-hieu-*`. Ghi mâu thuẫn "Thông Thái"/"Hợp Nhất" và ô ngân sách "500M/tháng" chưa kiểm chứng, chờ Duyên chốt. Gộp hiến chương cá nhân (bản lớp Học chắc, PR #3 repo tro-ly-family-wellness) vào đầu CLAUDE.md gốc, thêm luật số 1: mọi việc tham chiếu 2nd brain. Chưa đọc nội dung Facebook/YouTube (Duyên sẽ yêu cầu khi cần).
+
+## [2026-12-18] lint | Chuyển dữ liệu gen vào rieng-tu/ (chỉ ở máy) + chốt giá trị cốt lõi
+
+Duyên chốt phương án chuyển. Chuyển `raw/giai-ma-gen/`, `wiki/gen.md` và 11 trang `wiki/khai-niem/gen-*.md` vào `rieng-tu/` (cùng cấu trúc), thêm `rieng-tu/` vào `.gitignore`, bỏ khỏi chỉ mục git, sửa link ở bit/bool/ban-giao/index/CLAUDE.md. Không chuyển `raw/tai-chinh/` (kiến thức đã học) và ảnh bài làm của Bit, Bool. Duyên chốt giá trị cốt lõi thứ 5 là **Tĩnh Lặng** (thay Thông Thái/Hợp Nhất) và ngân sách nội dung "500M/tháng" là mục tiêu; cập nhật các trang `nhan-hieu-*`. Lịch sử git cũ vẫn chứa các tệp gen (repo private theo Duyên).
+

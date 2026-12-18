@@ -93,7 +93,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-danh-tu-dem-duoc-khong-dem-duoc.md](khai-niem/bit-danh-tu-dem-duoc-khong-dem-duoc.md) — Danh từ đếm được/không, đơn vị đếm, same noun–different meaning, noun + noun; đáp án SGK trang 88.
 - [bit-up-english-day16-notes-23-muc.md](khai-niem/bit-up-english-day16-notes-23-muc.md) — 23 cụm/từ notes Day 16: phiên âm, nghĩa, ví dụ, trọng âm, liên hệ phiếu BTVN.
 - [bit-up-english-day15-btvn-2-de-thi-thu-dap-an.md](khai-niem/bit-up-english-day15-btvn-2-de-thi-thu-dap-an.md) — BTVN Day 15: Test 1 UMS + Test 2 NKSP, khoá chính thức của cô, điểm ngữ pháp từng câu.
-- [gen-bit.md](khai-niem/gen-bit.md) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bit](../bit.md).
+- gen-bit.md (riêng tư, `rieng-tu/`) — Hồ sơ giải mã gen: các gen đáng chú ý + khuyến nghị lối sống theo độ tuổi (nguồn coaching tiêu dùng, không phải xét nghiệm lâm sàng). Xem thêm: [hub Bit](../bit.md).
 - [bit-dgnl-anh-phan-tich-va-kho-cau-hoi.md](khai-niem/bit-dgnl-anh-phan-tich-va-kho-cau-hoi.md) — ĐGNL Anh: phân tích đề năm ngoái, điểm nổi bật theo dạng, 8 chủ đề thời đại + câu hỏi làm sâu + keyword, thẻ memo (15/10).
 - [bit-dgnl-van-tieu-chi-va-kho-cau-hoi.md](khai-niem/bit-dgnl-van-tieu-chi-va-kho-cau-hoi.md) — ĐGNL Văn: mục tiêu/tiêu chí [SL], cách làm nổi bật 30', 7 chủ đề góc Việt Nam + câu hỏi, thẻ memo (15/10).
 - [bit-dgnl-toan-tieu-chi-va-kho-cau-hoi.md](khai-niem/bit-dgnl-toan-tieu-chi-va-kho-cau-hoi.md) — ĐGNL Toán: tiêu chí [SL] theo Riverdale, lỗi bất cẩn, chuyên đề × mức Bit, 12 bài luyện có đáp án, thẻ memo (15/10).

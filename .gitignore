@@ -13,3 +13,6 @@ __pycache__/
 
 # Số liệu tài chính cá nhân của Duyên — chỉ giữ trên máy, không đẩy lên GitHub
 tai-chinh-rieng/
+
+# Thư mục riêng tư của Duyên: chỉ ở máy, không đẩy lên GitHub (gen, sức khoẻ, khách hàng, tài chính cá nhân)
+rieng-tu/

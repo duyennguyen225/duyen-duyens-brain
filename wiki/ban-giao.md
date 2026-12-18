@@ -19,6 +19,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 | Ngày | Việc chính | Commit |
 |---|---|---|
+| 18/12/2026 (Nhân hiệu + hiến chương) | **Nạp thư mục Drive "Nhân hiệu" + gộp hiến chương**: hub [[nhan-hieu]] (Brand Voice DNA, tầm nhìn–sứ mệnh–giá trị, định vị doanh nghiệp, trụ cột nội dung Gen Root, chất liệu story); nguồn `raw/nhan-hieu/` (Hành trình cuộc đời chỉ lưu con trỏ vì riêng tư). CLAUDE.md gốc có thêm **Hiến chương cá nhân** + luật số 1 "mọi việc tham chiếu 2nd brain"; bản đồng bộ ở repo `tro-ly-family-wellness` PR #3 (chờ Duyên merge). **Đã chốt 18/12**: giá trị cốt lõi thứ 5 = Tĩnh Lặng; ngân sách "500M/tháng" là mục tiêu. **Chờ Duyên**: có muốn lưu nguyên văn Hành trình cuộc đời ở thư mục riêng không · TikTok link · đọc nội dung Facebook/YouTube khi cần · thêm repo duyen-duyens-brain cho phiên đám mây | — |
 | 17/12/2026 (Bool Toán cuối kì 2) | **Bool Toán cuối kì: ingest 12 ảnh bài đã làm + cô chấm + game LEVEL UP + PDF in** (riêng tư, **cần Share**): folder Duyên gửi tên `2CI3` thực ra là `Bộ đề luyện/2CI3`; Đề 1 **8**, Đề 7 **9,25**, Đề 8 **8,25**, Đề 10 **9,5** + 2 phiếu lẻ (trang 2, chưa rõ số đề). Lỗi thật: **đếm thiếu** (tứ giác ×2, đoạn thẳng, loại, bông hoa), «mua nhiều nhất»/«cần cho để bằng nhau», thiếu «sáng»/phép tính, 2 lần nghi đổi đáp án đúng→sai. Snapshot `raw/bool/2026-12-17-…`, wiki [[bool-math-cuoi-ky-1-bai-lam-tien-do-va-game]]. Game **Đài Quan Sát Mười Điểm** https://claude.ai/artifact/2ueyKqVQ78HjXzKp4WgATZ: 8 chặng 116 câu (C1–C4 Đề 7/8/10, C5–C6 phiếu lẻ, **C7–C8 LEVEL UP**), hình vẽ lại giống phiếu, **6 nút tải PDF** (PDF thật sinh từ cùng nguồn; cũng nằm trong Drive `Bộ đề luyện`). check-data khớp 100% (máy đếm **tứ giác** `tools/figcount.js`), real-test 46/46, đã xem ảnh. Bản Đồ Game publish lại cùng link. **Chờ Duyên**: Share · Bool in thử/tải thử PDF · Đề 8 câu 1b (cô ✓ cạnh «71 − 35») · Bool có hay đổi đáp án phút chót · up đề còn thiếu (Đề 7 câu 12, Đề 8 câu 2/9b/10, trang đầu 2 phiếu lẻ, Đề 2–6, 9) | `dd38ec1` |
 | 14/12/2026 (Tài chính 2) | Nạp phương pháp buổi 20/9 → [[tai-chinh-kt-quyen-chi-tieu-gia-dinh]]; bài tập chia chi phí và tài khoản ở `tai-chinh-rieng/` (chỉ trên máy), Duyên đã trả lời đợt 1; chờ số lợi nhuận siêu thị. Bản xem và sửa: [Sheet bài tập](https://docs.google.com/spreadsheets/d/1a6bcjeeh6JkWDZrqIMCNHpJbzlifAczVEaxa5fOUlQ8/edit) (riêng tư). Lịch đóng theo tháng: tab `Theo thang` trong Sheet đó. | `01ba0cd` |
 | 14/12/2026 (Tài chính) | Chủ đề mới [hub Tài chính](tai-chinh.md): chép gói dòng tiền của chị Quyên (`kt-quyen`, buổi 30/11). Bước tiếp: làm 6 bài tập trên số thật của Duyên, lưu ở `tai-chinh-rieng/` (không lên GitHub). | `c18fa0d` |
@@ -174,7 +175,7 @@ không cần cài gì). Danh sách đầy đủ + lịch sử điểm số nằm
   từ Drive hoặc xem ID mới nhất trong [[bool-ket-qua-kiem-tra]] khi cần.
 
 ### Gen (giải mã gen)
-Chưa có sản phẩm tương tác (game/sheet) — 11 trang hồ sơ tĩnh, xem hub [[gen]].
+Chưa có sản phẩm tương tác (game/sheet) — 11 trang hồ sơ tĩnh, xem hub Gen (hồ sơ riêng tư, `rieng-tu/`).
 
 ### Game Tác tạo
 Chưa có game mẫu hoàn thiện (2 đặc tả đang chờ Duyên chốt, xem mục dưới). Tài liệu chiến lược v1
@@ -219,7 +220,7 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
   [[game-tac-tao-dac-ta-game-mau]].
 - **Gen — 5 câu hỏi mở** phát sinh khi ingest (danh tính "Mỡ", nhầm lẫn tên giữa 2 nhánh gia đình,
   quan hệ thật giữa các nhánh, genotype sai lệch ở 1 báo cáo của Đan Anh, hồ sơ Thành gần trống) —
-  xem mục "Ghi chú / câu hỏi mở" ở [[gen]].
+  xem mục "Ghi chú / câu hỏi mở" ở Gen (hồ sơ riêng tư, `rieng-tu/`).
 - **Bit — game "Trạm Vũ Trụ Toán" chưa được retrofit kỹ thuật glow mới** (cập nhật 1/10: lỗi này vừa
   lặp lại 1 lần nữa — game "Ngân Hàng Vũ Trụ" mới dựng thừa hưởng CSS phẳng từ chính game này rồi bị
   Duyên phát hiện, đã vá riêng cho game mới + skeleton v5): hỏi Duyên có muốn retrofit luôn "Trạm Vũ
@@ -257,11 +258,11 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
   chi tiết + khi nào dùng cách nào ở [[bit]] mục "Nguồn Drive".
 - Drive của **Gen** nằm trên tài khoản Google khác (`ngohoangthanhp2@gmail.com`, không phải Drive
   công ty), qua Composio entity riêng `duyen-personal-drive` — **không** cài thêm Composio/`.env`
-  riêng trong vault này cho việc này, dùng lại script của repo "AI agent"/Vietwise — xem [[gen]].
+  riêng trong vault này cho việc này, dùng lại script của repo "AI agent"/Vietwise — xem Gen (hồ sơ riêng tư, `rieng-tu/`).
 - Sheet "Game Ôn Tập - Bool" đổi ID mỗi lần ghi (Drive API giới hạn) — xem ghi chú ở mục sản phẩm
   Bool phía trên, đừng hard-code ID cũ.
 
 ## 🗂️ Điều hướng nhanh
 
 - [Mục lục wiki gốc](index.md) · [Nhật ký đầy đủ](log.md) (chronological, chi tiết)
-- Hub theo chủ đề: [Bit](bit.md) · [Bool](bool.md) · [Gen](gen.md) · [Game Tác tạo](game-tac-tao.md)
+- Hub theo chủ đề: [Bit](bit.md) · [Bool](bool.md) · Gen (riêng tư, `rieng-tu/`) · [Game Tác tạo](game-tac-tao.md)
