@@ -2,7 +2,7 @@
  "huong_dan": [
   [
    "File này là gì",
-   "Lịch đăng 3 bài/ngày lên Facebook cá nhân Nhat Duyen Nguyen, 7 ngày 22–28/12/2026, kèm nội dung nháp đầy đủ. Claude soạn, Duyên duyệt rồi mới đăng."
+   "Lịch đăng 3 bài/ngày lên Facebook cá nhân Nhat Duyen Nguyen, 10 ngày 19–28/12/2026 (30 bài), kèm nội dung nháp đầy đủ. Claude soạn, Duyên duyệt rồi mới đăng."
   ],
   [
    "3 khung giờ × 3 vai",
@@ -11,6 +11,10 @@
   [
    "Cách duyệt",
    "Đọc cột 'Nội dung nháp', điền chỗ [Duyên điền: ...] bằng chuyện thật, sửa thoải mái, rồi đổi cột 'Trạng thái' sang 'Đã duyệt'."
+  ],
+  [
+   "Sửa & gửi lại",
+   "Sửa thẳng trong Google Sheet này (cột Nội dung nháp, Trạng thái, Duyên ghi chú). Xong nhắn Claude 'đã duyệt', Claude đọc lại Sheet. Không cần tải file về."
   ],
   [
    "Trạng thái",
@@ -35,7 +39,7 @@
  ],
  "khung_30_ngay": [
   [
-   "Tuần 1 (22–28/12)",
+   "Tuần 1 (19–28/12)",
    "Bắt đầu: kỷ luật 5h sáng, kỹ sư cầu nối, AI, Gen là khuynh hướng, biết ơn cuối năm",
    "Umikai, Mười Quý, Set Noel, Gạo Rươi, Coboté, Tinh Hoa Vị",
    "Game ôn bài, Bool đếm thiếu, Noel, tiếng Anh, câu hỏi trước khi ngủ, 30 giờ gia đình"

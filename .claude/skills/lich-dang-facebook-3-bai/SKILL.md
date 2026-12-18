@@ -26,7 +26,7 @@ Claude chỉ **soạn nháp**. Duyên duyệt rồi mới đăng (hiến chươn
    - Không công khai: kết quả gen, điểm thi, tên trường, học bổng, ảnh mặt con nếu Duyên chưa cho.
    - Link sản phẩm để ở bình luận đầu, không trong thân bài.
 6. **Xuất Excel** bằng `tao-lich-dang-fb.py`, mở lại kiểm đủ 21 dòng và sheet "Lịch tuần (xem nhanh)" đúng thứ/ngày.
-7. **Giao Duyên**: gửi file, nói rõ số chỗ `[Duyên điền]`. Ghi `wiki/log.md`.
+7. **Giao Duyên qua Google Sheet**: tải file Excel lên Google Drive dạng Google Sheet (tên `Lịch đăng Facebook 3 bài/ngày <từ>–<đến>`), gửi link. Duyên sửa thẳng trong Sheet (cột Nội dung nháp, Trạng thái, Duyên ghi chú) rồi nhắn "đã duyệt"; Claude đọc lại Sheet, chép bản đã duyệt về `production/facebook/` (JSON + Excel). Nói rõ số chỗ `[Duyên điền]`. Ghi `wiki/log.md`.
 
 ## Sau khi Duyên duyệt
 Phương án đang dùng: **B** (sheet "Phân tích tự động hoá"): Duyên hẹn giờ trên app Facebook điện thoại (trang cá nhân bật Chế độ chuyên nghiệp). Meta không cho công cụ nào tự đăng lên trang cá nhân (bỏ `publish_actions` từ 01/08/2018).

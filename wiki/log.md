@@ -197,3 +197,6 @@ Duyên chốt phương án chuyển. Chuyển `raw/giai-ma-gen/`, `wiki/gen.md` 
 
 ## [2026-12-18] production | Lịch đăng Facebook 3 bài/ngày (22–28/12) + skill lich-dang-facebook-3-bai
 Duyên chốt: chỉ đăng trang cá nhân Nhat Duyen Nguyen (fanpage Siêu thị chỉ tham khảo); 06:30 Nhân hiệu, 12:15 Sản phẩm, 20:30 Mẹ Bit Bool. Ra `production/facebook/lich-dang-facebook-3-bai-ngay_2026-12-22.xlsx` (21 bài nháp, khung 30 ngày, phân tích 6 phương án tự động hoá, khuyến nghị B). Skill mới `.claude/skills/lich-dang-facebook-3-bai/`. Lịch chạy tuần: đề xuất, chưa tạo.
+
+## [2026-12-18] production | Bổ sung 9 bài 19–21/12, lịch FB thành 30 bài 19–28/12
+Duyên muốn bắt đầu đăng từ 19/12. File `production/facebook/lich-dang-facebook-3-bai-ngay_2026-12-19.xlsx` (30 bài) + bản Google Sheet để Duyên sửa/duyệt: https://docs.google.com/spreadsheets/d/178xevojf3JtEEWJQmI6Qh2kCE_nEao4h0e6Cod2Klko/edit (Drive tài khoản anh Thành). Skill bước 7 đổi sang duyệt qua Google Sheet.
