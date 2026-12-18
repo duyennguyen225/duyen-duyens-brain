@@ -47,3 +47,4 @@
 - [tai-chinh-kt-quyen-chi-tieu-gia-dinh.md](tai-chinh-kt-quyen-chi-tieu-gia-dinh.md) — 📚 KT tài chính (chị Quyên, 20/9): chia thiết yếu/hưởng thụ, mức tham khảo, quỹ dự phòng. Xem thêm: [hub Tài chính](../tai-chinh.md).
 - [nhan-hieu-tam-nhin-su-menh-gia-tri.md](nhan-hieu-tam-nhin-su-menh-gia-tri.md) — **Nhân hiệu**: tầm nhìn 2036, sứ mệnh, giá trị cốt lõi của Duyên; ghi mâu thuẫn Thông Thái/Hợp Nhất. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).
 - [nhan-hieu-hanh-trinh-va-chat-lieu-story.md](nhan-hieu-hanh-trinh-va-chat-lieu-story.md) — **Nhân hiệu**: mốc nghề nghiệp (BrSE 11 năm, VietWise, LifeAI) và chất liệu story lõi; chỉ phần công khai. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).
+- [nhan-hieu-nhan-dien-thi-giac.md](nhan-hieu-nhan-dien-thi-giac.md) — **Nhân hiệu**: bộ màu, font, quy tắc ảnh; màu của Bit và Bool.

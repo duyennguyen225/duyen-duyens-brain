@@ -184,6 +184,8 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 
 ## ❓ Đang chờ Duyên quyết (gộp từ mọi chủ đề)
 
+- **Nhân hiệu (18/12)**: (1) câu định vị chính: "mẹ hiểu con và mình theo bản đồ riêng" hay "storyteller-coach Kinh doanh Phụng Sự"; (2) tuổi khách 28-40, 28-50 hay 28-55; (3) có đổi màu game Bit/Bool theo bộ màu mới không. Xem [khách hàng mục tiêu](san-pham/nhan-hieu-khach-hang-muc-tieu.md).
+
 - **🟢 Mới (14/12)** — (1) kết quả PV DGS 7/12 và PV IB 12/12, câu Bit được hỏi (Duyên 14/12: sẽ cập nhật sau); (2) ~~form Newton~~ đã điền theo gợi ý (14/12), lịch xét chưa biết; (3) git hook: đánh giá chốt đã làm 14/12 (trễ), đề xuất giữ nguyên — đồng ý không (số liệu ở `log.md` 14/12).
 - ~~**JF NC2027**~~ Duyên không nộp (14/12, giữ nguyên tắc chính trực) — [hub JF](jf.md).
 - **🥋 Thủ khoa đai (14/12)** — có dựng portfolio v5 + cập nhật Sheet để đưa đủ 5 lần Thủ khoa không; nếu có, cho ngày (tháng/năm) của 4 lần cũ. [[bit-profile-hoc-bong-nguyen-lieu]]

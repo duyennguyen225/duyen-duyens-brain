@@ -6,6 +6,8 @@ Trang gom nhóm — không phải danh mục thứ 5. Gom các trang về nhân 
 - [Tầm nhìn, Sứ mệnh, Giá trị cốt lõi](khai-niem/nhan-hieu-tam-nhin-su-menh-gia-tri.md) — 10 năm tới, 5 hướng sứ mệnh, giá trị.
 - [Brand Voice DNA](quy-trinh/nhan-hieu-brand-voice-dna.md) — giọng, xưng hô, cấu trúc bài, CTA, thuật ngữ riêng. **Đọc đầu tiên khi soạn nội dung.**
 - [Định vị doanh nghiệp và sản phẩm](san-pham/nhan-hieu-dinh-vi-doanh-nghiep-san-pham.md) — vai trò, khách, điểm khác biệt, offer lõi, số liệu theo dõi.
+- [Nhận diện thị giác](khai-niem/nhan-hieu-nhan-dien-thi-giac.md) — màu, font, ảnh. **Đọc khi làm slide, ảnh, artifact.**
+- [Định vị mới và khách hàng mục tiêu](san-pham/nhan-hieu-khach-hang-muc-tieu.md) — Gen mẹ - con, offer, xử lý từ chối.
 - [Trụ cột nội dung Gen Root](cong-viec/nhan-hieu-tru-cot-noi-dung-gen-root.md) — 3 trụ, nhịp xuất bản, mục tiêu 2 năm.
 - [Chất liệu story và mốc nghề nghiệp](khai-niem/nhan-hieu-hanh-trinh-va-chat-lieu-story.md) — chỉ phần công khai.
 

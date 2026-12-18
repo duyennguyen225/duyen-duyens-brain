@@ -194,3 +194,6 @@ Duyên yêu cầu (lớp Học chắc, buổi 2). Nạp 4 tài liệu (Tầm nh�
 
 Duyên chốt phương án chuyển. Chuyển `raw/giai-ma-gen/`, `wiki/gen.md` và 11 trang `wiki/khai-niem/gen-*.md` vào `rieng-tu/` (cùng cấu trúc), thêm `rieng-tu/` vào `.gitignore`, bỏ khỏi chỉ mục git, sửa link ở bit/bool/ban-giao/index/CLAUDE.md. Không chuyển `raw/tai-chinh/` (kiến thức đã học) và ảnh bài làm của Bit, Bool. Duyên chốt giá trị cốt lõi thứ 5 là **Tĩnh Lặng** (thay Thông Thái/Hợp Nhất) và ngân sách nội dung "500M/tháng" là mục tiêu; cập nhật các trang `nhan-hieu-*`. Lịch sử git cũ vẫn chứa các tệp gen (repo private theo Duyên).
 
+## [2026-12-18] ingest | Nhân hiệu bổ sung: bộ màu, font, ảnh nhận diện, định vị, khách hàng, Ikigai
+
+5 link Drive → 5 snapshot `raw/nhan-hieu/`, 2 ảnh `raw/assets/`, 2 trang wiki mới. Không chép chi tiết đời tư. Chưa có bài viết mẫu thật. Chờ chốt: tuổi khách, câu định vị chính, màu game Bit/Bool.
