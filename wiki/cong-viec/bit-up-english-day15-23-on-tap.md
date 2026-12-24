@@ -22,3 +22,6 @@ Chi tiết theo phút và link từng bài: file `up-english/UP-English_Tong-hop
 - 59 câu đáp án đúng.
 - **Lỗi**: Rewrite 3 câu 20 chấm đúng cả "There was hardly anybody who could answer…", trong khi "hardly anybody" nghĩa là gần như không ai, khác câu gốc "Nobody". Đáp án đúng: "wasn't anybody who could answer".
 - Gõ thiếu dấu nháy (dont, isnt) bị chấm sai.
+
+## Game "Đấu Trường 5 Ngày" (24/12)
+https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur (riêng tư, cần Share nếu mở máy khác). 5 chặng = 5 buổi ôn: viết lại câu 31 · từ vựng 72 · ngữ pháp 48 · thi lại Day 22 30 (đồng hồ 25') · viết đoạn + Boss 34. Code `production/bit-english-on5buoi/` (`gen.py` sinh dữ liệu, `tools/test.js`). Đáp án: phiếu cô; phần đọc hiểu Day 22 (10 câu) vault tự giải; từ vựng Unit: đáp án cô, phương án sai vault soạn. Chưa đưa vào Bản Đồ Game.
