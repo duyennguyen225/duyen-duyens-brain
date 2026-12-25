@@ -232,6 +232,11 @@ ingest/production đáng kể**: có lặp lại tình huống "kỹ thuật/quy
 chưa vào code/skill" (như vụ màu Bit) hay không — nếu gặp lại ≥1 lần, chủ động báo Duyên kèm đề xuất
 xem lại quyết định bỏ hook, đừng đợi Duyên tự hỏi.
 
+## Đồng bộ GitHub ↔ máy (Duyên duyệt 25/12/2026)
+
+- Cuối phiên có thay đổi: tự gộp vào `master` và push, không cần hỏi. Vẫn hỏi Duyên khi xung đột khó (không chỉ là giữ cả 2 bên), có file lạ, hoặc nghi lộ bí mật. Không push `--force`.
+- Trên máy: hook `SessionStart` ở `.claude/settings.json` tự chạy `git pull --ff-only` khi mở Claude Code trong thư mục vault; báo lỗi thì nói Duyên trước khi sửa file.
+
 ## Cập nhật file này
 
 File sống — khi làm việc phát hiện quy tắc mới, ngoại lệ, hoặc cách tổ chức tốt hơn thì cập nhật trực tiếp vào đây, không chỉ nói miệng rồi quên.
