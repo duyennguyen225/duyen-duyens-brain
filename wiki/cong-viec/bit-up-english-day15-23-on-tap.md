@@ -1,6 +1,6 @@
 # Up English Day 15–23: điểm yếu và lộ trình ôn (Bit)
 
-Cập nhật 24/12/2026. Nguồn: Drive "UP English_Lớp 5" (folder DAY 15–23), Sheet "Up_Tổng Hợp", và [snapshot 3 link viết lại câu](../../raw/bit/2026-12-24-up-english-rewrite-links-drive-snapshot.md). Trang trước: [[bit-up-english-day15-day16-tien-do]].
+Cập nhật 24/12/2026. Nguồn: Drive "UP English_Lớp 5" (folder DAY 15–23), Sheet "Up_Tổng Hợp", và [snapshot 3 link viết lại câu](../../raw/bit/2026-12-24-up-english-rewrite-links-drive-snapshot.md). Trang trước: [[bit-up-english-day15-day16-tien-do]]. Bản Sheet tổng hợp (25/12): [Google Sheet](https://docs.google.com/spreadsheets/d/1vJnUaQXrSgR2MYawq0DkgJjFZ-j0hXpAoDk2WbUcRVw/edit).
 
 ## Điểm đã biết (cô chỉ công bố nhóm điểm)
 - Thi thử Day 22 (60 câu): nhóm khá 39–41/60; mất điểm viết lại câu, ngữ pháp–từ vựng; nghe tốt.

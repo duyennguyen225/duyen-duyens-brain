@@ -198,3 +198,7 @@ Duyên chốt phương án chuyển. Chuyển `raw/giai-ma-gen/`, `wiki/gen.md` 
 ## [2026-12-24] ingest | Up English Day 15–23 + 3 link viết lại câu
 
 Trang [[bit-up-english-day15-23-on-tap]], raw snapshot 24/12. Kiểm đáp án: 59/60 đúng, lỗi ở Rewrite 3 câu 20. Chờ Duyên gửi phiếu điểm chính xác.
+
+## [2026-12-25] production | Kết phiên Up English: lưu Google Sheet + game
+
+Duyên yêu cầu lưu bản Excel thành [Google Sheet](https://docs.google.com/spreadsheets/d/1vJnUaQXrSgR2MYawq0DkgJjFZ-j0hXpAoDk2WbUcRVw/edit) trong folder UP (đã đọc lại đủ 3 tab, chưa bấm thử link). Game [Đấu Trường 5 Ngày](https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur). Chờ phiếu điểm chính xác của Bit. Sheet "Up_Tổng Hợp" gốc không sửa.

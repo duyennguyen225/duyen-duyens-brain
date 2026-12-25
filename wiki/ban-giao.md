@@ -19,7 +19,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 | Ngày | Việc chính | Commit |
 |---|---|---|
-| 24/12/2026 (Bit Up English) | Tổng hợp Day 15–23, lộ trình ôn 27–31/12, kiểm 3 link viết lại câu (1 lỗi: Rewrite 3 câu 20): [[bit-up-english-day15-23-on-tap]]. **Chờ Duyên**: nhập file Excel vào Sheet · gửi phiếu điểm chính xác | — |
+| 24–25/12/2026 (Bit Up English) | Tổng hợp Day 15–23, lộ trình ôn 27–31/12, kiểm 3 link viết lại câu (1 lỗi: Rewrite 3 câu 20): [[bit-up-english-day15-23-on-tap]]. [Google Sheet 3 tab](https://docs.google.com/spreadsheets/d/1vJnUaQXrSgR2MYawq0DkgJjFZ-j0hXpAoDk2WbUcRVw/edit) trong folder UP · game Đấu Trường 5 Ngày (đã publish: https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur v1798130446-5ba7). **Chờ Duyên**: phiếu điểm chính xác | COMMIT_HASH |
 | 18/12/2026 (Nhân hiệu + hiến chương) | **Nạp thư mục Drive "Nhân hiệu" + gộp hiến chương**: hub [[nhan-hieu]] (Brand Voice DNA, tầm nhìn–sứ mệnh–giá trị, định vị doanh nghiệp, trụ cột nội dung Gen Root, chất liệu story); nguồn `raw/nhan-hieu/` (Hành trình cuộc đời chỉ lưu con trỏ vì riêng tư). CLAUDE.md gốc có thêm **Hiến chương cá nhân** + luật số 1 "mọi việc tham chiếu 2nd brain"; bản đồng bộ ở repo `tro-ly-family-wellness` PR #3 (chờ Duyên merge). **Đã chốt 18/12**: giá trị cốt lõi thứ 5 = Tĩnh Lặng; ngân sách "500M/tháng" là mục tiêu. **Chờ Duyên**: có muốn lưu nguyên văn Hành trình cuộc đời ở thư mục riêng không · TikTok link · đọc nội dung Facebook/YouTube khi cần · thêm repo duyen-duyens-brain cho phiên đám mây | — |
 | 17/12/2026 (Bool Toán cuối kì 2) | **Bool Toán cuối kì: ingest 12 ảnh bài đã làm + cô chấm + game LEVEL UP + PDF in** (riêng tư, **cần Share**): folder Duyên gửi tên `2CI3` thực ra là `Bộ đề luyện/2CI3`; Đề 1 **8**, Đề 7 **9,25**, Đề 8 **8,25**, Đề 10 **9,5** + 2 phiếu lẻ (trang 2, chưa rõ số đề). Lỗi thật: **đếm thiếu** (tứ giác ×2, đoạn thẳng, loại, bông hoa), «mua nhiều nhất»/«cần cho để bằng nhau», thiếu «sáng»/phép tính, 2 lần nghi đổi đáp án đúng→sai. Snapshot `raw/bool/2026-12-17-…`, wiki [[bool-math-cuoi-ky-1-bai-lam-tien-do-va-game]]. Game **Đài Quan Sát Mười Điểm** https://claude.ai/artifact/2ueyKqVQ78HjXzKp4WgATZ: 8 chặng 116 câu (C1–C4 Đề 7/8/10, C5–C6 phiếu lẻ, **C7–C8 LEVEL UP**), hình vẽ lại giống phiếu, **6 nút tải PDF** (PDF thật sinh từ cùng nguồn; cũng nằm trong Drive `Bộ đề luyện`). check-data khớp 100% (máy đếm **tứ giác** `tools/figcount.js`), real-test 46/46, đã xem ảnh. Bản Đồ Game publish lại cùng link. **Chờ Duyên**: Share · Bool in thử/tải thử PDF · Đề 8 câu 1b (cô ✓ cạnh «71 − 35») · Bool có hay đổi đáp án phút chót · up đề còn thiếu (Đề 7 câu 12, Đề 8 câu 2/9b/10, trang đầu 2 phiếu lẻ, Đề 2–6, 9) | `dd38ec1` |
 | 14/12/2026 (Tài chính 2) | Nạp phương pháp buổi 20/9 → [[tai-chinh-kt-quyen-chi-tieu-gia-dinh]]; bài tập chia chi phí và tài khoản ở `tai-chinh-rieng/` (chỉ trên máy), Duyên đã trả lời đợt 1; chờ số lợi nhuận siêu thị. Bản xem và sửa: [Sheet bài tập](https://docs.google.com/spreadsheets/d/1a6bcjeeh6JkWDZrqIMCNHpJbzlifAczVEaxa5fOUlQ8/edit) (riêng tư). Lịch đóng theo tháng: tab `Theo thang` trong Sheet đó. | `01ba0cd` |
@@ -117,9 +117,11 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 | 27/9/2026 | Thiết lập Composio (ghi Google Sheet khi connector MCP lỗi) | `37c4c53` |
 | 27/9/2026 | Ingest Toán MathSpace Bit + dựng game "Trạm Vũ Trụ Toán" | `614f0c4` |
 
-Trạng thái Git (14/12/2026): xem cột Commit hàng trên cùng; kiểm bằng `git status` và `git rev-parse --short HEAD origin/master`. Hook pre-commit đang bật (`core.hooksPath=.githooks`). Lịch sử commit cũ xem `git log`.
+Trạng thái Git (25/12/2026): phiên Up English ở nhánh `claude/project-thread-u6jaen` (đã push, chưa gộp `main`). Hook pre-commit: chạy tay `python3 production/check-vault.py` nếu bản clone không tự chạy.
 
 ## 🎮 Sản phẩm đang dùng ngay (game / sheet / production)
+
+- **Bit Up English, ôn 27–31/12**: game [Đấu Trường 5 Ngày](https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur) · [Sheet lộ trình, điểm, kiến thức](https://docs.google.com/spreadsheets/d/1vJnUaQXrSgR2MYawq0DkgJjFZ-j0hXpAoDk2WbUcRVw/edit).
 
 Mọi game tương tác đều publish dạng Claude Artifact (link mở trực tiếp trên trình duyệt/điện thoại,
 không cần cài gì). Danh sách đầy đủ + lịch sử điểm số nằm ở trang "kết quả kiểm tra" của từng con —
@@ -184,6 +186,8 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 - **Bool Speaking Star Cards** (25/11, riêng tư, cần Share): https://claude.ai/artifact/MaLmNocUn29zxJQiq8NjDh — rút thẻ Speaking HK1 (bản 2), mã `production/bool-speaking-the/`.
 
 ## ❓ Đang chờ Duyên quyết (gộp từ mọi chủ đề)
+
+- **🇬🇧 Up English Day 15–23 (25/12)** — (1) gửi phiếu điểm chính xác của Bit để cập nhật Sheet; (2) bấm thử link cột "Link" trong Sheet (chưa kiểm); (3) game mới chưa có trên Bản Đồ Game (bản đồ đang chia sẻ bằng link nên chưa publish lại), có thêm không; (4) thay đổi nằm ở nhánh `claude/project-thread-u6jaen`, chưa gộp vào `main`.
 
 - **🟢 Mới (14/12)** — (1) kết quả PV DGS 7/12 và PV IB 12/12, câu Bit được hỏi (Duyên 14/12: sẽ cập nhật sau); (2) ~~form Newton~~ đã điền theo gợi ý (14/12), lịch xét chưa biết; (3) git hook: đánh giá chốt đã làm 14/12 (trễ), đề xuất giữ nguyên — đồng ý không (số liệu ở `log.md` 14/12).
 - ~~**JF NC2027**~~ Duyên không nộp (14/12, giữ nguyên tắc chính trực) — [hub JF](jf.md).
