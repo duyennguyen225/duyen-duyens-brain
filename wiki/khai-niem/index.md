@@ -47,3 +47,6 @@
 - [tai-chinh-kt-quyen-chi-tieu-gia-dinh.md](tai-chinh-kt-quyen-chi-tieu-gia-dinh.md) — 📚 KT tài chính (chị Quyên, 20/9): chia thiết yếu/hưởng thụ, mức tham khảo, quỹ dự phòng. Xem thêm: [hub Tài chính](../tai-chinh.md).
 - [nhan-hieu-tam-nhin-su-menh-gia-tri.md](nhan-hieu-tam-nhin-su-menh-gia-tri.md) — **Nhân hiệu**: tầm nhìn 2036, sứ mệnh, giá trị cốt lõi của Duyên; ghi mâu thuẫn Thông Thái/Hợp Nhất. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).
 - [nhan-hieu-hanh-trinh-va-chat-lieu-story.md](nhan-hieu-hanh-trinh-va-chat-lieu-story.md) — **Nhân hiệu**: mốc nghề nghiệp (BrSE 11 năm, VietWise, LifeAI) và chất liệu story lõi; chỉ phần công khai. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).
+- [nhan-hieu-nhan-dien-thi-giac.md](nhan-hieu-nhan-dien-thi-giac.md) — **Nhân hiệu**: bộ màu, font, quy tắc ảnh; màu của Bit và Bool.
+- [brse-khung-level-nang-luc-ai.md](brse-khung-level-nang-luc-ai.md) — **BrSE**: khung 6 level năng lực có 2 trục AI (dùng AI, quản trị AI với khách), đối chiếu Sun* Grade 5, ITSS, DSS 2.0 — khung AI tự dựng. Xem thêm: [hub BrSE](../brse.md).
+- [brse-thi-truong-tieng-nhat-2026.md](brse-thi-truong-tieng-nhat-2026.md) — **BrSE**: bản rút gọn báo cáo thị trường & nhu cầu tiếng Nhật 2026 (thế giới, TQ, Nhật, VN, IT, AI), số liệu chính + lỗ hổng. Xem thêm: [hub BrSE](../brse.md).

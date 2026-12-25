@@ -195,6 +195,14 @@ Duyên yêu cầu (lớp Học chắc, buổi 2). Nạp 4 tài liệu (Tầm nh�
 Duyên chốt phương án chuyển. Chuyển `raw/giai-ma-gen/`, `wiki/gen.md` và 11 trang `wiki/khai-niem/gen-*.md` vào `rieng-tu/` (cùng cấu trúc), thêm `rieng-tu/` vào `.gitignore`, bỏ khỏi chỉ mục git, sửa link ở bit/bool/ban-giao/index/CLAUDE.md. Không chuyển `raw/tai-chinh/` (kiến thức đã học) và ảnh bài làm của Bit, Bool. Duyên chốt giá trị cốt lõi thứ 5 là **Tĩnh Lặng** (thay Thông Thái/Hợp Nhất) và ngân sách nội dung "500M/tháng" là mục tiêu; cập nhật các trang `nhan-hieu-*`. Lịch sử git cũ vẫn chứa các tệp gen (repo private theo Duyên).
 
 
+## [2026-12-18] ingest | Nhân hiệu bổ sung: bộ màu, font, ảnh nhận diện, định vị, khách hàng, Ikigai
+
+5 link Drive → 5 snapshot `raw/nhan-hieu/`, 2 ảnh `raw/assets/`, 2 trang wiki mới. Không chép chi tiết đời tư. Chưa có bài viết mẫu thật. Chờ chốt: tuổi khách, câu định vị chính, màu game Bit/Bool.
+
+## [2026-12-21] production | BrSE: JD Sun*, khung 6 level có trục AI, hub brse, skill brse-tieng-nhat-nghien-cuu
+
+Duyên gửi 2 link tuyển dụng Sun* + chat của bạn (6 level: level 2 tự lo cho mình, level 3+ output cho người khác, lên cấp công ty, ảnh hưởng khách). Fetch JD → snapshot `raw/brse/2026-12-21-sun-brse-jd-va-chat-ban.md` (BrSE Middle+ = Grade 5+, N2, ≥3 năm, tối đa 75 tr gross, AIDD). Sun* không công bố khung grade. Bảng đầu chỉ dựa ITSS 2011; Duyên hỏi đã tham chiếu yêu cầu AI của thị trường Nhật/khách chưa → AI trả lời chưa, tra DSS 1.2/2.0, METI 2024, checklist hợp đồng AI METI 2025, hướng dẫn AI Digital Agency 2.0 → thêm 2 trục AI. Gộp thành bảng hoàn thiện 10 cột [[brse-khung-level-nang-luc-ai]]; báo cáo 29/11 rút gọn thành [[brse-thi-truong-tieng-nhat-2026]]; biên bản [[brse-ban-giao-nghien-cuu-2026-12-21]]; hub mới `brse.md`; skill mới `brse-tieng-nhat-nghien-cuu`. Khung là AI tự dựng, chưa đối chiếu 6 level thật của bạn Duyên.
+
 ## [2026-12-24] ingest | Up English Day 15–23 + 3 link viết lại câu
 
 Trang [[bit-up-english-day15-23-on-tap]], raw snapshot 24/12. Kiểm đáp án: 59/60 đúng, lỗi ở Rewrite 3 câu 20. Chờ Duyên gửi phiếu điểm chính xác.

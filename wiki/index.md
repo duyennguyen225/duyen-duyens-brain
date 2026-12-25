@@ -16,6 +16,7 @@ Hub theo chủ đề (cắt ngang 4 danh mục trên, dùng khi một chủ đ�
 - [JF](jf.md) — tập huấn giáo viên tiếng Nhật tại Nhật của Japan Foundation (NC2027: 5 chương trình, hạn nộp 1/12/2026).
 - [Game Tác tạo](game-tac-tao.md) — dòng game "sáng tác → tạo thành quả" (Nhận-Luyện-Tạo-Trao-Soi), cá nhân hoá, lồng giá trị sống Vietwise; thử Bit/Bool → nhân rộng bạn bè, Minewise.
 - [Tài chính](tai-chinh.md) — kiến thức tài chính đã học (tiền tố `tai-chinh-kt-<nguồn>-`), tách khỏi số liệu cá nhân (`cn-`).
+- [BrSE & tiếng Nhật](brse.md) — thị trường/nhu cầu tiếng Nhật 2026, khung 6 level BrSE có trục AI, JD Sun*; nền cho khoá đào tạo tiếng Nhật/BrSE. Bàn giao: [biên bản 21/12](cong-viec/brse-ban-giao-nghien-cuu-2026-12-21.md).
 - [Nhân hiệu](nhan-hieu.md) — màu sắc cá nhân của Duyên: Brand Voice, tầm nhìn, sứ mệnh, định vị, trụ cột nội dung. **Đọc trước khi soạn nội dung mang tên Duyên.**
 
 Nhật ký hoạt động: [log.md](log.md)

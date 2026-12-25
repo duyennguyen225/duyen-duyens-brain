@@ -86,3 +86,4 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-lich-tuan-2026-11-16.md](bit-lich-tuan-2026-11-16.md) — **Lịch tuần 16–22/11 (v1, 17/11)**: Speaking Cam xong trong tuần, củng cố MathSpace + UP-ENG, 30' game + Memohack/nến mỗi ngày.
 - [bit-chien-luoc-su-dung-game-on-hk1.md](bit-chien-luoc-su-dung-game-on-hk1.md) — **Chiến lược dùng game ôn HK1 (17/11)**: nguyên tắc, ai làm gì, lộ trình dựng từng game, giờ chơi cụ thể trên lịch Bit đến 9/12.
 - [nhan-hieu-tru-cot-noi-dung-gen-root.md](nhan-hieu-tru-cot-noi-dung-gen-root.md) — **Nhân hiệu**: 3 trụ cột nội dung Gen Root, nhịp xuất bản, mục tiêu 2 năm của Duyên. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).
+- [brse-ban-giao-nghien-cuu-2026-12-21.md](brse-ban-giao-nghien-cuu-2026-12-21.md) — **Biên bản bàn giao BrSE & tiếng Nhật (29/11–21/12)**: diễn biến yêu cầu, kết quả, số liệu cần cẩn trọng, việc chờ Duyên. Xem thêm: [hub BrSE](../brse.md).

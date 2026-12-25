@@ -121,6 +121,7 @@ Ví dụ đang dùng:
 - **Gen** — hồ sơ giải mã gen và sức khoẻ gia đình: nằm ở `rieng-tu/` (chỉ ở máy, git bỏ qua). Không có trên GitHub.
 - [JF](wiki/jf.md) — tập huấn giáo viên tiếng Nhật tại Nhật của Japan Foundation (bộ hồ sơ NC2027, 5 chương trình). Nguồn thô: `raw/jf/` (mỗi đợt 1 thư mục con).
 - [Tài chính](wiki/tai-chinh.md) — kiến thức tài chính đã học (`tai-chinh-kt-<nguồn>-`, mỗi trang ghi rõ học từ ai) tách khỏi số liệu cá nhân của Duyên (`tai-chinh-cn-`, để ở `tai-chinh-rieng/`, git bỏ qua). Nguồn thô: `raw/tai-chinh/`.
+- [BrSE & tiếng Nhật](wiki/brse.md) — thị trường tiếng Nhật, nghề BrSE, khung level năng lực có trục AI; nền cho khoá đào tạo tiếng Nhật/BrSE. Tiền tố `brse-`. Nguồn thô: `raw/brse/`.
 - [Nhân hiệu](wiki/nhan-hieu.md) — màu sắc cá nhân, giọng (Brand Voice DNA), tầm nhìn, sứ mệnh, định vị, trụ cột nội dung của Duyên. Tiền tố `nhan-hieu-`. Nguồn thô: `raw/nhan-hieu/`.
 
 ### Danh sách sub-brain hiện có
