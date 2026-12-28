@@ -244,3 +244,7 @@ Duyên hỏi game mới đã vào danh sách chưa. Thiếu Đấu Trường 5 N
 ## [2026-12-28] production | Lịch sử – Địa lí 5 HK1: game Hành Trình Đất Việt, 2 đề PDF
 
 Thi 29/12 nên bỏ bước lộ trình, làm game ngay. Đối chiếu 15 câu đề cương với SGK bản 2026 trên trang NXB Giáo dục; trang: [[bit-su-dia-hk1-on-tap]]. Xếp ngoài Bản Đồ Game (KHONG_XEP) vì môn chưa có hàng theo tuần.
+
+## [2026-12-28] production | Khoa học 5 HK1: game Trạm Năng Lượng Xanh, 3 đề PDF
+
+Đối chiếu 15 câu đề cương với SGK và sách giáo viên bản 2026 trên trang NXB Giáo dục. Phát hiện câu 12 Bit trả lời chưa đúng (đáp án: nước chảy, SGV tr. 68). PDF tạo trong trang bằng pdfmake + quyền `downloads`, vì artifact không cho nhúng PDF. Trang: [[bit-khoa-hoc-hk1-on-tap]].
