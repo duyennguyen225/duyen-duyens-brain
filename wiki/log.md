@@ -240,3 +240,7 @@ Duyên duyệt lộ trình và chốt: game mới Day 1–14 nhiều chặng, c�
 ## [2026-12-28] lint | Danh sách game thiếu 4 mục
 
 Duyên hỏi game mới đã vào danh sách chưa. Thiếu Đấu Trường 5 Ngày, Đảo Hình Học, Xưởng hình hộp, Ôn Tin HK1: đã thêm vào `artifacts.json`, bảng wiki; 2 game Up English lên Bản Đồ Game (mục ôn tổng). Sửa trạng thái Share theo `list_artifacts`. Hook không bắt được vì chỉ so `artifacts.json` với bản đồ, không thấy game chưa ghi vào `artifacts.json`. Trang Bản Đồ Game public và Sheet Drive chưa cập nhật.
+
+## [2026-12-28] production | Lịch sử – Địa lí 5 HK1: game Hành Trình Đất Việt, 2 đề PDF
+
+Thi 29/12 nên bỏ bước lộ trình, làm game ngay. Đối chiếu 15 câu đề cương với SGK bản 2026 trên trang NXB Giáo dục; trang: [[bit-su-dia-hk1-on-tap]]. Xếp ngoài Bản Đồ Game (KHONG_XEP) vì môn chưa có hàng theo tuần.
