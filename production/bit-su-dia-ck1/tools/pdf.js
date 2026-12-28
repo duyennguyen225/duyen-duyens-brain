@@ -1,0 +1,3 @@
+// node tools/pdf.js: in/de-1.html, de-2.html, dap-an.html -> PDF A4
+const {chromium}=require('playwright'),path=require('path');(async()=>{const b=await chromium.launch(),p=await b.newPage(),d=path.resolve(__dirname,'../in');
+for(const [s,o] of [['de-1','De-thi-thu-1'],['de-2','De-thi-thu-2'],['dap-an','Dap-an-2-de']]){await p.goto('file://'+d+'/'+s+'.html');await p.pdf({path:d+'/'+o+'_Lich-su-Dia-li-5_CK1.pdf',format:'A4',preferCSSPageSize:true,displayHeaderFooter:true,headerTemplate:'<i></i>',footerTemplate:'<div style="font-size:9px;width:100%;text-align:center">Trang <span class="pageNumber"></span>/<span class="totalPages"></span></div>'})}await b.close()})()
