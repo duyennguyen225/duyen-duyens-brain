@@ -12,7 +12,7 @@ Nguồn: `G:\My Drive\Bit\UP English_Lớp 5\DAY NN_ddmmyyyy\` và Sheet "Up_T�
 2. **Notes, Phiếu ôn tập**: kiến thức chính của buổi.
 3. **Đáp án**: thước chấm. PDF không đánh dấu đáp án rõ thì xem trang ảnh.
 4. **Phiếu BTVN, đề thi thử**: dạng bài, số câu. mp3 chỉ ghi tên file ứng với đề nào.
-5. **Sheet link**: chỉ dòng mới so với wiki. Kiểm đáp án từng link trước khi giao Bit.
+5. **Sheet link**: chỉ dòng mới so với wiki. Kiểm đáp án từng link trước khi giao Bit. Không thấy tab thì hỏi.
 
 ## Bẫy đã gặp
 - **Lớp có 1 bạn khác trùng tên với Bit, khác họ**: chỉ gán nhận xét cho Bit khi đúng cả họ (họ của bố). Ảnh chỉ ghi tên không họ thì để «chưa rõ bạn nào». Không chép tên các bạn khác vào vault.
@@ -27,4 +27,4 @@ Nguồn: `G:\My Drive\Bit\UP English_Lớp 5\DAY NN_ddmmyyyy\` và Sheet "Up_T�
 - Trang `wiki/cong-viec/bit-up-english-day…`: điểm đã biết, lỗi thật, việc còn mở; thêm vào `wiki/bit.md` và index. Trang gần nhất: `bit-up-english-day15-23-on-tap.md`.
 
 ## Verify
-Số câu trong đáp án = số câu trong phiếu. Mỗi lỗi ghi cho Bit chỉ ra được nguồn (ảnh, file nào). Thấy dấu tiếng Việt trong file chữ.
+Mục nào thiếu (điểm, nhận xét, BTVN) ghi «không thấy trong nguồn»; đáp án cô không đánh dấu thì ghi «tự giải». Số câu trong đáp án = số câu trong phiếu. Mỗi lỗi ghi cho Bit chỉ ra được nguồn (ảnh, file nào). Thấy dấu tiếng Việt trong file chữ.

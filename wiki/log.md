@@ -222,3 +222,9 @@ Duyên yêu cầu đóng gói bằng artifact: [9 bước, thao tác, output, ch
 ## [2026-12-28] production | Dựng skill on-tap + up-english-ingest + script dò bài mới
 
 Duyên muốn gọi ngay trong Project. Script dò theo tên + dung lượng, thử đúng với 5 môn (UP Day 23: 8 file, bỏ 2 bản trùng); mốc dò đầu tiên lưu 28/12 cho cả 5 môn, nằm ở `.git/on-tap/` (chỉ ở máy): file có trước ngày này không báo là mới dù có thể chưa ingest. Chưa chạy trọn vòng lộ trình/game.
+## [2026-12-28] production | Dựng skill `on-tap`, `up-english-ingest`, `production/tools/mon-hoc.json`
+Duyên đồng ý chạy thử lệnh 1 dòng. Chưa chạy thử `on-tap up 23` thật; chưa có lịch dò Chủ nhật. Nguồn các môn ngoài UP chưa xác nhận.
+
+## [2026-12-28] lint | Gộp 2 bản skill on-tap dựng song song
+
+Phiên Project (`d42541a`) và phiên trên máy cùng dựng `on-tap`, `up-english-ingest`. Giữ bản trên máy (script dò cần cấu trúc `mon-hoc.json` này), thêm từ bản Project: `da_xac_nhan`, `tab`, đổi `KEY` game, đọc lại Sheet, không chép tên bạn cùng lớp.

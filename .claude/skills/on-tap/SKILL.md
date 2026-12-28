@@ -15,14 +15,14 @@ Lệnh: `on-tap <môn> [phạm vi] [thi <ngày>] [kiểu] [nguồn <link>]`. Ch�
 | `gấp` | Bước 1–4: lộ trình 1–2 buổi, game 1 chặng; không chờ duyệt | Gửi bài cho con trước, bước 5 làm bù |
 
 ## Bước
-1. **Dò**: `python -I production/tools/do-bai-moi.py <môn|tatca> [22-23] [--chu <scratchpad>/chu]`. Báo 1 dòng: thư mục nào, bao nhiêu file. Script báo `DỪNG` thì hỏi Duyên, không tìm chỗ khác. Nguồn từng môn ở `production/tools/mon-hoc.json`. Máy không có `G:` (chạy trên mây): dùng connector Drive với `drive_id`; môn chưa có `drive_id` thì nói cần mở máy.
+1. **Dò**: `python -I production/tools/do-bai-moi.py <môn|tatca> [22-23] [--chu <scratchpad>/chu]`. Báo 1 dòng: thư mục nào, bao nhiêu file. Script báo `DỪNG` thì hỏi Duyên, không tìm chỗ khác. Nguồn từng môn ở `production/tools/mon-hoc.json`; môn `da_xac_nhan: false` thì hỏi Duyên nguồn đúng chưa trước khi đọc, đúng thì đổi thành `true`. Máy không có `G:` (chạy trên mây): dùng connector Drive với `drive_id`; môn chưa có `drive_id` thì nói cần mở máy.
 2. **Đọc**: mở skill ở trường `skill` của môn, chỉ phần đọc nguồn. Đọc file `.txt` đã tách; chỉ xem ảnh khi script ghi SCAN hoặc là ảnh nhận xét, bài làm. Bài các buổi trước lấy từ trang wiki của môn (tìm bằng `grep`), không đọc lại nguồn.
-3. **Lộ trình nháp** (trong chat): bảng `Buổi | Ngày thật | Phút | Nội dung và cách ôn | Tài liệu, link | Mốc đạt`. Kèm: lỗi thật của con và nguồn của từng lỗi; điểm chưa có thì ghi "chưa có". Có ngày thi thì buổi cuối trước ngày thi, nhẹ. Đối chiếu lộ trình đang chạy trong wiki, trùng ngày thì nêu cho Duyên chọn.
-4. **Game**: skill `game-hoa-bai-hoc`, đọc riêng mục 6 và 8 (tìm bằng `grep -n "^### "`), dùng lại `khung_game` của môn, chỉ viết dữ liệu mới. Game mới, link mới, không sửa game cũ. Kiểm từng đáp án với đáp án cô; câu tự giải thì gắn nhãn. Chạy bộ test của khung.
-5. **Sheet và ghi lại**: Google Sheet mới trong thư mục môn (không sửa Sheet gốc), trang wiki, rồi `do-bai-moi.py <môn> [phạm vi] --luu`, kết phiên bằng `dong-phien-ban-giao`.
+3. **Lộ trình nháp** (trong chat): bảng `Buổi | Ngày thật | Phút | Nội dung và cách ôn | Tài liệu, link | Mốc đạt`. Kèm: lỗi thật của con và nguồn của từng lỗi; điểm chưa có thì ghi "chưa có". Có ngày thi thì buổi cuối trước ngày thi, nhẹ. Đối chiếu lộ trình đang chạy trong wiki, trùng ngày thì nêu cho Duyên chọn. Ghi rõ đợt này **có hay không có game**, Duyên duyệt thế nào làm thế đó.
+4. **Game**: skill `game-hoa-bai-hoc`, đọc riêng mục 6 và 8 (tìm bằng `grep -n "^### "`), dùng lại `khung_game` của môn, chỉ viết dữ liệu mới, đổi tên game, ngày và khoá lưu (`KEY`). Game mới, link mới, không sửa game cũ. Kiểm từng đáp án với đáp án cô; câu tự giải thì gắn nhãn. Chạy bộ test của khung.
+5. **Sheet và ghi lại**: Google Sheet mới trong thư mục môn (không sửa Sheet gốc, không emoji; tạo xong đọc lại kiểm dấu và link), trang wiki, rồi `do-bai-moi.py <môn> [phạm vi] --luu`, kết phiên bằng `dong-phien-ban-giao`.
 
 ## Không bỏ, kể cả khi gấp
-Kiểm đáp án · đúng thư mục môn · không đoán điểm · không sửa `raw/` cũ, game cũ, Sheet gốc.
+Kiểm đáp án · đúng thư mục môn · không đoán điểm · không sửa `raw/` cũ, game cũ, Sheet gốc · không chép tên bạn cùng lớp · không gửi tin, không chia sẻ file.
 
 ## Giữ token thấp (lý do: `ban-giao.md` 112 KB, `game-hoa-bai-hoc` 52 KB, đo 28/12/2026)
 - Không đọc cả 2 file trên; `grep` mã môn rồi đọc đúng đoạn. Không mở mp3/mp4, chỉ ghi tên.
