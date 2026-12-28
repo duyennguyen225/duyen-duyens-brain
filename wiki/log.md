@@ -214,3 +214,7 @@ Duyên yêu cầu lưu bản Excel thành [Google Sheet](https://docs.google.com
 ## [2026-12-25] lint | Luat tu gop master + hook tu git pull
 
 Duyen duyet "lam ca 2": them `.claude/settings.json` (SessionStart: git pull --ff-only) va muc dong bo trong CLAUDE.md.
+
+## [2026-12-28] production | Tài liệu quy trình ôn tập tự động (bản thiết kế)
+
+Duyên yêu cầu đóng gói bằng artifact: [9 bước, thao tác, output, chế độ gấp](https://claude.ai/artifact/2QtznSp4xiYGeiievcbzXG). Hướng đề xuất: máy dò bài mới, Duyên duyệt, rồi mới làm; 1 skill chung + skill đọc bài từng môn. Đo thư mục UP: ngày sửa file không tin được (53 file báo mới trong 7 ngày) nên dò theo tên và dung lượng. Chưa dựng skill, script, lịch.

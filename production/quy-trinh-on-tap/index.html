@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Quy trình ôn tập tự động</title>
+<meta name="claude:search" content="Tài liệu quy trình ôn tập theo môn: luồng 9 bước, ai làm bước nào, thao tác, kết quả của từng bước, câu nhắn mẫu để sao chép và cách chạy khi cần gấp. Trang nền sáng, luồng dọc có nhãn màu cam cho phần phụ huynh làm. Còn gọi là SOP, sơ đồ luồng, hướng dẫn thao tác.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1f2f);--soft:light-dark(#F5F8FB,#16293c);--ink:light-dark(#2B2F38,#e8eef4);--navy:light-dark(#183B5B,#cfe2f3);--teal:light-dark(#176f6f,#62c9c9);--act:light-dark(#b8430f,#ff9a6b);--actbg:light-dark(#fdeee6,#43261a);--line:light-dark(#cfd9e3,#34495d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}.soft{background:var(--soft)}
+.top{background:#183B5B;color:#fff}.top h1{color:#fff}.top a{color:#fff}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin-block:0 14px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(23px,3vw,32px);line-height:1.15;margin-block:0 12px;color:var(--navy);font-weight:800}
+h3{font-size:18px;margin:0;color:var(--navy)}p{margin-block:0 14px}p.w{max-width:68ch;margin-inline:0}
+.scroll{overflow-x:auto}nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:20px!important}nav a{flex:none;padding:10px 0}
+.flow{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin-top:26px!important;margin-bottom:0}
+.flow a{display:block;height:100%;text-decoration:none;background:#24506f;border-radius:10px;padding:12px 10px;font-size:14px;line-height:1.3}
+.flow b{display:block;font-size:26px;line-height:1.1;margin-bottom:6px}.flow small{display:block;font-size:13px;margin-top:8px}
+.flow .d a{background:#b8430f}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}.flow a{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;min-height:44px;padding:8px 12px}.flow b{font-size:20px;margin:0}.flow small{margin:0}}
+.todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 34px}
+.msg{display:flex;gap:10px;align-items:center;background:var(--actbg);border-radius:8px;padding:8px 8px 8px 14px;margin-top:8px}.msg span{flex:1}
+button{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:0 14px;border:0;border-radius:7px;background:#b8430f;color:#fff;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.step{display:grid;grid-template-columns:230px 1fr;gap:10px 34px;border-top:1px solid var(--line);padding-block:24px}
+.who{font-size:14px;font-weight:700;color:var(--teal)}.d .who,.need{color:var(--act)}
+dl{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;margin:0}dt{font-weight:700;color:var(--navy)}dd{margin:0}
+@media(max-width:700px){.step{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;color:var(--navy)}th,td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+code{font-size:.9em;overflow-wrap:anywhere;font-family:ui-monospace,Consolas,monospace}a{color:var(--teal)}li{margin-bottom:6px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 8em}.stack td::before{content:attr(data-l);float:left;width:7.5em;margin-left:-8em;font-weight:700}}
+</style></head><body>
+<header class="band top">
+<h1>Quy trình ôn tập tự động cho Bit và Bool</h1>
+<p class="w">Duyên làm 4 việc: thả bài, chọn môn, duyệt lộ trình, gửi điểm. Máy và Claude làm phần còn lại. Ô cam là lúc cần Duyên.</p>
+<p class="w"><strong>Bản thiết kế 28/12/2026, chưa dựng.</strong> Tên skill, tên lịch và giờ dò đang chờ Duyên chốt.</p>
+<ol class="flow" id="flow"></ol>
+<nav><a href="#viec">Việc của Duyên</a><a href="#buoc">Chi tiết 9 bước</a><a href="#gap">Khi cần gấp</a><a href="#mon">Các môn</a><a href="#dau">Nằm ở đâu</a><a href="#vidu">Ví dụ thật</a></nav>
+</header>
+<section class="band" id="viec"><h2>Duyên cần thao tác gì</h2><div class="todo" id="todo"></div></section>
+<section class="band soft" id="buoc"><h2>Chi tiết từng bước</h2><div id="steps"></div></section>
+<section class="band" id="gap"><h2>Khi cần gấp: nhắn 1 câu, bỏ qua lịch dò</h2>
+<p class="w">Câu nhắn cần đủ 3 ý: môn, ngày kiểm tra, phạm vi. Câu này cũng là lời duyệt, Claude chỉ hỏi lại khi thiếu ý.</p>
+<div class="msg" style="margin-bottom:22px"><span>GẤP: UP, kiểm tra tối mai, Day 22–23</span><button>Sao chép</button></div>
+<table class="stack"><thead><tr><th>Phần</th><th>Bình thường</th><th>Gấp</th></tr></thead><tbody>
+<tr><td>Bắt đầu</td><td>Lịch dò hằng tuần</td><td>Ngay khi Duyên nhắn</td></tr>
+<tr><td>Đọc bài</td><td>Mọi file mới của môn</td><td>Chỉ phạm vi Duyên nêu</td></tr>
+<tr><td>Lộ trình</td><td>Khoảng 5 buổi</td><td>1–2 buổi, chỉ lỗi hay mất điểm</td></tr>
+<tr><td>Game</td><td>Nhiều chặng</td><td>1 chặng, 15–20 câu</td></tr>
+<tr><td>Sheet, wiki</td><td>Làm cùng đợt</td><td>Làm sau khi con đã có bài ôn</td></tr></tbody></table>
+<p class="w" style="margin-top:18px"><strong>Gấp vẫn không bỏ:</strong> kiểm đáp án, đúng thư mục môn, không đoán điểm. Thời gian Claude làm ước khoảng 10–20 phút, chưa đo thật. Máy cần bật và mở app Claude.</p></section>
+<section class="band soft" id="mon"><h2>Một quy trình chung, mỗi môn một cách đọc bài</h2>
+<table class="stack"><thead><tr><th>Môn</th><th>Thư mục Drive</th><th>Skill đọc bài</th><th>Tình trạng</th></tr></thead><tbody>
+<tr><td>Bit, UP English</td><td><code>UP English_Lớp 5</code></td><td><code>up-english-ingest</code></td><td class="need">Chưa có, làm đầu tiên</td></tr>
+<tr><td>Bit, Toán MathX</td><td><code>Toán_MathSpace</code></td><td><code>mathspace-ingest-buoi</code></td><td>Đã có</td></tr>
+<tr><td>Bit, các môn ở trường</td><td><code>5CI8_…</code></td><td><code>bit-ingest-cambridge-tuan</code></td><td>Đã có</td></tr>
+<tr><td>Bit, Văn Next Nobel</td><td><code>Văn_Next Nobel</code></td><td>Chưa đặt tên</td><td class="need">Chưa có, mới có ghi chú wiki</td></tr>
+<tr><td>Bool, các môn ở trường</td><td><code>Bool/2CI3</code></td><td><code>bool-ingest-tuan</code></td><td>Đã có</td></tr></tbody></table>
+<h3 style="margin-top:28px">Thêm một môn mới</h3><ol><li>Duyên gửi: tên môn, thư mục Drive, Sheet (nếu có).</li><li>Claude thêm 1 mục vào <code>mon-hoc.json</code>.</li><li>Claude viết 1 skill đọc bài ngắn, thử trên 1 buổi cũ.</li><li>Duyên xem kết quả thử. Đạt thì môn đó vào lịch dò chung.</li></ol></section>
+<section class="band" id="dau"><h2>Từng phần nằm ở đâu</h2>
+<table class="stack"><thead><tr><th>Phần</th><th>Tên dự kiến</th><th>Vị trí</th><th>Thứ tự dựng</th></tr></thead><tbody>
+<tr><td>Skill chung</td><td><code>on-tap-theo-mon</code></td><td><code>.claude/skills/</code> trong vault</td><td>1</td></tr>
+<tr><td>Skill đọc bài UP</td><td><code>up-english-ingest</code></td><td><code>.claude/skills/</code> trong vault</td><td>1, thử trên Day 23</td></tr>
+<tr><td>Script dò, danh sách môn</td><td><code>do-bai-moi.py</code>, <code>mon-hoc.json</code></td><td><code>production/tools/</code> trong vault</td><td>2</td></tr>
+<tr><td>Lịch dò chung</td><td><code>do-bai-moi-hang-tuan</code></td><td><code>C:\Users\LENOVO\.claude\scheduled-tasks\</code>, chỉ ở máy này</td><td>3</td></tr>
+<tr><td>Skill đọc bài Văn</td><td>Chưa đặt</td><td><code>.claude/skills/</code> trong vault</td><td>4</td></tr></tbody></table>
+<h3 style="margin-top:28px">Nếu lịch chạy trễ</h3><p class="w">Máy tắt hoặc app đóng thì lịch chưa chạy, lúc mở lại mới chạy bù. Đề xuất theo dõi 4 tuần. Trễ từ 2 lần trở lên thì thêm Google Apps Script gửi email báo bài mới. Bước duyệt vẫn giữ nguyên.</p>
+<h3>Cách giữ token thấp</h3><p class="w">Script so tên và dung lượng file, nên Claude chỉ đọc file mới. PDF có chữ thì tách chữ bằng máy, bản scan mới mở ảnh. Game dùng lại khung cũ. Mỗi đợt ôn mở 1 phiên mới.</p></section>
+<section class="band soft" id="vidu"><h2>Ví dụ thật: UP English Day 15–23</h2>
+<ul><li><strong>Nguồn:</strong> bài Day 15–23 và 3 link viết lại câu.</li><li><strong>Kiểm đáp án:</strong> 60 câu, thấy 1 lỗi ở Rewrite 3 câu 20.</li><li><strong>Lộ trình:</strong> 5 buổi, 27–31/12, mỗi buổi 60–75 phút, có mốc đạt.</li><li><strong>Sheet:</strong> <a href="https://docs.google.com/spreadsheets/d/1vJnUaQXrSgR2MYawq0DkgJjFZ-j0hXpAoDk2WbUcRVw/edit">tổng hợp và lộ trình, 3 tab</a>.</li><li><strong>Game:</strong> <a href="https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur">Đấu Trường 5 Ngày, 5 chặng</a>.</li><li class="need"><strong>Còn thiếu:</strong> phiếu điểm chính xác của Bit.</li></ul></section>
+<script>{
+const S=[
+["Thả bài lên Drive","Duyên","Đưa bài cô phát, bài con đã làm, nhận xét và phiếu điểm vào đúng thư mục môn.","Thả file. Không cần đổi tên hay báo Claude.","File nằm trong thư mục buổi học trên Drive.","Chưa có phiếu điểm thì cứ thả bài trước, gửi điểm sau."],
+["Dò bài mới","Máy","Script so tên và dung lượng file với lần dò trước, cho mọi môn. Đề xuất Chủ nhật 19:30.","Để máy bật và mở app Claude.","1 tin ngắn, ví dụ: “UP 6 file mới, MathX 0, Bool Math 4. Ôn môn nào?”","Không có bài mới thì dừng ở đây."],
+["Chọn môn","Duyên","Trả lời tin dò.","Nhắn tên môn, thêm ngày kiểm tra nếu có.","Phạm vi ôn của đợt này.","Chưa trả lời thì Claude chờ, không tự làm."],
+["Đọc và lưu nguồn","Claude","Dùng skill đọc bài của môn, chỉ đọc file mới, chép nguồn vào vault.","Không cần làm gì.","Bản chụp nguồn trong raw/, kiến thức chính trong wiki/.","File mờ hoặc sai thư mục thì ghi rõ và báo Duyên."],
+["Lên lộ trình nháp","Claude","Gom lỗi thật, nhận xét của cô và điểm, rồi chia buổi.","Không cần làm gì.","Bảng lộ trình: buổi, ngày thật, số phút, cách ôn, tài liệu và link, mốc đạt.","Thiếu điểm thì ghi “chưa có”, không đoán."],
+["Duyệt lộ trình","Duyên","Xem ngày, số phút, nội dung từng buổi.","Nhắn “duyệt”, hoặc nói chỗ cần sửa.","Lộ trình đã chốt.","Chưa duyệt thì chưa dựng game và Sheet."],
+["Kiểm đáp án, dựng game và Sheet","Claude","Kiểm từng đáp án, dựng game mới trên khung cũ, chạy thử, tạo Google Sheet mới.","Không cần làm gì.","Link game (riêng tư), Google Sheet trong thư mục môn, danh sách câu nghi sai.","Không sửa game cũ và Sheet gốc."],
+["Con ôn, gửi điểm","Duyên và con","Con làm từng buổi theo lộ trình.","Mở link cho con; bấm Share nếu con dùng máy hoặc tài khoản khác. Sau mỗi buổi gửi điểm.","Điểm từng buổi.","Bận thì gửi gộp cuối đợt, nhưng Claude không kịp chỉnh buổi giữa chừng."],
+["So mốc và kết phiên","Claude","So điểm với mốc, chỉnh buổi sau, ghi lại kết quả.","Đọc tóm tắt cuối đợt.","Nhận xét tiến bộ, việc còn yếu cho đợt sau, wiki và GitHub đã cập nhật.","Có file lạ hoặc xung đột khó thì hỏi Duyên trước khi đẩy lên."]];
+const T=[["Thả bài","Mỗi khi có bài mới. Bỏ vào đúng thư mục môn trên Drive.",""],["Chọn môn","Khi nhận tin dò cuối tuần.","Ôn UP, kiểm tra ngày …"],["Duyệt lộ trình","Khi Claude gửi bảng nháp. Xem ngày, số phút, nội dung.","Duyệt lộ trình"],["Gửi điểm","Sau mỗi buổi con ôn. Phiếu điểm của cô thì chụp ảnh gửi hoặc thả lên Drive.","Điểm buổi 1: … / …"]];
+const $=i=>document.getElementById(i),m=t=>`<div class="msg"><span>${t}</span><button>Sao chép</button></div>`,d=s=>s[1].startsWith("Duyên")?"d":"";
+$("flow").innerHTML=S.map((s,i)=>`<li class="${d(s)}"><a href="#b${i+1}"><b>${i+1}</b>${s[0]}<small>${s[1]}</small></a></li>`).join("");
+$("todo").innerHTML=T.map(t=>`<div><h3>${t[0]}</h3><p>${t[1]}</p>${t[2]?m(t[2]):""}</div>`).join("");
+$("steps").innerHTML=S.map((s,i)=>`<article class="step ${d(s)}" id="b${i+1}"><div><h3>${i+1}. ${s[0]}</h3><div class="who">${s[1]} làm</div></div><dl><dt>Thao tác</dt><dd>${s[2]}</dd><dt>Duyên cần</dt><dd>${s[3]}</dd><dt>Output</dt><dd>${s[4]}</dd><dt>Lưu ý</dt><dd>${s[5]}</dd></dl></article>`).join("");
+document.querySelectorAll(".stack").forEach(t=>[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=t.rows[0].cells[i].textContent)));
+document.addEventListener("click",async e=>{const b=e.target.closest(".msg button");if(!b)return;try{await navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent="Đã chép"}catch{b.textContent="Chưa chép được"}setTimeout(()=>b.textContent="Sao chép",1800)});
+}</script></body></html>
