@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <title>Quy trình ôn tập tự động</title>
-<meta name="claude:search" content="Tài liệu quy trình ôn tập theo môn: luồng 9 bước, ai làm bước nào, thao tác, kết quả của từng bước, câu nhắn mẫu để sao chép và cách chạy khi cần gấp. Trang nền sáng, luồng dọc có nhãn màu cam cho phần phụ huynh làm. Còn gọi là SOP, sơ đồ luồng, hướng dẫn thao tác.">
+<meta name="claude:search" content="Tài liệu quy trình ôn tập theo môn: luồng 9 bước, ai làm bước nào, thao tác, kết quả của từng bước, câu nhắn mẫu để sao chép và cách chạy khi cần gấp. Trang nền sáng, luồng dọc có nhãn màu cam cho phần phụ huynh làm, đặt luồng thường và luồng gấp cạnh nhau. Còn gọi là SOP, sơ đồ luồng, hướng dẫn thao tác.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap">
 <style>
@@ -18,7 +18,8 @@ h3{font-size:18px;margin:0;color:var(--navy)}p{margin-block:0 14px}p.w{max-width
 .flow{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin-top:26px!important;margin-bottom:0}
 .flow a{display:block;height:100%;text-decoration:none;background:#24506f;border-radius:10px;padding:12px 10px;font-size:14px;line-height:1.3}
 .flow b{display:block;font-size:26px;line-height:1.1;margin-bottom:6px}.flow small{display:block;font-size:13px;margin-top:8px}
-.flow .d a{background:#b8430f}
+.flow .d a{background:#b8430f}.flow .x a{background:none;border:2px dashed #7d9ab3;color:#c9d8e5}.top .lane{color:#fff;font-size:20px;margin-top:28px!important;margin-bottom:-14px}
+.fastrow{color:var(--act)}
 @media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}.flow a{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;min-height:44px;padding:8px 12px}.flow b{font-size:20px;margin:0}.flow small{margin:0}}
 .todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 34px}
@@ -35,9 +36,10 @@ code{font-size:.9em;overflow-wrap:anywhere;font-family:ui-monospace,Consolas,mon
 </style></head><body>
 <header class="band top">
 <h1>Quy trình ôn tập tự động cho Bit và Bool</h1>
-<p class="w">Duyên làm 4 việc: thả bài, chọn môn, duyệt lộ trình, gửi điểm. Máy và Claude làm phần còn lại. Ô cam là lúc cần Duyên.</p>
+<p class="w">Duyên làm 4 việc: thả bài, chọn môn, duyệt lộ trình, gửi điểm. Máy và Claude làm phần còn lại. Khi gấp, 1 câu nhắn thay cho chờ dò, chọn môn và duyệt. Ô cam là lúc cần Duyên, ô nét đứt là bước bỏ qua.</p>
 <p class="w"><strong>Bản thiết kế 28/12/2026, chưa dựng.</strong> Tên skill, tên lịch và giờ dò đang chờ Duyên chốt.</p>
-<ol class="flow" id="flow"></ol>
+<h2 class="lane">Bình thường: Duyên làm 4 việc</h2><ol class="flow" id="flow"></ol>
+<h2 class="lane">Gấp: Duyên làm 3 việc, bỏ 2 bước chờ</h2><ol class="flow" id="fast"></ol>
 <nav><a href="#viec">Việc của Duyên</a><a href="#buoc">Chi tiết 9 bước</a><a href="#gap">Khi cần gấp</a><a href="#mon">Các môn</a><a href="#dau">Nằm ở đâu</a><a href="#vidu">Ví dụ thật</a></nav>
 </header>
 <section class="band" id="viec"><h2>Duyên cần thao tác gì</h2><div class="todo" id="todo"></div></section>
@@ -45,12 +47,15 @@ code{font-size:.9em;overflow-wrap:anywhere;font-family:ui-monospace,Consolas,mon
 <section class="band" id="gap"><h2>Khi cần gấp: nhắn 1 câu, bỏ qua lịch dò</h2>
 <p class="w">Câu nhắn cần đủ 3 ý: môn, ngày kiểm tra, phạm vi. Câu này cũng là lời duyệt, Claude chỉ hỏi lại khi thiếu ý.</p>
 <div class="msg" style="margin-bottom:22px"><span>GẤP: UP, kiểm tra tối mai, Day 22–23</span><button>Sao chép</button></div>
-<table class="stack"><thead><tr><th>Phần</th><th>Bình thường</th><th>Gấp</th></tr></thead><tbody>
-<tr><td>Bắt đầu</td><td>Lịch dò hằng tuần</td><td>Ngay khi Duyên nhắn</td></tr>
-<tr><td>Đọc bài</td><td>Mọi file mới của môn</td><td>Chỉ phạm vi Duyên nêu</td></tr>
-<tr><td>Lộ trình</td><td>Khoảng 5 buổi</td><td>1–2 buổi, chỉ lỗi hay mất điểm</td></tr>
-<tr><td>Game</td><td>Nhiều chặng</td><td>1 chặng, 15–20 câu</td></tr>
-<tr><td>Sheet, wiki</td><td>Làm cùng đợt</td><td>Làm sau khi con đã có bài ôn</td></tr></tbody></table>
+<table class="stack"><thead><tr><th>Thao tác</th><th>Bình thường</th><th>Gấp</th></tr></thead><tbody>
+<tr><td>Duyên: thả bài</td><td>Lúc nào có bài thì thả</td><td>Thả ngay phạm vi cần ôn, trước khi nhắn</td></tr>
+<tr><td>Duyên: ra lệnh</td><td>Chờ tin dò rồi nhắn tên môn</td><td>Nhắn ngay 1 câu GẤP đủ 3 ý</td></tr>
+<tr><td>Duyên: duyệt</td><td>Xem lộ trình, nhắn “Duyệt lộ trình”</td><td>Không cần, câu GẤP là lời duyệt</td></tr>
+<tr><td>Duyên: gửi điểm</td><td>Sau mỗi buổi</td><td>Sau buổi ôn, thêm điểm kiểm tra thật khi có</td></tr>
+<tr><td>Claude: đọc bài</td><td>Mọi file mới của môn</td><td>Chỉ phạm vi Duyên nêu</td></tr>
+<tr><td>Claude: lộ trình</td><td>Khoảng 5 buổi</td><td>1–2 buổi, chỉ lỗi hay mất điểm</td></tr>
+<tr><td>Claude: game</td><td>Nhiều chặng</td><td>1 chặng, 15–20 câu</td></tr>
+<tr><td>Claude: Sheet, wiki</td><td>Làm cùng đợt</td><td>Làm bù sau khi con đã có bài ôn</td></tr></tbody></table>
 <p class="w" style="margin-top:18px"><strong>Gấp vẫn không bỏ:</strong> kiểm đáp án, đúng thư mục môn, không đoán điểm. Thời gian Claude làm ước khoảng 10–20 phút, chưa đo thật. Máy cần bật và mở app Claude.</p></section>
 <section class="band soft" id="mon"><h2>Một quy trình chung, mỗi môn một cách đọc bài</h2>
 <table class="stack"><thead><tr><th>Môn</th><th>Thư mục Drive</th><th>Skill đọc bài</th><th>Tình trạng</th></tr></thead><tbody>
@@ -83,10 +88,20 @@ const S=[
 ["Con ôn, gửi điểm","Duyên và con","Con làm từng buổi theo lộ trình.","Mở link cho con; bấm Share nếu con dùng máy hoặc tài khoản khác. Sau mỗi buổi gửi điểm.","Điểm từng buổi.","Bận thì gửi gộp cuối đợt, nhưng Claude không kịp chỉnh buổi giữa chừng."],
 ["So mốc và kết phiên","Claude","So điểm với mốc, chỉnh buổi sau, ghi lại kết quả.","Đọc tóm tắt cuối đợt.","Nhận xét tiến bộ, việc còn yếu cho đợt sau, wiki và GitHub đã cập nhật.","Có file lạ hoặc xung đột khó thì hỏi Duyên trước khi đẩy lên."]];
 const T=[["Thả bài","Mỗi khi có bài mới. Bỏ vào đúng thư mục môn trên Drive.",""],["Chọn môn","Khi nhận tin dò cuối tuần.","Ôn UP, kiểm tra ngày …"],["Duyệt lộ trình","Khi Claude gửi bảng nháp. Xem ngày, số phút, nội dung.","Duyệt lộ trình"],["Gửi điểm","Sau mỗi buổi con ôn. Phiếu điểm của cô thì chụp ảnh gửi hoặc thả lên Drive.","Điểm buổi 1: … / …"]];
+const F=[
+["Thả bài cần ôn","Duyên","Chỉ thả phạm vi cần ôn, làm trước khi nhắn."],
+["Dò bài mới","Bỏ qua","Bỏ qua, không chờ lịch."],
+["Nhắn câu GẤP","Duyên","Duyên nhắn trước: môn, ngày kiểm tra, phạm vi. Thiếu ý thì Claude hỏi lại."],
+["Đọc đúng phạm vi","Claude","Chỉ đọc phần Duyên nêu, phần khác để sau."],
+["Lộ trình 1–2 buổi","Claude","1–2 buổi, chỉ lỗi hay mất điểm. Gửi Duyên xem nhưng không chờ."],
+["Duyệt lộ trình","Bỏ qua","Bỏ qua, câu GẤP là lời duyệt. Duyên vẫn nhắn sửa được."],
+["Kiểm đáp án, game 1 chặng","Claude","Vẫn kiểm đáp án. Game 1 chặng 15–20 câu. Sheet làm sau."],
+["Con ôn, gửi điểm","Duyên và con","Như bình thường, thêm điểm kiểm tra thật khi có."],
+["Làm bù Sheet, wiki","Claude","Làm bù Sheet và wiki sau khi con đã có bài ôn."]];
 const $=i=>document.getElementById(i),m=t=>`<div class="msg"><span>${t}</span><button>Sao chép</button></div>`,d=s=>s[1].startsWith("Duyên")?"d":"";
-$("flow").innerHTML=S.map((s,i)=>`<li class="${d(s)}"><a href="#b${i+1}"><b>${i+1}</b>${s[0]}<small>${s[1]}</small></a></li>`).join("");
+const L=(id,A)=>$(id).innerHTML=A.map((s,i)=>`<li class="${s[1]=="Bỏ qua"?"x":d(s)}"><a href="#b${i+1}"><b>${i+1}</b><span>${s[0]}</span><small>${s[1]}</small></a></li>`).join("");L("flow",S);L("fast",F);
 $("todo").innerHTML=T.map(t=>`<div><h3>${t[0]}</h3><p>${t[1]}</p>${t[2]?m(t[2]):""}</div>`).join("");
-$("steps").innerHTML=S.map((s,i)=>`<article class="step ${d(s)}" id="b${i+1}"><div><h3>${i+1}. ${s[0]}</h3><div class="who">${s[1]} làm</div></div><dl><dt>Thao tác</dt><dd>${s[2]}</dd><dt>Duyên cần</dt><dd>${s[3]}</dd><dt>Output</dt><dd>${s[4]}</dd><dt>Lưu ý</dt><dd>${s[5]}</dd></dl></article>`).join("");
+$("steps").innerHTML=S.map((s,i)=>`<article class="step ${d(s)}" id="b${i+1}"><div><h3>${i+1}. ${s[0]}</h3><div class="who">${s[1]} làm</div></div><dl><dt>Thao tác</dt><dd>${s[2]}</dd><dt>Duyên cần</dt><dd>${s[3]}</dd><dt>Output</dt><dd>${s[4]}</dd><dt>Lưu ý</dt><dd>${s[5]}</dd><dt class="fastrow">Khi gấp</dt><dd>${F[i][2]}</dd></dl></article>`).join("");
 document.querySelectorAll(".stack").forEach(t=>[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=t.rows[0].cells[i].textContent)));
 document.addEventListener("click",async e=>{const b=e.target.closest(".msg button");if(!b)return;try{await navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent="Đã chép"}catch{b.textContent="Chưa chép được"}setTimeout(()=>b.textContent="Sao chép",1800)});
 }</script></body></html>
