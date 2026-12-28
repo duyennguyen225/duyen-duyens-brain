@@ -1,0 +1,35 @@
+---
+name: on-tap
+description: Chạy một đợt ôn tập cho Bit hoặc Bool theo lệnh ngắn "on-tap <môn> [phạm vi] [thi ngày] [game|gấp|dò] [nguồn link]". Dùng khi Duyên gõ /on-tap, nhắn "on-tap up 23", "ôn UP Day 23", "dò bài mới", "GẤP: UP, thi mai, Day 22-23". Môn - up, mathx, van, bit-truong, bool.
+---
+
+# on-tap: 1 lệnh, 1 đợt ôn
+
+Lệnh: `on-tap <môn> [phạm vi] [thi <ngày>] [kiểu] [nguồn <link>]`. Chỉ môn bắt buộc; thiếu hoặc mơ hồ thì hỏi 1 câu. `on-tap dò` = mọi môn.
+
+| Kiểu | Làm | Dừng ở |
+|---|---|---|
+| `dò` | Bước 1 | Báo số file mới |
+| (trống) | Bước 1–3 | **Lộ trình nháp, chờ Duyên duyệt**; duyệt rồi mới làm bước 4–5 |
+| `game` | Bước 1, 2, 4 (1 chặng 15–20 câu), ghi wiki | Gửi link game |
+| `gấp` | Bước 1–4: lộ trình 1–2 buổi, game 1 chặng; không chờ duyệt | Gửi bài cho con trước, bước 5 làm bù |
+
+## Bước
+1. **Dò**: `python -I production/tools/do-bai-moi.py <môn|tatca> [22-23] [--chu <scratchpad>/chu]`. Báo 1 dòng: thư mục nào, bao nhiêu file. Script báo `DỪNG` thì hỏi Duyên, không tìm chỗ khác. Nguồn từng môn ở `production/tools/mon-hoc.json`. Máy không có `G:` (chạy trên mây): dùng connector Drive với `drive_id`; môn chưa có `drive_id` thì nói cần mở máy.
+2. **Đọc**: mở skill ở trường `skill` của môn, chỉ phần đọc nguồn. Đọc file `.txt` đã tách; chỉ xem ảnh khi script ghi SCAN hoặc là ảnh nhận xét, bài làm. Bài các buổi trước lấy từ trang wiki của môn (tìm bằng `grep`), không đọc lại nguồn.
+3. **Lộ trình nháp** (trong chat): bảng `Buổi | Ngày thật | Phút | Nội dung và cách ôn | Tài liệu, link | Mốc đạt`. Kèm: lỗi thật của con và nguồn của từng lỗi; điểm chưa có thì ghi "chưa có". Có ngày thi thì buổi cuối trước ngày thi, nhẹ. Đối chiếu lộ trình đang chạy trong wiki, trùng ngày thì nêu cho Duyên chọn.
+4. **Game**: skill `game-hoa-bai-hoc`, đọc riêng mục 6 và 8 (tìm bằng `grep -n "^### "`), dùng lại `khung_game` của môn, chỉ viết dữ liệu mới. Game mới, link mới, không sửa game cũ. Kiểm từng đáp án với đáp án cô; câu tự giải thì gắn nhãn. Chạy bộ test của khung.
+5. **Sheet và ghi lại**: Google Sheet mới trong thư mục môn (không sửa Sheet gốc), trang wiki, rồi `do-bai-moi.py <môn> [phạm vi] --luu`, kết phiên bằng `dong-phien-ban-giao`.
+
+## Không bỏ, kể cả khi gấp
+Kiểm đáp án · đúng thư mục môn · không đoán điểm · không sửa `raw/` cũ, game cũ, Sheet gốc.
+
+## Giữ token thấp (lý do: `ban-giao.md` 112 KB, `game-hoa-bai-hoc` 52 KB, đo 28/12/2026)
+- Không đọc cả 2 file trên; `grep` mã môn rồi đọc đúng đoạn. Không mở mp3/mp4, chỉ ghi tên.
+- Không đọc ngoài phạm vi. Dưới 3 trang ảnh thì xem hết; nhiều hơn thì xem phần bài làm và nhận xét trước.
+- Chạy trong Project: trả lời ngắn, lộ trình nằm trọn 1 tin.
+
+## Thêm môn
+Thêm 1 mục vào `mon-hoc.json` (tên, thư mục, `mau_buoi`, skill), chạy thử script với 1 buổi cũ, rồi mới viết skill đọc bài. `van` chưa có skill đọc bài: đọc `wiki/van-next-nobel.md`.
+
+*Đúc 28/12/2026 từ lần ôn UP English Day 15–23. Quy trình cho người đọc: https://claude.ai/artifact/2QtznSp4xiYGeiievcbzXG*

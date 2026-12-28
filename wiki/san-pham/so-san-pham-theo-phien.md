@@ -7,6 +7,8 @@ thêm hàng mỗi lần kết phiên (mới nhất trên cùng). Trước 28/11:
 ## A. Skill đang có
 | Skill | Chức năng |
 |---|---|
+| `on-tap` | Lệnh ngắn chạy 1 đợt ôn cho mọi môn: dò, lộ trình, game, Sheet |
+| `up-english-ingest` | Đọc bài UP English của Bit từ Drive |
 | `bit-chien-luoc-on-thi-ky` | Chiến lược ôn một kỳ thi lớn của Bit |
 | `chien-luoc-on-thi-ky` | Khung chiến dịch ôn cho một học sinh: lộ trình, lịch tuần, selfcheck |
 | `bit-ingest-cambridge-tuan` | Ingest phiếu các môn ở trường của Bit (5CI8), dựng game |
@@ -24,7 +26,7 @@ thêm hàng mỗi lần kết phiên (mới nhất trên cùng). Trước 28/11:
 ## B. Sản phẩm và kết quả theo phiên
 | Ngày | Việc / kết quả | Skill liên quan | File sản phẩm |
 |---|---|---|---|
-| 28/12 | Tài liệu quy trình ôn tập tự động cho mọi môn (bản thiết kế) | chưa có | [Artifact](https://claude.ai/artifact/2QtznSp4xiYGeiievcbzXG) · [code](../../production/quy-trinh-on-tap/index.html) |
+| 28/12 | Tài liệu quy trình ôn tập tự động cho mọi môn + 2 skill, script dò | `on-tap`, `up-english-ingest` (đúc trong phiên) | [Artifact](https://claude.ai/artifact/2QtznSp4xiYGeiievcbzXG) · [code](../../production/quy-trinh-on-tap/index.html) · [do-bai-moi.py](../../production/tools/do-bai-moi.py) · [mon-hoc.json](../../production/tools/mon-hoc.json) |
 | 24–25/12 | Bit Up English Day 15–23: tổng hợp, lộ trình ôn 27–31/12, kiểm 3 link viết lại câu, game | `drive-doc-ghi-nguon`, `dong-phien-ban-giao` | [Sheet](https://docs.google.com/spreadsheets/d/1vJnUaQXrSgR2MYawq0DkgJjFZ-j0hXpAoDk2WbUcRVw/edit) · [Game](https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur) · [trang wiki](../cong-viec/bit-up-english-day15-23-on-tap.md) · [code game](../../production/bit-english-on5buoi/index.html) |
 | 21/12 | BrSE: JD Sun*, khung 6 level có trục AI, bản rút gọn thị trường, biên bản bàn giao | `brse-tieng-nhat-nghien-cuu` (đúc trong phiên) | [Khung level](../khai-niem/brse-khung-level-nang-luc-ai.md) · [Thị trường rút gọn](../khai-niem/brse-thi-truong-tieng-nhat-2026.md) · [Biên bản](../cong-viec/brse-ban-giao-nghien-cuu-2026-12-21.md) · [Nguồn thô Sun*](../../raw/brse/2026-12-21-sun-brse-jd-va-chat-ban.md) · [hub](../brse.md) |
 | 14/12 | Kết phiên; form học bổng Newton (Duyên đã điền); script xoá chữ viết tay; đúc skill portfolio; JF dừng | `dong-phien-ban-giao`, `portfolio-hoc-sinh` | [Tóm tắt thành tích (md)](../../production/bit-hoc-bong-newton-tom-tat-thanh-tich.md) · [xoa-chu-viet-tay.py](../../production/tools/xoa-chu-viet-tay.py) · [tom-tat-phien.py](../../production/tools/tom-tat-phien.py) |
