@@ -192,7 +192,7 @@ cho phụ huynh/Minewise: `production/game-tac-tao-chien-luoc-v1.md`.
 ## ❓ Đang chờ Duyên quyết (gộp từ mọi chủ đề)
 
 - **Quy trình ôn tập tự động (28/12)**: (1) chạy thử trọn vòng `on-tap up 23` (mới thử phần dò và đọc); (2) giờ dò bài mới, đề xuất CN 19:30.
-- **🇬🇧 Up English Day 15–23 (25/12)** — (1) gửi phiếu điểm chính xác của Bit để cập nhật Sheet; (2) bấm thử link cột "Link" trong Sheet (chưa kiểm); (3) game mới chưa có trên Bản Đồ Game (bản đồ đang chia sẻ bằng link nên chưa publish lại), có thêm không.
+- **🇬🇧 Up English Day 15–23 (25/12)** — (1) gửi phiếu điểm chính xác của Bit để cập nhật Sheet; (2) bấm thử link cột "Link" trong Sheet (chưa kiểm); (3) Bản Đồ Game trong vault đã có Đấu Trường 5 Ngày + Hành Trình 14 Trạm (28/12); **trang public chưa cập nhật, chờ Duyên đồng ý**; (4) Đảo Hình Học, Xưởng hình hộp thuộc buổi/tuần nào để xếp vào bản đồ.
 - **BrSE & tiếng Nhật (21/12)**: (1) hỏi bạn tên + tiêu chí 6 level thật (khung công ty nào) để đối chiếu; (2) có đọc kỹ PDF DSS 2.0 không; (3) kiểm mục † trước khi chia sẻ báo cáo; (4) có làm Artifact rút gọn bảng level + khuyến nghị cho đồng nghiệp không; (5) có lấy khung 6 level làm xương sống khoá đào tạo BrSE không. Chi tiết [biên bản](cong-viec/brse-ban-giao-nghien-cuu-2026-12-21.md).
 
 - **Nhân hiệu (18/12)**: (1) câu định vị chính: "mẹ hiểu con và mình theo bản đồ riêng" hay "storyteller-coach Kinh doanh Phụng Sự"; (2) tuổi khách 28-40, 28-50 hay 28-55; (3) có đổi màu game Bit/Bool theo bộ màu mới không. Xem [khách hàng mục tiêu](san-pham/nhan-hieu-khach-hang-muc-tieu.md).

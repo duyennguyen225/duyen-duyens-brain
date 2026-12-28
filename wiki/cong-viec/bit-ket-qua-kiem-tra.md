@@ -28,6 +28,10 @@ giá kết quả cùng một chỗ, không phải nhảy qua lại giữa Drive 
 | **Trạm Vũ Trụ Toán** *(Link cũ 9jHLEJo... đã chết)* | Toán (MathSpace) | Số thập phân / % | Đề cương + 5 đề giữa kì I; đề 'A4 Tổng hợp' dựng lại minitest Quyển 2 Buổi 5 | 27/09/2026 | Chưa có điểm thật (Duyên sẽ gửi) | [Chơi](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) |
 | **Speed Rounds #1 (thẻ lật)** | Tiếng Anh/Văn (luận DGS) | Nhật ký chất liệu | Thẻ lật nói về chủ đề luận; có bản in PDF | 27/09/2026 | Không chấm điểm | [Chơi](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) |
 | **Hành Trình 14 Trạm** | Tiếng Anh (Up English) | Day 1-14 | 10 chặng 313 câu, đáp án ghi kiến thức Day nào | 28/12/2026 | Chưa chơi | [Chơi](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) |
+| **Đấu Trường 5 Ngày** | Tiếng Anh (Up English) | Day 15-23 | 5 chặng = 5 buổi ôn 27-31/12 | 24/12/2026 | Chưa có kết quả | [Chơi](https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur) |
+| **Chinh phục Đảo Hình Học** | Toán lớp 5 | Tam giác, hình thang, tròn, hộp | 5 chặng + trùm Rồng Hình Học | 17/12/2026 | Chưa có kết quả | [Chơi](https://claude.ai/artifact/FNC3RyUW2kfwNDm2Y71K64) |
+| **Xưởng hình hộp** | Toán lớp 5 | Hình hộp, lập phương | Sxq, Stp, thể tích, có lời giải | 17/12/2026 | Chưa có kết quả | [Chơi](https://claude.ai/artifact/JNz138AxpJDQWZ1B8Y5Nhu) |
+| **Ôn Tin HK1 cùng Bit (bài học tương tác)** | Tin học (Scratch) | Ôn thi HK1 | Vẽ hình bằng vòng lặp, chu vi, diện tích, thi thử | 08/12/2026 | Chưa có kết quả | [Chơi](https://claude.ai/artifact/VaNqxLZjqWAEB1omPtdaWe) |
 | **Trạm Chinh Phục Day 10-11** | Tiếng Anh (Up English) | Day 10-11 | 8 trạm / 18 đề ôn tổng hợp dạng đề thi thật cho Day 10 + Day 11 | 21/09/2026 | Bit chơi thử, chưa có điểm | [Chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) |
 | **Trạm Kiểm Soát Anh Ngữ** | Tiếng Anh (Up English) | Day 1-9 | Ôn Kiểm Tra Tiến Độ Số 1: bộ 12 đề (7 đề trong game) cho 9 buổi đầu khoá Up English | 12/09/2026 | Điểm thi thật: 6,40 | [Chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) |
 

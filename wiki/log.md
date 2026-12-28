@@ -236,3 +236,7 @@ Duyên gõ «on-tap up day 01~day 14», script không hiểu và dừng. Sửa: 
 ## [2026-12-28] production | Up English Day 1–14: lộ trình, Sheet, game Hành Trình 14 Trạm
 
 Duyên duyệt lộ trình và chốt: game mới Day 1–14 nhiều chặng, có nâng cao, tổng hợp, về đích; đáp án ghi rõ kiến thức buổi nào; 2 game cũ làm bổ trợ. Đã dựng [game](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) 10 chặng 313 câu và [Sheet](https://docs.google.com/spreadsheets/d/1l5U3m0SdNpYYQdAH6ZYmAjegE40vYao_K9xIQt_Af2s/edit); trang: [[bit-up-english-day01-14-on-tap]]. So với bản duyệt: thêm buổi 6 (T7 9/1, 35 phút) cho chặng Tổng hợp, buổi 2 thêm 10 phút. Sửa thông tin cũ sai: Day 12–14 đã có file, Day 1 học 20/6, tiến độ 1 được 6,40. Kỹ thuật dùng lại: trường `kt` (Day tham chiếu) và bảng đúng/sai theo Day trong khung `production/bit-english-day1-14/`; đáp án sinh từ khoá của cô thay vì gõ tay.
+
+## [2026-12-28] lint | Danh sách game thiếu 4 mục
+
+Duyên hỏi game mới đã vào danh sách chưa. Thiếu Đấu Trường 5 Ngày, Đảo Hình Học, Xưởng hình hộp, Ôn Tin HK1: đã thêm vào `artifacts.json`, bảng wiki; 2 game Up English lên Bản Đồ Game (mục ôn tổng). Sửa trạng thái Share theo `list_artifacts`. Hook không bắt được vì chỉ so `artifacts.json` với bản đồ, không thấy game chưa ghi vào `artifacts.json`. Trang Bản Đồ Game public và Sheet Drive chưa cập nhật.
