@@ -175,8 +175,8 @@ function vHome() {
 }
 
 // ---------- Danh sách câu trong chặng ----------
-const PDF = { 1: "@@1@@", 2: "@@2@@", 3: "@@3@@" };
-function pdfBox(ch) { return ch.pdf && PDF[ch.pdf].startsWith("https://") ? `<div class="row" style="margin-top:12px"><a class="btn" target="_blank" rel="noopener" href="${PDF[ch.pdf]}">Tải PDF ${esc(ch.name.split(": ")[1])} để in</a><a class="btn ghost" target="_blank" rel="noopener" href="${PDF[3]}">PDF đáp án</a></div>` : ""; }
+const PDF = { 1: "https://drive.google.com/file/d/1D9PmAuc61O5V3AXAO8mVfTz_Y3VUGQNj/view", 2: "https://drive.google.com/file/d/1Uhj7Jx1zuyfKlBuyq9fhvY4a4XIYIxIc/view", 3: "https://drive.google.com/file/d/1aIkPP_H5OLv2IpwX88YNjPLYNkgP9Yod/view" };
+function pdfBox(ch) { return ch.pdf && PDF[ch.pdf].startsWith("https://") ? `<div class="row" style="margin-top:12px"><a class="btn" target="_blank" rel="noopener" href="${PDF[ch.pdf]}">Tải PDF ${esc(ch.name.split(": ")[1])} để in</a>${chState(ch.id).hist.length ? `<a class="btn ghost" target="_blank" rel="noopener" href="${PDF[3]}">PDF đáp án</a>` : ""}</div>` : ""; }
 function vCh() {
   const ch = chOf(view.id), c = chState(ch.id), t = totals(ch, c.cur);
   const secs = ch.sections.map(([name, a, b]) => `<div class="sec">${esc(name)}</div><div class="tiles">${ch.items.slice(a, b).map(it => { const r = c.cur.items[it.id]; const d = r && r.done; return `<button class="tile ${d ? (ch.exam ? "done" : r.e >= it.max / 2 ? "done" : "bad") : ""}" onclick="go('item','${ch.id}',${it.n - 1})">${it.n}<small>${d ? (ch.exam ? "đã làm" : r.e >= it.max ? "đúng" : r.e ? "được phần" : "sai") : it.k === "mc" ? "chọn" : "viết"}</small></button>`; }).join("")}</div>`).join("");
@@ -246,7 +246,7 @@ function vRes() {
   const rows = ch.sections.map(([name, a, b]) => { let e = 0, mx = 0; ch.items.slice(a, b).forEach(it => { mx += it.max; const r = old.items[it.id]; if (r && r.done) e += r.e; }); return `<tr><td>${esc(name)}</td><td><b>${fmt(e)}</b>/${fmt(mx)}</td></tr>`; }).join("");
   const redo = ch.items.filter(it => { const r = old.items[it.id]; return !r || !r.done || r.e < it.max; });
   const gemsGot = {}; ch.items.forEach(it => { const r = old.items[it.id]; if (r && r.gem) gemsGot[r.gem] = (gemsGot[r.gem] || 0) + 1; });
-  return hdr() + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac)">Lượt ${c.hist.length} — ${esc(ch.short)}</h2>
+  return hdr() + `<div style="${theme(ch.color)}"><div class="panel glow"><h2 style="font-family:var(--disp);color:var(--ac)">Lượt ${c.hist.length} — ${esc(ch.short)}</h2>${pdfBox(ch)}
     <div style="font-size:30px;font-weight:800;margin:6px 0">${fmt(rec.e)}/${fmt(rec.max)} = <span style="color:var(--gold)">${fmt(rec.s10)}/10</span></div><div class="meta">Làm ${rec.done}/${rec.total} câu</div>
     <table class="tbl" style="margin-top:8px">${rows}</table>
     <div class="sec">Đúng theo từng bài</div><table class="tbl">${byDay(ch, rec.items).map(x => `<tr><td>${"Bài " + x.d + ": " + esc(BAI[x.d])}</td><td><b>${x.ok}</b>/${x.n}</td><td>${x.ok < x.n ? "xem lại tr. " + x.p.join(", ") : "chắc rồi"}</td></tr>`).join("")}</table>
