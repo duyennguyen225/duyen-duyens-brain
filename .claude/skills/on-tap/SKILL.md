@@ -28,6 +28,9 @@ Kiểm đáp án · đúng thư mục môn · không đoán điểm · không s�
 ## Chia sẻ game
 Duyên muốn mọi **game** ở chế độ public (28/12/2026). Công cụ không đổi được quyền: gửi link kèm câu nhắc Duyên bấm Share, rồi kiểm bằng `list_artifacts` (`link_fails_for`). Vì ai có link cũng mở được, game không ghi họ tên thật, trường, lớp, điểm số của con. Lịch, lộ trình, tài liệu riêng không tính là game.
 
+## Ghi game vào danh sách
+Tạo game xong, làm ngay trong lượt đó: thêm dòng vào `production/danh-sach-artifact/artifacts.json`, chạy `gen.py`, xếp vào `production/build-ma-tran-game.py` rồi chạy (đợt ôn nhiều buổi: mục 13, ôn tổng), và hỏi Duyên trước khi cập nhật trang Bản Đồ Game vì trang đó public. Kiểm: mọi game trong `list_artifacts` đều có id trong `artifacts.json`. Lý do: 28/12/2026 sót 4 mục, hook không bắt được game chưa ghi vào `artifacts.json`.
+
 ## Giữ token thấp (lý do: `ban-giao.md` 112 KB, `game-hoa-bai-hoc` 52 KB, đo 28/12/2026)
 - Không đọc cả 2 file trên; `grep` mã môn rồi đọc đúng đoạn. Không mở mp3/mp4, chỉ ghi tên.
 - Không đọc ngoài phạm vi. Dưới 3 trang ảnh thì xem hết; nhiều hơn thì xem phần bài làm và nhận xét trước.
