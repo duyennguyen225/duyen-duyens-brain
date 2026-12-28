@@ -1,6 +1,6 @@
 """Dò bài mới trên Drive cho skill on-tap. Chỉ đọc Drive, không sửa gì ở đó.
   python -I do-bai-moi.py up            file mới so với lần lưu trước
-  python -I do-bai-moi.py up 22-23      file của buổi 22 đến 23
+  python -I do-bai-moi.py up 22-23      file của buổi 22 đến 23 (viết 'day 01~day 14' cũng được)
   python -I do-bai-moi.py tatca         đếm file mới của mọi môn
   thêm --luu            ghi mốc dò (chỉ khi đã báo/đã đọc xong)
   thêm --chu <thư mục>  tách chữ các PDF ra .txt, đánh dấu bản scan
@@ -60,8 +60,9 @@ def main():
     if ma[0] not in M: die(f"không có môn '{a[0]}'. Có: " + ", ".join(M))
     rng = None
     if len(a) > 1:
-        m = re.fullmatch(r"(\d+)(?:-(\d+))?", a[1])
-        if not m: die(f"phạm vi '{a[1]}' không đúng dạng 23 hoặc 22-23")
+        q = nfc(" ".join(a[1:])); t = r"(?:(?:day|buổi|tuần|week|w)\s*)?"
+        m = re.fullmatch(t + r"(\d+)(?:\s*(?:-|–|~|đến|tới|to)\s*" + t + r"(\d+))?", q.strip(), re.I)
+        if not m: die(f"phạm vi '{q}' không hiểu được. Ví dụ: 23, 22-23, day 01~day 14")
         rng = (int(m[1]), int(m[2] or m[1]))
     def scan(k):
         m = M[k]; roots = [os.path.join(goc, x) for x in m["thu_muc"]]
@@ -81,8 +82,12 @@ def main():
         else: print(f"{k} buổi {rng[0]}-{rng[1]}: {len(rows)} file" + (f", bỏ {len(dup)} bản trùng" if dup else ""))
         if rng and not rows: die("không có file nào trong phạm vi này, hỏi Duyên, đừng tìm chỗ khác")
         if (rng or old is not None) and len(ma) == 1:
-            for i, (r, s, _) in enumerate(rows[:80], 1): print(f"  {i:02d} {s/1e6:.1f}MB {r}")
-            if len(rows) > 80: print(f"  ... còn {len(rows)-80} file")
+            if len(rows) > 30:  # nhiều file: chỉ đếm theo thư mục cho đỡ tốn token
+                c = {}
+                for r, _, _ in rows: c[os.path.dirname(r)] = c.get(os.path.dirname(r), 0) + 1
+                for d, n in c.items(): print(f"  {n:3d} file {d}")
+            else:
+                for i, (r, s, _) in enumerate(rows, 1): print(f"  {i:02d} {s/1e6:.1f}MB {r}")
             if out: print("Chữ tách được:"); print("\n".join(text(rows, out)))
         if luu:
             os.makedirs(STATE, exist_ok=True); s = {**(old or {}), **now} if rng else now

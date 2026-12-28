@@ -228,3 +228,7 @@ Duyên đồng ý chạy thử lệnh 1 dòng. Chưa chạy thử `on-tap up 23`
 ## [2026-12-28] lint | Gộp 2 bản skill on-tap dựng song song
 
 Phiên Project (`d42541a`) và phiên trên máy cùng dựng `on-tap`, `up-english-ingest`. Giữ bản trên máy (script dò cần cấu trúc `mon-hoc.json` này), thêm từ bản Project: `da_xac_nhan`, `tab`, đổi `KEY` game, đọc lại Sheet, không chép tên bạn cùng lớp.
+
+## [2026-12-28] lint | on-tap: hiểu cách gõ tự nhiên, luật cho phạm vi rộng
+
+Duyên gõ «on-tap up day 01~day 14», script không hiểu và dừng. Sửa: nhận 23, 22-23, day 01~day 14, buổi 5 đến 6; trên 30 file chỉ đếm theo thư mục; phạm vi trên 3 buổi thì dùng wiki, chỉ đọc nguồn buổi thiếu. Phát hiện: Day 12, 13, 14 (19 file) nay đã có trên Drive, wiki [[bit-up-english-tien-do]] còn ghi «không có file»; chưa ingest.
