@@ -29,7 +29,8 @@ BIT = {
                                13: g("Đấu Trường 5 Ngày", "Hành Trình 14 Trạm")},
     "Toán MathSpace": {2: g("Trạm Vũ Trụ Toán"), 3: g("Ngân Hàng Vũ Trụ"), 4: g("Ngân Hàng Vũ Trụ"),
                        6: g("Tinh Vân Tam Giác"), 7: g("Tinh Vân Tam Giác"), 9: g("Tinh Vân Tam Giác"),
-                       10: g("Tinh Vân Tam Giác"), 11: g("Hành Tinh Tròn")},
+                       10: g("Tinh Vân Tam Giác"), 11: g("Hành Tinh Tròn"),
+                       13: g("Chinh phục Đảo Hình Học", "Xưởng hình hộp")},
     "Văn Next Nobel": {6: g("Phòng Thi Văn - Next Nobel"), 7: g("Phòng Thi Văn - Next Nobel")},
     "Science 5CI8": {9: g("Mỏ Đá Thiên Thạch"), 11: g("Tàu Cẩm Nang Tinh Vân", "Trạm Y Tế Vũ Trụ"),
                      12: g("Trạm Thí Nghiệm Quark")},
@@ -37,9 +38,7 @@ BIT = {
     "ĐGNL DGS": {4: g("Speed Rounds #1"), 6: g("Phòng Thi DGS")},
 }
 # Game có trong artifacts.json nhưng cố ý KHÔNG xếp vào bảng (kèm lý do). check-vault.py đọc dict này.
-KHONG_XEP = {"Ki Meter (Mini Speak)": "luyện Speaking PET 14/11, không thuộc môn/tuần ở trường",
-             "Chinh phục Đảo Hình Học": "chưa rõ thuộc buổi/tuần nào, chờ Duyên",
-             "Xưởng hình hộp": "chưa rõ thuộc buổi/tuần nào, chờ Duyên"}
+KHONG_XEP = {"Ki Meter (Mini Speak)": "luyện Speaking PET 14/11, không thuộc môn/tuần ở trường"}
 KB = ("Kho Báu Hoàng Gia Toán", "Kho Báu Hoàng Gia (Math Cambridge)")
 BOOL = {
     "English": {1: g("Nữ Hoàng Unit 2"), 2: g("Nữ Hoàng Unit 2"), 3: g("Người Bạn Bí Ẩn"), 6: g("Lâu Đài Tiếng Anh"),
