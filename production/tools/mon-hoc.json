@@ -1,0 +1,12 @@
+{
+  "up": {
+    "con": "bit", "ten": "UP English", "ingest": "up-english-ingest",
+    "thu_muc": "https://drive.google.com/drive/folders/1RzZklrw2zeIV_HW_Rd_uVt-fG1E9wJkR",
+    "sheet_link_bai": "https://docs.google.com/spreadsheets/d/1QZXeXq5AdtQfE2iPONj0vpodS5lLIoLUEXpV5TNX2AI/edit",
+    "tab": "Practice test", "da_xac_nhan": true
+  },
+  "mathx": { "con": "bit", "ten": "Toán MathX", "ingest": "mathspace-ingest-buoi", "thu_muc": "Bit/Toán_MathSpace", "da_xac_nhan": false },
+  "van": { "con": "bit", "ten": "Văn Next Nobel", "ingest": null, "thu_muc": "Bit/Văn_Next Nobel", "da_xac_nhan": false },
+  "bit-truong": { "con": "bit", "ten": "Các môn ở trường (5CI8)", "ingest": "bit-ingest-cambridge-tuan", "thu_muc": "Bit/5CI8_*", "da_xac_nhan": false },
+  "bool": { "con": "bool", "ten": "Bool 2CI3", "ingest": "bool-ingest-tuan", "thu_muc": "Bool/2CI3", "da_xac_nhan": false }
+}

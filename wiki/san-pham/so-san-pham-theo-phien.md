@@ -20,6 +20,8 @@ thêm hàng mỗi lần kết phiên (mới nhất trên cùng). Trước 28/11:
 | `portfolio-hoc-sinh` | Hồ sơ học sinh PDF, Sheet giải thưởng, câu trả lời form |
 | `dong-phien-ban-giao` | Kết phiên: rà, ghi tri thức, sổ sản phẩm, commit, push |
 | `brse-tieng-nhat-nghien-cuu` | Nghiên cứu thị trường tiếng Nhật/BrSE, khung 6 level có trục AI, phân tích JD công ty |
+| `on-tap` | Lệnh chung `/on-tap <môn> <phạm vi>`: đọc bài, lộ trình, Sheet, game (28/12) |
+| `up-english-ingest` | Đọc bài UP English của Bit theo buổi từ Drive (28/12) |
 
 ## B. Sản phẩm và kết quả theo phiên
 | Ngày | Việc / kết quả | Skill liên quan | File sản phẩm |

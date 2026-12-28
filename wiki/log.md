@@ -218,3 +218,6 @@ Duyen duyet "lam ca 2": them `.claude/settings.json` (SessionStart: git pull --f
 ## [2026-12-28] production | Tài liệu quy trình ôn tập tự động (bản thiết kế)
 
 Duyên yêu cầu đóng gói bằng artifact: [9 bước, thao tác, output, chế độ gấp](https://claude.ai/artifact/2QtznSp4xiYGeiievcbzXG). Hướng đề xuất: máy dò bài mới, Duyên duyệt, rồi mới làm; 1 skill chung + skill đọc bài từng môn. Đo thư mục UP: ngày sửa file không tin được (53 file báo mới trong 7 ngày) nên dò theo tên và dung lượng. Chưa dựng skill, script, lịch.
+
+## [2026-12-28] production | Dựng skill `on-tap`, `up-english-ingest`, `production/tools/mon-hoc.json`
+Duyên đồng ý chạy thử lệnh 1 dòng. Chưa chạy thử `on-tap up 23` thật; chưa có lịch dò Chủ nhật. Nguồn các môn ngoài UP chưa xác nhận.
