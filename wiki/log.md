@@ -232,3 +232,7 @@ Phiên Project (`d42541a`) và phiên trên máy cùng dựng `on-tap`, `up-engl
 ## [2026-12-28] lint | on-tap: hiểu cách gõ tự nhiên, luật cho phạm vi rộng
 
 Duyên gõ «on-tap up day 01~day 14», script không hiểu và dừng. Sửa: nhận 23, 22-23, day 01~day 14, buổi 5 đến 6; trên 30 file chỉ đếm theo thư mục; phạm vi trên 3 buổi thì dùng wiki, chỉ đọc nguồn buổi thiếu. Phát hiện: Day 12, 13, 14 (19 file) nay đã có trên Drive, wiki [[bit-up-english-tien-do]] còn ghi «không có file»; chưa ingest.
+
+## [2026-12-28] production | Up English Day 1–14: lộ trình, Sheet, game Hành Trình 14 Trạm
+
+Duyên duyệt lộ trình và chốt: game mới Day 1–14 nhiều chặng, có nâng cao, tổng hợp, về đích; đáp án ghi rõ kiến thức buổi nào; 2 game cũ làm bổ trợ. Đã dựng [game](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) 10 chặng 313 câu và [Sheet](https://docs.google.com/spreadsheets/d/1l5U3m0SdNpYYQdAH6ZYmAjegE40vYao_K9xIQt_Af2s/edit); trang: [[bit-up-english-day01-14-on-tap]]. So với bản duyệt: thêm buổi 6 (T7 9/1, 35 phút) cho chặng Tổng hợp, buổi 2 thêm 10 phút. Sửa thông tin cũ sai: Day 12–14 đã có file, Day 1 học 20/6, tiến độ 1 được 6,40. Kỹ thuật dùng lại: trường `kt` (Day tham chiếu) và bảng đúng/sai theo Day trong khung `production/bit-english-day1-14/`; đáp án sinh từ khoá của cô thay vì gõ tay.

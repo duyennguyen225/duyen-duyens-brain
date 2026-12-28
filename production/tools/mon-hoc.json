@@ -1,7 +1,7 @@
 {
   "goc": "G:/My Drive",
   "mon": {
-    "up": {"ten": "Bit, UP English", "con": "Bit", "thu_muc": ["Bit/UP English_Lớp 5"], "mau_buoi": "day\\s*0*(\\d+)", "skill": "up-english-ingest", "da_xac_nhan": true, "tab": "Pratice Test", "sheet": "https://docs.google.com/spreadsheets/d/1QZXeXq5AdtQfE2iPONj0vpodS5lLIoLUEXpV5TNX2AI/edit", "drive_id": "1RzZklrw2zeIV_HW_Rd_uVt-fG1E9wJkR", "khung_game": "production/bit-english-on5buoi"},
+    "up": {"ten": "Bit, UP English", "con": "Bit", "thu_muc": ["Bit/UP English_Lớp 5"], "mau_buoi": "day\\s*0*(\\d+)", "skill": "up-english-ingest", "da_xac_nhan": true, "tab": "Pratice Test", "sheet": "https://docs.google.com/spreadsheets/d/1QZXeXq5AdtQfE2iPONj0vpodS5lLIoLUEXpV5TNX2AI/edit", "drive_id": "1RzZklrw2zeIV_HW_Rd_uVt-fG1E9wJkR", "khung_game": "production/bit-english-day1-14"},
     "mathx": {"ten": "Bit, Toán MathX (MathSpace)", "con": "Bit", "thu_muc": ["Bit/Toán_MathSpace"], "mau_buoi": "buổi\\s*0*(\\d+)", "skill": "mathspace-ingest-buoi", "da_xac_nhan": false, "khung_game": "production/bit-mathspace-cd3"},
     "van": {"ten": "Bit, Văn Next Nobel", "con": "Bit", "thu_muc": ["Bit/Văn_Next Nobel"], "mau_buoi": "buổi\\s*0*(\\d+)", "skill": null, "da_xac_nhan": false, "ghi_chu": "Chưa có skill đọc bài; xem wiki/van-next-nobel.md", "khung_game": "production/bit-van-next-nobel"},
     "bit-truong": {"ten": "Bit, các môn ở trường", "con": "Bit", "thu_muc": ["Bit/5CI8_Eng", "Bit/5CI8_Math", "Bit/5CI8_Science", "Bit/5CI8_Toán Văn", "Bit/5CI8_chung"], "mau_buoi": "(?:week|tuần|w)\\s*0*(\\d+)", "skill": "bit-ingest-cambridge-tuan", "da_xac_nhan": false},

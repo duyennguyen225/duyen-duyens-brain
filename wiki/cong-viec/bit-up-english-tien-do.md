@@ -1,5 +1,7 @@
 # Tiến độ khoá Up English (Bit)
 
+> **Cập nhật 28/12/2026**: Day 12, 13, 14 **đã có file** trên Drive; Day 1 học 20/6 (ảnh nhận xét của cô), Day 10 là 12/9, Day 11 là 19/9; Kiểm tra tiến độ 1: **6,40**. Các câu cũ bên dưới nói «không có file», «chưa có điểm» là lỗi thời. Xem [[bit-up-english-day01-14-on-tap]].
+
 Theo dõi tiến độ khoá Tiếng Anh ôn thi CLC của Bit tại trung tâm **Up** (lớp 5A/5A2 — lớp định
 hướng chuyên, xem mục 7 [[bit-ke-hoach-thi-lop-6-clc]]). Cả 2 game ôn tập ở trang này được dựng theo
 quy trình skill [`game-hoa-bai-hoc`](../../.claude/skills/game-hoa-bai-hoc/SKILL.md) (dùng chung cho
@@ -37,7 +39,9 @@ Day 11/12 từ trung tâm**; xem mục "Đáp án tự giải phiếu Day 11" b�
 | Day 10 | chưa rõ | Practice Test đầy đủ 4 phần (Listening/Vocab-Grammar/Reading/Writing) — ôn tổng hợp, có đáp án | Đã có đề + đáp án chi tiết — **buổi mới nhất Bit đã học** |
 | Day 11 | chưa học | Practice Test đầy đủ (Phonetics/Reading/Grammar-Vocab/Conversation/Writing) | Phiếu gửi trước làm quen cho buổi tiếp theo, chưa học chính thức; không có đáp án chính thức — AI tự giải, xem mục bên dưới |
 
-| Day 12-14 | ≈ 26/9, 3/10, 10/10 (**suy luận** từ chu kỳ tuần, chưa xác nhận) | Giới từ (Day 12, 14 — theo lời cô ở Day 15); Day 14 có phiếu Stop and Check + Reading/Listening | **Không có file trong Drive** — khoảng trống, hỏi Duyên |
+| Day 12 | 26/9 | Giới từ đi với tính từ, động từ; thời gian, nơi chốn | Có phiếu + đáp án (lên Drive 25/12) |
+| Day 13 | 3/10 | Giới từ (tiếp), đề thử Ngôi Sao, đuôi -ed đặc biệt | Có phiếu + đáp án |
+| Day 14 | 10/10 | Stop and Check; nghe, đọc | Có phiếu + đáp án. Ôn cả Day 1–14: [[bit-up-english-day01-14-on-tap]] |
 | Day 15 | 17/10 | Giới từ: mini test 35 câu + chữa WSC trang 59-63, 111; chữa Reading/Listening Day 14 | BTVN: 2 đề thi thử (UMS, NKSP). [[bit-gioi-tu-cum-dong-tu-day15]], [[bit-up-english-day15-btvn-2-de-thi-thu-dap-an]] |
 | Day 16 | 24/10 | Liên từ (conjunction) + **Subject–verb agreement** + Nouns and agreement; 23 từ notes | BTVN: phiếu mock test (7 trang) + 2 file nghe. [[bit-hoa-hop-chu-ngu-dong-tu]], [[bit-danh-tu-dem-duoc-khong-dem-duoc]], [[bit-up-english-day16-notes-23-muc]], [[bit-up-english-day16-mock-test-btvn]] |
 
