@@ -25,6 +25,9 @@ Lệnh: `on-tap <môn> [phạm vi] [thi <ngày>] [kiểu] [nguồn <link>]`. Ch�
 ## Không bỏ, kể cả khi gấp
 Kiểm đáp án · đúng thư mục môn · không đoán điểm · không sửa `raw/` cũ, game cũ, Sheet gốc · không chép tên bạn cùng lớp · không gửi tin, không chia sẻ file.
 
+## Chia sẻ game
+Duyên muốn mọi **game** ở chế độ public (28/12/2026). Công cụ không đổi được quyền: gửi link kèm câu nhắc Duyên bấm Share, rồi kiểm bằng `list_artifacts` (`link_fails_for`). Vì ai có link cũng mở được, game không ghi họ tên thật, trường, lớp, điểm số của con. Lịch, lộ trình, tài liệu riêng không tính là game.
+
 ## Giữ token thấp (lý do: `ban-giao.md` 112 KB, `game-hoa-bai-hoc` 52 KB, đo 28/12/2026)
 - Không đọc cả 2 file trên; `grep` mã môn rồi đọc đúng đoạn. Không mở mp3/mp4, chỉ ghi tên.
 - Không đọc ngoài phạm vi. Dưới 3 trang ảnh thì xem hết; nhiều hơn thì xem phần bài làm và nhận xét trước.
