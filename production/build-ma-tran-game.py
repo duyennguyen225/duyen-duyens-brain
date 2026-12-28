@@ -37,7 +37,8 @@ BIT = {
 }
 # Game có trong artifacts.json nhưng cố ý KHÔNG xếp vào bảng (kèm lý do). check-vault.py đọc dict này.
 KHONG_XEP = {"Ki Meter (Mini Speak)": "luyện Speaking PET 14/11, không thuộc môn/tuần ở trường",
-             "Hành Trình 14 Trạm": "ôn tổng Up English Day 1-14, chơi 1-10/1/2027, ngoài khung tuần 1-12 của bảng"}
+             "Hành Trình 14 Trạm": "ôn tổng Up English Day 1-14, chơi 1-10/1/2027, ngoài khung tuần 1-12 của bảng",
+             "Đấu Trường 5 Ngày": "ôn tổng Up English Day 15-23, chơi 27-31/12, ngoài khung tuần 1-12 của bảng"}
 KB = ("Kho Báu Hoàng Gia Toán", "Kho Báu Hoàng Gia (Math Cambridge)")
 BOOL = {
     "English": {1: g("Nữ Hoàng Unit 2"), 2: g("Nữ Hoàng Unit 2"), 3: g("Người Bạn Bí Ẩn"), 6: g("Lâu Đài Tiếng Anh"),
