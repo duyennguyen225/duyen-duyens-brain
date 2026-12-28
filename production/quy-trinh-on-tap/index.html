@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <title>Quy trình ôn tập tự động</title>
-<meta name="claude:search" content="Tài liệu quy trình ôn tập theo môn: luồng 9 bước, ai làm bước nào, thao tác, kết quả của từng bước, câu nhắn mẫu để sao chép và cách chạy khi cần gấp. Trang nền sáng, luồng dọc có nhãn màu cam cho phần phụ huynh làm, đặt luồng thường và luồng gấp cạnh nhau. Còn gọi là SOP, sơ đồ luồng, hướng dẫn thao tác.">
+<meta name="claude:search" content="Tài liệu quy trình ôn tập theo môn: luồng 9 bước, ai làm bước nào, thao tác, kết quả của từng bước, câu nhắn mẫu để sao chép và cách chạy khi cần gấp. Trang nền sáng, luồng dọc có nhãn màu cam cho phần phụ huynh làm, có 3 luồng: theo lịch, chủ động và gấp, kèm cấu trúc lệnh. Còn gọi là SOP, sơ đồ luồng, hướng dẫn thao tác.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap">
 <style>
@@ -23,7 +23,7 @@ h3{font-size:18px;margin:0;color:var(--navy)}p{margin-block:0 14px}p.w{max-width
 @media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}.flow a{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;min-height:44px;padding:8px 12px}.flow b{font-size:20px;margin:0}.flow small{margin:0}}
 .todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 34px}
-.msg{display:flex;gap:10px;align-items:center;background:var(--actbg);border-radius:8px;padding:8px 8px 8px 14px;margin-top:8px}.msg span{flex:1}
+.msg{display:flex;gap:10px;align-items:center;background:var(--actbg);border-radius:8px;padding:8px 8px 8px 14px;margin-top:8px}.msg span{flex:1}.cmd{margin-bottom:20px!important}.cmd p{margin:6px 0 0}
 button{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:0 14px;border:0;border-radius:7px;background:#b8430f;color:#fff;cursor:pointer}
 :focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .step{display:grid;grid-template-columns:230px 1fr;gap:10px 34px;border-top:1px solid var(--line);padding-block:24px}
@@ -36,27 +36,30 @@ code{font-size:.9em;overflow-wrap:anywhere;font-family:ui-monospace,Consolas,mon
 </style></head><body>
 <header class="band top">
 <h1>Quy trình ôn tập tự động cho Bit và Bool</h1>
-<p class="w">Duyên làm 4 việc: thả bài, chọn môn, duyệt lộ trình, gửi điểm. Máy và Claude làm phần còn lại. Khi gấp, 1 câu nhắn thay cho chờ dò, chọn môn và duyệt. Ô cam là lúc cần Duyên, ô nét đứt là bước bỏ qua.</p>
+<p class="w">Duyên làm 4 việc: thả bài, chọn môn, duyệt lộ trình, gửi điểm. Máy và Claude làm phần còn lại. Không muốn chờ Chủ nhật thì gõ 1 lệnh ngắn là chạy. Ô cam là lúc cần Duyên, ô nét đứt là bước bỏ qua.</p>
 <p class="w"><strong>Bản thiết kế 28/12/2026, chưa dựng.</strong> Tên skill, tên lịch và giờ dò đang chờ Duyên chốt.</p>
-<h2 class="lane">Bình thường: Duyên làm 4 việc</h2><ol class="flow" id="flow"></ol>
-<h2 class="lane">Gấp: Duyên làm 3 việc, bỏ 2 bước chờ</h2><ol class="flow" id="fast"></ol>
-<nav><a href="#viec">Việc của Duyên</a><a href="#buoc">Chi tiết 9 bước</a><a href="#gap">Khi cần gấp</a><a href="#mon">Các môn</a><a href="#dau">Nằm ở đâu</a><a href="#vidu">Ví dụ thật</a></nav>
+<h2 class="lane">Theo lịch: chờ tin dò Chủ nhật</h2><ol class="flow" id="flow"></ol>
+<h2 class="lane">Chủ động: gõ lệnh khi cần, vẫn duyệt lộ trình</h2><ol class="flow" id="own"></ol>
+<h2 class="lane">Gấp: thêm chữ “gấp”, bỏ luôn bước duyệt</h2><ol class="flow" id="fast"></ol>
+<nav><a href="#viec">Việc của Duyên</a><a href="#buoc">Chi tiết 9 bước</a><a href="#gap">Lệnh gọi khi cần</a><a href="#mon">Các môn</a><a href="#dau">Nằm ở đâu</a><a href="#vidu">Ví dụ thật</a></nav>
 </header>
 <section class="band" id="viec"><h2>Duyên cần thao tác gì</h2><div class="todo" id="todo"></div></section>
 <section class="band soft" id="buoc"><h2>Chi tiết từng bước</h2><div id="steps"></div></section>
-<section class="band" id="gap"><h2>Khi cần gấp: nhắn 1 câu, bỏ qua lịch dò</h2>
-<p class="w">Câu nhắn cần đủ 3 ý: môn, ngày kiểm tra, phạm vi. Câu này cũng là lời duyệt, Claude chỉ hỏi lại khi thiếu ý.</p>
-<div class="msg" style="margin-bottom:22px"><span>GẤP: UP, kiểm tra tối mai, Day 22–23</span><button>Sao chép</button></div>
-<table class="stack"><thead><tr><th>Thao tác</th><th>Bình thường</th><th>Gấp</th></tr></thead><tbody>
-<tr><td>Duyên: thả bài</td><td>Lúc nào có bài thì thả</td><td>Thả ngay phạm vi cần ôn, trước khi nhắn</td></tr>
-<tr><td>Duyên: ra lệnh</td><td>Chờ tin dò rồi nhắn tên môn</td><td>Nhắn ngay 1 câu GẤP đủ 3 ý</td></tr>
-<tr><td>Duyên: duyệt</td><td>Xem lộ trình, nhắn “Duyệt lộ trình”</td><td>Không cần, câu GẤP là lời duyệt</td></tr>
-<tr><td>Duyên: gửi điểm</td><td>Sau mỗi buổi</td><td>Sau buổi ôn, thêm điểm kiểm tra thật khi có</td></tr>
-<tr><td>Claude: đọc bài</td><td>Mọi file mới của môn</td><td>Chỉ phạm vi Duyên nêu</td></tr>
-<tr><td>Claude: lộ trình</td><td>Khoảng 5 buổi</td><td>1–2 buổi, chỉ lỗi hay mất điểm</td></tr>
-<tr><td>Claude: game</td><td>Nhiều chặng</td><td>1 chặng, 15–20 câu</td></tr>
-<tr><td>Claude: Sheet, wiki</td><td>Làm cùng đợt</td><td>Làm bù sau khi con đã có bài ôn</td></tr></tbody></table>
-<p class="w" style="margin-top:18px"><strong>Gấp vẫn không bỏ:</strong> kiểm đáp án, đúng thư mục môn, không đoán điểm. Thời gian Claude làm ước khoảng 10–20 phút, chưa đo thật. Máy cần bật và mở app Claude.</p></section>
+<section class="band" id="gap"><h2>Lệnh gọi khi cần, không chờ Chủ nhật</h2>
+<p class="w"><strong>on-tap + môn + phạm vi + thi ngày nào + kiểu.</strong> Chỉ môn là bắt buộc. Bỏ trống phạm vi thì Claude lấy các file mới từ lần dò trước.</p>
+<div class="todo cmd"><div><div class="msg"><span>on-tap up 23</span><button>Sao chép</button></div><p>Lên lộ trình cho Day 23, rồi chờ duyệt. Token: vừa.</p></div><div><div class="msg"><span>on-tap up 23 thi 5/1</span><button>Sao chép</button></div><p>Như trên, chia buổi vừa đến ngày thi. Token: vừa.</p></div><div><div class="msg"><span>on-tap up 23 game</span><button>Sao chép</button></div><p>Chỉ 1 game 15–20 câu, không lộ trình, không Sheet. Token: vừa.</p></div><div><div class="msg"><span>on-tap up 22-23 thi mai gấp</span><button>Sao chép</button></div><p>Lộ trình 1–2 buổi và game, không chờ duyệt. Token: vừa đến cao.</p></div><div><div class="msg"><span>on-tap up dò</span><button>Sao chép</button></div><p>Chỉ liệt kê file mới của môn. Token: thấp nhất.</p></div></div>
+<p class="w">Trong Claude Code trên máy, gõ thêm dấu / ở đầu: <code>/on-tap up 23</code>. Trong Project thì nhắn như trên. Mã môn dự kiến: <code>up</code>, <code>mathx</code>, <code>van</code>, <code>bit-truong</code>, <code>bool</code>. Lệnh chỉ dùng được sau khi skill dựng xong.</p>
+<h3>4 thói quen giúp tốn ít token nhất</h3>
+<ol><li>Ghi rõ phạm vi, vì số file phải đọc quyết định phần lớn chi phí.</li><li>Chỉ cần game thì gõ “game”, bỏ được lộ trình và Sheet.</li><li>Mở phiên mới cho mỗi đợt ôn.</li><li>Không dán link Drive hay giải thích lại, skill đã biết thư mục từng môn.</li></ol>
+<table class="stack"><thead><tr><th>Phần</th><th>Theo lịch</th><th>Chủ động</th><th>Gấp</th></tr></thead><tbody>
+<tr><td>Bắt đầu</td><td>Tin dò Chủ nhật</td><td>Duyên gõ lệnh</td><td>Duyên gõ lệnh, thêm “gấp”</td></tr>
+<tr><td>Đọc bài</td><td>Mọi file mới của môn</td><td>Chỉ phạm vi trong lệnh</td><td>Chỉ phạm vi trong lệnh</td></tr>
+<tr><td>Duyệt lộ trình</td><td>Có</td><td>Có</td><td>Không, “gấp” là lời duyệt</td></tr>
+<tr><td>Lộ trình</td><td>Khoảng 5 buổi</td><td>Theo ngày thi</td><td>1–2 buổi</td></tr>
+<tr><td>Game</td><td>Nhiều chặng</td><td>Theo lộ trình, hoặc 1 chặng nếu gõ “game”</td><td>1 chặng, 15–20 câu</td></tr>
+<tr><td>Sheet, wiki</td><td>Làm cùng đợt</td><td>Làm cùng đợt; lệnh “game” chỉ ghi wiki</td><td>Làm bù sau</td></tr>
+<tr><td>Gửi điểm</td><td>Sau mỗi buổi</td><td>Sau mỗi buổi</td><td>Sau buổi ôn, thêm điểm kiểm tra thật</td></tr></tbody></table>
+<p class="w" style="margin-top:18px"><strong>Kiểu nào cũng không bỏ:</strong> kiểm đáp án, đúng thư mục môn, không đoán điểm. Kiểu gấp ước khoảng 10–20 phút, chưa đo thật. Mức token là ước lượng. Máy cần bật và mở app Claude.</p></section>
 <section class="band soft" id="mon"><h2>Một quy trình chung, mỗi môn một cách đọc bài</h2>
 <table class="stack"><thead><tr><th>Môn</th><th>Thư mục Drive</th><th>Skill đọc bài</th><th>Tình trạng</th></tr></thead><tbody>
 <tr><td>Bit, UP English</td><td><code>UP English_Lớp 5</code></td><td><code>up-english-ingest</code></td><td class="need">Chưa có, làm đầu tiên</td></tr>
@@ -67,7 +70,7 @@ code{font-size:.9em;overflow-wrap:anywhere;font-family:ui-monospace,Consolas,mon
 <h3 style="margin-top:28px">Thêm một môn mới</h3><ol><li>Duyên gửi: tên môn, thư mục Drive, Sheet (nếu có).</li><li>Claude thêm 1 mục vào <code>mon-hoc.json</code>.</li><li>Claude viết 1 skill đọc bài ngắn, thử trên 1 buổi cũ.</li><li>Duyên xem kết quả thử. Đạt thì môn đó vào lịch dò chung.</li></ol></section>
 <section class="band" id="dau"><h2>Từng phần nằm ở đâu</h2>
 <table class="stack"><thead><tr><th>Phần</th><th>Tên dự kiến</th><th>Vị trí</th><th>Thứ tự dựng</th></tr></thead><tbody>
-<tr><td>Skill chung</td><td><code>on-tap-theo-mon</code></td><td><code>.claude/skills/</code> trong vault</td><td>1</td></tr>
+<tr><td>Skill chung</td><td><code>on-tap</code></td><td><code>.claude/skills/</code> trong vault</td><td>1</td></tr>
 <tr><td>Skill đọc bài UP</td><td><code>up-english-ingest</code></td><td><code>.claude/skills/</code> trong vault</td><td>1, thử trên Day 23</td></tr>
 <tr><td>Script dò, danh sách môn</td><td><code>do-bai-moi.py</code>, <code>mon-hoc.json</code></td><td><code>production/tools/</code> trong vault</td><td>2</td></tr>
 <tr><td>Lịch dò chung</td><td><code>do-bai-moi-hang-tuan</code></td><td><code>C:\Users\LENOVO\.claude\scheduled-tasks\</code>, chỉ ở máy này</td><td>3</td></tr>
@@ -89,17 +92,17 @@ const S=[
 ["So mốc và kết phiên","Claude","So điểm với mốc, chỉnh buổi sau, ghi lại kết quả.","Đọc tóm tắt cuối đợt.","Nhận xét tiến bộ, việc còn yếu cho đợt sau, wiki và GitHub đã cập nhật.","Có file lạ hoặc xung đột khó thì hỏi Duyên trước khi đẩy lên."]];
 const T=[["Thả bài","Mỗi khi có bài mới. Bỏ vào đúng thư mục môn trên Drive.",""],["Chọn môn","Khi nhận tin dò cuối tuần.","Ôn UP, kiểm tra ngày …"],["Duyệt lộ trình","Khi Claude gửi bảng nháp. Xem ngày, số phút, nội dung.","Duyệt lộ trình"],["Gửi điểm","Sau mỗi buổi con ôn. Phiếu điểm của cô thì chụp ảnh gửi hoặc thả lên Drive.","Điểm buổi 1: … / …"]];
 const F=[
-["Thả bài cần ôn","Duyên","Chỉ thả phạm vi cần ôn, làm trước khi nhắn."],
+["Thả bài cần ôn","Duyên","Chỉ thả phạm vi cần ôn, làm trước khi gõ lệnh."],
 ["Dò bài mới","Bỏ qua","Bỏ qua, không chờ lịch."],
-["Nhắn câu GẤP","Duyên","Duyên nhắn trước: môn, ngày kiểm tra, phạm vi. Thiếu ý thì Claude hỏi lại."],
+["Gõ lệnh, thêm “gấp”","Duyên","Gõ lệnh ngay, đủ môn, phạm vi, ngày thi. Thiếu ý thì Claude hỏi lại."],
 ["Đọc đúng phạm vi","Claude","Chỉ đọc phần Duyên nêu, phần khác để sau."],
 ["Lộ trình 1–2 buổi","Claude","1–2 buổi, chỉ lỗi hay mất điểm. Gửi Duyên xem nhưng không chờ."],
-["Duyệt lộ trình","Bỏ qua","Bỏ qua, câu GẤP là lời duyệt. Duyên vẫn nhắn sửa được."],
+["Duyệt lộ trình","Bỏ qua","Bỏ qua, chữ “gấp” là lời duyệt. Duyên vẫn nhắn sửa được."],
 ["Kiểm đáp án, game 1 chặng","Claude","Vẫn kiểm đáp án. Game 1 chặng 15–20 câu. Sheet làm sau."],
 ["Con ôn, gửi điểm","Duyên và con","Như bình thường, thêm điểm kiểm tra thật khi có."],
 ["Làm bù Sheet, wiki","Claude","Làm bù Sheet và wiki sau khi con đã có bài ôn."]];
 const $=i=>document.getElementById(i),m=t=>`<div class="msg"><span>${t}</span><button>Sao chép</button></div>`,d=s=>s[1].startsWith("Duyên")?"d":"";
-const L=(id,A)=>$(id).innerHTML=A.map((s,i)=>`<li class="${s[1]=="Bỏ qua"?"x":d(s)}"><a href="#b${i+1}"><b>${i+1}</b><span>${s[0]}</span><small>${s[1]}</small></a></li>`).join("");L("flow",S);L("fast",F);
+const L=(id,A)=>$(id).innerHTML=A.map((s,i)=>`<li class="${s[1]=="Bỏ qua"?"x":d(s)}"><a href="#b${i+1}"><b>${i+1}</b><span>${s[0]}</span><small>${s[1]}</small></a></li>`).join("");L("flow",S);L("fast",F);L("own",S.map((x,i)=>i==1?[x[0],"Bỏ qua"]:i==2?["Gõ lệnh on-tap","Duyên"]:i==3?["Đọc đúng phạm vi","Claude"]:x));
 $("todo").innerHTML=T.map(t=>`<div><h3>${t[0]}</h3><p>${t[1]}</p>${t[2]?m(t[2]):""}</div>`).join("");
 $("steps").innerHTML=S.map((s,i)=>`<article class="step ${d(s)}" id="b${i+1}"><div><h3>${i+1}. ${s[0]}</h3><div class="who">${s[1]} làm</div></div><dl><dt>Thao tác</dt><dd>${s[2]}</dd><dt>Duyên cần</dt><dd>${s[3]}</dd><dt>Output</dt><dd>${s[4]}</dd><dt>Lưu ý</dt><dd>${s[5]}</dd><dt class="fastrow">Khi gấp</dt><dd>${F[i][2]}</dd></dl></article>`).join("");
 document.querySelectorAll(".stack").forEach(t=>[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=t.rows[0].cells[i].textContent)));
