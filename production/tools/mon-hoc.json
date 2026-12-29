@@ -5,6 +5,8 @@
     "mathx": {"ten": "Bit, Toán MathX (MathSpace)", "con": "Bit", "thu_muc": ["Bit/Toán_MathSpace"], "mau_buoi": "buổi\\s*0*(\\d+)", "skill": "mathspace-ingest-buoi", "da_xac_nhan": false, "khung_game": "production/bit-mathspace-cd3"},
     "van": {"ten": "Bit, Văn Next Nobel", "con": "Bit", "thu_muc": ["Bit/Văn_Next Nobel"], "mau_buoi": "buổi\\s*0*(\\d+)", "skill": null, "da_xac_nhan": false, "ghi_chu": "Chưa có skill đọc bài; xem wiki/van-next-nobel.md", "khung_game": "production/bit-van-next-nobel"},
     "bit-truong": {"ten": "Bit, các môn ở trường", "con": "Bit", "thu_muc": ["Bit/5CI8_Eng", "Bit/5CI8_Math", "Bit/5CI8_Science", "Bit/5CI8_Toán Văn", "Bit/5CI8_chung"], "mau_buoi": "(?:week|tuần|w)\\s*0*(\\d+)", "skill": "bit-ingest-cambridge-tuan", "da_xac_nhan": false},
+    "su-dia": {"ten": "Bit, Lịch sử và Địa lí lớp 5 (ở trường)", "con": "Bit", "thu_muc": ["Bit/5CI8_Lịch Sử Địa Lý"], "mau_buoi": "bài\\s*0*(\\d+)", "skill": null, "da_xac_nhan": true, "drive_id": "1uR6cv5GvzRuLlel2IBiJGgT2z4E1WRrB", "ghi_chu": "Chưa có skill đọc bài; nguồn là ảnh đề cương, đọc trực tiếp ảnh", "khung_game": "production/bit-english-day1-14"},
+    "khoa-hoc": {"ten": "Bit, Khoa học lớp 5 tiếng Việt (ở trường)", "con": "Bit", "thu_muc": [], "mau_buoi": "bài\\s*0*(\\d+)", "skill": null, "da_xac_nhan": true, "drive_id": "1sfpOmSNYiPdyZRoJ0fPPPppsUbAvnLaF", "ghi_chu": "Khác 5CI8_Science (Cambridge). Chưa có skill đọc bài; nguồn là ảnh đề cương, đọc trực tiếp ảnh", "khung_game": "production/bit-khoa-hoc-ck1"},
     "bool": {"ten": "Bool, các môn ở trường", "con": "Bool", "thu_muc": ["Bool/2CI3"], "mau_buoi": "(?:week|tuần|w)\\s*0*(\\d+)", "skill": "bool-ingest-tuan", "da_xac_nhan": false}
   }
 }

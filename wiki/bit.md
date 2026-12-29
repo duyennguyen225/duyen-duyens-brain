@@ -65,6 +65,8 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-mathspace-cd3-buoi-3-4-tang-cuong-tien-do.md](cong-viec/bit-mathspace-cd3-buoi-3-4-tang-cuong-tien-do.md) — **MathSpace CĐ3 buổi 3 (5/11), buổi 4 (12/11) + tăng cường** (ingest 17/11): hình thang P1–P2, ôn tỉ số, minitest 5/11, bài làm thật 16/11, game thêm 5 chặng (đề cũ y hệt + đề mới).
 - [bit-mathspace-cd3-buoi-5-hinh-tron-tien-do.md](cong-viec/bit-mathspace-cd3-buoi-5-hinh-tron-tien-do.md) — **MathSpace CĐ3 buổi 5** (ingest 26/11): hình tròn + chữa BTVN buổi 4, bài làm thật của Bit (sai bài 2, 6), game v4 (4 chặng, bài giải theo bước, PDF in làm bổ), lỗi it.n đã sửa
 - [bit-up-english-tien-do.md](cong-viec/bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh tại trung tâm Up: đã học 10 buổi (Phonetics → Tenses → Passive voice → Day 10 ôn tổng hợp thi thật). 2 game ôn tập riêng: "Trạm Kiểm Soát Anh Ngữ" (Day 1-9, chưa biết kết quả KTTD1) và "Trạm Chinh Phục Day 10-11" (mới, 8 trạm/18 đề Dễ→Khó cho Day 10-11).
+- [bit-khoa-hoc-hk1-on-tap.md](cong-viec/bit-khoa-hoc-hk1-on-tap.md) — Khoa học 5 (tiếng Việt), ôn cuối HK1: trang SGK từng câu đề cương, câu Bit làm sai, game Trạm Năng Lượng Xanh, 3 đề PDF.
+- [bit-su-dia-hk1-on-tap.md](cong-viec/bit-su-dia-hk1-on-tap.md) — Lịch sử và Địa lí 5, ôn cuối HK1 (thi 29/12/2026): trang SGK từng câu đề cương, game Hành Trình Đất Việt, 2 đề PDF.
 - [bit-up-english-day01-14-on-tap.md](cong-viec/bit-up-english-day01-14-on-tap.md) — Up English Day 1–14: điểm thật (tiến độ 1: 6,40), lộ trình 1–10/1/2027, game Hành Trình 14 Trạm 10 chặng 328 câu.
 - [bit-up-english-day15-day16-tien-do.md](cong-viec/bit-up-english-day15-day16-tien-do.md) — **Up English Day 15 + 16** (ingest 29/10): giới từ + 2 đề thi thử (Day 15), liên từ + hòa hợp chủ–vị + notes (Day 16), bài về nhà, việc đang mở, khoảng trống Day 12-14.
 - [bit-up-english-day15-23-on-tap.md](cong-viec/bit-up-english-day15-23-on-tap.md) — Up English Day 15–23: điểm yếu, lộ trình ôn 27–31/12, kiểm 3 link viết lại câu.
@@ -128,6 +130,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-so-sanh-truong-clc.md](san-pham/bit-so-sanh-truong-clc.md) — So sánh 5 trường CLC/quốc tế đang nhắm tới: cấu trúc thi, điểm chuẩn/tỷ lệ chọi, học phí, mức độ ứng dụng AI. Có cảnh báo quan trọng: Ams đã dừng tuyển lớp 6.
 - [bit-diem-chuan-3-nam-va-de-thi.md](san-pham/bit-diem-chuan-3-nam-va-de-thi.md) — Điểm chuẩn 3 năm gần nhất + link đề thi từng năm (NTT, Cầu Giấy, NKSP, Ams).
 - [bit-master-info-truong-clc.md](san-pham/bit-master-info-truong-clc.md) — **Trang tham chiếu chính**: hồ sơ đầy đủ 5 trường mục tiêu (điều kiện dự thi, cấu trúc thi, điểm chuẩn, điểm ưu tiên, ưu điểm, đề thi).
+- [bit-truong-thcs-cambridge-ha-noi.md](san-pham/bit-truong-thcs-cambridge-ha-noi.md) — Trường THCS Hà Nội có Cambridge: 28 trường, 4 cụm, chấm điểm và đề xuất (29/12/2026), kèm Sheet và artifact.
 - [bit-tai-nguyen-luyen-thi-up-english.md](san-pham/bit-tai-nguyen-luyen-thi-up-english.md) — 9 đề luyện online (Google Form) + bài tập bổ trợ ngữ pháp (test-english.com) đi kèm khoá Up English.
 
 - [bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi.md](cong-viec/bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi.md) — **Cambridge HK1 5CI: nội dung ôn + lịch thi (17/11)**: Nói từ 25/11 · Toán 7/12 · Science 8/12 · Anh LRW 9/12; từ vựng/ngữ pháp/chủ đề 3 môn; vault đã có gì, thiếu gì.

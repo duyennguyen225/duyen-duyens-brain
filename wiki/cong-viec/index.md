@@ -41,6 +41,8 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-mathspace-cd3-buoi-3-4-tang-cuong-tien-do.md](bit-mathspace-cd3-buoi-3-4-tang-cuong-tien-do.md) — **MathSpace CĐ3 buổi 3–4 + tăng cường** (ingest 17/11): hình thang, minitest 5/11, bài làm thật, game 9 chặng (thêm 5).
 - [bit-mathspace-cd3-buoi-5-hinh-tron-tien-do.md](bit-mathspace-cd3-buoi-5-hinh-tron-tien-do.md) — **MathSpace CĐ3 buổi 5** (ingest 26/11): hình tròn + chữa BTVN buổi 4, bài làm thật của Bit (sai bài 2, 6), game v4 (4 chặng, bài giải theo bước, PDF in làm bổ), lỗi it.n đã sửa
 - [bit-up-english-tien-do.md](bit-up-english-tien-do.md) — Tiến độ khoá Tiếng Anh Up (11 buổi đã học), nếp học/kỷ luật lớp. Có bộ ôn tập 12 đề (game + Blooket) cho Kiểm Tra Tiến Độ Số 1, chưa biết kết quả. Xem thêm: [hub Bit](../bit.md).
+- [bit-khoa-hoc-hk1-on-tap.md](bit-khoa-hoc-hk1-on-tap.md) — Khoa học 5, ôn cuối HK1: trang SGK từng câu, game, 3 đề PDF.
+- [bit-su-dia-hk1-on-tap.md](bit-su-dia-hk1-on-tap.md) — Lịch sử và Địa lí 5, ôn cuối HK1: trang SGK từng câu, game, 2 đề PDF.
 - [bit-up-english-day01-14-on-tap.md](bit-up-english-day01-14-on-tap.md) — Up English Day 1–14: điểm thật (tiến độ 1: 6,40), lộ trình 1–10/1/2027, game Hành Trình 14 Trạm 10 chặng 328 câu.
 - [bit-up-english-day15-day16-tien-do.md](bit-up-english-day15-day16-tien-do.md) — **Up English Day 15 + 16** (ingest 29/10): giới từ + 2 đề thi thử (Day 15), liên từ + hòa hợp chủ–vị + notes (Day 16), bài về nhà, việc đang mở, khoảng trống Day 12-14.
 - [bit-up-english-day15-23-on-tap.md](bit-up-english-day15-23-on-tap.md) — Up English Day 15–23: điểm yếu, lộ trình ôn 27–31/12, kiểm 3 link viết lại câu.

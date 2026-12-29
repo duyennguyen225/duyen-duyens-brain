@@ -25,10 +25,12 @@ BIT = {
     "Speaking Cambridge": {11: g("Phòng Nói Cambridge"), 12: g("Phòng Nói Cambridge")},
     "Up English (trung tâm)": {1: g("Trạm Kiểm Soát Anh Ngữ"), 2: g("Trạm Chinh Phục Day 10-11"),
                                6: g("Up English - Giới từ cơ bản", "Up English - Giới từ nâng cao"),
-                               7: g("Up English - Bài thực hành bổ trợ", "Đạo Tràng Ninja")},
+                               7: g("Up English - Bài thực hành bổ trợ", "Đạo Tràng Ninja"),
+                               13: g("Đấu Trường 5 Ngày", "Hành Trình 14 Trạm")},
     "Toán MathSpace": {2: g("Trạm Vũ Trụ Toán"), 3: g("Ngân Hàng Vũ Trụ"), 4: g("Ngân Hàng Vũ Trụ"),
                        6: g("Tinh Vân Tam Giác"), 7: g("Tinh Vân Tam Giác"), 9: g("Tinh Vân Tam Giác"),
-                       10: g("Tinh Vân Tam Giác"), 11: g("Hành Tinh Tròn")},
+                       10: g("Tinh Vân Tam Giác"), 11: g("Hành Tinh Tròn"),
+                       12: g("Xưởng hình hộp"), 13: g("Chinh phục Đảo Hình Học")},
     "Văn Next Nobel": {6: g("Phòng Thi Văn - Next Nobel"), 7: g("Phòng Thi Văn - Next Nobel")},
     "Science 5CI8": {9: g("Mỏ Đá Thiên Thạch"), 11: g("Tàu Cẩm Nang Tinh Vân", "Trạm Y Tế Vũ Trụ"),
                      12: g("Trạm Thí Nghiệm Quark")},
@@ -36,8 +38,9 @@ BIT = {
     "ĐGNL DGS": {4: g("Speed Rounds #1"), 6: g("Phòng Thi DGS")},
 }
 # Game có trong artifacts.json nhưng cố ý KHÔNG xếp vào bảng (kèm lý do). check-vault.py đọc dict này.
-KHONG_XEP = {"Ki Meter (Mini Speak)": "luyện Speaking PET 14/11, không thuộc môn/tuần ở trường",
-             "Hành Trình 14 Trạm": "ôn tổng Up English Day 1-14, chơi 1-10/1/2027, ngoài khung tuần 1-12 của bảng"}
+KHONG_XEP = {"Trạm Năng Lượng Xanh": "ôn cả HK1 Khoa học (tiếng Việt), môn chưa có hàng theo tuần trên bản đồ",
+             "Hành Trình Đất Việt": "ôn cả HK1 Lịch sử và Địa lí, môn chưa có hàng theo tuần trên bản đồ",
+             "Ki Meter (Mini Speak)": "luyện Speaking PET 14/11, không thuộc môn/tuần ở trường"}
 KB = ("Kho Báu Hoàng Gia Toán", "Kho Báu Hoàng Gia (Math Cambridge)")
 BOOL = {
     "English": {1: g("Nữ Hoàng Unit 2"), 2: g("Nữ Hoàng Unit 2"), 3: g("Người Bạn Bí Ẩn"), 6: g("Lâu Đài Tiếng Anh"),
@@ -114,6 +117,7 @@ b.onclick=function(){show(false)};l.onclick=function(){show(true)};
 f.onclick=function(){var p=f.getAttribute('aria-pressed')!=='true';f.setAttribute('aria-pressed',String(p));[sb,sl].forEach(function(s){s.classList.toggle('hide-done',p)})};
 """
 doc = f"""<title>Bản Đồ Game Bit Bool</title>
+<meta name="claude:search" content="Bảng tra game ôn tập của hai học sinh lớp 5 và lớp 2, xếp theo môn và tuần học. Mỗi ô có tên game bấm được và dấu đã làm, ô nền vàng là tuần chưa có game. Có nút đổi học sinh và nút chỉ hiện ô còn trống. Dạng danh mục, lịch game theo tuần, nền tím nhạt.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
 <style>{CSS}</style>
