@@ -248,3 +248,7 @@ Thi 29/12 nên bỏ bước lộ trình, làm game ngay. Đối chiếu 15 câu 
 ## [2026-12-28] production | Khoa học 5 HK1: game Trạm Năng Lượng Xanh, 3 đề PDF
 
 Đối chiếu 15 câu đề cương với SGK và sách giáo viên bản 2026 trên trang NXB Giáo dục. Phát hiện câu 12 Bit trả lời chưa đúng (đáp án: nước chảy, SGV tr. 68). PDF tạo trong trang bằng pdfmake + quyền `downloads`, vì artifact không cho nhúng PDF. Trang: [[bit-khoa-hoc-hk1-on-tap]].
+
+## [2026-12-29] query | Trường THCS Hà Nội có Cambridge cho Bit
+
+Tra web 28 trường, chia 4 cụm, chấm 6 tiêu chí; làm Sheet trong folder Bit và artifact. Không tìm được danh sách đủ 57 trường Atlantic và Cambridge, mới có tên 6 trường có cấp THCS. Trang: [[bit-truong-thcs-cambridge-ha-noi]].

@@ -130,6 +130,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-so-sanh-truong-clc.md](san-pham/bit-so-sanh-truong-clc.md) — So sánh 5 trường CLC/quốc tế đang nhắm tới: cấu trúc thi, điểm chuẩn/tỷ lệ chọi, học phí, mức độ ứng dụng AI. Có cảnh báo quan trọng: Ams đã dừng tuyển lớp 6.
 - [bit-diem-chuan-3-nam-va-de-thi.md](san-pham/bit-diem-chuan-3-nam-va-de-thi.md) — Điểm chuẩn 3 năm gần nhất + link đề thi từng năm (NTT, Cầu Giấy, NKSP, Ams).
 - [bit-master-info-truong-clc.md](san-pham/bit-master-info-truong-clc.md) — **Trang tham chiếu chính**: hồ sơ đầy đủ 5 trường mục tiêu (điều kiện dự thi, cấu trúc thi, điểm chuẩn, điểm ưu tiên, ưu điểm, đề thi).
+- [bit-truong-thcs-cambridge-ha-noi.md](san-pham/bit-truong-thcs-cambridge-ha-noi.md) — Trường THCS Hà Nội có Cambridge: 28 trường, 4 cụm, chấm điểm và đề xuất (29/12/2026), kèm Sheet và artifact.
 - [bit-tai-nguyen-luyen-thi-up-english.md](san-pham/bit-tai-nguyen-luyen-thi-up-english.md) — 9 đề luyện online (Google Form) + bài tập bổ trợ ngữ pháp (test-english.com) đi kèm khoá Up English.
 
 - [bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi.md](cong-viec/bit-cambridge-hk1-noi-dung-on-tap-va-lich-thi.md) — **Cambridge HK1 5CI: nội dung ôn + lịch thi (17/11)**: Nói từ 25/11 · Toán 7/12 · Science 8/12 · Anh LRW 9/12; từ vựng/ngữ pháp/chủ đề 3 môn; vault đã có gì, thiếu gì.
