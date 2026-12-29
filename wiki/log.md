@@ -252,3 +252,7 @@ Thi 29/12 nên bỏ bước lộ trình, làm game ngay. Đối chiếu 15 câu 
 ## [2026-12-29] query | Trường THCS Hà Nội có Cambridge cho Bit
 
 Tra web 28 trường, chia 4 cụm, chấm 6 tiêu chí; làm Sheet trong folder Bit và artifact. Không tìm được danh sách đủ 57 trường Atlantic và Cambridge, mới có tên 6 trường có cấp THCS. Trang: [[bit-truong-thcs-cambridge-ha-noi]].
+
+## [2026-12-29] query | Bổ sung nhóm 57 trường Cambridge
+
+Duyên gửi ảnh Cầu Giấy B, hỏi thêm Cầu Giấy A và các trường khác. Cụm 1 từ 6 lên 18 trường THCS, tổng 39; Sheet bản 2, cập nhật artifact. Trang: [[bit-truong-thcs-cambridge-ha-noi]].
