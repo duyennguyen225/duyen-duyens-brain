@@ -31,3 +31,9 @@ CHANGS.forEach(ch=>{const pos=[0,0,0,0];let mc=0;ch.items.forEach(it=>{
  if(mc>=10)pos.forEach((v,i)=>{if(v/mc>.45)bad.push(`${ch.id} chữ ${'ABCD'[i]} chiếm ${v}/${mc}`)});});
 const n=CHANGS.reduce((a,c)=>a+c.items.length,0);
 console.log(`${n} câu · ${ok} câu trắc nghiệm khớp khoá của cô · thiếu khoá: ${noKey.join(',')||0} · lỗi: ${bad.length}`);if(bad.length){console.log(bad.join('\n'));process.exit(1)}
+// Bài điền đoạn văn: chỗ trống nào in trong đoạn cũng phải có câu trả lời (29/12: thiếu 3, 5, 9, 28…); id không trùng.
+const miss=[],ids=CHANGS.flatMap(c=>c.items.map(i=>i.id));
+CHANGS.forEach(ch=>new Set(ch.items.map(i=>i.ctx).filter(Boolean)).forEach(ctx=>{
+ const have=new Set(ch.items.filter(i=>i.ctx===ctx).map(i=>(i.q.match(/\((\d+)\)/)||[])[1]));
+ for(const m of ctx.matchAll(/\((\d+)\)\s*_+/g))if(!have.has(m[1]))miss.push(`${ch.id} chỗ (${m[1]})`);}));
+if(miss.length||new Set(ids).size!==ids.length){console.log('thiếu ô điền:',miss.join(', ')||0,'· id trùng:',ids.length-new Set(ids).size);process.exit(1)}

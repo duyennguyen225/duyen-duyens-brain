@@ -236,3 +236,7 @@ Duyên gõ «on-tap up day 01~day 14», script không hiểu và dừng. Sửa: 
 ## [2026-12-28] production | Up English Day 1–14: lộ trình, Sheet, game Hành Trình 14 Trạm
 
 Duyên duyệt lộ trình và chốt: game mới Day 1–14 nhiều chặng, có nâng cao, tổng hợp, về đích; đáp án ghi rõ kiến thức buổi nào; 2 game cũ làm bổ trợ. Đã dựng [game](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) 10 chặng 313 câu và [Sheet](https://docs.google.com/spreadsheets/d/1l5U3m0SdNpYYQdAH6ZYmAjegE40vYao_K9xIQt_Af2s/edit); trang: [[bit-up-english-day01-14-on-tap]]. So với bản duyệt: thêm buổi 6 (T7 9/1, 35 phút) cho chặng Tổng hợp, buổi 2 thêm 10 phút. Sửa thông tin cũ sai: Day 12–14 đã có file, Day 1 học 20/6, tiến độ 1 được 6,40. Kỹ thuật dùng lại: trường `kt` (Day tham chiếu) và bảng đúng/sai theo Day trong khung `production/bit-english-day1-14/`; đáp án sinh từ khoá của cô thay vì gõ tay.
+
+## [2026-12-29] lint | Game Hành Trình 14 Trạm: bổ sung 15 chỗ trống bị thiếu
+
+Duyên báo đoạn điền bị nhảy số, thiếu ô. Nguyên nhân (Claude sai): bản đầu chỉ tạo câu cho một phần chỗ trống, có chỗ điền sẵn đáp án vào đoạn thư, dù file cô có đủ khoá. Nay 328 câu; thêm kiểm tự động trong `tools/check-data.js`.

@@ -27,7 +27,7 @@ giá kết quả cùng một chỗ, không phải nhảy qua lại giữa Drive 
 | **Ngân Hàng Vũ Trụ** | Toán (MathSpace CĐ2) | Chuyên đề 2 | Tỉ số phần trăm: 8 đề / 72 câu, có câu tự điền + tự luận | 01/10/2026 | Link này còn lỗi kẹt Next ở tự luận (bản vá chỉ ở file production/) | [Chơi](https://claude.ai/artifact/DbggautjS6sWvN4L4ifFMz) |
 | **Trạm Vũ Trụ Toán** *(Link cũ 9jHLEJo... đã chết)* | Toán (MathSpace) | Số thập phân / % | Đề cương + 5 đề giữa kì I; đề 'A4 Tổng hợp' dựng lại minitest Quyển 2 Buổi 5 | 27/09/2026 | Chưa có điểm thật (Duyên sẽ gửi) | [Chơi](https://claude.ai/artifact/NDPeeJqpsyJK1ktbJEsAy4) |
 | **Speed Rounds #1 (thẻ lật)** | Tiếng Anh/Văn (luận DGS) | Nhật ký chất liệu | Thẻ lật nói về chủ đề luận; có bản in PDF | 27/09/2026 | Không chấm điểm | [Chơi](https://claude.ai/artifact/4hKYKrLyDxdZpXHvt8iacM) |
-| **Hành Trình 14 Trạm** | Tiếng Anh (Up English) | Day 1-14 | 10 chặng 313 câu, đáp án ghi kiến thức Day nào | 28/12/2026 | Chưa chơi | [Chơi](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) |
+| **Hành Trình 14 Trạm** | Tiếng Anh (Up English) | Day 1-14 | 10 chặng 328 câu, đáp án ghi kiến thức Day nào | 28/12/2026 | Chưa chơi | [Chơi](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) |
 | **Trạm Chinh Phục Day 10-11** | Tiếng Anh (Up English) | Day 10-11 | 8 trạm / 18 đề ôn tổng hợp dạng đề thi thật cho Day 10 + Day 11 | 21/09/2026 | Bit chơi thử, chưa có điểm | [Chơi](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw) |
 | **Trạm Kiểm Soát Anh Ngữ** | Tiếng Anh (Up English) | Day 1-9 | Ôn Kiểm Tra Tiến Độ Số 1: bộ 12 đề (7 đề trong game) cho 9 buổi đầu khoá Up English | 12/09/2026 | Điểm thi thật: 6,40 | [Chơi](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD) |
 
