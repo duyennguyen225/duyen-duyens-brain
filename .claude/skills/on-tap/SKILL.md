@@ -36,6 +36,7 @@ Tạo game xong, làm ngay trong lượt đó: thêm dòng vào `production/danh
 
 ## Bắt buộc: ghi vào Sheet danh sách game của Bit
 Sau **mỗi đợt ôn tập hoặc game** của Bit (kể cả `gấp`, sửa game, có kết quả mới), làm ngay trong lượt đó: ghi vào Sheet [Game Ôn Tập - Bit_NEW](https://docs.google.com/spreadsheets/d/19LzAJ03FBiEzv5tzsyO_d9IbK9GaHECWckzfwKLydmU/edit), tab `Untitled`. Đây là danh sách chính duy nhất, **không tạo file danh sách mới**. Lý do: Duyên 30/12/2026, mỗi lần làm game lại sinh 1 file khác nhau.
+- Tính cả **link bài luyện cô/trung tâm gửi** (artifact do người ngoài tạo, ví dụ tab `Pratice Test` của Sheet `Up_Tổng Hợp`): khi đọc nguồn thấy link mới thì thêm dòng, ghi `(link cô gửi)`. Lý do: 30/12/2026 sót 6 bài vì chỉ rà `artifacts.json`.
 - Cột: STT | Tên Game | Môn | Tuần / Phạm vi | Nội dung chính (mô tả) | Ngày tạo | Kết quả | Ghi chú | Link. Game mới: thêm dòng cuối, STT kế tiếp. Game đã có (tra theo link): chỉ sửa dòng đó. Kết quả chỉ lấy số Duyên đưa (tab `Kết quả Game`), không đoán.
 - Cách ghi: connector Drive không sửa được ô. Dùng connector Google Sheets nếu có, không thì Claude in Chrome. Không có cả hai thì nói rõ là chưa ghi và đưa sẵn dòng để dán.
 - Gõ bằng Chrome: ký tự Tab không tự sang ô. Gõ mỗi ô cách nhau bằng phím Tab thật, hoặc gõ cả dòng với dấu `~` rồi Data > Split text to columns (Separator: Custom `~`).

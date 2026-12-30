@@ -271,3 +271,6 @@ Duyên chốt: lộ trình và game đã có riêng thì chỉ cần 1 sheet lư
 
 ## [2026-12-30] production | Gom toàn bộ link game Bit vào 1 Sheet
 Thêm 25 game vào Sheet "Game Ôn Tập - Bit_NEW" (tổng 35), đã đối chiếu từng ô. Duyên chốt đây là danh sách chính; thêm luật vào skill `on-tap` và `game-hoa-bai-hoc`. Lịch, chiến lược, bảng nhiệm vụ không tính là game.
+
+## [2026-12-30] production | Bổ sung 6 game cô Up English gửi vào Sheet danh sách
+Thiếu vì chỉ rà `artifacts.json` (game tự làm). Thêm Rewrite 1-3, Practice Test 10, 11, 14; tổng 41. Đã đối chiếu, dòng cũ không đổi.
