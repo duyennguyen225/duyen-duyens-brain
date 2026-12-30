@@ -260,3 +260,7 @@ Duyên gửi ảnh Cầu Giấy B, hỏi thêm Cầu Giấy A và các trường
 ## [2026-12-29] lint | Game Hành Trình 14 Trạm: bổ sung 15 chỗ trống bị thiếu
 
 Duyên báo đoạn điền bị nhảy số, thiếu ô. Nguyên nhân (Claude sai): bản đầu chỉ tạo câu cho một phần chỗ trống, có chỗ điền sẵn đáp án vào đoạn thư, dù file cô có đủ khoá. Nay 328 câu; thêm kiểm tự động trong `tools/check-data.js`.
+
+## [2026-12-30] lint | Kết phiên Up English Day 1–14
+
+Duyên chốt kết phiên. Ghi luật «đoạn điền phải đủ ô» vào skill `game-hoa-bai-hoc` mục 6; cập nhật bàn giao.
