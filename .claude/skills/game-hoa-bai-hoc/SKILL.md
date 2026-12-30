@@ -118,7 +118,9 @@ từ nhiều mảng (không random ngẫu nhiên — chọn thủ công hoặc c
 ### 6. Dựng game tương tác (Artifact) — MỘT link sống, mở rộng dần theo thời gian
 
 Publish một Artifact HTML chơi được ngay trên trình duyệt, không cần đăng nhập. Yêu cầu tối thiểu —
-**áp dụng cho MỌI game dựng qua skill này, không riêng Tiếng Anh/Bit** (đúc kết 22/9 sau khi bổ
+**áp dụng cho MỌI game dựng qua skill này, không riêng Tiếng Anh/Bit**
+(Bài điền đoạn văn, từ 29/12: **mọi chỗ trống in trong đoạn đều phải có ô điền**, không điền sẵn đáp án hay bỏ số — Duyên đã
+báo game Up Day 1–14 nhảy số 3, 5. Verify: đoạn kiểm `ctx` cuối `production/bit-english-day1-14/tools/check-data.js`.) (đúc kết 22/9 sau khi bổ
 sung cho Trạm Kiểm Soát Anh Ngữ, xem `wiki/log.md` mục cùng ngày):
 - Mỗi câu trả lời xong hiện ngay lý do đúng/sai, kèm dòng tham chiếu buổi/phiếu gốc cần mở ra đối
   chiếu (không chỉ nói đúng/sai suông).
