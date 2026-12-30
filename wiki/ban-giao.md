@@ -127,6 +127,7 @@ Trạng thái Git (30/12/2026): kết phiên Up English Day 1–14 (1. game, wik
 
 ## 🎮 Sản phẩm đang dùng ngay (game / sheet / production)
 
+- **Bit Up English, 1 Sheet gom link lộ trình và game Day 1–23** (30/12): https://docs.google.com/spreadsheets/d/1RR-SUuP46Bv-DZnDmbyLbJExhatzjQFUPhROPvwq2sY/edit
 - **Bit Up English, ôn Day 1–14, 1–10/1/2027**: game [Hành Trình 14 Trạm](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) · [Sheet lộ trình, điểm, kiến thức](https://docs.google.com/spreadsheets/d/1l5U3m0SdNpYYQdAH6ZYmAjegE40vYao_K9xIQt_Af2s/edit).
 - **Bit Up English, ôn 27–31/12**: game [Đấu Trường 5 Ngày](https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur) · [Sheet lộ trình, điểm, kiến thức](https://docs.google.com/spreadsheets/d/1vJnUaQXrSgR2MYawq0DkgJjFZ-j0hXpAoDk2WbUcRVw/edit).
 

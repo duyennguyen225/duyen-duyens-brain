@@ -264,3 +264,7 @@ Duyên báo đoạn điền bị nhảy số, thiếu ô. Nguyên nhân (Claude 
 ## [2026-12-30] lint | Kết phiên Up English Day 1–14
 
 Duyên chốt kết phiên. Ghi luật «đoạn điền phải đủ ô» vào skill `game-hoa-bai-hoc` mục 6; cập nhật bàn giao.
+
+## [2026-12-30] production | Sheet gom link lộ trình và game Up English
+
+Duyên chốt: lộ trình và game đã có riêng thì chỉ cần 1 sheet lưu link. [Sheet](https://docs.google.com/spreadsheets/d/1RR-SUuP46Bv-DZnDmbyLbJExhatzjQFUPhROPvwq2sY/edit) trong thư mục UP, cột kết quả để trống (điểm game nằm trên máy Bit chơi).

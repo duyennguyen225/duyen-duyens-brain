@@ -3,6 +3,7 @@
 Cập nhật 28/12/2026. Nguồn: Drive "UP English_Lớp 5", thư mục DAY 01–14 (Day 12–14 mới có file từ 25/12). Tiến độ khoá: [[bit-up-english-tien-do]]; đợt sau: [[bit-up-english-day15-23-on-tap]]; lý thuyết: [[bit-ngu-phap-ngu-am-tieng-anh]], [[bit-gioi-tu-cum-dong-tu-day15]].
 
 ## Sản phẩm
+- [1 Sheet gom link Day 1–23](https://docs.google.com/spreadsheets/d/1RR-SUuP46Bv-DZnDmbyLbJExhatzjQFUPhROPvwq2sY/edit) (30/12).
 - Game **[Hành Trình 14 Trạm](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp)** (riêng tư, cần Share nếu mở máy khác): 10 chặng, 328 câu. Code `production/bit-english-day1-14/`; ngân hàng câu: [raw](../../raw/bit/2026-12-28-up-english-day1-14-ngan-hang-cau-hoi.js).
 - [Sheet lộ trình, điểm, kiến thức](https://docs.google.com/spreadsheets/d/1l5U3m0SdNpYYQdAH6ZYmAjegE40vYao_K9xIQt_Af2s/edit) (3 tab, trong thư mục UP).
 - Bổ trợ: 2 game cũ [Day 1–9](https://claude.ai/artifact/J3JnJHT7Y5ETr1MvY4JFxD), [Day 10–11](https://claude.ai/artifact/7gqbvnNphWaGkKVCWhHeAw), không sửa.
