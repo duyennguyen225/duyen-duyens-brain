@@ -14,4 +14,4 @@ Tổng cộng thô 21,25/30. Thứ hạng chung 270/1514.
 Bị động và viết lại câu yếu ở cả hai nơi: xem [[bit-up-english-day15-23-on-tap]] (bị động, nhờ/sai khiến sai 7 câu ở lượt mới nhất). Phát âm, trọng âm tốt ở cả hai.
 
 ## Chiến lược ôn 3 tháng
-30/12: đã gửi kế hoạch cho Duyên, chờ duyệt. Chưa dựng Sheet, lịch, đề, game.
+30/12: Duyên chốt thi CLC tháng 6, đích Cầu Giấy, tháng 4 thi ở trường, 17/5 đến giữa 6 để dự phòng; không có đề và bài làm đợt thi thử. Demo môn Anh (chờ duyệt): https://claude.ai/artifact/D7dx3px9rSW9wdn997ibXC . Toán, Văn làm sau khi Duyên cập nhật MathSpace, Next Nobel. Chưa dựng Sheet, lịch, đề, game.
