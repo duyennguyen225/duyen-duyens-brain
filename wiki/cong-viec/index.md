@@ -49,6 +49,7 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [bit-up-english-day15-day16-nhan-xet-co-diem-ne-nep.md](bit-up-english-day15-day16-nhan-xet-co-diem-ne-nep.md) — Nhận xét cô Day 15-16: nhóm điểm của Bit (mini test 6.6-7.7, Test 2 6-7, SGK 17-20/20) và nề nếp.
 - [bit-up-english-day16-mock-test-btvn.md](bit-up-english-day16-mock-test-btvn.md) — Phiếu BTVN Day 16 "mock test" (7 trang, ~83 ý): cấu trúc, notes liên quan; chưa có đáp án.
 - [bit-up-english-game-dao-trang-ninja-day15-16.md](bit-up-english-game-dao-trang-ninja-day15-16.md) — **Game Đạo Tràng Ninja** (29/10): 4 chặng 193 câu ôn Day 15-16; nguồn đáp án, cách kiểm chứng, việc chờ.
+- [bit-thi-thu-mathexpress-2026-12.md](bit-thi-thu-mathexpress-2026-12.md) — Thi thử 3 môn CLC tại MathExpress: Toán 7,25, Tiếng Việt 6, Anh 8, hạng 270/1514; điểm cần ôn.
 - [bit-ket-qua-kiem-tra.md](bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra của Bit (mọi môn) + danh sách link game hiện có. Xem thêm: [hub Bit](../bit.md).
 - [bool-on-thi-progress-check-unit2-tieng-anh.md](bool-on-thi-progress-check-unit2-tieng-anh.md) — Ôn thi Progress Check Unit 2 English của Bool (thi 22/9/2026), trọng tâm lỗi hay mắc. Có game ôn tập "Nữ Hoàng Unit 2" (5 cổng cơ bản + 4 cổng nâng cao, chị đại hồng-tím). Xem thêm: [hub Bool](../bool.md).
 - [bool-math-giua-ky-1-ket-qua-va-game.md](bool-math-giua-ky-1-ket-qua-va-game.md) — Bool Toán thi giữa kì I: 7,25/10, lỗi thật, game Vương Miện Giữa Kì (7 chặng nhỏ). Xem thêm: [hub Bool](../bool.md).

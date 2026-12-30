@@ -79,6 +79,7 @@ Cập nhật cả 2 nơi mỗi khi dựng thêm game mới hoặc có kết qu�
 - [bit-up-english-day15-day16-nhan-xet-co-diem-ne-nep.md](cong-viec/bit-up-english-day15-day16-nhan-xet-co-diem-ne-nep.md) — Nhận xét cô Day 15-16: nhóm điểm của Bit (mini test 6.6-7.7, Test 2 6-7, SGK 17-20/20) và nề nếp.
 - [bit-up-english-day16-mock-test-btvn.md](cong-viec/bit-up-english-day16-mock-test-btvn.md) — Phiếu BTVN Day 16 "mock test" (7 trang, ~83 ý): cấu trúc, notes liên quan; chưa có đáp án.
 - [bit-up-english-game-dao-trang-ninja-day15-16.md](cong-viec/bit-up-english-game-dao-trang-ninja-day15-16.md) — **Game Đạo Tràng Ninja** (29/10): 4 chặng 193 câu ôn Day 15-16; nguồn đáp án, cách kiểm chứng, việc chờ.
+- [bit-thi-thu-mathexpress-2026-12.md](cong-viec/bit-thi-thu-mathexpress-2026-12.md) — **Thi thử 3 môn CLC (MathExpress, 12/2026)**: Toán 7,25 · TV 6 · Anh 8, hạng 270/1514.
 - [bit-ket-qua-kiem-tra.md](cong-viec/bit-ket-qua-kiem-tra.md) — Nhật ký điểm số + đánh giá mạnh/yếu qua từng lần kiểm tra (mọi môn), kèm danh sách link game hiện có. Đang chờ Duyên xác nhận 2 việc để tự động hoá ghi điểm.
 
 ## Khái niệm
