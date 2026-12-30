@@ -123,7 +123,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 | 27/9/2026 | Thiết lập Composio (ghi Google Sheet khi connector MCP lỗi) | `37c4c53` |
 | 27/9/2026 | Ingest Toán MathSpace Bit + dựng game "Trạm Vũ Trụ Toán" | `614f0c4` |
 
-Trạng thái Git (28/12/2026): đã gộp nhánh Up English Day 1–14 (`107c01d`) vào nhánh mặc định `master`; kiểm bằng `git status` và `git rev-parse --short HEAD origin/master`. Hook pre-commit: chạy tay `python3 production/check-vault.py` nếu bản clone không tự chạy.
+Trạng thái Git (30/12/2026): kết phiên Up English Day 1–14 (1. game, wiki `107c01d`; 2. sửa thiếu ô điền, gộp `76ec533`; 3. kết phiên, luật skill `9697cda`), đã gộp vào `master`; kiểm bằng `git status` và `git rev-parse --short HEAD origin/master`. Hook pre-commit: chạy tay `python3 production/check-vault.py` nếu bản clone không tự chạy.
 
 ## 🎮 Sản phẩm đang dùng ngay (game / sheet / production)
 
