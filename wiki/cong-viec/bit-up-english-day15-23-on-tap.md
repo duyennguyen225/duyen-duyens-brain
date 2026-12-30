@@ -25,3 +25,18 @@ Chi tiết theo phút và link từng bài: file `up-english/UP-English_Tong-hop
 
 ## Game "Đấu Trường 5 Ngày" (24/12)
 https://claude.ai/artifact/KeJNYVnbeT23fEZanM3dur (riêng tư, cần Share nếu mở máy khác). 5 chặng = 5 buổi ôn: viết lại câu 31 · từ vựng 72 · ngữ pháp 48 · thi lại Day 22 30 (đồng hồ 25') · viết đoạn + Boss 34. Code `production/bit-english-on5buoi/` (`gen.py` sinh dữ liệu, `tools/test.js`). Đáp án: phiếu cô; phần đọc hiểu Day 22 (10 câu) vault tự giải; từ vựng Unit: đáp án cô, phương án sai vault soạn. Chưa đưa vào Bản Đồ Game.
+
+## Kết quả Đấu Trường và đánh giá (30/12, từ tab "Kết quả Game")
+| Chặng | Lượt đầu | Lượt mới nhất | Sai còn lại |
+|---|---|---|---|
+| 1 Viết lại câu (25/12) | 3,55 | 7,42 (23/31) | 8 |
+| 2 Từ vựng (25/12) | 8,06 | 8,06 (58/72) | 14 |
+| 3 Ngữ pháp (28/12) | 6,46 | 9,17 (44/48) | 4 |
+| 4 Thi lại Day 22 (28/12) | 7,67 | 7,67 (23/30) | 7 |
+| 5 Viết đoạn + Boss (28/12) | 8,82 | 8,82 (30/34) | 4 |
+
+- Lượt mới nhất cộng lại: 178/215 (82,8%).
+- Yếu: từ vựng (14 câu), bị động và nhờ/sai khiến (7 câu ở chặng 1 và 5).
+- Sai lại: `had seen` (2 lượt chặng 3), `was built` và `whereas…` (đã đúng ở chặng 1 lượt 2, sai lại ở chặng 5), `to everyone's relief` (chặng 2 và 5).
+- Điểm lượt 2 làm ngay sau khi xem đáp án, có thể do nhớ đáp án (suy đoán). Chặng 4 chốt 5 phút sau lượt chặng 3, đồng hồ cho 25 phút: có thể làm vội (suy đoán).
+- Đề xuất (chờ Duyên duyệt): game mới "vá lỗi" gồm câu đã sai + câu mới cùng dạng bị động, làm cách ít nhất 1 ngày.
