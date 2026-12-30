@@ -27,5 +27,5 @@ SGK không viết nguyên văn: câu 2 ý đắp con trạch, câu 10 ý dân s�
 - Chỗ gạch sửa: câu 2 (phá và san phẳng đất rừng), câu 5 (quạt điện), câu 6 ý 4, câu 8 (rang ngô). Ảnh không cho biết ai chữa.
 
 ## Sản phẩm
-- Game [Trạm Năng Lượng Xanh](https://claude.ai/artifact/AVzXxz5gjBNSNuSJwpLZKk): 7 chặng, 187 câu, chặng 7 có 3 đề 30 phút (cấu trúc tự dựng theo đề mẫu SGV). Code: `production/bit-khoa-hoc-ck1/` (`gen.py` sinh dữ liệu, `print-pdf.js` tạo PDF cả trong game lẫn file sẵn ở `in/`).
-- Nút tải PDF cần người xem đăng nhập Claude; người khác cần link Drive (biến `DRIVE` trong `index.html`).
+- Game [Trạm Năng Lượng Xanh](https://claude.ai/artifact/AVzXxz5gjBNSNuSJwpLZKk) (public): 7 chặng, 187 câu, chặng 7 có 3 đề 30 phút (cấu trúc tự dựng theo đề mẫu SGV). Code: `production/bit-khoa-hoc-ck1/` (`gen.py` sinh dữ liệu, `print-pdf.js` tạo PDF cả trong game lẫn file sẵn ở `in/`).
+- Nút tải PDF cần người xem đăng nhập Claude; người khác cần link Drive (biến `DRIVE` trong `index.html`, đang trống: 4 PDF chưa lưu Drive tính đến 30/12/2026).

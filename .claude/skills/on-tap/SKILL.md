@@ -25,6 +25,9 @@ Lệnh: `on-tap <môn> [phạm vi] [thi <ngày>] [kiểu] [nguồn <link>]`. Ch�
 ## Không bỏ, kể cả khi gấp
 Kiểm đáp án · đúng thư mục môn · không đoán điểm · không sửa `raw/` cũ, game cũ, Sheet gốc · không chép tên bạn cùng lớp · không gửi tin, không chia sẻ file.
 
+## Nút tải PDF trong game
+Artifact không cho nhúng PDF. Dùng lại `production/bit-khoa-hoc-ck1/print-pdf.js` và hàm `savePdf` trong `index.html`: PDF tạo trong trang từ cùng dữ liệu câu hỏi, đăng game xong phải khai báo quyền `downloads`. Người không đăng nhập Claude không tải được nên cần link Drive dự phòng (hỏi Duyên trước khi lưu). Kiểm: chạy `tools/pdf.js`, xem ảnh từng trang. Lý do: 28/12/2026 lần đầu ra trang trắng, mất ô Đ/S vì dùng chung một đối tượng.
+
 ## Chia sẻ game
 Duyên muốn mọi **game** ở chế độ public (28/12/2026). Công cụ không đổi được quyền: gửi link kèm câu nhắc Duyên bấm Share, rồi kiểm bằng `list_artifacts` (`link_fails_for`). Vì ai có link cũng mở được, game không ghi họ tên thật, trường, lớp, điểm số của con. Lịch, lộ trình, tài liệu riêng không tính là game.
 
