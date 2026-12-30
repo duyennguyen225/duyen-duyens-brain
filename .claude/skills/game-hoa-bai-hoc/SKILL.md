@@ -298,7 +298,11 @@ khác). Trước khi kết phiên hoặc khi Duyên nói "tạm dừng ở đây
   1. **1 Google Sheet trên Drive, CHỈ chứa link game** (folder gốc chủ đề, ví dụ folder "Bit") —
      để đứa trẻ tự mở lấy link mà không cần biết tới vault. Cột: Môn/Chủ đề | Tên Game | Link
      (công thức `=HYPERLINK(url, "tên")`) | Ghi chú ngắn. Một dòng cho mỗi game hiện có (không phải
-     mỗi lần kiểm tra) — ví dụ: "Game Ôn Tập - Bit". Đây là **ngoại lệ duy nhất** được phép AI ghi
+     mỗi lần kiểm tra) — ví dụ: "Game Ôn Tập - Bit".
+     **Riêng Bit (Duyên chốt 30/12/2026)**: danh sách chính duy nhất là Sheet
+     [Game Ôn Tập - Bit_NEW](https://docs.google.com/spreadsheets/d/19LzAJ03FBiEzv5tzsyO_d9IbK9GaHECWckzfwKLydmU/edit),
+     không tạo Sheet link mới. Sau mỗi lần ôn tập hoặc làm game phải ghi link + mô tả vào đó và
+     đọc lại để kiểm; cách làm ở skill `on-tap`, mục "ghi vào Sheet danh sách game của Bit". Đây là **ngoại lệ duy nhất** được phép AI ghi
      trực tiếp lên Drive (mọi thứ khác trên Drive là nguồn thô chỉ đọc) — ghi rõ ngoại lệ này trong
      hub `wiki/<chủ-đề>.md`.
   2. **1 trang trong vault, theo dõi điểm số + đánh giá mạnh/yếu** (ví dụ

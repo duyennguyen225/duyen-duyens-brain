@@ -34,6 +34,13 @@ Duyên muốn mọi **game** ở chế độ public (28/12/2026). Công cụ kh�
 ## Ghi game vào danh sách
 Tạo game xong, làm ngay trong lượt đó: thêm dòng vào `production/danh-sach-artifact/artifacts.json`, chạy `gen.py`, xếp vào `production/build-ma-tran-game.py` rồi chạy (đợt ôn nhiều buổi: mục 13, ôn tổng), và hỏi Duyên trước khi cập nhật trang Bản Đồ Game vì trang đó public. Kiểm: mọi game trong `list_artifacts` đều có id trong `artifacts.json`. Lý do: 28/12/2026 sót 4 mục, hook không bắt được game chưa ghi vào `artifacts.json`.
 
+## Bắt buộc: ghi vào Sheet danh sách game của Bit
+Sau **mỗi đợt ôn tập hoặc game** của Bit (kể cả `gấp`, sửa game, có kết quả mới), làm ngay trong lượt đó: ghi vào Sheet [Game Ôn Tập - Bit_NEW](https://docs.google.com/spreadsheets/d/19LzAJ03FBiEzv5tzsyO_d9IbK9GaHECWckzfwKLydmU/edit), tab `Untitled`. Đây là danh sách chính duy nhất, **không tạo file danh sách mới**. Lý do: Duyên 30/12/2026, mỗi lần làm game lại sinh 1 file khác nhau.
+- Cột: STT | Tên Game | Môn | Tuần / Phạm vi | Nội dung chính (mô tả) | Ngày tạo | Kết quả | Ghi chú | Link. Game mới: thêm dòng cuối, STT kế tiếp. Game đã có (tra theo link): chỉ sửa dòng đó. Kết quả chỉ lấy số Duyên đưa (tab `Kết quả Game`), không đoán.
+- Cách ghi: connector Drive không sửa được ô. Dùng connector Google Sheets nếu có, không thì Claude in Chrome. Không có cả hai thì nói rõ là chưa ghi và đưa sẵn dòng để dán.
+- Gõ bằng Chrome: ký tự Tab không tự sang ô. Gõ mỗi ô cách nhau bằng phím Tab thật, hoặc gõ cả dòng với dấu `~` rồi Data > Split text to columns (Separator: Custom `~`).
+- **Verify**: tải Sheet dạng xlsx, đối chiếu từng ô của dòng vừa ghi và xác nhận các dòng cũ không đổi.
+
 ## Giữ token thấp (lý do: `ban-giao.md` 112 KB, `game-hoa-bai-hoc` 52 KB, đo 28/12/2026)
 - Không đọc cả 2 file trên; `grep` mã môn rồi đọc đúng đoạn. Không mở mp3/mp4, chỉ ghi tên.
 - Không đọc ngoài phạm vi. Dưới 3 trang ảnh thì xem hết; nhiều hơn thì xem phần bài làm và nhận xét trước.

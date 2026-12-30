@@ -268,3 +268,6 @@ Duyên chốt kết phiên. Ghi luật «đoạn điền phải đủ ô» vào 
 ## [2026-12-30] production | Sheet gom link lộ trình và game Up English
 
 Duyên chốt: lộ trình và game đã có riêng thì chỉ cần 1 sheet lưu link. [Sheet](https://docs.google.com/spreadsheets/d/1RR-SUuP46Bv-DZnDmbyLbJExhatzjQFUPhROPvwq2sY/edit) trong thư mục UP, cột kết quả để trống (điểm game nằm trên máy Bit chơi).
+
+## [2026-12-30] production | Gom toàn bộ link game Bit vào 1 Sheet
+Thêm 25 game vào Sheet "Game Ôn Tập - Bit_NEW" (tổng 35), đã đối chiếu từng ô. Duyên chốt đây là danh sách chính; thêm luật vào skill `on-tap` và `game-hoa-bai-hoc`. Lịch, chiến lược, bảng nhiệm vụ không tính là game.
