@@ -1,5 +1,6 @@
 | Phân loại | Tên | Môn | Tuần / Phạm vi | Nội dung chính | Ngày tạo | Kết quả / Trạng thái | Link |
 |---|---|---|---|---|---|---|---|
+| Game ôn tập | **Phòng Vá Lỗi** *(Riêng tư, cần Share)* | Tiếng Anh (Up English) | Vá lỗi Day 15-23 | 3 phòng 51 câu: câu đã sai ở Đấu Trường 5 Ngày và 15 câu bị động, nhờ/sai khiến mới | 31/12/2026 | Chưa chơi | [Mở](https://claude.ai/artifact/XdHp3RcZguY57kPpWktb8L) |
 | Game ôn tập | **Trạm Năng Lượng Xanh** *(Public)* | Khoa học 5 | Ôn cuối HK1 | 7 chặng 187 câu: đúng đề cương, triển khai tương tự, bẫy hay nhầm, 3 đề thi thử 30 phút tải PDF; đáp án ghi trang SGK | 28/12/2026 | Chưa có kết quả | [Mở](https://claude.ai/artifact/AVzXxz5gjBNSNuSJwpLZKk) |
 | Game ôn tập | **Hành Trình Đất Việt** *(Public)* | Lịch sử và Địa lí 5 | Ôn cuối HK1 | 7 chặng 186 câu: đúng đề cương, đề tương tự, bẫy hay nhầm, 2 đề thi thử 45 phút có PDF; đáp án ghi trang SGK | 28/12/2026 | Chưa có kết quả | [Mở](https://claude.ai/artifact/7bxWM2A76RovcRxrz3jNEG) |
 | Game ôn tập | **Hành Trình 14 Trạm** *(Riêng tư, cần Share)* | Tiếng Anh (Up English) | Day 1-14 | 10 chặng 328 câu: phát âm, 4 nhóm thì, bị động, giới từ, từ vựng, nâng cao viết lại câu, tổng hợp, về đích; đáp án ghi rõ kiến thức Day nào | 28/12/2026 | Chưa chơi | [Mở](https://claude.ai/artifact/EhBpQBUcmgd6uNbRTgaHfp) |

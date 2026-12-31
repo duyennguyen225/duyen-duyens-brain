@@ -13,5 +13,9 @@ Tổng cộng thô 21,25/30. Thứ hạng chung 270/1514.
 ## Đối chiếu với UP English
 Bị động và viết lại câu yếu ở cả hai nơi: xem [[bit-up-english-day15-23-on-tap]] (bị động, nhờ/sai khiến sai 7 câu ở lượt mới nhất). Phát âm, trọng âm tốt ở cả hai.
 
-## Chiến lược ôn 3 tháng
-30/12: Duyên chốt thi CLC tháng 6, đích Cầu Giấy, tháng 4 thi ở trường, 17/5 đến giữa 6 để dự phòng; không có đề và bài làm đợt thi thử. Demo môn Anh (chờ duyệt): https://claude.ai/artifact/D7dx3px9rSW9wdn997ibXC . Toán, Văn làm sau khi Duyên cập nhật MathSpace, Next Nobel. Chưa dựng Sheet, lịch, đề, game.
+## Chiến lược ôn (31/12 Duyên duyệt kế hoạch tổng quan, chi tiết môn Anh)
+- Mỗi tuần: Tiếng Việt 4, Anh 3, Toán 3 buổi (45 phút làm + 15 phút chữa). Mỗi giai đoạn 1 trọng tâm: 11-31/1 Tiếng Việt, tháng 2 Toán, 1-14/3 Anh, 15-28/3 ghép đề.
+- Sheet: https://docs.google.com/spreadsheets/d/1pZckfcQVdQ4aE4hrSPQqWqr-pj-WNurdqtEgRi1l45s/edit · Trang xem cùng Bit: https://claude.ai/artifact/Cjp5tSJXiCQ6EGkBTzSHCr
+- Đề thử Anh số 1 + đáp án (Claude soạn) và code: `production/bit-on-clc-2027/` · Game vá lỗi: https://claude.ai/artifact/XdHp3RcZguY57kPpWktb8L (`production/bit-english-va-loi/`).
+- Tài liệu trung tâm chưa thấy phiếu riêng cho: gerund/to V, câu đồng tình (So/Neither).
+- Còn chờ: đề các năm (Duyên gửi sau, lịch nhắc 3/1 20:00); Toán (MathSpace), Văn (Next Nobel) chi tiết.
