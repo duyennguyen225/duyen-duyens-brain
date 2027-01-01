@@ -11,3 +11,4 @@ Thông tin sản phẩm/dịch vụ, tính năng, thông số, so sánh dùng ch
 - [so-san-pham-theo-phien.md](so-san-pham-theo-phien.md) — **Sổ sản phẩm theo phiên**: danh sách skill + chức năng, sản phẩm mỗi phiên (Artifact, Sheet, PDF, script).
 - [nhan-hieu-dinh-vi-doanh-nghiep-san-pham.md](nhan-hieu-dinh-vi-doanh-nghiep-san-pham.md) — **Nhân hiệu**: vai trò, khách mục tiêu, điểm khác biệt, offer lõi, số liệu theo dõi. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).
 - [nhan-hieu-khach-hang-muc-tieu.md](nhan-hieu-khach-hang-muc-tieu.md) — **Nhân hiệu**: định vị mẹ - con, khách mục tiêu, offer, ranh giới.
+- [bit-up-english-tai-lieu-trung-tam.md](bit-up-english-tai-lieu-trung-tam.md) — UP English Day 1-23: link tài liệu, đáp án trên Drive.

@@ -1,37 +1,16 @@
 # Đề thử tiếng Anh 45 phút (câu tự soạn theo điểm yếu). Chạy: python3 -I de-anh.py  -> de.html, dap-an.html; in PDF bằng in-pdf.js
 import pathlib
-P1=[("Which underlined part is pronounced differently?",["w<u>ea</u>ther","h<u>ea</u>vy","br<u>ea</u>th","cl<u>ea</u>n"],3,"clean /iː/, còn lại /e/"),
-("Which underlined part is pronounced differently?",["look<u>ed</u>","want<u>ed</u>","need<u>ed</u>","start<u>ed</u>"],0,"looked /t/, còn lại /ɪd/"),
-("Which word has a different stress pattern?",["pollute","travel","protect","arrive"],1,"travel nhấn âm 1, còn lại âm 2"),
-("Which word has a different stress pattern?",["beautiful","wonderful","important","dangerous"],2,"important nhấn âm 2, còn lại âm 1")]
-P2=[("I wish I ______ speak French as well as my sister.",["can","could","will","may"],1,"wish + quá khứ (điều trái hiện tại)"),
-("She wishes she ______ harder for yesterday's test.",["studied","has studied","had studied","would study"],2,"wish + had V3 (tiếc quá khứ)"),
-('"I love camping." - "______"',["So do I.","So am I.","Neither do I.","So I do."],0,"đồng tình câu khẳng định: So + trợ động từ + S"),
-('"I haven\'t seen that film." - "______"',["So have I.","Neither have I.","Neither do I.","I haven't too."],1,"đồng tình câu phủ định: Neither + trợ động từ + S"),
-("While Dad ______ the car, it started to rain.",["washed","was washing","is washing","has washed"],1,"quá khứ tiếp diễn bị việc khác xen vào"),
-("At 8 p.m. last night, we ______ our homework.",["did","were doing","have done","do"],1,"một thời điểm cụ thể trong quá khứ"),
-("My brother enjoys ______ model planes.",["make","to make","making","made"],2,"enjoy + V-ing"),
-("They decided ______ the museum on Sunday.",["visiting","to visit","visit","visited"],1,"decide + to V"),
-("Would you mind ______ the window?",["to open","open","opening","opened"],2,"mind + V-ing"),
-("Please ______ attention to the teacher.",["do","make","pay","take"],2,"pay attention to"),
-("We should ______ an effort to save water.",["make","do","have","give"],0,"make an effort"),
-("You ______ a lot of mistakes when you're tired.",["do","make","get","take"],1,"make mistakes"),
-("This is the first time I ______ sushi.",["eat","ate","have eaten","had eaten"],2,"This is the first time + hiện tại hoàn thành"),
-("The new bridge ______ next year.",["will build","will be built","is building","builds"],1,"bị động tương lai"),
-("She had her bike ______ yesterday.",["repair","to repair","repaired","repairing"],2,"have + vật + V3"),
-("The teacher asked us ______ too much noise.",["not make","not to make","don't make","to not making"],1,"ask + người + (not) to V")]
-CLOZE="Last summer, my family decided (1) ______ a trip to Ninh Binh. While we (2) ______ through the caves by boat, our guide told us many interesting stories. I had never seen such (3) ______ scenery before. My little sister enjoyed (4) ______ photos with her camera, which (5) ______ by my dad two days earlier. I wish we (6) ______ there longer."
-P3=[(["take","to take","taking","took"],1,"decide + to V"),(["travel","are travelling","were travelling","have travelled"],2,"quá khứ tiếp diễn"),
-(["beautiful","a beautiful","beautifully","beauty"],0,"such + tính từ + danh từ không đếm được"),(["take","to take","taking","took"],2,"enjoy + V-ing"),
-(["had been repaired","was repairing","has repaired","repaired"],0,"bị động quá khứ hoàn thành"),(["stay","could stay","can stay","will stay"],1,"wish + could V")]
-W=[("I started learning English five years ago.","I have ______________________________.","learned / learnt / been learning English for five years"),
-("Somebody stole my bike last night.","My bike ______________________________.","was stolen last night"),
-('"Where do you live?" he asked me.',"He asked me where ______________________________.","I lived (cũng nhận: I live)"),
-("I'm sorry I don't have a dog.","I wish ______________________________.","I had a dog"),
-("A man is painting our house. (have)","We ______________________________.","are having our house painted"),
-("The test was so difficult that nobody could finish it.","It was such ______________________________.","a difficult test that nobody could finish it"),
-('"Don\'t forget to lock the door," Mum said to me.',"Mum reminded me ______________________________.","to lock the door"),
-("She can't swim and I can't either.","Neither ______________________________.","she nor I can swim")]
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from kho import kho, doan
+K = kho()
+# chỉ chọn MÃ câu; nội dung và đáp án nằm ở wiki/khai-niem/bit-anh-*.md
+def mcq(ids): return [(K[i]["q"].replace("[Đoạn Ninh Binh] ", ""), K[i]["o"], K[i]["c"], K[i]["why"]) for i in ids]
+P1 = mcq(['ANH-KH-011', 'ANH-KH-012', 'ANH-KH-013', 'ANH-KH-014'])
+P2 = mcq(['ANH-CU-007', 'ANH-CU-008', 'ANH-DT-001', 'ANH-DT-002', 'ANH-QK-012', 'ANH-QK-013', 'ANH-GV-025', 'ANH-GV-026', 'ANH-GV-027', 'ANH-TV-119', 'ANH-TV-120', 'ANH-TV-121', 'ANH-KH-015', 'ANH-BD-052', 'ANH-BD-053', 'ANH-GV-028'])
+P3 = [(o, a, w) for q, o, a, w in mcq(['ANH-GV-029', 'ANH-QK-014', 'ANH-KH-016', 'ANH-GV-030', 'ANH-BD-054', 'ANH-CU-009'])]
+CLOZE = doan("ĐOẠN NINH BINH")
+W = [(*K[i]["q"].split("\n→ "), K[i]["accept"][0]) for i in ['ANH-VL-066', 'ANH-BD-055', 'ANH-TT-004', 'ANH-CU-010', 'ANH-BD-056', 'ANH-VL-067', 'ANH-TT-005', 'ANH-VL-068']]
 PARA="Write a short paragraph (60-80 words) about a trip you will never forget. Use the past simple and the past continuous at least once each."
 CSS="""<meta charset="utf-8"><style>@page{size:A4;margin:14mm 15mm}body{font:12pt/1.45 'DejaVu Serif',serif;color:#111}h1{font-size:15pt;text-align:center;margin:0}
 .sub{text-align:center;font-size:10pt;color:#444;margin:4px 0 8px}h2{font-size:12pt;margin:12px 0 6px;border-bottom:1px solid #999}

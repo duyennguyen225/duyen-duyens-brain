@@ -50,3 +50,12 @@
 - [nhan-hieu-nhan-dien-thi-giac.md](nhan-hieu-nhan-dien-thi-giac.md) — **Nhân hiệu**: bộ màu, font, quy tắc ảnh; màu của Bit và Bool.
 - [brse-khung-level-nang-luc-ai.md](brse-khung-level-nang-luc-ai.md) — **BrSE**: khung 6 level năng lực có 2 trục AI (dùng AI, quản trị AI với khách), đối chiếu Sun* Grade 5, ITSS, DSS 2.0 — khung AI tự dựng. Xem thêm: [hub BrSE](../brse.md).
 - [brse-thi-truong-tieng-nhat-2026.md](brse-thi-truong-tieng-nhat-2026.md) — **BrSE**: bản rút gọn báo cáo thị trường & nhu cầu tiếng Nhật 2026 (thế giới, TQ, Nhật, VN, IT, AI), số liệu chính + lỗ hổng. Xem thêm: [hub BrSE](../brse.md).
+- [bit-anh-bi-dong.md](bit-anh-bi-dong.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (bi-dong).
+- [bit-anh-viet-lai-cau.md](bit-anh-viet-lai-cau.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (viet-lai-cau).
+- [bit-anh-tuong-thuat.md](bit-anh-tuong-thuat.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (tuong-thuat).
+- [bit-anh-cau-uoc.md](bit-anh-cau-uoc.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (cau-uoc).
+- [bit-anh-dong-tinh.md](bit-anh-dong-tinh.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (dong-tinh).
+- [bit-anh-qua-khu.md](bit-anh-qua-khu.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (qua-khu).
+- [bit-anh-gerund-to-v.md](bit-anh-gerund-to-v.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (gerund-to-v).
+- [bit-anh-tu-vung.md](bit-anh-tu-vung.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (tu-vung).
+- [bit-anh-khac.md](bit-anh-khac.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (khac).

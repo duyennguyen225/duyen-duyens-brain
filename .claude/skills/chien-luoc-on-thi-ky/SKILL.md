@@ -31,6 +31,9 @@ Ghi các câu Duyên trả lời + các giả định vào trang chiến lược
 ## Bước 1 — Ingest và đối chiếu
 Làm theo skill ingest của học sinh (`bool-ingest-tuan`, `mathspace-ingest-buoi`, `drive-doc-ghi-nguon`). **Liệt kê đủ mọi folder môn trên Drive** trước khi kết luận "chưa có dữ liệu". Lập bảng "đã có / còn thiếu" và dữ liệu lượt chơi game.
 
+## Bước 1b — Wiki hoá trước, tạo sản phẩm sau (bắt buộc, Duyên chốt 1/1/2027)
+Viết trang chiến lược và trang nguồn theo chuyên đề (lý thuyết ngắn, lỗi của con, link phiếu, kho câu + đáp án + cách kiểm) vào `wiki/` trước. Sheet, đề, game đọc nội dung từ đó; thư mục sản phẩm có `NGUON.md` link các trang (luật B4 của `check-vault` chặn khi thiếu). Dòng đầu checklist báo Duyên là link trang nguồn. Mẫu: `production/bit-on-clc-2027/kho.py`. Kiểm: sinh lại sản phẩm và đối chiếu. Lý do: 31/12 đề và Sheet CLC được tạo thẳng, bỏ bước wiki.
+
 ## Bước 2 — Chiến lược (trang wiki, không phải Artifact)
 Mục tiêu một câu → tình hình thật từng môn → nguyên tắc → **pha** (Đo → Vá → Thi thử → Thi → kỳ tiếp) → **target mỗi tuần** (bảng môn × tuần, mức đo được, gắn nguồn: chỉ số ≥90%/≥95% từ chiến lược gốc, mức khác ghi "đề xuất") → quy tắc điều chỉnh → "Còn chờ". Đặt tên `<tên>-chien-luoc-on-<kỳ>-<ngày>.md`; link ở hub.
 

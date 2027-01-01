@@ -1,9 +1,10 @@
 """Kiểm tra nhất quán vault — chạy tự động bởi git pre-commit (.githooks/pre-commit).
 
 Chốt 26/11/2026 (Duyên xem lại quyết định bỏ hook 30/9): chỉ kiểm những thứ máy kiểm CHÍNH XÁC được
-(2 file lệch nhau), không đoán theo đường dẫn → không báo động giả.
+(2 file lệch nhau, hoặc thiếu file khai nguồn), không đoán theo đường dẫn → không báo động giả.
 - CHẶN (exit 1): B1 game thiếu trên Bản Đồ Game · B2 Bản Đồ Game chưa sinh lại · B3 ban-giao còn
-  dòng "chưa commit"/COMMIT_HASH đã tồn tại từ commit trước.
+  dòng "chưa commit"/COMMIT_HASH đã tồn tại từ commit trước · B4 sản phẩm CLC
+  không khai trang wiki nguồn có thật (NGUON.md).
 - CẢNH BÁO (vẫn cho commit): C1 trang wiki mồ côi (không có trong index.md) · C2 game Bit/Bool
   không nhúng bộ kit màu.
 Mỗi lần chạy ghi 1 dòng vào .git/check-vault.log (để đánh giá 29/11 và 3/12).
@@ -78,6 +79,23 @@ now_ph = placeholders(norm(staged(BG)))
 old_ph = placeholders(norm(git("show", "HEAD:" + BG)))
 for line in now_ph & old_ph:
     block.append(f"B3 {BG} còn dòng chưa điền hash từ commit trước: {line[:90]}…")
+
+# ---- B4: sản phẩm ôn CLC phải sinh từ wiki: mỗi thư mục khai trang nguồn trong NGUON.md ----
+# Chốt 1/1/2027 (Duyên duyệt): 31/12 đề và Sheet CLC được tạo thẳng, bỏ bước wiki. Thêm thư mục CLC mới
+# tên không có "clc" thì ghi vào CLC_KHAC.
+CLC_KHAC = {"bit-english-va-loi"}
+for name in sorted(os.listdir("production")):
+    d = os.path.join("production", name)
+    if not os.path.isdir(d) or not ("clc" in name or name in CLC_KHAC):
+        continue
+    nguon = os.path.join(d, "NGUON.md")
+    text = staged(d.replace(os.sep, "/") + "/NGUON.md")
+    links = re.findall(r"\]\(\.\./\.\./(wiki/[^)#]+\.md)\)", text or "")
+    if not links:
+        block.append(f"B4 {nguon} thiếu hoặc chưa `git add`: sản phẩm CLC phải khai trang wiki nguồn, dạng [tên](../../wiki/...md).")
+    for l in links:
+        if git("cat-file", "-e", ":" + l) is None:
+            block.append(f"B4 {nguon} trỏ tới trang chưa có trong commit: {l}")
 
 # ---- C1: trang wiki mồ côi ----
 for cat in ("khai-niem", "quy-trinh", "cong-viec", "san-pham"):
