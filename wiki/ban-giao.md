@@ -19,6 +19,7 @@ quyết. Không cần làm bước này cho việc vặt/nhỏ.
 
 | Ngày | Việc chính | Commit |
 |---|---|---|
+| 1/1/2027 (Bit Toán CLC) | Buổi mẫu CĐ1 hỗn số: [[bit-toan-hon-so]], kế hoạch [[bit-clc-2027-toan-3-chuyen-de]], game [Xưởng Hỗn Số](https://claude.ai/artifact/W3M19Ee3NPo2wcpkAo73yW), phiếu + đáp án ở `production/bit-toan-clc-cd1/`. **Chờ Duyên**: duyệt mẫu · Share · ghi Sheet game (chưa ghi, Chrome không kết nối) · cho đăng lại Bản Đồ Game | nhánh claude/project-thread-bdpjoh |
 | 29/12/2026 (Bit, trường Cambridge) | Tìm hiểu THCS Hà Nội có Cambridge: 39 trường, 4 cụm (cụm 1 có 18 trường), [Sheet](https://docs.google.com/spreadsheets/d/1RVvg_pYTvYhqNQcLijxF3906w8nca5bhRjAL47XOs8w/edit) và [artifact](https://claude.ai/artifact/PeXYYb8c1pT3SGsLhgb44s) (riêng tư): [[bit-truong-thcs-cambridge-ha-noi]]. **Chờ Duyên**: xem trọng số chấm điểm · gọi Nguyễn Siêu hỏi hạn đăng ký 6CP | nhánh gộp 29/12 |
 | 28/12/2026 (Bit Khoa học HK1) | Game Trạm Năng Lượng Xanh 187 câu có trang SGK, 3 đề 30 phút, tải PDF ngay trong game: [[bit-khoa-hoc-hk1-on-tap]]. Thêm môn `khoa-hoc` vào `mon-hoc.json`. Game đã public; 4 PDF chưa lưu Drive (Duyên chưa chọn). Đóng phiên 30/12. **Chờ Duyên**: kết quả thi | nhánh gộp 28/12 |
 | 28/12/2026 (Bit Lịch sử – Địa lí HK1) | Ôn gấp, thi 29/12: game Hành Trình Đất Việt 186 câu có trang SGK, 2 đề 45 phút PDF: [[bit-su-dia-hk1-on-tap]]. Thêm môn `su-dia` vào `mon-hoc.json`. **Chờ Duyên**: kết quả thi | nhánh gộp 28/12 |

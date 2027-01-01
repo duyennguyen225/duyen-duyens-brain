@@ -27,7 +27,7 @@ BIT = {
                                6: g("Up English - Giới từ cơ bản", "Up English - Giới từ nâng cao"),
                                7: g("Up English - Bài thực hành bổ trợ", "Đạo Tràng Ninja"),
                                13: g("Đấu Trường 5 Ngày", "Hành Trình 14 Trạm", "Phòng Vá Lỗi")},
-    "Toán MathSpace": {2: g("Trạm Vũ Trụ Toán"), 3: g("Ngân Hàng Vũ Trụ"), 4: g("Ngân Hàng Vũ Trụ"),
+    "Toán MathSpace": {1: g("Xưởng Hỗn Số"), 2: g("Trạm Vũ Trụ Toán"), 3: g("Ngân Hàng Vũ Trụ"), 4: g("Ngân Hàng Vũ Trụ"),
                        6: g("Tinh Vân Tam Giác"), 7: g("Tinh Vân Tam Giác"), 9: g("Tinh Vân Tam Giác"),
                        10: g("Tinh Vân Tam Giác"), 11: g("Hành Tinh Tròn"),
                        12: g("Xưởng hình hộp"), 13: g("Chinh phục Đảo Hình Học")},

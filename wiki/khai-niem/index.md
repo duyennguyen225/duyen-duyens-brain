@@ -59,3 +59,4 @@
 - [bit-anh-gerund-to-v.md](bit-anh-gerund-to-v.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (gerund-to-v).
 - [bit-anh-tu-vung.md](bit-anh-tu-vung.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (tu-vung).
 - [bit-anh-khac.md](bit-anh-khac.md) — Anh CLC của Bit: lý thuyết ngắn, lỗi, kho câu và đáp án (khac).
+- [bit-toan-hon-so](bit-toan-hon-so.md): kho câu Toán CĐ1 buổi 1, hỗn số.

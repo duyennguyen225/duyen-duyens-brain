@@ -92,3 +92,4 @@ Dự án, task, tiến độ, quyết định, deadline dùng chung, không thu�
 - [nhan-hieu-tru-cot-noi-dung-gen-root.md](nhan-hieu-tru-cot-noi-dung-gen-root.md) — **Nhân hiệu**: 3 trụ cột nội dung Gen Root, nhịp xuất bản, mục tiêu 2 năm của Duyên. Xem thêm: [hub Nhân hiệu](../nhan-hieu.md).
 - [brse-ban-giao-nghien-cuu-2026-12-21.md](brse-ban-giao-nghien-cuu-2026-12-21.md) — **Biên bản bàn giao BrSE & tiếng Nhật (29/11–21/12)**: diễn biến yêu cầu, kết quả, số liệu cần cẩn trọng, việc chờ Duyên. Xem thêm: [hub BrSE](../brse.md).
 - [bit-clc-2027-chien-luoc.md](bit-clc-2027-chien-luoc.md) — Chiến lược ôn CLC 2027: lộ trình trọng tâm, mốc điểm, lịch tuần, Anh theo tuần.
+- [bit-clc-2027-toan-3-chuyen-de](bit-clc-2027-toan-3-chuyen-de.md): Toán CLC 3 chuyên đề MathSpace: điểm đầu vào, kế hoạch 22 buổi.

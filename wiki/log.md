@@ -285,3 +285,5 @@ Toán 7,25, Tiếng Việt 6, Anh 8, hạng 270/1514. Trang `bit-thi-thu-mathexp
 ## [2027-01-01] lint | Thêm bước 0 "đối chiếu CLAUDE.md" vào hiến chương và hook UserPromptSubmit (Duyên yêu cầu)
 
 ## [2027-01-01] ingest | Wiki hoá CLC: trang chiến lược, trang tài liệu trung tâm, 9 trang kho câu Anh; đề thử, game, Sheet đọc từ wiki (đối chiếu: nội dung không đổi); check-vault thêm luật B4
+
+## [2027-01-01] production | Toán CLC CĐ1 buổi 1 (Hỗn số): wiki kho câu, phiếu + đáp án PDF, game Xưởng Hỗn Số; điểm CĐ3 = 18/20
