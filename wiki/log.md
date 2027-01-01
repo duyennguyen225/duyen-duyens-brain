@@ -281,3 +281,5 @@ Toán 7,25, Tiếng Việt 6, Anh 8, hạng 270/1514. Trang `bit-thi-thu-mathexp
 ## [2026-12-31] production | Bit: kế hoạch ôn CLC (Sheet), trang xem cùng Bit, đề thử Anh số 1 PDF, game Phòng Vá Lỗi 51 câu; tổng quan 3 môn, chi tiết môn Anh
 
 ## [2027-01-01] lint | Tự kiểm đề thử Anh, game Phòng Vá, Sheet CLC: sửa câu 22, 25 của đề, đáp án nhiễu từ vựng, link tài liệu Day 11/15-22; tạo Sheet bản đã kiểm. Chờ Duyên duyệt lập kho đề chung.
+
+## [2027-01-01] lint | Thêm bước 0 "đối chiếu CLAUDE.md" vào hiến chương và hook UserPromptSubmit (Duyên yêu cầu)

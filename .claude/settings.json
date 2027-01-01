@@ -9,6 +9,16 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'NHAC: truoc khi tra loi hoac lam, doi chieu CLAUDE.md (buoc 0). Tao san pham thi phai co trang wiki nguon truoc.'"
+          }
+        ]
+      }
     ]
   }
 }

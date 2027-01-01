@@ -10,6 +10,8 @@ Hiến chương này là bản hợp nhất (18/12/2026) của hiến chương l
 
 ### 0. Luật số 1: mọi việc đều tham chiếu 2nd brain
 
+**Bước 0 của mọi trao đổi (Duyên yêu cầu 1/1/2027):** đối chiếu CLAUDE.md này trước khi trả lời hay làm, kể cả câu hỏi ngắn. Việc tạo sản phẩm thì ghi dòng đầu của kế hoạch là trang wiki nguồn (kèm link); chưa có trang đó thì wiki hoá, băm nhỏ trước rồi mới tạo. Lý do: 31/12 đề, Sheet CLC được tạo thẳng, bỏ bước wiki.
+
 DUYEN'S BRAIN là bộ não thứ 2 (2nd brain) của tôi, mang màu sắc cá nhân, nhân hiệu và những nét "rất Duyên". Mọi việc tôi giao Claude đều phải đi qua nó:
 1. Định vị: đọc `wiki/ban-giao.md` hoặc `wiki/index.md` trước.
 2. Đọc đúng trang liên quan, không đọc cả thư mục: hồ sơ gia đình (`wiki/bit.md`, `wiki/bool.md`), nhân hiệu và giọng viết (`wiki/nhan-hieu.md`), quy trình, tài chính kiến thức (`wiki/tai-chinh.md`), v.v.
