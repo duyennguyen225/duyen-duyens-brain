@@ -20,13 +20,13 @@ P2=[("I wish I ______ speak French as well as my sister.",["can","could","will",
 ("The new bridge ______ next year.",["will build","will be built","is building","builds"],1,"bị động tương lai"),
 ("She had her bike ______ yesterday.",["repair","to repair","repaired","repairing"],2,"have + vật + V3"),
 ("The teacher asked us ______ too much noise.",["not make","not to make","don't make","to not making"],1,"ask + người + (not) to V")]
-CLOZE="Last summer, my family decided (1) ______ a trip to Ninh Binh. While we (2) ______ through the caves by boat, our guide told us many interesting stories. I had never seen such (3) ______ scenery before. My little sister enjoyed (4) ______ photos, although her camera (5) ______ by my dad two days earlier. I wish we (6) ______ there longer."
-P3=[(["take","to take","taking","took"],1,"decide + to V"),(["travel","travelled","were travelling","have travelled"],2,"quá khứ tiếp diễn"),
+CLOZE="Last summer, my family decided (1) ______ a trip to Ninh Binh. While we (2) ______ through the caves by boat, our guide told us many interesting stories. I had never seen such (3) ______ scenery before. My little sister enjoyed (4) ______ photos with her camera, which (5) ______ by my dad two days earlier. I wish we (6) ______ there longer."
+P3=[(["take","to take","taking","took"],1,"decide + to V"),(["travel","are travelling","were travelling","have travelled"],2,"quá khứ tiếp diễn"),
 (["beautiful","a beautiful","beautifully","beauty"],0,"such + tính từ + danh từ không đếm được"),(["take","to take","taking","took"],2,"enjoy + V-ing"),
 (["had been repaired","was repairing","has repaired","repaired"],0,"bị động quá khứ hoàn thành"),(["stay","could stay","can stay","will stay"],1,"wish + could V")]
-W=[("I started learning English five years ago.","I have ______________________________.","learned/been learning English for five years"),
+W=[("I started learning English five years ago.","I have ______________________________.","learned / learnt / been learning English for five years"),
 ("Somebody stole my bike last night.","My bike ______________________________.","was stolen last night"),
-('"Where do you live?" he asked me.',"He asked me where ______________________________.","I lived"),
+('"Where do you live?" he asked me.',"He asked me where ______________________________.","I lived (cũng nhận: I live)"),
 ("I'm sorry I don't have a dog.","I wish ______________________________.","I had a dog"),
 ("A man is painting our house. (have)","We ______________________________.","are having our house painted"),
 ("The test was so difficult that nobody could finish it.","It was such ______________________________.","a difficult test that nobody could finish it"),

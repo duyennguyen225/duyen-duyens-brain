@@ -37,7 +37,17 @@ def chang(i, name, short, color, icon, blurb, parts, mins=None):
              parts=[dict(name=n, items=its) for n, its in parts])
     if mins: c["mins"] = mins
     return c
-def old_items(ch): return [take(ch, n) for n in WRONG[ch]]
+# Đáp án nhiễu cùng loại từ với đáp án (bản cũ trộn tính từ với danh từ, dễ đoán)
+OPTS = {"canvas": ["generator", "exhibition", "canvas", "innovation"], "germ": ["germ", "hail", "crater", "debris"],
+        "convey": ["convey", "imitate", "interrupt", "ignore"], "tragedy": ["alibi", "mime", "acrobatics", "tragedy"],
+        "mime": ["puppeteer", "mime", "tragedy", "bandit"], "elaborate": ["elaborate", "disorganized", "resistant", "shattered"],
+        "attic": ["funnel", "attic", "crater", "canvas"]}
+def fix(it):
+    if it["k"] == "mc" and it["ref"].startswith("Phiếu Day 23 · Unit"):
+        a = it["o"][it["c"]]; it["o"] = OPTS[a]; it["c"] = OPTS[a].index(a)
+    if it.get("accept") == ["have played"]: it["accept"] = ["have played", "have ever played"]
+    return it
+def old_items(ch): return [fix(take(ch, n)) for n in WRONG[ch]]
 CHANGS = [
  chang("v1", "Phòng 1 — Bị động, nhờ và sai khiến", "Phòng 1", "#41d99b", "book", "Làm lại 8 câu đã sai, rồi 15 câu mới cùng dạng.",
        [("Câu đã sai", old_items("b1")), ("15 câu mới", NEW)]),
