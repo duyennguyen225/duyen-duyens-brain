@@ -12,5 +12,5 @@ Cập nhật 1/1/2027. Thuộc [[bit-clc-2027-chien-luoc]] (Toán 3 buổi mỗi
 Nguồn: ảnh bảng kết quả và nhận xét của cô trên Drive (30-31/12/2026).
 
 ## Kế hoạch 22 buổi (chờ Duyên duyệt sau buổi mẫu)
-- CĐ1 (8 buổi) rồi CĐ2 (7 buổi): 4/1 đến đầu tháng 2. CĐ3 (7 buổi): sau Tết, 11-28/2, khớp giai đoạn trọng tâm Toán.
+- Lịch từng buổi: bảng "Toán theo buổi" ở [[bit-clc-2027-chien-luoc]] (ghép 3 môn, 2/1/2027). Buổi 1 ngày 5/1, đều 3 buổi/tuần từ 12/1. CĐ1 xong 26/1, CĐ2 xong 21/2, CĐ3 từ 23/2 đến 12/3.
 - Buổi 1: [[bit-toan-hon-so]], sản phẩm ở `production/bit-toan-clc-cd1/`.

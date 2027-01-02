@@ -4,15 +4,17 @@ Cập nhật 1/1/2027. Đây là nguồn của [Sheet và trang Đường Đến
 
 Duyên chốt: Tiếng Việt 4, Anh 3, Toán 3 buổi mỗi tuần; buổi 45 phút làm + 15 phút chữa; mỗi giai đoạn 1 trọng tâm. Nguồn đầu vào: [[bit-thi-thu-mathexpress-2026-12]].
 
+Toán: [[bit-clc-2027-toan-3-chuyen-de]] (lịch 22 buổi ở bảng Toán theo buổi, chờ Duyên duyệt). Ngày 31/1 và 28/2 dành cho thi thử nên không xếp buổi Toán.
+
 Kho câu môn Anh: [[bit-anh-bi-dong]] · [[bit-anh-viet-lai-cau]] · [[bit-anh-tuong-thuat]] · [[bit-anh-cau-uoc]] · [[bit-anh-dong-tinh]] · [[bit-anh-qua-khu]] · [[bit-anh-gerund-to-v]] · [[bit-anh-tu-vung]] · [[bit-anh-khac]]. Tài liệu: [[bit-up-english-tai-lieu-trung-tam]].
 
 ## Lộ trình trọng tâm
 | Giai đoạn | Ngày | Trọng tâm | Toán | Tiếng Việt | Tiếng Anh | Mốc |
 |---|---|---|---|---|---|---|
-| 0. Khởi động | 1-10/1 | Ôn lại UP Day 1-14 (lịch đã duyệt) | Theo lớp | Theo lớp | 7 buổi theo lịch đã duyệt | 10/1: đề thử Anh số 1 để đo đầu vào |
-| 1. Tiếng Việt | 11-31/1 | TIẾNG VIỆT | Giữ nhịp, vá lỗi: chu kì, sơ đồ đoạn thẳng | Vai trò số liệu, nghĩa chuyển, điệp ngữ; văn: dàn ý nháp, nêu nghệ thuật, trích thơ | Giữ nhịp + chuyên đề Đỏ | 31/1: thi thử 3 môn |
-| 2. Toán | 1-28/2 (nghỉ Tết 3-10/2) | TOÁN | Đếm hình, diện tích, tỉ số diện tích tam giác và hình thang | Giữ nhịp: 1 bài văn/tuần | Giữ nhịp + chuyên đề Đỏ, Vàng | 28/2: thi thử 3 môn |
-| 3. Tiếng Anh | 1-14/3 (8-13/3 kiểm tra giữa HK2, ôn nhẹ) | TIẾNG ANH | Giữ nhịp | Giữ nhịp | Viết lại câu, tường thuật, chuyên đề Vàng | 14/3: đề thử Anh |
+| 0. Khởi động | 1-10/1 | Ôn lại UP Day 1-14 (lịch đã duyệt) | CĐ1 buổi 1 (hỗn số) làm thử | Theo lớp | 7 buổi theo lịch đã duyệt | 10/1: đề thử Anh số 1 để đo đầu vào |
+| 1. Tiếng Việt | 11-31/1 | TIẾNG VIỆT | CĐ1 buổi 2-8, CĐ2 buổi 9 | Vai trò số liệu, nghĩa chuyển, điệp ngữ; văn: dàn ý nháp, nêu nghệ thuật, trích thơ | Giữ nhịp + chuyên đề Đỏ | 31/1: thi thử 3 môn |
+| 2. Toán | 1-28/2 (nghỉ Tết 3-10/2) | TOÁN | CĐ2 buổi 10-15, CĐ3 buổi 16-17 | Giữ nhịp: 1 bài văn/tuần | Giữ nhịp + chuyên đề Đỏ, Vàng | 28/2: thi thử 3 môn |
+| 3. Tiếng Anh | 1-14/3 (8-13/3 kiểm tra giữa HK2, ôn nhẹ) | TIẾNG ANH | CĐ3 buổi 18-22 (đếm hình, diện tích), chốt 12/3 | Giữ nhịp | Viết lại câu, tường thuật, chuyên đề Vàng | 14/3: đề thử Anh |
 | 4. Ghép đề | 15-28/3 | Cả 3 môn: làm đề đúng giờ | Đề tổng hợp | Đề tổng hợp | Đề tổng hợp, chuyên đề Xanh | 28/3: thi thử 3 môn, chốt đạt target |
 | 5. Giữ nhịp | 29/3-16/5 | Bài thi ở trường | 1 buổi/tuần | 1 buổi/tuần | 1 buổi/tuần | Sau 18/5: xem lại lỗi còn lại |
 | 6. Nước rút | 17/5 đến giữa 6 | Đề Cầu Giấy các năm | Đề các năm | Đề các năm | Đề các năm | Thi CLC |
@@ -50,6 +52,32 @@ Kho câu môn Anh: [[bit-anh-bi-dong]] · [[bit-anh-viet-lai-cau]] · [[bit-anh-
 | Chủ nhật chiều | Tiếng Anh C: đề/viết lại câu; rồi 15' tổng kết tuần |  |
 | Tổng | Tiếng Việt 4, Toán 3, Anh 3 | Buổi tự ôn ở nhà, không tính lớp học thêm |
 
+## Toán theo buổi
+| Buổi | Ngày | Chuyên đề | Nội dung | Mục tiêu | Game |
+|---|---|---|---|---|---|
+| 1 | T3 5/1 | CĐ1 | Hỗn số: đổi, so sánh, 4 phép tính | 16/20 | [Xưởng Hỗn Số](https://claude.ai/artifact/W3M19Ee3NPo2wcpkAo73yW) |
+| 2 | T3 12/1 | CĐ1 | Tính nhanh phân số | 8/10 | Soạn trước ngày học |
+| 3 | T6 15/1 | CĐ1 | Bài toán phân số | 8/10 | Soạn trước ngày học |
+| 4 | CN 17/1 | CĐ1 | Tỉ số: tổng, hiệu, tỉ; toán tuổi | 8/10 | Soạn trước ngày học |
+| 5 | T3 19/1 | CĐ1 | Lời văn phân số nhiều bước | 8/10 | Soạn trước ngày học |
+| 6 | T6 22/1 | CĐ1 | Chặng tổng hợp CĐ1 + ôn quy luật chu kì | 8/10 | Soạn trước ngày học |
+| 7 | CN 24/1 | CĐ1 | Chặng nâng cao CĐ1 | 7/10 | Soạn trước ngày học |
+| 8 | T3 26/1 | CĐ1 | Chốt CĐ1, đề 45 phút | 17/20 | Soạn trước ngày học |
+| 9 | T6 29/1 | CĐ2 | Nhân chia số thập phân, dịch dấu phẩy | 9/10 | Soạn trước ngày học |
+| 10 | T3 2/2 | CĐ2 | 3 dạng tỉ số phần trăm | 9/10 | Soạn trước ngày học |
+| 11 | T6 12/2 | CĐ2 | Lãi suất, giảm giá | 8/10 | Soạn trước ngày học |
+| 12 | CN 14/2 | CĐ2 | Hạt tươi, hạt khô, dung dịch | 8/10 | Soạn trước ngày học |
+| 13 | T3 16/2 | CĐ2 | Chặng tổng hợp CĐ2 | 8/10 | Soạn trước ngày học |
+| 14 | T6 19/2 | CĐ2 | Chặng nâng cao CĐ2 | 7/10 | Soạn trước ngày học |
+| 15 | CN 21/2 | CĐ2 | Chốt CĐ2, đề 45 phút | 18,5/20 | Soạn trước ngày học |
+| 16 | T3 23/2 | CĐ3 | Diện tích và tỉ số diện tích tam giác | 9/10 | Soạn trước ngày học |
+| 17 | T6 26/2 | CĐ3 | Hình thang và tỉ lệ diện tích | 8/10 | Soạn trước ngày học |
+| 18 | T3 2/3 | CĐ3 | Hình tròn, phần tô đậm | 9/10 | Soạn trước ngày học |
+| 19 | T6 5/3 | CĐ3 | Hình hộp, lập phương, sơn mặt | 9/10 | Soạn trước ngày học |
+| 20 | CN 7/3 | CĐ3 | Chặng tổng hợp CĐ3, có đếm hình | 9/10 | Soạn trước ngày học |
+| 21 | T3 9/3 | CĐ3 | Chặng nâng cao CĐ3 | 7/10 | Soạn trước ngày học |
+| 22 | T6 12/3 | CĐ3 | Chốt CĐ3, đề 45 phút | 19/20 | Soạn trước ngày học |
+
 ## Tiếng Anh theo tuần
 | Tuần | Chuyên đề | Buổi A: học lại | Buổi B: game | Buổi C: đề, viết lại | Mục tiêu |
 |---|---|---|---|---|---|
@@ -83,6 +111,8 @@ Kho câu môn Anh: [[bit-anh-bi-dong]] · [[bit-anh-viet-lai-cau]] · [[bit-anh-
 | Đề online trung tâm | Practice Test 7 | [Mở](https://forms.gle/nVtJzCCYrQ1ddnkf6) | Chưa ghi điểm |
 | Đề online trung tâm | Practice Test 8 | [Mở](https://forms.gle/LhaEkqGBgXodmZfN7) | Chưa ghi điểm |
 | Đề online trung tâm | Practice Test 9 | [Mở](https://forms.gle/Sj8gP6kBez34dNAL6) | Chưa ghi điểm |
+| Game mới | Toán: Xưởng Hỗn Số (CĐ1 buổi 1) | [Mở](https://claude.ai/artifact/W3M19Ee3NPo2wcpkAo73yW) | Chờ Duyên duyệt mẫu |
+| Kế hoạch Toán | Kết quả và 22 buổi theo 3 chuyên đề | [Mở](https://claude.ai/artifact/7J2jCHV3C7wBguhNfqQXDj) | Chờ Duyên duyệt |
 | Đề mới (Claude soạn) | Đề thử Anh số 1 (PDF, 45') | [Mở](https://github.com/duyennguyen225/duyen-duyens-brain/blob/master/production/bit-on-clc-2027/De-thu-Anh-01_CLC.pdf) | Làm ngày 10/1 |
 | Đáp án đề mới | Đáp án đề thử Anh số 1 | [Mở](https://github.com/duyennguyen225/duyen-duyens-brain/blob/master/production/bit-on-clc-2027/Dap-an-de-thu-Anh-01_CLC.pdf) | Bố mẹ giữ |
 | Game mới | Phòng Vá Lỗi (câu đã sai + 15 câu mới) | [Mở](https://claude.ai/artifact/XdHp3RcZguY57kPpWktb8L) | Đã công khai |

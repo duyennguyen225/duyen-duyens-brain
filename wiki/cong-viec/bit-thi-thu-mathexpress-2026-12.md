@@ -15,7 +15,7 @@ Bị động và viết lại câu yếu ở cả hai nơi: xem [[bit-up-english
 
 ## Chiến lược ôn (31/12 Duyên duyệt kế hoạch tổng quan, chi tiết môn Anh)
 - Mỗi tuần: Tiếng Việt 4, Anh 3, Toán 3 buổi (45 phút làm + 15 phút chữa). Mỗi giai đoạn 1 trọng tâm: 11-31/1 Tiếng Việt, tháng 2 Toán, 1-14/3 Anh, 15-28/3 ghép đề.
-- Sheet: https://docs.google.com/spreadsheets/d/1nDEOKjvWBHRc9QB1nF7SKMcDAZvis39A4Ipapn_Aqf8/edit · Trang xem cùng Bit: https://claude.ai/artifact/Cjp5tSJXiCQ6EGkBTzSHCr
+- Sheet: https://docs.google.com/spreadsheets/d/1NKviKf9dX6_hTvaK87QD150xRV3Qgmetk5b7OwiLTxc/edit · Trang xem cùng Bit: https://claude.ai/artifact/Cjp5tSJXiCQ6EGkBTzSHCr
 - Đề thử Anh số 1 + đáp án (Claude soạn) và code: `production/bit-on-clc-2027/` · Game vá lỗi: https://claude.ai/artifact/XdHp3RcZguY57kPpWktb8L (`production/bit-english-va-loi/`).
 - Tài liệu trung tâm: gerund/to V chỉ có tóm tắt trong notes Day 22, chưa thấy phiếu luyện riêng; chưa thấy câu đồng tình (So/Neither).
 - Còn chờ: đề các năm (Duyên gửi sau, lịch nhắc 3/1 20:00); Toán (MathSpace), Văn (Next Nobel) chi tiết.

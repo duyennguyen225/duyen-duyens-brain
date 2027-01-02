@@ -24,6 +24,7 @@ for tuan, cd, a, b, c, mt in bang(CL, "Tiếng Anh theo tuần"):
     (ua, ta), (ub, tb) = tach(a), tach(b)
     W.append((tuan, cd, ta, ua, tb, ub, c, mt))
 EX = [("Loại","Tên","Link","Trạng thái")] + [(a, b, tach(u)[0], s) for a, b, u, s in bang(CL, "Đề và game")]
+TOAN = [(r[0], r[1], r[2], r[3], r[4], *tach(r[5])) for r in bang(CL, "Toán theo buổi")]
 ML = re.compile(r"\[([^\]]*)\]\(https://drive\.google\.com/file/d/([^/]+)/view\)")
 DOCS = [(int(d), n, tach(f)[0].rsplit("/", 1)[1], ML.findall(t)) for d, n, f, t in bang("san-pham/bit-up-english-tai-lieu-trung-tam.md", "Tài liệu")]
 
@@ -41,6 +42,8 @@ def sheet(name, rows, widths):
 sheet("Lộ trình trọng tâm", [("Giai đoạn","Ngày","Trọng tâm","Toán","Tiếng Việt","Tiếng Anh","Mốc")] + PHASES, [16,18,22,32,40,30,28])
 sheet("Mục tiêu và chấm điểm", TARGET + [("",)] + CRITERIA, [32,18,44,40,10])
 sheet("Lịch tuần 4-3-3", WEEK, [18,46,44])
+sheet("Toán - 22 buổi", [("Buổi","Ngày","Chuyên đề","Nội dung","Mục tiêu","Game","Điểm / lỗi còn lại")] +
+      [(int(r[0]), *r[1:5], link(r[5], r[6]), "") for r in TOAN], [8,12,10,44,12,28,24])
 sheet("Anh - kế hoạch tuần", [("Tuần","Chuyên đề","Buổi A: học lại","Buổi B: game","Buổi C: đề, viết lại","Mục tiêu","Điểm / lỗi còn lại")] +
       [(w[0], w[1], link(w[3], w[2]), link(w[5], w[4]), w[6], w[7], "") for w in W], [22,30,40,32,36,28,20])
 sheet("Anh - tài liệu trung tâm", [("Day","Chủ đề","Thư mục","Tài liệu 1","Tài liệu 2","Tài liệu 3","Tài liệu 4","Tài liệu 5","Tài liệu 6","Tài liệu 7")] +
@@ -64,7 +67,7 @@ h1{color:var(--ac);font-size:30px;margin:0 0 4px}h2{color:var(--ac);font-size:20
 .sc{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;min-width:480px;font-size:15px}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--soft)}a{color:var(--ac)}
 .note{background:var(--soft);border-radius:12px;padding:10px 14px}</style></head><body><main>
-<h1>Đường Đến Cầu Giấy</h1><p><a href="https://docs.google.com/spreadsheets/d/1nDEOKjvWBHRc9QB1nF7SKMcDAZvis39A4Ipapn_Aqf8/edit">Bảng kế hoạch đầy đủ (cho bố mẹ)</a></p><p>Mình đang ở đâu, cần tới đâu, và tháng này dồn sức vào môn nào.</p>
+<h1>Đường Đến Cầu Giấy</h1><p><a href="https://docs.google.com/spreadsheets/d/1NKviKf9dX6_hTvaK87QD150xRV3Qgmetk5b7OwiLTxc/edit">Bảng kế hoạch đầy đủ (cho bố mẹ)</a></p><p>Mình đang ở đâu, cần tới đâu, và tháng này dồn sức vào môn nào.</p>
 <h2>Mình đang ở đâu</h2>"""
 html += table(("Môn","Điểm thi thử","Đang giỏi","Cần luyện"), [
  ("Toán","7,25","Trắc nghiệm đúng 10/12","Đếm hình, diện tích, chu kì, sơ đồ đoạn thẳng, tỉ số diện tích"),
@@ -74,6 +77,7 @@ html += "<p class='note'>Tiếng Việt là chỗ kiếm thêm điểm được 
 html += table(TARGET[0], [[vn(c) for c in r] for r in TARGET[1:]])
 html += "<h2>Mỗi lúc một trọng tâm</h2>" + table(("Ngày","Dồn sức","Mốc"), [(p[1], p[2], p[6]) for p in PHASES])
 html += "<h2>Một tuần: Tiếng Việt 4, Toán 3, Anh 3 buổi</h2><p>Mỗi buổi 45 phút làm bài, 15 phút chữa.</p>" + table(("Ngày","Buổi"), [r[:2] for r in WEEK[1:-1]])
+html += "<h2>Toán từng buổi</h2>" + table(("Ngày","Học gì","Đạt khi"), [(r[1], li(r[5], f"{r[2]} · {r[3]}"), r[4]) for r in TOAN])
 html += "<h2>Tiếng Anh từng tuần</h2>" + table(("Tuần","Học gì","Chơi gì","Đạt khi"), [(w[0], li(w[3], w[1]), li(w[5], w[4]), w[7]) for w in W])
 html += "<h2>Lỗi nào cũng là quà</h2><p>Chữa xong thì khoanh lại: <b>chưa biết</b> hay <b>biết mà sai</b>. Loại 2 là điểm dễ lấy lại nhất. Mục tiêu từ tháng 2: mỗi đề tối đa 2 lỗi loại đó.</p></main></body></html>"
 (here / "trang.html").write_text(html, encoding="utf-8")
